@@ -12,9 +12,7 @@
 ![Guion](https://img.shields.io/badge/guion-4%25-yellow)
 ![Parche](https://img.shields.io/badge/parche-BPS-blue)
 
-### [⬇️ Descargar el parche](../../releases)
-
-<img src="capturas.png" alt="Capturas de Tsukikomori en español" width="800">
+**⏳ El parche `.bps` se subirá en breve.**
 
 </div>
 
@@ -68,7 +66,7 @@ El original se lee **en vertical y de derecha a izquierda**. Para que funcionara
 | **CRC32** | `41ADF18F` |
 | **SHA-1** | `da07af2af6f9d57fc65861703e18dbf61937e962` |
 
-**2.** Descarga el archivo `.bps` desde [Releases](../../releases).
+**2.** Descarga el archivo `.bps` (pendiente de subir).
 
 **3.** Aplícalo con Floating IPS u otro programa compatible con BPS.
 
