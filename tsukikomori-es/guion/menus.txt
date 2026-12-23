@@ -1,0 +1,202 @@
+@7fefc
+¿Quién cuenta?{P14}
+@7ff11
+Yasuaki Sanada{P14}
+@7ff1c
+Kazuko {A}{P14}
+@7ff25
+Tetsuo Yamazaki{P14}
+@7ff30
+Yukari Suzuki{P14}
+@7ff3b
+Masami Fujimura{P14}
+@7ff46
+Yoshio {A}{P14}
+@7ff4f
+
+
+¿Quieres guardar la partida?
+{OPC}Guardar
+No guardar
+@7ff6b
+
+
+{OPC}Continuar partida
+Empezar desde el principio
+Borrar una partida
+@7ff8d
+
+
+{OPC}Continuar
+Ajustes
+Cambiar el nombre
+@7f865
+Velocidad{P8}
+@7f86d
+Sonido{P8}
+@7f876
+Música{P8}
+@7f87e
+Efectos{P8}
+@7f888
+Rápido{P6}
+@7f88c
+1{T}2{T}3{T}4{T}5{T}6{T}7{P14}
+@7f89a
+Lento{P4}
+@7f89e
+Estéreo{P8}
+@7f8a5
+Mono{P8}
+@7f8ac
+1{P2}
+@7f8af
+2{P2}
+@7f8b2
+3{P2}
+@7f8b5
+4{P2}
+@7f8b8
+5{P2}
+@7f8bb
+6{P2}
+@7f8be
+7{P2}
+@7f94e
+Parar{P14}
+@7f957
+Yasuaki Sanada{P14}
+@7f960
+Kazuko Maeda{P14}
+@7f969
+Tetsuo Yamazaki{P14}
+@7f972
+Yukari Suzuki{P14}
+@7f97c
+Masami Fujimura{P14}
+@7f985
+Yoshio Maeda{P14}
+@7f98e
+Yoko Maeda{P14}
+@7f997
+Kazama{P14}
+@7f99b
+Sombra maligna{P14}
+@7f99f
+Captura{P14}
+@7f9a4
+Presagio{P14}
+@7f9a9
+Recelo{P14}
+@7f9ae
+Desasosiego{P14}
+@7f9b3
+Invocación{P14}
+@7f9b8
+Lamento{P14}
+@7f9bd
+Tierra extraña{P14}
+@7f9c2
+Agua en calma{P14}
+@7f9c6
+Mal feroz{P14}
+@7f9cb
+Terror{P14}
+@7f9d0
+Arrebol{P14}
+@7f9d4
+Obertura{P14}
+@7f9da
+Sosiego{P14}
+@7f9df
+Asedio{P14}
+@7f9e4
+Silencio{P14}
+@7f9e9
+Esponsales{P14}
+@7f9ee
+Fundido a negro{P14}
+@7f9f2
+Visita{P14}
+@7f9f6
+Mansión{P14}
+@7f9fb
+Misterio{P14}
+@7fa00
+Ruina{P14}
+@7fa05
+Fantasma{P14}
+@7fa0a
+Hacia lo oscuro{P14}
+@7fa0f
+Vacío{P14}
+@7fa14
+Brisa suave{P14}
+@7fa19
+Ensueño{P14}
+@7fa1e
+Búsqueda{P14}
+@7fa23
+Ritmo hondo{P14}
+@7fa29
+Tensión{P14}
+@7fa2e
+Festín mortal{P14}
+@7fa33
+Ocaso{P14}
+@7fa38
+Remembranza{P14}
+@7fa3d
+Tema inédito 1{P14}
+@7fa47
+Tema inédito 2{P14}
+@7fa51
+Evocación{P14}
+@7fa55
+Ir y venir{P14}
+@7fa59
+Digno de ti{P14}
+@7fb95
+Parar{P14}
+@7fe8c
+¿Dónde quieres guardar?{P22}
+@7fe99
+¿Guardar aquí?{P22}
+@7fea3
+Sí
+@7fea6
+No
+@7feaa
+¿Qué partida quieres cargar?{P22}
+@7feb6
+¿Qué partida quieres borrar?{P22}
+@7fec4
+¿Seguro que quieres borrarla?{P22}
+@8029b
+Apellido{P7}
+@802a0
+Nombre{P7}
+@802de
+{M}{A}{P8}
+@802e1
+{M}{N}{P8}
+@80400
+A{T}B{T}C{T}D{T}E{T}F{T}G{T}H{T}I{T}J{T}K{T}L{P24}
+@80404
+M{T}N{T}Ñ{T}O{T}P{T}Q{T}R{T}S{T}T{T}U{T}V{T}W{P24}
+@80408
+X{T}Y{T}Z{T}Á{T}É{T}Í{T}Ó{T}Ú{T}Ü{T}Ç{T}-{T}'{P24}
+@8040c
+a{T}b{T}c{T}d{T}e{T}f{T}g{T}h{T}i{T}j{T}k{T}l{P24}
+@80410
+m{T}n{T}ñ{T}o{T}p{T}q{T}r{T}s{T}t{T}u{T}v{T}w{P24}
+@80414
+x{T}y{T}z{T}á{T}é{T}í{T}ó{T}ú{T}ü{T}ç{T}.{T}♪{P24}
+@80418
+0{T}1{T}2{T}3{T}4{T}5{T}6{T}7{T}8{T}9{T}!{T}?{P24}
+@8041c
+{P22}Fin{P24}
+@80420
+TSUKIKOMORI
+@80424
+Traducción al español: Glutenkill

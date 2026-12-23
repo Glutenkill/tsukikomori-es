@@ -1,0 +1,34 @@
+TSUKIKOMORI (Super Famicom, 1996) - Traducción al español - Beta 1
+Traducción: Glutenkill
+Juego original: Pandora Box / Banpresto
+
+CÓMO APLICARLA
+  Parche BPS (Floating IPS, beat, o el parcheador de tu emulador).
+  ROM base: Tsukikomori (Japan).sfc, 4 MB, sin cabecera, CRC32 41ADF18F
+  Resultado: 8 MB (ExHiROM), CRC32 5E379B35
+
+EMULADORES
+  Probada en snes9x (libretro), snes9x2010 y snes9x2005.
+  No funciona en snes9x2002: ese núcleo no admite ExHiROM.
+  No probada en consola real.
+  Las partidas guardadas de la versión japonesa no son compatibles.
+
+QUÉ ESTÁ TRADUCIDO
+  - Prólogo, menús, ajustes, guardado, carga, borrado, elección de narrador.
+  - Historia de Yasuaki Sanada (segmento 1), con todas sus ramas.
+  - Teclado latino para el nombre (hasta 8 letras).
+
+QUÉ FALTA
+  - El resto de historias (segmentos 2 a 48). Salen en japonés, en horizontal.
+  - Logotipo del título (se añade el nombre romanizado) y créditos finales.
+
+PARA SEGUIR (carpeta del proyecto)
+  rom/jp.sfc            poner aquí la ROM japonesa
+  tools/ext.py          extrae el guion a /tmp/ext.pkl (ejecutar primero)
+  tools/dump.py         lo decodifica (glyphs.pkl = tabla de la fuente)
+  guion/*.txt           textos en español, por dirección (@xxxxx)
+  motor.asm             motor horizontal proporcional (asar)
+  tools/parches.py      cambios en el guion de los menús
+  tools/build.py        compila todo; tools/bps.py crea el parche
+  Códigos: · pausa   ↓ espera botón   -- página   {N} nombre   {A} apellido
+           {OPC} opciones   <hex> comando del guion (no tocar)

@@ -1,0 +1,276 @@
+@81bc4
+¿Me toca a mí primero?· Si empiezo yo, a los demás os va a costar seguir.↓
+Luego no os quejéis, ¿eh? Jaja.·<8903><933c>
+Anda,· el teléfono.<9305> ¿Me disculpáis un momento?<9318><8904><d714>
+“¿Sí? Aquí Sanada.· Ah, eres tú.· ¿Qué pasa?
+--
+“Hombre, eso decídelo tú solo.· Sí, así está bien.· Tira adelante con eso.· Venga, mañana estoy de vuelta.”<8904><d613>
+Perdonad, perdonad.· Esos me lo consultan todo.· A veces me dan ganas de decirles que un productor no es una niñera, jaja.
+--
+<d712><5a>Bueno, sigo con la historia.·<4a1d> Las imágenes de la tele han cambiado muchísimo últimamente, ¿verdad?↓
+Conexiones por satélite, cámaras especiales… La técnica avanza que da miedo.· Y los gráficos por ordenador, los CG, ya se usan como si nada.
+--
+Un mundo de ciencia y tecnología que, en principio, no tiene nada que ver con espíritus ni demonios.· Pues lo que os voy a contar es que también ahí se esconde algo maligno.↓
+Pianos habitados por fantasmas, cristales, espejos…
+--
+Hoy son clásicos de las historias de terror, pero en su día fueron lo último en tecnología. Visto así, no tiene nada de raro.↓
+<d9>Hará cosa de un año.· En un programa mío decidimos usar CG.↓
+Era para restaurar los cuadros de un pintor anónimo del Renacimiento.
+--
+<4a42>Como mucha gente da por hecho que un cuadro anónimo es un cuadro malo, la mayoría estaban fatal conservados.↓
+La idea era analizar lo que quedaba con infrarrojos, rayos X y demás, y recrear por ordenador su aspecto original.· Ese era el gancho del programa.
+--
+Y, al examinar uno de los cuadros con rayos X, descubrimos que detrás había otra pintura escondida.↓
+En aquella época los materiales eran caros, y a veces el pintor cambiaba de idea sobre la marcha y acababa haciendo un cuadro distinto. Raro, raro, no es.
+--
+Pero parece que algunas de esas pinturas de debajo se ocultaron a propósito.· Seguro que ni se les pasó por la cabeza que siglos después alguien vería a través.
+--
+<4b12>{N}, ¿qué dirías que había pintado debajo de aquel cuadro?· Es algo bastante inesperado. A ver si aciertas.·
+{OPC}Una carta de amor
+Una bruja
+Una diosa
+Un payaso
+Un hombre guapísimo
+Un extraterrestre
+@81edc
+Jaja, qué romántica eres, {N}.· Ojalá hubiera sido algo así.↓
+<d612><5a>Lo que había allí escrito era un conjuro terrible.↓
+Nosotros, tan animados, con eso de que íbamos a desvelar la historia…· Pero aquel conjuro no era algo con lo que se pudiera jugar.
+--
+Nos pasamos de la raya…·…·.· Y cuando descubrimos lo terrible que era, ya fue demasiado tarde.↓
+<8a28><4c1d00><880e>Fue una noche, a la semana de empezar la restauración.· El conjuro de debajo del cuadro quedó recreado por ordenador.↓
+<4c0026>El encargado era un chico joven, Toru Katayama.
+--
+—Yasuaki, esta noche terminaremos de restaurar el conjuro que estaba escondido debajo. ¿Quiere venir a verlo? —me avisó.↓
+Sabía que a mí me interesaba desde el principio y tuvo el detalle de llamarme.
+--
+Así que dejé el trabajo donde pude y me fui a presenciar el momento final de la restauración.↓
+<4a1d>Cuando llegué adonde estaba Katayama, el ordenador hacía los últimos cálculos.· Estaba analizando los datos de los rayos X.
+--
+—Yasuaki, ya ha terminado el cálculo.· Empieza a dibujar.·
+Yo estaba emocionadísimo.↓
+La imagen empezó a formarse en el monitor.↓
+Poco a poco se iba recomponiendo el conjuro escrito detrás del cuadro.
+--
+—Ya casi está —dijo él, con los ojos brillantes.↓
+Faltaba muy poco…·…·<b20cfa> 5…<9319> 4…<9319> 3…<9319> 2…<9319> 1…<9316> …<5600><5700><da><8900><8835><5a>
+Pero en el último instante se fue la luz.· El monitor se quedó negro.
+--
+—Yasuaki…·…·
+Quizá se habían perdido los datos.· Me quedé de piedra.↓
+Luego supe que se había ido la luz un momento en toda la región de Kanto.↓
+Pero en aquella sala tardó mucho en volver.
+--
+<4e26>—Katayama, ¿los datos están a salvo? —le pregunté, casi suplicando.↓
+—El análisis ya lo tenía guardado, así que creo que sí…·…·
+Respiré, al menos de momento.
+--
+
+@821b0
+Mientras esperábamos a que volviera la corriente, el monitor se encendió de golpe.↓
+—¿Ha vuelto la luz?·
+Pero la sala seguía a oscuras.↓
+—Pero…·…· las lámparas no se encienden…·…· —dijo Katayama, desconcertado.
+--
+Era como si un zorro nos estuviera tomando el pelo.↓
+Por puro instinto, me puse en guardia.· Tenía el presentimiento de que iba a pasar algo.↓
+La luz azulada del monitor bañaba la habitación.·
+@82247
+
+Estábamos con los ojos clavados en la pantalla cuando, de repente, la sala se iluminó.
+--
+No es que se encendieran las lámparas.· Era como si brillara el propio aire.↓
+Y entonces él resucitó.· Primero dentro del monitor:· en la pantalla blanca apareció una silueta.
+--
+<5710><5610><ca33><4c002f><ca03>Me olí el peligro y, sin pensar, fui a apagar la máquina.↓
+Él sonrió con malicia.<8a2d><c801><5705><d9><5a><b9><940b> Corté la corriente y se esfumó sin más.
+--
+«Salvados», pensé.·<4e26> Katayama también se quedó con los hombros caídos.· Estuvimos un rato así, embobados.↓
+—¿Qué ha sido eso? —soltó él de repente.↓
+Pero yo no podía responderle.
+--
+Porque me preguntaba lo mismo.· Me puse a darle vueltas.↓
+<890e><4c4200>(¿Será por ese extraño conjuro?· Pintaron otro cuadro encima para esconderlo.· Quizá para sellarlo.· ¿Y si no debimos restaurarlo?)
+--
+Por más que pensaba, solo me salían preguntas.· (Bueno, ya ha pasado)· me repetí…·…·.↓
+<4b26><8900>—¿Nos vamos ya? —dijo Katayama, y eso me hizo volver en mí.
+--
+—…·…· Sí, vámonos.·
+Los dos nos levantamos.↓
+<da><501d><b81040f8><af07><a2><7a><5a>Pero, de pronto, toda la sala volvió a brillar con una luz azulada.<904d> Igual que antes, parecía que brillara el aire.
+--
+La luz se concentró en un punto y empezó a moverse.<c801><91><68e0><b008><4e2f><c0><5a> Y justo ahí volvió a aparecer él.↓
+Esta vez no en la pantalla, sino en carne y hueso.· Me puse en guardia.↓
+(¿Qué es eso…·…·?· ¿Una…·…· persona…·…·?)
+--
+Nos quedamos clavados en el sitio.· Entonces echó a andar hacia nosotros.↓
+Un paso, y otro, muy despacio.· Yo solo podía pensar en huir.↓
+Los dos echamos a correr a la vez.·<690000001800180001><7709><7901><7902><5022><b9><9300><970900><940b><7a><e2> Salimos de la sala al pasillo.
+--
+Sentíamos que nos venía pisando los talones.· Íbamos desesperados.↓
+<4e12>{N}, ¿te imaginas lo que se siente en un momento así?
+--
+Bueno, hasta que no te pasa no se entiende. Más que miedo, era como si huir se hubiera convertido en un fin en sí mismo.↓
+Aunque no a todo el mundo le pasará igual.· Katayama tenía la cara desencajada de terror.
+--
+<d713>Pero tú, {N}, seguro que te habrías caído de culo del susto.·
+{OPC}De eso nada
+Puede que sí
+No lo sé
+@825cc
+<d615>¿Ah, sí? Jaja, qué valiente.·<d713> Pues un día te llevo a un sitio encantado.· Que quiero ver esa valentía, {N}, jaja.↓
+<d612><5a>En fin, yo también corrí de lo más valiente.·<4a0c> Y así llegamos delante del ascensor.
+--
+<4b26>—¡Mierda! —maldijo Katayama,· porque el ascensor no llegaba.↓
+Detrás de nosotros, el aire del pasillo empezó a brillar con la misma luz azulada.↓
+—¡Yasuaki, escondámonos aquí!·
+Katayama me hizo señas y se metió en la habitación de al lado.
+--
+Y yo fui detrás.↓
+<8827><da>Dentro estaba tan oscuro que no se sabía ni qué sitio era.·<d3ff><500d><a2> Pero la vista se fue acostumbrando y empecé a distinguir algo.↓
+Era el almacén.· Allí guardaban también los cuadros pendientes de restaurar.
+--
+Nos quedamos un rato escondidos, conteniendo la respiración.· Todo estaba en silencio; no parecía que fuera a pasar nada.↓
+Miré los cuadros que nos rodeaban y volví a pensarlo:· todo empezó por esto…·…·.↓
+<d5><4d42>Y el original de aquel cuadro también tenía que estar allí.
+--
+Me dio mala espina, pero hice lo posible por quitármelo de la cabeza.↓
+(El error fue restaurar el conjuro…·…·. El cuadro en sí no es peligroso.)
+Me agarraba a un clavo ardiendo.↓
+Al otro lado, Katayama temblaba escondido.· Y yo no podía dejar de pensar en el original.
+--
+<9f0d><a2><884d><7a><b8104000>En esas estaba cuando el aire del almacén empezó a brillar con un tono azulado.↓
+(¿Se acabó…·…·…·?)·
+Me resigné.· A esas alturas, ya no servía de nada esconderse.↓
+Salí de detrás de los trastos· y me planté ante aquel aire luminoso.
+--
+<5610><ca30><d8><ca03><512f><e3>La luz se concentró en un punto y formó la silueta de antes.↓
+(Es él…·…·)·
+Se me acercó despacio.
+--
+Llevaba una especie de frac negro. Un traje extraño, que no pegaba ni con el Renacimiento ni con nuestra época.↓
+«¿Pero esto qué es…·…·?»·
+Me quedé un poco pasmado, sin saber si asustarme o echarme a reír.
+--
+De no haber aparecido de aquella forma tan incomprensible, me habría reído seguro.· Y seguía acercándose con un aire entre ridículo y siniestro.↓
+Llegados a ese punto, lo de ridículo ya daba igual.· Empecé a retroceder.
+--
+A los pocos pasos, mi pie chocó con algo.· «No tengo salida», pensé.· Y en ese momento…↓
+<5710><d9><5a><b9><940b><500d><5126><a4>Katayama salió corriendo de su escondite.·
+—¡Aaaaaah!·
+Corría gritando hacia la puerta.
+--
+Como estaba escondido, no había visto la pinta tan ridícula que tenía el otro.· Si la hubiera visto, quizá habría mantenido un poco más la calma.↓
+—¡Katayama, tranquilo! —le grité para detenerlo.· Pero mi voz no le llegó.
+--
+<4b2f>—Ju, ju, ju, ju…·
+Al ver correr a Katayama, aquel tipo empezó a reírse, desafiante.↓
+Del aire casi cómico de antes no quedaba nada. Ahora daba verdadero miedo.↓
+Y cuando Katayama pasó a su lado…
+
+@829ec
+—¡¡Aaaaaaargh!!·<932d><882d>
+De repente, Katayama rodó por el suelo, cubierto de sangre.
+--
+<8803>—¿¡Ka… Katayama…·…·…·!?·
+Por un momento no entendí lo que había pasado.↓
+(¿Está muerto…·…·?)·
+Me quedé helado.·<4c002f> Aquel tipo era mucho más peligroso de lo que parecía.↓
+Se volvió hacia mí· y soltó una risa siniestra.
+--
+«A mí también me va a matar…·…·», pensé.· Y aquella pinta, que hasta hacía nada me parecía ridícula, me aterró todavía más.↓
+Volvió a acercarse despacio.· Me preparé para lo peor.↓
+<d9>Solo podía cerrar los ojos y esperar la muerte.
+--
+<8ac8>(…·…·…·…·…·… Así acabo yo también…·…·…·)
+Pero pasó un rato y no ocurría nada.↓
+<6264><ca33><b004><a10d2f><7809><e4><5a><d5><ca03>Abrí los ojos con mucho miedo· y lo vi allí, paralizado, como si algo lo asustara.↓
+(¿Qué le pasa…·…·?)
+--
+No movía ni un músculo. Tenía la vista clavada en mis pies.↓
+(¿Qué…·…· qué ocurre…·…·?)
+Seguí su mirada.·<a13800><be305030><7715><a2> A mis pies estaba el cuadro del conjuro.
+--
+Estaba bastante bien conservado, y en él había pintada una dama muy bella.↓
+(¿Y si…·…· era este cuadro el que mantenía sellado el conjuro…·…·?)
+Lo recogí del suelo y se lo planté delante.↓
+<a1002f><c0><a3><880c>—¡La… la parienta…·…·…·…·! —dijo,· y dio un paso atrás.
+--
+(¿La parienta…·…·?·)
+<5b1f0000ff00ff0001><691f0000ff00ff5030><7701><7709>El cuadro empezó a brillar con una luz roja· que inundó el almacén oscuro.↓
+La luz fue creciendo, dio un último destello y me cegó.
+--
+<7a><b50001><b55030><5b0000003c003c0001><690000003c003c5030><7701><7709><7a><9403><9404><940b>Cuando recuperé la vista, allí de pie estaba la dama del cuadro.↓
+—¡Tú, maridito!·<4e2f>
+Él retrocedió temblando.↓
+—De mí no te escapas.·
+Asustado, retrocedió aún más.
+--
+Entonces, de la cara de la mujer, deformada por la rabia, empezó a caerse algo, como pintura descascarillada.↓
+(¿Y eso qué es…·…·?)
+Se fue volviendo fea a ojos vistas.· Se le estaba cayendo la capa de maquillaje.
+--
+Al ver aquella cara, el hombre se asustó todavía más· y corrió gritando hacia la puerta.↓
+—¡Aaaaaah!<d9>
+—¡Ven aquí ahora mismo!·
+La dama se remangó la falda· y salió corriendo tras él.
+--
+<8a64>Me quedé con la boca abierta.· (O sea, que es un calzonazos…·…·…·)
+Al pensarlo, me entró la risa.↓
+—¡Jajajajaja! ¡Jajajajaja!·
+Mis carcajadas resonaron por el almacén.↓
+<4a1b>Luego salí de allí y me fui a casa.
+--
+<a10612><a4><b12fa0>No sé qué fue de ellos.· Quizá vuelvan a aparecer algún día.↓
+Y hasta aquí mi historia.↓
+<d714>¿Qué pasa, Tetsuo, a qué viene esa risita?· Que he contado una historia de miedo,<d613> jaja.↓
+Perdonad, perdonad. Es que era la primera.
+--
+¿Qué te ha parecido, {N}?· Te veo muy seria.· ¿Te has enfadado porque era un rollo?↓
+<d712>¿Eh? ¿Katayama?·
+<d615><5a>Ah, a ese lo dieron por víctima de un perturbado que mataba al azar.
+--
+De lo que pasó no se lo conté a nadie.· Si llego a abrir la boca, está claro que el sospechoso habría sido yo.
+--
+<4c0900>«Un momento… Esta historia me suena.»↓
+¡Ah, claro!· Es el programa de Yasuaki que pusieron en Año Nuevo.↓
+Iba de un hombre al que le asesinaban a su mejor amigo.
+--
+Entonces, ¿lo que ha contado Yasuaki es inventado?↓
+
+No, no me lo parece.· El argumento es el mismo, pero la sensación es muy distinta.↓
+El protagonista del programa lloraba la muerte de su amigo.
+--
+Si fuera verdad, estaría aprovechando la muerte de Katayama para sus programas…·…·.· No, Yasuaki no es así.· Seguro que se lo ha inventado.↓
+Tras darle todas esas vueltas, lo miré.·<4c0613> Se reía, tan contento.
+--
+—¿Qué te pasa, {N}? ¿Hasta cuándo vas a estar tan seria?·
+Yasuaki me sonrió.↓
+<d712>—Bueno, ¿quién es el siguiente?
+--
+
+@82f6f
+Jaja, qué sincera, {N}.· Pero si te pasara estando conmigo, te llevaría a cuestas, jaja.↓
+¿Eh? Pues claro: si hay que morir, morimos juntos.· Aquella vez no iba cargando con lo que pesas tú, {N}, y por eso salí con vida.
+--
+<d715>¡Jajaja! Perdona, perdona.· Si sigo así, {N} me va a coger manía. Volvamos a la historia, jaja.↓
+<d612><5a>Hui como un desesperado.·<4c2100> Llegamos a la escalera.· Detrás, el aire del pasillo empezaba a brillar con luz azulada.· Bajamos a toda prisa.
+--
+Se me enredaban las piernas; casi pierdo el equilibrio.↓
+(Si me paro, se acabó…·…·…·)
+Con esa idea, aguanté como pude para no caerme.↓
+Aún sentía la luz en la espalda.· No me quedaba otra que correr, como si alguien me empujara.
+--
+La luz mantenía las distancias; hasta parecía jugar con nosotros.·<4a1b> Por fin salimos del edificio.↓
+(¿Todavía nos sigue…·…·…·?)
+Me volví y miré la entrada.· Se iba iluminando poco a poco.· Se estaba acercando.
+--
+<a10026><b8000100><e3>—¡Katayama, date prisa! —le grité, porque se había quedado atrás.↓
+La luz ya le pisaba los talones.· Enseguida lo alcanzó· y lo envolvió por completo.· Su cuerpo empezó a secarse como el de una momia.
+--
+(¿Qué es esto…·…·…·…·…·?)
+Eché a correr. Ya no podía ocuparme de Katayama.· Tras envolverlo, la luz se detuvo.· Era mi oportunidad.
+--
+<8a28>Y tú, {N}, ¿qué habrías hecho?· ¿Habrías ido a ayudar a Katayama?·
+{OPC}Ir a ayudarlo
+Abandonarlo

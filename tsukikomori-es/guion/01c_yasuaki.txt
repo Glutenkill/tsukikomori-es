@@ -1,0 +1,238 @@
+@8488e
+Ajá. ¿La llevas en la cartera, o la tienes en el escritorio?· Kazama también imprimió el cuadro y lo puso en su mesa.↓
+Pero llegó un momento en que mirarla ya no le bastaba.· Quiso combinar su propia imagen con la de aquella belleza.
+--
+Tú también querrás tener fotos con la persona que te gusta, ¿no, {N}?↓
+<880e><4a1d>Por entonces nos trajeron, a modo de prueba, un escáner tridimensional capaz de escanear a una persona tal cual.·<d713> Ah, ¿sabes lo que es un escáner tridimensional?· ¿No mucho?
+--
+Te lo explico rápido.·<d612><5a> Es un aparato que convierte en datos el aspecto exterior de un objeto, y hasta su movimiento, cada treintavo de segundo.↓
+Y ese aparato fue el origen de la pesadilla.· Cuando Kazama se enteró de que lo iban a traer, pensó en usarlo para su montaje.
+--
+Debió de hacérsele eterna la espera.· El día que llegó, no cabía en sí de gozo.↓
+Seguro que pensó que por fin podría llevar a cabo su plan.↓
+<d9>Ese día esperó a que todos se marcharan a casa.· El último salió hacia las doce de la noche.
+--
+Entonces, conteniendo la impaciencia, se puso delante del escáner.↓
+<a1002e>«Así estaré por fin con ella.»· Debía de estar feliz,· como si su amor imposible fuera a cumplirse.↓
+Y encendió el aparato.
+--
+En la sala silenciosa resonó el ruido basto de la máquina.·<4b12> Aunque a él seguro que le sonó a campanas de boda.↓
+Escuchó un rato aquel sonido y entró despacio en el aparato,· como un novio camino del altar.
+--
+<4b2e>Ya dentro, comenzó la captura.· Los datos de Kazama iban pasando al ordenador.↓
+Pero ocurrió algo extraño: en la pantalla apareció de golpe el retrato de la mujer.· Y, sin que nadie tocara nada, la imagen de Kazama se fue fundiendo con ella.
+--
+El escáner solo captura datos. El montaje debía hacerlo Kazama después, a mano.↓
+Dentro del aparato, él empezó a retorcerse de dolor.· Y, cuando la fusión se completó, la bella dama se había convertido en una bruja espantosa.
+--
+<4c2f00>En la sala solo se oía una siniestra risa de mujer.<8815><932d><d8> Luego volvió por un instante el silencio.↓
+La pantalla se apagó. Sobre el escáner ya no había nadie.↓
+<8850>Y de pronto, rompiendo la calma, la impresora se puso en marcha.
+--
+En el papel que salió estaba escrito, como en un diario, todo lo ocurrido.↓
+Y cayó el telón de aquella noche de terror.↓
+<5006><5114><a4><880a>¿Que cómo lo sé yo?·<d712> Porque esa misma noche, muy tarde, pasé por aquella sala.
+--
+El papel de la impresora estaba tirado por el suelo.· Y lo leí.↓
+Al día siguiente empezaron a buscarlo como desaparecido.· Por supuesto, no lo encontraron.↓
+Lo dieron por fugado y punto.
+--
+<d615>Es que yo me deshice del papel sin enseñárselo a nadie.· No iba a hundir un programa que estaba casi terminado, jaja.↓
+<d712><5a>Pero, después de haber leído aquello, no podía quitármelo de la cabeza.·<8a78><4c1d00> Una noche entré a escondidas en la sala y examiné la máquina que él usaba.
+--
+Y abrí aquel cuadro.↓
+<4c002e>Apareció Kazama, corriendo con una sonrisa de sátiro.·<880c> Me quedé de piedra.· El muy fresco perseguía a la bella dama por dentro del cuadro.
+--
+“¡Espera, que te quierooo!”·
+“¡Déjame en paz!· ¡Largo de aquí!”·
+Ella huía con cara de asco.↓
+<8a1e><4b14><880a>Me quedé un rato mirando, atónito, hasta que me pareció tan ridículo que apagué el ordenador.
+--
+Al final, la que cayó en la trampa fue ella.·<5006><a2><d713><5a> Tú también ten cuidado cuando quieras cazar a un hombre, {N}.↓
+Y hasta aquí mi historia.
+--
+·<4b05>—Pues no da miedo —dijo Yoshio.· Qué maleducado.↓
+<4b13>—Jaja, ¿os he dejado fríos?· Perdonad, perdonad —dijo Yasuaki, un poco cortado.↓
+<8903><9319><d712>—Uy, otra vez el teléfono.· Vosotros seguid.·<9326>
+Cogió el móvil<8900>.
+--
+<d614>“¿Cómo? ¿Que Kazama está armándola otra vez en la pantalla?· Pues bórralo ya.· Sí, ¡me da igual si se muere o lo que sea!” —siguió diciendo.↓
+(Entonces, la historia era verdad…·…·)
+Eso pensé.
+--
+Van a borrar el archivo donde está metido Kazama.· Me quedé mirando el frío perfil de Yasuaki.↓
+¿Quién contará la siguiente?
+--
+
+@84ef2
+Vaya, así que hasta citas.· Tranquila.· No se lo diré a tu padre ni a nadie…·…·.↓
+Yoshio, tú tampoco te vayas de la lengua.
+--
+Como te chives, {N} te va a coger todavía más manía,<d615> jaja.<9318><d713> Eh, no te enfurruñes, que es broma.↓
+Pero, claro, cuando te gusta alguien, quieres verlo.·<d612><5a><8837> A Kazama le empezó a pasar lo mismo.
+--
+Y se le ocurrió mostrar a la mujer del cuadro en un holograma.↓
+<4a1d>En una sección de la empresa investigaban sobre holografía,· y él se acordó.
+--
+<4b2e>Le preguntó a un compañero de allí los detalles técnicos,· para poder crear los datos del holograma.↓
+Cuando entendió el sistema, se puso manos a la obra.· Analizó el original una y otra vez, buscando la forma de darle volumen.
+--
+<4b12>Y descubrió algo increíble:· si escaneaba el original desde distintos ángulos, obtenía la imagen de la mujer vista desde cada uno de ellos.↓
+Pero no estaba para analizarlo con frialdad.· A cualquier otro le habría interesado, sobre todo, la técnica.
+--
+A él, más que el método, lo que le importaba era que podía conseguir sus datos en tres dimensiones.↓
+Yo examiné el cuadro más tarde y no logré averiguar cómo lo habían hecho.↓
+Quizá fuera una técnica antiquísima, como la de los espejos mágicos.
+--
+<4b2e>Él ni se lo planteó: estaba loco de alegría.· Con los datos de cada ángulo, construyó el modelo tridimensional.↓
+<8a2d><4c2200><882c>Una noche, cuando todos se habían ido, fue a la sala de holografía.· Con sus datos bajo el brazo, claro.
+--
+<8827><d8>La sala estaba a oscuras.· Conteniendo la impaciencia, se acercó al aparato.↓
+Al lado hay una estación de trabajo.· Allí se procesan los datos y se envían al proyector de hologramas.
+--
+<a11d2e><a4><8804>Kazama encendió los dos equipos y cargó los datos.· Empezó el procesamiento.↓
+En cuanto terminara, saldría el holograma.· Muy pronto, la bella dama volvería a la vida.
+--
+Solo de pensarlo se le aceleraba el corazón.· Una belleza guardada con una técnica ancestral resucitaría gracias a la última tecnología.↓
+A mí me habría emocionado justo eso.· Al rato, la pantalla indicó que el proceso había terminado.
+--
+Kazama lo comprobó y envió los datos al proyector.·<8a78> Empezó a dibujarse la mujer.↓
+Primero borrosa; luego, poco a poco, cada vez más nítida.
+--
+Supongo que estaría feliz.· Por fin podía verla.↓
+Se acercó al aparato· y se quedó mirándola.↓
+—¡Eres preciosa!·
+Allí proyectada, resultaba más cautivadora que nunca.
+--
+Solo le daba mucha pena que no se moviera.↓
+—Si pudiera darle vida…·…· —murmuró, muy en serio,· por imposible que fuera.↓
+<8805>Y justo entonces, los ojos de ella se movieron.
+--
+—¿Eh…·…·?·
+La mujer se elevó en el aire, ligera como un fantasma, y voló hacia él.↓
+<8a3c><4c1800>Al día siguiente, Kazama había desaparecido.· La empresa lo buscó por todas partes, pero fue inútil.
+--
+<9f1d><a2><8837>Un tiempo después, hizo falta usar aquel aparato.· En la sección encargada se les estaba atragantando la preparación de los datos.↓
+<4e12>Bien pensado, Kazama tenía mucho mérito.· Había hecho en un abrir y cerrar de ojos lo que a los expertos se les resistía.
+--
+Sería la fuerza del amor.↓
+Llegó el día de la prueba.· Los datos se habían retrasado tanto que el responsable y yo nos pusimos a trabajar de madrugada.↓
+En realidad iba a hacerlo él solo, pero me apunté por curiosidad.
+--
+—¿Te importa si miro? —le dije,· y aceptó encantado.· Nos pusimos a ello.↓
+<4b26>—Anda, ¿y este archivo…·…·?·
+Había encontrado un archivo desconocido en el disco duro.
+--
+Lo revisó y resultó que eran unos datos perfectos para un holograma.↓
+—¿Quién ha hecho esto…·…·? —dijo, desconcertado.· Alguien había terminado antes que él, y sin un solo fallo.
+--
+Le entraron unas ganas tremendas de verlo· y me preguntó si me parecía bien.<4b12> Por supuesto, yo no tenía motivos para negarme.↓
+Dejó tirado su trabajo y envió el archivo al proyector.↓
+Al rato, empezó a verse algo borroso.
+--
+<da>—¿Quién es esta mujer…·…·…·…·? —murmuró, extrañado.· Era la mujer de la que se había enamorado Kazama.↓
+Y en ese instante, el aparato empezó a brillar y nos cegó.
+--
+<880f><92>Del proyector salió corriendo una mujer.· Pasó por delante de nosotros remangándose la falda.· La seguimos con la mirada, atónitos.↓
+Y poco después se oyó una voz de hombre.
+--
+—¡Espéremeee, por favooor!·
+Me quedé pasmado.↓
+<512e><a3><880c>—¿¡Ka… Kazama…·…·…·!?·
+El desaparecido Kazama salió del aparato detrás de ella.↓
+Y siguió persiguiéndola con una sonrisa bobalicona.
+--
+<d9>«¿Pero qué… qué es esto…·…·…·?»· ¡Todavía seguía detrás de aquella mujer!↓
+<8a28><4e14><8840>Nos pareció tan absurdo que dejamos el trabajo y nos fuimos a casa.↓
+Al día siguiente no se lo contamos a nadie.· Era tan ridículo que no apetecía ni hablar de ello.
+--
+Oficialmente, Kazama sigue desaparecido…·…·.↓
+<d712>Pero desde entonces corre el rumor de que su fantasma se aparece persiguiendo a una mujer.· Y a mí no me quedan ganas de contar nada.
+--
+<4a06>—¿Cómo? ¿Que hasta para ser inventada es mala?· ¡Que es verdad!<d613> {N}, créeme.<d712> ¿Eh? ¿Que no te lo crees?↓
+<d614><5a>Yasuaki miró el reloj.↓
+—A ver, espera un momento.· Sí, faltan diez segundos.· Atentos…·…·…·<b20cff> Siete…<9319> Seis…<9319> Cinco…<9319> Cuatro…<9319> Tres…<9319> Dos…<9319> Uno…<9319> ¡Cero!<8900><a13700><be306030><7715><a2><880c>
+(¡Anda…·…·!)
+--
+Una mujer y un hombre cruzaron corriendo por delante de mí.↓
+—Desde aquello, todos los días a esta hora me pasan por delante.· Se ve que siguen jugando a pillar.
+--
+<8a24><a10615><c0><a4>Yasuaki se reía.↓
+(Ha sido una ilusión.· Seguro que ha sido una ilusión.)
+Eso pensé.
+--
+—¿Ahora me crees?·
+Yo no dije nada.↓
+<8835><d713>—Pues ya está, hasta aquí mi historia.↓
+Y así terminó el relato de Yasuaki.· Le toca al siguiente.
+--
+
+@858c0
+Vaya, {N}, así que todavía no te gusta nadie.· Pues entonces este viejo aún tiene una oportunidad, jaja.↓
+Eh, Tetsuo, no me mires así.· Que es broma.↓
+<d612><5a>Lo que pasa es que, cuando te gusta alguien, quieres saberlo todo de esa persona, {N}.
+--
+A Kazama le pasó igual.·
+@85918
+<880e> Empezó a investigar quién era aquella mujer misteriosa.↓
+Yo pensaba que no serviría de nada: al fin y al cabo, era alguien del pasado.· Pero tenía interés académico, así que lo dejé hacer.
+--
+Y se puso a investigar.· Pero no había manera de averiguar de dónde venía el cuadro.↓
+<4c4200>Era de un pintor anónimo y no quedaban registros.· Además, el de encima estaba tan mal conservado que casi no se sabía qué representaba.
+--
+Pero, no sé si por la fuerza del amor, su tesón era tremendo.·<4b2e> Lo analizó todo a fondo, desde el tema hasta los materiales.↓
+Jaja, con dinero del programa, claro.↓
+Y averiguó que lo habían pintado a mediados del siglo XIV, en los albores del Renacimiento, en una islita del Mediterráneo.
+--
+<d9>La clave para localizarla fue otro cuadro que había aparecido con ese.· Se sabía que los dos eran del mismo pintor.↓
+En él se veían las constelaciones, la luna y la península itálica.·<4c1d2e> Kazama estaba eufórico.
+--
+Y quiso ir allí.· Fue a una agencia de viajes a mirar cómo llegar.· A esas alturas, del trabajo ya ni se acordaba.↓
+Pero en la agencia descubrió algo increíble.↓
+En el punto que había calculado a partir del cuadro no existía ninguna isla.
+--
+Se llevó un chasco, pero volvió a la carga.↓
+A mí también empezó a engancharme el misterio· y me puse a investigar con él.↓
+Recordé la historia de una isla que se había hundido en el Mediterráneo y supuse que en aquella época aún existiría.
+--
+Pero no aparecía en ningún documento.<8a1e><9308> Kazama tampoco dio con ninguna pista.↓
+Desde entonces andaba todo el día como alma en pena, como si hubiera perdido la razón de vivir.↓
+De vez en cuando bajaba al almacén a contemplar el original.
+--
+—¿Quién eres?· ¿De dónde eres…·…·…·…·? —murmuraba a menudo.· Estaba tan hundido que daba lástima.↓
+Se pasaba el día mirando el cuadro en vez de trabajar, y los demás hacían la vista gorda.· Pero un buen día, de repente, se animó.
+--
+Parecía el mismo de antes de encontrar el cuadro.↓
+<4c2212>—¡Qué bien, Yasuaki!·
+—¿Qué le habrá pasado?·
+—Igual se ha enamorado de una chica de verdad.·
+A todos les extrañaba, pero se alegraban por él.
+--
+A partir de ahí, el trabajo fue casi sobre ruedas.· Yo también me quedé tranquilo.↓
+Pero, cuando ya casi habíamos terminado, pasó algo:· Kazama empezó a adelgazar a ojos vistas.
+--
+<8800><4c1d2e>—Kazama, ¿estás bien? Tienes mala cara.·
+—Estoy bien, Yasuaki,· jaja.·
+Lo decía riéndose, pero no lo parecía en absoluto.↓
+Me quedé preocupado y pregunté a los compañeros.
+--
+<4b26>—Creo que Kazama no está yendo a dormir a casa.·
+—Una noche que me quedé, estuvo tres o cuatro horas en el almacén. Igual echaba una cabezada.·
+Eso me contaron.
+--
+<4c0d14><890f>(El almacén…·…·…·…·
+No puede ser…·…·)
+<4c4200>Me vino a la cabeza el original que guardábamos allí.↓
+(No me digas que todavía…·…·…·…·)
+Decidí no darle más vueltas.<8a64><4a1d> Pero una noche me tocó quedarme a trabajar.
+--
+Había sido un día de locos, y hasta la madrugada no pudimos respirar.↓
+<4b26>—Por fin un respiro.·
+—Sí, vamos a descansar un poco.·
+—Voy a traer unos cafés.·
+—Ah, gracias.·<d9><8827><931e><882c><8ac8>
+Y mi compañero se fue a por el café.
+--
+<4e12>Por cierto, {N}, ¿qué opinas de este Kazama?·
+{OPC}Que es un hombre fiel
+Que es un tipo raro
