@@ -1,0 +1,410 @@
+@88f50
+Anda, ¿empiezo yo?
+Uy, qué nervios. Hace siglos que no cuento una historia de miedo.↓
+Aunque…· mira que elegir justo esta habitación. Ya os he dicho que aquí se aparecen cosas.↓
+No sé por qué, pero todas las visitas que pasan a este cuarto se quejan del frío.
+--
+Por mucha estufa que ponga, siempre se cuela una corriente por algún lado. ¿Veis…·…·? Hoy también.↓
+¿No lo notáis?
+Es un aire helado que entra despacito, despacito. A todo el mundo le da mala espina este salón.↓
+Cuando una habitación no se usa, acaba criando bichos.
+--
+Esta la limpio bien, pero, como no entra nadie, es como si el aire se fuera pudriendo.↓
+Serán cosas mías. Porque también hubo una niña que jugaba aquí tan tranquila. Jiji…·…· Hablo de ti, {N}.
+--
+A ti te encantaba este salón, ¿verdad, {N}?
+Te compraba papel de origami en la feria y te pasabas las horas doblándolo.↓
+<4c1000>…·…·¿Y sabéis una cosa?
+El origami tiene un poder misterioso.
+--
+No es más que un trozo de papel cuadrado. Pero con una sola hoja se puede hacer casi de todo.↓
+¿Sabéis por qué hay tantísimas figuras distintas?{OPC}Sí
+No
+@890e1
+Ah, ya veo. 
+@890e7
+El origami se ha usado en rituales de todo tipo, en todas las épocas. Desde pequeños hechizos hasta ceremonias en las que participaba un pueblo entero.↓
+Por eso hay tantas maneras de doblarlo.
+--
+Aún hoy se usa, ¿no?
+Mirad las tiras de deseos del Tanabata. Seguro que las habéis hecho alguna vez con papel de origami.
+--
+Pues en este pueblo también había uno.· Un ritual de origami.· Y de los que reunían a todos los vecinos.↓
+<d706><5a>…·…·Oye, {N}, tú hacías unos barquitos monísimos, ¿te acuerdas? Sin saber para qué ritual servían. Jijiji…·…·
+--
+¿Te lo cuento?↓
+Los barcos de papel…· servían para honrar el alma de los muertos. Lo normal era meter dentro un recuerdo del difunto.↓
+Pero en ciertos casos se hacía otra cosa.↓
+Para aplacar el alma de un criminal, metían una piedra en el barco y lo echaban al río.
+--
+¿Que por qué?
+Porque a los condenados a muerte los mataban a pedradas.↓
+Primero, con piedras grandes como una cabeza. Y, cuando ya no se tenían en pie, les golpeaban el entrecejo con otra que cabía en la palma de la mano.
+--
+Creían que el alma del reo se quedaba dentro de esa última piedra.↓
+Por eso la echaban al río, para purificarla. Era un ritual para librarse de su maldición.
+--
+Y ahora decidme: ¿quién creéis que echaba al agua el barco de papel?{OPC}Un funcionario
+Los vecinos de al lado
+La familia del criminal
+@892d0
+Que no.· La familia, mujer, la familia.· 
+@892de
+Eran los familiares del condenado quienes soltaban el barco.↓
+Para ellos sería como un funeral.· Pensara lo que pensara el resto.
+--
+
+@89317
+…·…·Cuentan que hace mucho vivía aquí un matrimonio, Isao y Mai.· Él era un forastero que había llegado de otro pueblo.↓
+Ella era de aquí. Había perdido muy joven a sus padres y hermanos, y vivía sola en una casa que se caía a pedazos.↓
+Y a los vecinos Isao no les hacía ninguna gracia.
+--
+—A saber de dónde ha salido ese.·
+—No es de fiar.·
+Cosas así decían.↓
+—Tiene engañada a Mai.·
+—Siempre con esa sonrisita. Vete a saber qué le ronda la cabeza.·
+—Seguro que trama algo.
+--
+<4e1c>Isao era un hombre amable, pero eso mismo jugó en su contra.↓
+—Mientras no haga ninguna fechoría…·
+—Y vive a solas con Mai, ¿no? No hay nadie que lo vigile.·
+—Qué peligro.· Con ese hay que andarse con ojo.
+--
+Los rumores de pueblo son así. Con los de fuera, ni agua.↓
+Lo dejaron de lado, y no había manera de que le dieran trabajo.↓
+Así que se iba todos los días a trabajar a otras tierras. «¿Y dónde trabaja ese Isao?»
+--
+No se hablaba de otra cosa. Hay gente que no se queda tranquila si no se entera de todo. Bueno, en parte lo entiendo.↓
+Entonces el pueblo entero era como una familia, todos metidos en la vida de todos. A Isao le colgaron toda clase de historias.
+--
+—¿No estará robando en el pueblo de al lado?·
+—Igual sale de casa y se pasa el día holgazaneando.· Y Mai, a deslomarse.·
+Cada cual soltaba lo que le venía en gana.↓
+Pero ellos dos vivían felices.
+--
+<4c001d>Mai era muy blanca de piel. Tanto que casi parecía enferma, de lo pálida que estaba.↓
+Para tener mejor aspecto, siempre llevaba un kimono rojo.↓
+Siempre, siempre, un kimono rojo.
+--
+Pero era guapísima, ¿eh?↓
+A diario iba con esa cara tan pálida, pero, en las fiestas, se pintaba un poco los labios y quitaba el hipo.
+--
+<8835><4c0606>…·…·Por cierto, {N}. Hace nada que no te veía y estás hecha toda una mujer.· ¿No estarás enamorada?{OPC}¿Eh?
+Pues…
+Glups
+………
+@895c9
+¡Ja, qué cara de susto! Lo sabía. Si es que te brillan los ojos de otra manera.↓
+
+@895e2
+Siempre se dice que el amor cambia a la gente.↓
+Que te pone más guapa, que te da más vida… Pues algo así te noto yo a ti.
+--
+
+@8960d
+Dime, dime, ¿quién te gusta? 
+@8961c
+No será alguien que yo conozca…·…·↓
+Uy.<d606><5a> Perdón, que esto iba de miedo. Vuelvo a la historia.
+--
+<b132a0>A ver, me había quedado en que Mai era muy pálida. Por eso todos la tomaban por una mujer delicada. Y de eso, nada.↓
+Mai tenía muchísimo carácter.↓
+Se había valido sola hasta que apareció Isao. Con eso se hace fuerte cualquiera.
+--
+Por muy mal que hablaran de él, ella ni caso. Es más, solía discutir con los vecinos por defenderlo.↓
+Y eso a la gente no le sentaba nada bien. Sobre todo a los hombres que habían estado enamorados de ella.
+--
+
+@896e2
+…·…·Un día, Isao estaba echando al río un barco de papel cuando pasó por allí un vecino, Heita.↓
+Heita era amigo de Mai desde niños.· Siempre la había querido, así que a Isao le tenía especial manía.↓
+Eso sí, ella no lo soportaba: era grandullón y muy bruto.
+--
+—¿Qué haces? —le espetó Heita, mirándolo con recelo.↓
+—…·…·Nada —contestó Isao, y no soltó una palabra más.↓
+—Esto me huele mal.· ¡Tú te vienes conmigo!·<8a3c>
+En este pueblo, los barcos de papel eran cosa seria, de un ritual sagrado.
+--
+Ni los niños los hacían para jugar. Heita pensó que allí había gato encerrado.↓
+Y quiso llevárselo a la fuerza ante las autoridades.↓
+<4b1c>—¡Suelta! ¿Qué haces?·
+Isao no entendía a qué venía todo aquello.
+--
+Se escapó pensando en lo mucho que lo odiaban.↓
+<b20e50><4c001a>—¡Ha huido!· Estaba echando al río un barco de papel.· No habrá matado a alguien…·
+Heita se lo fue contando a todo el mundo.
+--
+Imaginaos el susto de Mai.· No se tragó la historia de Heita, pero, si Isao había echado al río un barco de papel, por algo sería.↓
+<4c041d>«Isao no puede haber matado a nadie…·…· Ah,· a lo mejor es que…·…·»<8b2d><930e> Mai se hizo una idea de lo que había ido a hacer al río.
+--
+Lo esperó para hablar con él, pero Isao no volvía.↓
+<4c001c><881b>—…·…·Ya estoy aquí.·
+Cuando por fin apareció, era noche cerrada.↓
+Los vecinos lo habían perseguido por todas partes y no había podido llegar antes.<8877>
+—Ya he vuelto.· …·…·¿Mai?·
+<4c0400>La casa estaba en silencio.
+--
+En el hogar, donde ella solía preparar las gachas, ardía un fuego muy débil.↓
+«¿Dónde se habrá metido? Mira que dejar el fuego encendido…»{OPC}Buscar en el retrete
+Buscar en el dormitorio
+@89963
+—¿Mai? ·…·…·¿Estará en el excusado?·
+O sea, en el retrete, para que me entendáis.↓
+Antes, el retrete y el baño se construían fuera de la casa. No había alcantarillado, y así podían echar el agua sucia en la tierra del patio.
+--
+Dicen que aquella noche hacía mucho frío.<8835> Isao salió al patio y caminó hacia allí echando vaho por la boca. «Isao…·…·»<9312> De pronto, delante del retrete, alguien le tocó el hombro por detrás.↓
+Una voz de hombre, ronca, lo llamaba.↓
+Isao se volvió muy despacio.
+--
+—¿Quién anda ahí…·…·?·
+<b20e5a><4c001a>—¡Qué quién ni qué niño muerto!· ¿Qué has echado al río?·
+Era Heita, que se había colado en el patio.↓
+—¡Y dale con el río! ¡Déjame en paz!· Lo que me preocupa es Mai…·
+—¿Mai? ¿Qué le pasa a Mai? No le habrás hecho algo…
+--
+<8b14>En ese momento, dentro del retrete se oyó caer algo.· 
+@89a9c
+Y la puerta se abrió con un chirrido.· 
+@89aac
+—¡Mai!··
+Estaba lívida, apoyada en la pared. Aquella cara tan blanca parecía fundirse con la oscuridad, y el rojo del kimono resaltaba de una forma horrible.
+--
+Y ahí se armó la gorda.↓
+—¡Isao! ¿Qué le has hecho a Mai?·
+—¿Que qué le he…? ¡Mai! ¿Qué te pasa? ¡Eh, soltadme!·
+De la oscuridad salieron varios vecinos a los que había avisado Heita· y se lo llevaron a rastras.
+--
+—¡Soltadme!·
+—¡Parad…·…· ugh!·
+A Mai le dio un mareo y tuvo que apoyar las manos en el suelo.· La pobre solo se encontraba mal, nada más.↓
+<4c001b>Fue Heita quien lo entendió como quiso.· Creyó que Isao le había hecho algo.
+--
+—¡Basta! ¡Qué hacéis!·
+A Isao se lo llevaron bien lejos.↓
+—¡Calla! ¿Qué le has hecho? ¿Qué estás tramando?·
+Heita estaba fuera de sí. Y, cuanto más se resistía Isao, más se iba caldeando la cosa.
+--
+—¡Mai se ha desmayado! ¡Tengo que ir con ella!
+—¡Mentira! ¡Tú tramas algo, Isao!
+—¡¿Cómo dices?!·
+Y acabaron a golpes. Isao solo, contra Heita y otros cuantos.
+--
+
+@89c2e
+Por muchos golpes que le dieran, Isao se levantaba y volvía a plantarles cara.↓
+Al final se le echaron todos encima y lo ataron.↓
+Le aplastaron la cabeza contra el suelo, con las manos a la espalda. —¡Quieto ahí!<890a><930a> Y, cada vez que él la levantaba, se la estampaban otra vez contra la tierra.
+--
+Isao se quedó de bruces, sin moverse. Heita le ató bien fuerte las manos.↓
+Y, cuando fue a ponerlo de pie, se dio cuenta.↓
+Isao estaba muerto, del golpe en la cabeza…
+@89cd8
+Pasó la noche, y Mai se despertó a la mañana siguiente. Comprendió que se habían llevado a Isao y lo buscó por todo el pueblo.↓
+Nadie quiso decirle dónde estaba.
+--
+<8a64><8839>Lo estuvo buscando hasta el atardecer. Y por fin lo encontró.↓
+<b2028c>Isao estaba muerto, con una herida en la frente, como si se la hubieran arañado con una palita.↓
+··…··…··Sobre el patíbulo.
+@89d66
+Por cierto, ¿sabéis que al norte del pueblo hay un escenario de piedra?↓
+
+Son unas cuantas rocas enormes, puestas como si fueran una mesa.↓
+Está rodeado con una cuerda sagrada, y no dejan pasar. Yo creo que ese era el lugar de las ejecuciones.
+--
+…·…·Allí, sobre la piedra, yacía Isao, muerto con los ojos abiertos.↓
+Heita pretendía hacer creer que lo habían ejecutado por un crimen.↓
+—¡Nooooo!·
+Mai se derrumbó, llorando a gritos.↓
+Y luego fue a casa de Heita a pedirle cuentas.
+--
+<4c001a><b20e40>Pero él, tan ufano, le dijo:↓
+—Mai, olvídalo cuanto antes.·
+Y le puso en la mano una piedra alargada.↓
+—…·…·Me han dado esto. Ponlo en un barco de papel y échalo al río.
+--
+Era la piedra con la que le habían golpeado el entrecejo a Isao…·…·<8a50><8b50>{OPC}¡Qué horror!
+Sería su destino
+@89e9c
+¿A que sí? Es horrible.<4b1d><883a>
+—¡Cómo has podido! ¡Cómo has podido hacerle eso a Isao!·
+Mai agarró la piedra y se lanzó sobre Heita.↓
+Con el kimono rojo al viento.↓
+Quería abrirle la cabeza.↓
+—¡Q-quieta!·
+Heita se defendió.
+--
+Como la esquivaba, la piedra le daba en la cara y en los brazos, y quedó lleno de sangre.↓
+<8a78>Pero al final la redujo. Contra la fuerza de Heita no pudo.↓
+Ay, qué rabia. En estos casos una se queda más a gusto si la venganza sale bien, ¿verdad?
+--
+Pues no: la tenía inmovilizada y encima se puso digno.↓
+—Mai, si haces algo así, tú también serás una criminal —le soltó.↓
+Es que es odioso. Bueno, a ella al final no la juzgaron.
+--
+Porque, claro…·…· estaba embarazada.<8808> Mai lo contó todo entre lágrimas.↓
+<4a0e>Dijo que Isao echaba los barcos de papel para pedir que el niño naciera sano.↓
+Que le había hablado de escribir deseos en tiras de papel y soltarlas en el río.
+--
+Cada pueblo tiene sus costumbres.· A Isao le costó la vida un simple malentendido.↓
+Al enterarse, Heita no se atrevió a castigar también a Mai.↓
+<4a1c>Él mismo llevó al templo la piedra que había matado a Isao.
+--
+Mai fue al templo todos los días.· Se diría que buscaba la ocasión de robar la piedra.↓
+Pero no lo consiguió.<d9> Con el tiempo se marchó del pueblo, nadie sabe adónde.
+--
+
+@8a09d
+Un tiempo después,↓
+en el río del pueblo empezó a aparecerse una mujer con un kimono rojo y un bebé a la espalda. 
+@8a0c8
+Lleva el puño cerrado, duro como una piedra. «¿A quién golpearé ahora…?»,· dicen que murmura.
+--
+Desde entonces, en este pueblo ya no se hacen funerales con barcos de papel.↓
+Y, por supuesto, tampoco se mata a nadie a pedradas. Porque, en cuanto alguien preparaba el ritual, aparecía el fantasma de Mai.
+--
+
+@8a134
+…·…·Oye.· ¿Sabéis por qué os he contado esto?↓
+
+Porque está aquí, en casa.· La piedra que mató a Isao.↓
+Resulta que el templo donde la guardaron era de nuestros antepasados.
+--
+Las estatuas budistas que había allí acabaron, por un camino u otro, en otras manos y otros sitios. Pero la piedra de Isao, no sé por qué, se quedó en casa.↓
+Puede que alguien intentara deshacerse de ella.
+--
+Pero aquí sigue.· Y nada menos que en el altar budista de este mismo salón.↓
+¿No me creéis?·
+Pues ¿por qué no buscáis dentro del altar? 
+@8a1ef
+{OPC}Buscar
+Mejor no
+@8a1fa
+Jiji…·…· ¿Has sido tú, {N}, quien ha dicho que sí?·
+Quieres ver la piedra, ¿eh?↓
+Bueno…·…·· Pues búscala, anda.· Pero no me tires las tablillas.↓
+Mira en ese cajón. Yo diría que está por ahí.
+--
+Con cuidado.· Que, si la tratas mal, te maldice.· Tranquila.· Si la tratas bien, no pasa nada.↓
+Yo misma la saco de vez en cuando para mirarla.↓
+Y a veces la lavo.· Me da la sensación de que me lo pide.
+--
+{N}, cuando la saques, enciende una varita del incienso que hay ahí.↓
+Quiero que todos juntéis las manos y recéis por él.↓
+<4c0020>Esa, esa es.· Una piedra alargada, ¿ves?· Venga, enciende el incienso.· Y ahora, a rezar todos.
+--
+…·…·Ya está, {N}.· Vuelve a ponerla en el altar.· Eso es, con cuidado.↓
+<4c0606>Bueno, pues vamos con la siguiente historia.
+--
+Pero andaos con ojo.· Que en esta habitación se aparece algo, de verdad.· No sé de dónde viene, pero algo hay.↓
+A ver, ¿quién va ahora…·…·?
+--
+
+@8a33f
+Anda, ¿solo lo sabe {N}?
+Jiji, esta es mi chica.↓
+Pues venga, explícaselo a los demás.
+--
+¿Por qué hay tantas maneras de doblar…·…·?{OPC}Porque alguien las estudió
+Porque se usaban en rituales
+Porque mucha gente jugaba
+La verdad es que no lo sé
+@8a39e
+Bueno, seguro que alguien las estudió. Pero no es por algo tan vago.↓
+Hay tantas porque desde antiguo se han usado en rituales de todo tipo.
+--
+Por ejemplo…·…· en los de compromiso.↓
+Los detalles, luego. Primero os cuento la historia de Isao y Mai.
+--
+<8832><4c1c00>…·…·Hace mucho, en este pueblo vivían dos hermanos, Isao y Mai. Él tenía veintiún años, y ella, dieciséis.↓
+Se llevaban de maravilla.<4c0f1c> Isao era leñador.↓
+Un día, al irse a trabajar, Mai le pidió que la llevara, que quería ver el paisaje del monte.
+--
+<8a10>Y entonces, al borde de un precipicio, Mai resbaló y cayó.↓
+<4c0e00><b12a80>Abajo había un río grande,· muy rápido, que enseguida se despeñaba por una cascada.↓
+A Mai no se la veía por ninguna parte. Todo indicaba que había caído por ella.
+--
+No había forma de salvarla. Isao se quedó un buen rato como ido.↓
+Sin moverse de allí, con los ojos clavados en el lugar de la caída.↓
+Se hizo de noche. Y, mientras dudaba si volver a casa o no,<4c0f1d> apareció Mai.
+--
+<8a3c><930f><890b>Mejor dicho, no era Mai.· Porque Mai se había caído, de eso no cabía duda.↓
+Era idéntica a ella, pero no tenía ni un rasguño.{OPC}Preguntarle su nombre
+Invitarla a casa
+@8a55a
+<8b64>—Yo me llamo Isao… ¿Quieres venir a mi casa?·
+—…¿Eh? ¿Por qué? —dijo la chica,· pero lo miraba con ojos llenos de esperanza.↓
+Iba bastante sucia, y no parecía llevar muy buena vida.
+--
+—No te haré nada malo.· Bah, me da igual si eres un zorro o un tanuki.· Ven, que te daré bien de comer.·
+Y así se llevó a casa a aquella muchacha que era el vivo retrato de Mai.
+--
+<4a04>Ese día sus padres no notaron nada raro. Es que era clavada a Mai.· Solo que…·…· «Isao, tengo hambre» fue lo primero que dijo al entrar en casa.
+--
+Tenía unos modales espantosos.↓
+—La verdad es que no te pareces a Mai. Ella era mucho más fina.·
+—Es que yo no soy Mai.·
+—…Calla. No sé qué eres, pero en mi casa te vas a portar bien. Desde ahora eres Mai.· Ese será tu nombre.
+--
+—Ah, vale.· Así que me das un nombre.·
+—Lo primero, voy a tener que enseñarte a hablar.↓
+<4a1c><b132a0>Isao empezó a pasarse el día pegado a ella.↓
+Siempre se habían llevado bien, pero ahora la gente comentaba que no se separaban ni un momento.
+--
+Y es que él no podía dejarla sola.· En cualquier momento podía delatarse.· La Mai de verdad era muy modosa.
+--
+<4c041c>—Mai,· te traigo un regalo.·
+Un día, Isao volvió del monte con una flor muy rara.↓
+—¿Qué es eso?·
+—Hasta que no digas «¿qué flor es?», no te la doy.· Tienes que practicar.·
+—¿Qué flor es?·
+—Je, usuyukiso.· Solo crece en lo alto de las montañas.·
+—Hum.
+--
+<8a78>¿Sabéis qué flor es la usuyukiso?
+Igual os suena más si os digo edelweiss.↓
+<8838>Es una flor blanca de montaña, muy bonita.↓
+<4c001d>Mai se la guardó con cuidado en el kimono, sonriendo de felicidad.
+--
+…·…·Vinieron días tranquilos. Nadie descubrió lo de Mai, y hasta el propio Isao llegó a pensar que el accidente había sido un sueño.↓
+Hasta que un día↓
+se decidió el compromiso de Mai.
+--
+<4c041c>—¿Mai, prometida…? ¿No es muy pronto? —dijo Isao, apurado.↓
+Pero a los padres les hacía mucha ilusión. Sobre todo a la madre.↓
+—Está bien así.· Pronto cumplirá diecisiete,· y además no es ningún desconocido.·
+<4c001b>El novio era Heita, amigo de los dos desde la infancia.
+--
+—Le he dicho que traiga el origami del ritual —decía la madre, loca de contenta.↓
+<4c1000>Heita fue a ver a Mai con una flor de papel. Era para la ceremonia, que se haría dos días después.↓
+—¿Eso qué es?·
+Mai no sabía lo que era el origami.
+--
+—¡Mai, qué manera de hablar es esa! —se enfadó la madre.↓
+<4c041b>—Eso ha dolido, Mai…·…·
+Heita, herido, se fue a casa enseguida.↓
+<d9>—Dice Heita que le he hecho daño.· Pero si solo he preguntado —le contó Mai a Isao cuando se quedaron solos.
+--
+—…·…·Mai, eso tiene un significado.· El hombre representa en origami un recuerdo que comparte con su prometida y se lo regala.· Una flor, un lugar, lo que sea.· Es un ritual muy importante antes de la boda.·
+Mai se quedó callada un momento,↓
+con cara de extrañeza.
+--
+<4a10>—Dicen que hace mucho, en este pueblo, un dios se enamoró de una sacerdotisa.· Según la leyenda, quiso contarle lo que sentía por medio del origami.·
+—¿Con papel? ¿Y no es muy difícil?·
+—Mucho.· Por lo visto, no consiguió que lo entendiera.
+--
+Pero le pesó tanto que ahora ayuda a la gente a expresar sus sentimientos.·
+<8a0c><4e1d>Mai seguía callada.↓
+Hasta que, al cabo de un rato, señaló la figura que había traído Heita y murmuró:
+--
+—¿Qué es esto?·
+—Ah,· …·…·eso es un lirio. De pequeños, Heita y tú plantasteis lirios juntos.· A ti te gustaban mucho.·
+—…·…·A mí los lirios me dan igual.·
+—Ah, claro.· Perdona.· Le gustaban a mi hermana.·
+<890b>…·…·Esa chica no era Mai.
+--
+Isao volvió a darse cuenta de golpe.↓
+Mai, la verdadera, había caído por el precipicio. Había muerto sola, sin que nadie la encontrara ni rezara por ella…·…·↓
+Quizá Isao había evitado pensarlo a propósito.
+--
+

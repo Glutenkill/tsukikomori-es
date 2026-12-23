@@ -67,6 +67,7 @@ def main(out=R+'build/es.sfc'):
     for a in sorted(T):
         b=enc(norm(T[a][0]),'@%x'%a)
         if len(blob[-1])+len(b)>0xfff0:blob.append(bytearray())
+        assert len(blob)<0x38
         E[a]=(0x42+len(blob)-1,len(blob[-1]));blob[-1]+=b
     idx=[];body=b'';hdr=15*2
     for bk in range(14):

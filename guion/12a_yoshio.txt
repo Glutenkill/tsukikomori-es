@@ -1,0 +1,820 @@
+@ba4bc
+Ahora me toca a mí. Tú tranquila, que te voy a contar una que da un miedo que flipas.↓
+El año pasado, los de mi curso fuimos de campamento.↓
+Dormíamos en un albergue en medio del bosque, y un poco más allá había un lago. Molaba bastante el ambiente.
+--
+¿Para qué?·
+<d703><5a>…·…·Pues está claro.↓
+Para los fantasmas. ¡Fan, tas, mas!↓
+Vas de campamento y, si no haces una prueba de valor o cuentas historias de miedo, ¿para qué vas?↓
+Yo tenía unas ganas…
+--
+<8a1e><a10e00><a2><8837>El primer día hubo una carrera de orientación. Vas por el bosque o por el lago, te ponen un sello en cada punto y vuelves.↓
+¿Has hecho alguna?·{OPC}Sí
+No
+@ba59f
+Claro. Yo me lo estuve pensando un poco.↓
+Es que había que elegir por dónde hacer la prueba de valor. Era la ocasión de ver el sitio.↓
+El bosque estaba oscuro hasta de día, y parecía que iba a salir algo en cualquier momento.
+--
+Pero en el lago decían que se había ahogado un montón de gente… Al final me fui al lago.↓
+<2e100c><9f33><be402020><7715><e2>Era grande, tranquilo y brillaba como un espejo. Me pusieron el sello y me fui a explorar un poco.
+--
+Había que encontrar algún sitio que valiera.↓
+En estos lagos siempre se ha muerto alguien. Se suicidan, se ahogan y eso.↓
+<4e02>Por cierto, {N}, ¿tú sabes nadar?·{OPC}Sí
+Floto un poco
+La verdad es que no
+@ba6a9
+<321702><d9>Buah, qué floja. Yo me hago un kilómetro como si nada.↓
+Seguro que las que se ahogan son como tú. Ten cuidado, anda.↓
+A ver, que me pierdo. Fui andando por la orilla del lago, hacia la izquierda.
+--
+<2e200c><9f67><c0><e2>Al poco rato había una cabaña superviejísima.↓
+Las paredes de madera estaban negras y húmedas, daba un mal rollo… Tocabas la puerta y ya hacía ñiiic, ñiiic.↓
+No sé cómo no se caía a cachos.
+--
+Eso era un peligro. Pasé de entrar y seguí un poco más.↓
+Más allá encontré una capillita de esas de los dioses. <4a2d>Estaba cerrada con una especie de tira de papel blanco, para que no se abriera.
+--
+Superraro, ¿no?·{OPC}Sí
+No
+@ba7bc
+¡A que sí! Así que cogí la tira de papel con dos dedos, tiré despacito·…·… y…↓
+·…·…¡que es broma!↓
+Lo pensé, pero no, que igual la liaba. A lo mejor era un sello mágico de algo.
+--
+Como en los mangas y en los videojuegos. Que un mago encierra a un monstruo y eso.↓
+Total, que no toqué la tira y me volví. Pero pensé que el sitio podía servir para la prueba de valor.
+--
+
+@ba85e
+<8a1e><da>Los días siguientes no pasó nada. Son un rollo, así que los corto.↓
+
+@ba879
+Y por fin llegó la última noche.↓
+Nos juntamos para decidir qué hacíamos.
+--
+Salieron un montón de ideas y al final quedaron dos. <4e5a><890e>Contar historias de miedo a oscuras o salir fuera a hacer la prueba de valor…↓
+Decidimos hacer dos grupos, y que cada uno fuera al que quisiera.↓
+Jo, no sabía cuál elegir. Molaban las dos.
+--
+¿Tú cuál elegirías, {N}?·{OPC}La prueba de valor
+Las historias de miedo
+@ba90c
+Ya. Es que tú nunca aciertas, {N}.↓
+La prueba no está mal, pero donde estén las historias… Lo otro es de críos.↓
+Y además a mí me flipan las historias de miedo.
+--
+Me aprendía unas cuantas y luego te las contaba a ti. Que eres una miedica, pero bien que te gustan.↓
+Total, que cuando apagaron las luces quedamos a escondidas.↓
+Teníamos que ser más de quince, y solo vinieron siete.
+--
+O se habían rajado o los había pillado el profe… Pero tampoco íbamos a estar allí toda la noche.↓
+Si nos pillaba a nosotros, vaya rollo. Seguro que nos castigaba otra vez de rodillas.
+--
+Con la edad que tengo, yo ya no estoy para eso. En fin, que nos dividimos en dos grupos, como habíamos quedado.↓
+En el de las historias estaba yo con otros tres. Los otros tres, a la prueba de valor.↓
+Los vimos irse y subimos al tercero, al cuarto de los futones.
+--
+<8b1e><d9>Es donde guardan los futones y las sábanas de sobra, y está oscuro hasta de día. Allí no va nadie. Perfecto para contar historias.↓
+Nos sentamos en corro, pusimos la linterna en medio y listo. Enseguida empezó uno.
+--
+¿Quieres saber qué contó?·{OPC}Sí
+No
+@baac4
+<b20e1e>Ya, bueno, da igual. 
+@baad2
+Es que eso no es lo que te quiero contar.↓
+Mientras lo escuchaba, noté una cosa rara. Por debajo de su voz se oía como un gemido muy flojito.↓
+Creí que me lo imaginaba, pero el de al lado también me miraba con cara de susto.
+--
+¿Había alguien más en el cuarto·…·…?·
+Miré alrededor.↓
+<4e5a>La linterna alumbraba muy poco y no llegaba a los rincones. Si había alguien escondido detrás de los futones, no había forma de verlo.
+--
+—¿Pero qué os pasa…? ·—dijo el que estaba contando la historia, mosqueado.↓
+Normal. Se lo estaba currando y nadie le hacía ni caso.
+--
+Pero, en serio, me daba miedo.↓
+Y entonces uno señaló la ventana y pegó un grito.
+--
+<8824>—¡¿Qué es eso?!↓
+<4c3052>Me volví corriendo. En el cristal había una mano marcada.↓
+—Jo, qué susto me has dado ·—le dije, dándole en el hombro.↓
+Pero él no paraba de temblar.
+--
+—Esa· mano…··· acaba de salir ahora mismo…↓
+—Anda ya.· No puede ser.·
+—Que no la habías visto antes y ya está ·—decíamos todos.↓
+—¡Que no!· ¡Que ha salido delante de mis narices!· ¡Además, a ver cómo haces tú una marca ahí!
+--
+Nos quedamos todos mudos. <da><8804>Tenía razón.↓
+Si estábamos en un tercero, ¿cómo iba nadie a poner la mano por fuera?·
+Nos miramos unos a otros.↓
+Y se oyó otro grito.
+--
+Miré a la ventana corriendo. 
+@bacd2
+Delante de mis ojos salió otra mano en el cristal.↓
+Y otra, y otra. Parecía que quisieran romperlo a golpes. Pero solo se veían las marcas.
+--
+Las manos que las hacían, no. Era como si unas manos invisibles se apretaran contra el cristal…↓
+Así, tal cual.↓
+En un momento la ventana estaba llena.
+--
+Parecía que hubiera un montón de manos queriendo entrar. Nos entró un miedo que no veas.↓
+Salimos corriendo del cuarto. <da>Hasta que llegué a nuestra habitación, casi me muero.
+--
+Creía que las manos invisibles iban a romper el cristal y a perseguirnos.↓
+<4d1f><8835>Me metí debajo del futón y por fin pude respirar. Cogí aire, y entonces se levantó el futón de al lado.
+--
+Era el que contaba la historia. Nos habíamos metido todos en la misma habitación.↓
+Bueno, normal. Teníamos miedo y nadie se quería quedar solo. Yo lo entiendo.
+--
+Uno me dijo: —Oye…·, los de la prueba de valor están tardando mucho, ¿no?↓
+Era verdad. <4c006e><8908>Miré el reloj y ya habían pasado casi dos horas.↓
+Yo les había dicho que, para la prueba, mejor el lago.
+--
+Pero de día, al lago se va y se vuelve en quince minutos. Por muy oscuro que estuviera, no se tarda tanto.↓
+¿Se habrían ido por el bosque y se habrían perdido? Igual había que decírselo al profe.
+--
+Pero nos iba a caer una bronca…↓
+Ojo, que a mí los profes no me dan miedo. No me dan miedo, pero mola poco.↓
+A nadie le gusta que le echen la bronca, ¿no?·{OPC}No creas
+Claro que no
+@baf27
+Por eso pensé que era mejor asegurarse.↓
+Decidimos esperar un poquito más.↓
+Nos pasamos una hora mirando el reloj. Todos juntos, porque nadie se atrevía a irse a su cuarto.
+--
+…·…·Pero no volvieron. Les había pasado algo.↓
+<d9><8900>Decidí despertar al profe. Me daba igual la bronca. Me puse a aporrear la puerta de los profes.
+--
+—¡Profe!· ¡Profe, despierte! ·—Pero no se despertaba.↓
+Probé a tirar de la puerta y no estaba cerrada con llave. Así que entré.
+--
+<4d1f>Estaban todos durmiendo, tapados con el futón. Sacudí al profe a lo bestia.↓
+—¡Profe!· ¡Que se despierte! ·—Y nada.↓
+Qué raro. <8800>Le gritas, lo sacudes, y ni se mueve.
+--
+Entonces vino corriendo uno de los nuestros.↓
+—¡{A}, pasa algo raro!· ¡No se despierta nadie!· ¡Los sacudes, les pegas, y nada! ·—Estaba a punto de llorar.↓
+O sea, que en todo el albergue solo estábamos despiertos nosotros cuatro.
+--
+Me preocupaban los tres que no volvían, pero esto también. No teníamos ni idea de qué estaba pasando.↓
+<d8>¿Tú lo sabes, {N}?·{OPC}Sí
+No
+@bb0d8
+Normal. Si no lo sabíamos nosotros, cómo lo vas a saber tú.↓
+Pero no nos podíamos quedar allí parados. 
+@bb101
+Lo hablamos y decidimos ir a buscar a los tres.↓
+
+@bb11a
+Nos daba miedo, pero qué remedio.
+--
+Eran nuestros amigos. Y los amigos se ayudan.↓
+Así que salimos del albergue. <dd03><4d0e>Tiramos hacia el lago. Tenían que haber ido allí.
+--
+No sé por qué, pero me daba en la nariz.↓
+No se oía nada. Íbamos todos apretujados, muertos de miedo.↓
+Cuando ya se veía el lago, oímos pasos detrás. ¿Se había despertado el profe y venía a por nosotros?
+--
+Me volví. <dd04><4a2c><5a>El camino seguía recto, muy largo, hasta perderse de vista.↓
+Y por él venía hacia nosotros alguien con un vestido rojo.↓
+No me sonaba de nada. ¿Quién sería esa mujer?
+--
+La apunté con la linterna.↓
+<a1004c><a3><8824><933c><884d>Encima del vestido rojo… no había cabeza. Una mujer sin cabeza venía andando hacia nosotros.↓
+Salimos pitando.
+--
+El viento me silbaba en los oídos. No hacía falta volverse para saber que nos seguía.↓
+Llegamos al lago. <dd03><4c0e02><5a>Yo ya iba como loco y no sabía ni dónde estaba.
+--
+Por cierto, ¿te acuerdas de adónde fui en la carrera de orientación?·{OPC}Al lago
+Al bosque
+@bb2d7
+Eso. ¿Y hacia qué lado?·{OPC}A la derecha
+A la izquierda
+A ninguno
+@bb2fa
+Eso. Por eso me saldría solo ir para allá.↓
+
+@bb311
+Torcí a la izquierda. <dd03><4c6700><5a>Allí estaba la cabaña vieja, al lado del camino.↓
+Me metí sin pensármelo.
+--
+Los demás entraron detrás y cerraron la puerta corriendo. <d8>El cerrojo estaba oxidado. Tiré con todas mis fuerzas.↓
+Pero no se movía. Pensé en dejarlo, pero parecía que le faltaba poco.
+--
+Es que yo soy muy cabezota. ¿Tú también, {N}?·{OPC}Yo no
+Puede que sí
+@bb3c1
+Claro. Si tiraba más fuerte, a lo mejor lo conseguía.↓
+Tiré del cerrojo con todo el cuerpo.↓
+Y entonces la puerta se abrió de golpe, a lo bestia. Me caí de espaldas.
+--
+<4e4c>Al otro lado estaba la mujer sin cabeza.↓
+—¡Aaaah! ·—Alguien se echó a llorar.↓
+Me levanté corriendo y me eché para atrás. Tenía que alejarme y buscar algo para defenderme.
+--
+Iba retrocediendo poco a poco, sin quitarle los ojos de encima.↓
+—¡{A}, cuidado! ·—gritó alguien. Y me tropecé con algo.↓
+—¡Uaaah! ·—Me caí para atrás, de cabeza, dentro de una lancha motora que había allí.
+--
+Es que era una caseta para barcas.↓
+Pero no estaba yo para eso. Si me quedaba así, me mataba.↓
+Hasta tú, con lo empanada que eres, verías que hay que hacer algo.
+--
+Si fueras yo, ¿qué harías?·{OPC}Plantarle cara
+Pedirle perdón
+@bb517
+Venga ya. ¿Tú, {N}?↓
+
+Yo sí que podría, claro. Es que en ese momento no me dio tiempo.↓
+Porque, al caerme, se rompió la tapa de una nevera de playa vieja que había en la lancha.
+--
+Y salió algo rodando.↓
+Me dio en el brazo y era… <a04d><a3><8824><9303><de01><514d><53><5a><933c><8804>la cabeza de una mujer.↓
+Tenía el pelo largo y todo enredado, como algas. Abrió los párpados, blancos como la tiza, y me clavó los ojos.
+--
+<cd00><8882>—¡Aaaaaaah! ·<ce><933c><8804>Me entró el pánico y la agarré.↓
+Y se la tiré a la mujer sin cabeza, que estaba en la puerta.↓
+Todavía no sé cómo pude hacer eso. Aún la noto en las manos.
+--
+Hizo un ruido sordo y salió rodando. Entonces la mujer empezó a moverse, muy despacio. Nosotros mirábamos sin respirar.↓
+Ya no había nada que hacer. A los tres de la prueba los habría matado ella, seguro.
+--
+Y ahora nos tocaba a nosotros. Venía andando despacito.↓
+Y… se agachó y cogió la cabeza. Luego nos dio la espalda.
+--
+Y salió de la cabaña sin hacer ruido.↓
+<8a78><d9>…·…·…·…·¿Se había ido?·
+¿Nos habíamos salvado?
+--
+
+@bb6e4
+Y ahí me desmayé. <4d0e><880e>Al día siguiente nos encontró el profe, que había salido a buscarnos.↓
+Nos cayó una bronca tremenda, pero me daba igual. Con estar vivo me conformaba.
+--
+Ah, y los otros tres aparecieron en la misma cabaña.↓
+También los había perseguido la mujer sin cabeza y se metieron allí. Y, de tanto esconderse, se quedaron dormidos.↓
+Menudos pelmas.
+--
+Luego me contaron una cosa. Hace mucho, una mujer que iba en barca se cayó al lago.↓
+Y tuvo la mala suerte de que venía una lancha motora a toda pastilla.↓
+
+@bb7b8
+La pilló la hélice y le arrancó la cabeza.
+--
+<4e4c>Llevaba un vestido blanco y se le puso todo rojo. Yo creo que lo que vimos era su fantasma.↓
+Nosotros nos salvamos de chiripa. Pero el fantasma no se ha ido.↓
+Seguro que todavía anda por allí.
+--
+<4c0603>Y si te coge…, a ver si tienes tanta suerte como nosotros.↓
+Bueno, se acabó. ¿Quién va ahora? A ver si alguien cuenta una que dé más miedo.
+--
+
+@bb85c
+¿No? Pues mola mucho.↓
+Claro, cuando tú ibas a primaria era la prehistoria. Igual todavía no se habían inventado las carreras de orientación.↓
+
+En fin, que era perfecta para ir mirando sitios para la prueba de valor.
+--
+Podía ir por el bosque o por el lago. El bosque estaba oscuro hasta de día, y parecía que iba a salir algo en cualquier momento. Me moló.↓
+<4a3b>Así que me fui al bosque. <2e800c>Prometía.↓
+Por dentro daba todavía peor rollo.
+--
+Era como… si me estuviera mirando alguien.↓
+
+Pero no alguien de verdad, ¿eh? No parecía una persona.↓
+Era como si el bosque entero fuera un bicho que se llamara «Bosque».
+--
+¿Me explico? Es raro, pero era así, te lo juro.↓
+Pensé que ese sitio era chungo de verdad.
+--
+Que allí podía pasar cualquier cosa. Me pusieron el sello y salí pitando.↓
+No aguantaba allí ni un minuto más.
+--
+
+@bb9aa
+<321701>¿Seguro? ¿No será que llegas a los veinticinco metros y gracias?↓
+Pues eso no es saber nadar. Bueno, da igual.↓
+<9f0e><c0><e2>Fui por la orilla del lago, hacia la derecha.
+--
+Al otro lado se veía una montaña toda verde. Era bonito.↓
+Se podía seguir andando por la orilla un montón.↓
+Pero tampoco tenía todo el día. Al cabo de un rato di la vuelta.
+--
+
+@bba45
+<321703>¡Hala, qué fuerte! ¿Hay gente que no sabe?↓
+¿Tú sabías, {N},·
+que los primeros bichos nacieron en el mar, hace un montonazo de tiempo?↓
+Así que lo normal es saber nadar. ¿No serás tú una extraterrestre?
+--
+…·…·Uy, ¿te has picado?·
+Que es broma, mujer, no te lo tomes a pecho.↓
+¿Por dónde iba?·
+Ah, sí.↓
+Había ido a mirar el sitio. Pero no parecía que hubiera nada que molara.
+--
+<d8><c0>Así que me volví. Era todo muy bonito y no daba nada de miedo.↓
+Bueno, para que las chicas se apunten a la prueba, a lo mejor ya está bien así. Total, que me volví al albergue.
+--
+
+@bbb2c
+¿No? Pues a mí me parecía rarísimo.↓
+Por eso quise arrancarla. Cogí la tira por la punta y tiré despacito.↓
+Costaba más de lo que creía. Era como si no quisiera despegarse.
+--
+¿Mejor la dejaba? Pero dejar una cosa a medias da mucha rabia.↓
+Me entiendes, ¿no?·{OPC}Sí
+No
+@bbbab
+Jo, {N}, qué cortarrollos. Deja de interrumpirme.↓
+Yo quería arrancarla. Pero, no sé, me daba mala espina.↓
+<8a1e>Igual era mejor no hacerlo.
+--
+…·…·…·…·Bah, paso.↓
+Alisé la tira con la mano. Y, en cuanto la toqué, se cayó.↓
+Iba a recogerla a toda prisa cuando la puerta de la capillita se abrió sola, ñiiiic. Dentro se movía algo oscuro.
+--
+¿Qué era?·
+Me asomé a mirar.↓
+Aquella cosa negra se volvió hacia mí. <9f29><a2><8824><933c><8800>Era una calavera pequeña, como la palma de la mano. Estaba negra de mugre, y me miraba con las cuencas vacías.↓
+Quise gritar.
+--
+Pero antes de que pudiera, se me tiró al pecho. Era como cuando te dan un balonazo jugando a balón prisionero.↓
+Creí que me iba a dar, pero la calavera se me metió dentro del pecho, así, sin más.
+--
+Y me puse de pie. Pero yo no quería ponerme de pie.↓
+El cuerpo se me movía solo.↓
+En el suelo de la capillita, donde daba el sol, había como unas tablillas de madera hechas polvo de lo viejas que eran.
+--
+Estaban podridas y rotas, todas desperdigadas. ¿Eran…·…· talismanes?↓
+
+¿Alguien había encerrado allí algo hacía un montón de tiempo?·
+Los pies me echaron a andar solos. <4c0e00>Iban derechos al lago.
+--
+A ese paso me metía en el agua. Me puse nervioso.↓
+Pero a los pies les daba igual y se metieron. El frío me pinchaba a través de las zapatillas y los calcetines.
+--
+Ni de broma. Miré para atrás. No había nadie.↓
+Hasta donde me llegaba la vista no se movía nada. Pero grité igual: —¡Socorrooo!· ¡Que venga alguieeen!
+--
+Ya estaba medio llorando. No mola nada, pero tenía miedo. Es que no me podía resistir.↓
+Era como un robot, iba en automático. Quería frenar, pero no sabía dónde hacer fuerza.
+--
+Los pies iban hacia el centro del lago.↓
+<9f33><be402020><7715><e2>El agua ya me llegaba por los muslos. Notaba el frío, pero no podía parar ni una pierna.↓
+¿Me iba a morir así?
+--
+Andar hasta no hacer pie y ahogarme. Me entraban escalofríos solo de pensarlo.↓
+Aquello era lo peor que me había pasado en la vida.
+--
+—¡{A}, ¿qué haces?! ·—Y entonces alguien me agarró del hombro por detrás.↓
+Me volví y era el profe. Me sujetaba con esa manaza que tiene.↓
+Menos mal, estaba salvado… Lo pensé y me desmayé.
+--
+<8a64><d364><6864><7908><9f0e><c0><a2><880e><d5>Cuando me desperté, se había armado un lío tremendo. Se creían que me había querido suicidar.↓
+El profe y mis amigos estaban supercariñosos. ¿Yo tengo pinta de eso?{OPC}Sí
+No
+@bbfdf
+¿A que no? Es de risa. Pero, ya que estaba, había que aprovechar.↓
+Como me trataban tan bien, dije que me quería ir a casa. Y me dejaron, así de fácil.
+--
+No me mires así, jo. Que tenía miedo. No quería quedarme allí ni un día más.↓
+Por eso no tengo recuerdos del campamento. <4c0602>Aunque, si me llego a quedar, a saber qué me habría pasado.
+--
+Para recuerdos así, no quiero más.↓
+
+¿Eh? ¿Y después?·
+Nada, desde entonces no se me ha vuelto a mover el cuerpo solo.↓
+No sé qué había en la capillita, pero yo creo que no puede salir de aquel lago.
+--
+O sea, que sigue allí…↓
+Bueno, se acabó. ¿Quién va ahora?
+--
+
+@bc0e4
+<4c0604>Eh, eh, ¿en serio?·
+¿Yo tengo esa pinta?·
+{N}, no digas tonterías.↓
+Estoy bien. Ya no se me ha vuelto a mover el cuerpo solo.↓
+Así que tranquila…
+--
+<8835>¿E-eh?·
+¿Qué pasa?↓
+La mano…·…· ¡Se me mueve la mano sola!·
+Es como si tiraran de ella.↓
+¡Que alguien me pare!·
+¡Rápido!
+--
+¡Mi mano!·
+<da><884d>Yoshio gritó eso y se me echó encima.↓
+—¡Aaah! ·—Me caí de espaldas. ¡Me estaba apretando el cuello con las dos manos!↓
+
+—¡Que alguien me ayude! ·—gritaba él, a punto de llorar.
+--
+Pero no aflojaba. Yo pataleaba, sin poder decir nada.↓
+Yasuaki y los demás intentaban separarlo, pero tenía las manos como pegadas.↓
+Un niño de primaria no podía tener tanta fuerza.
+--
+<5b180800a000a00001><7701><7a>Empecé a verlo todo rojo…↓
+No podía más. ¿Cómo podía estar pasándome esto a mí…?↓
+Las voces se fueron alejando. Y todo se hundió en la oscuridad.
+--
+
+@bc25c
+<2e400c>Claro, las personas somos así. Tú sí que sabes, {N}.↓
+No me rendí. Quería ver lo que había dentro como fuera. Así que me puse a rascar con la uña.
+--
+Estaba pegadísima, como con pegamento. Pero, a base de darle, se rompió un poco por la punta.↓
+Y por la raja se vieron unas chispas, como de electricidad. Fue un segundo, pero me parece que me dio calambre y todo.
+--
+Aquello no era una tira de papel normal. De repente me dio miedo. Así que la dejé como estaba y me volví.↓
+Qué mal rollo. <d8>No se lo conté a nadie, claro.
+--
+No quería que dijeran que me había rajado. Y tampoco me parecía cosa de broma.↓
+Pero ambiente tenía para dar y regalar. Mientras no tocaras la capillita, era perfecto para la prueba de valor.
+--
+<8a1e>
+@bc388
+Ah, ¿sí? Pues yo elegí la prueba de valor.↓
+Historias de miedo puedes contar cuando quieras. Mira ahora.↓
+Pero una prueba de valor no se hace todos los días.
+--
+Total, que cuando apagaron las luces quedamos a escondidas. Teníamos que ser más de quince, y solo vinieron siete.↓
+O se habían rajado o los había pillado el profe… Pero tampoco íbamos a estar allí toda la noche.
+--
+Si nos pillaba a nosotros, vaya rollo.↓
+Nos dividimos en dos grupos, como habíamos quedado. A la prueba de valor íbamos yo y otros tres. Los otros tres, a contar historias.↓
+Cogimos las linternas y salimos.
+--
+—Oye, ¿y si vamos al bosque?· Tiene pinta de dar miedo ·—dijo una chica.↓
+A mí no me apetecía mucho. Aquel bosque me daba mala espina.
+--
+Pero no lo iba a decir. Los demás ya estaban lanzados. Así que nada, al bosque.↓
+<dd03><4c3b00><5a><880e>Lo que yo decía, daba un mal rollo… Yo pensaba dar una vuelta por allí y volver.
+--
+—Dicen que en el centro del bosque hay un túmulo antiguo.· ¿Vamos hasta allí y volvemos? ·—dijo la misma chica.↓
+Jo, ya podía haberse callado. Ahora había que ir hasta el fondo.
+--
+No se oía ni un grillo. Lo único que sonaba eran nuestros pasos.↓
+Y encima el único que se había dado cuenta era yo.↓
+Ya podían haber notado algo los demás. Serán mis amigos, pero están empanados.
+--
+Anduvimos unos diez minutos y encontramos una cosa que parecía el túmulo. <d8>Era una piedra enorme, llena de musgo.↓
+No sé si era verde, gris o marrón… Tenía un color rarísimo.
+--
+—Bah, pues no es para tanto ·—dijo la chica, y la tocó.↓
+<be503020><7715><4d38><8815><933c><8804>Y entonces, al lado del túmulo, apareció un samurái con la cabeza llena de sangre. Llevaba el moño deshecho y todo el pelo suelto.
+--
+La ropa la tenía hecha jirones.↓
+Y los ojos… Los tenía abiertos como platos, y no había pupilas.
+--
+
+@bc695
+Agarró a la chica del brazo.↓
+—Te encontré…·…· Por fin· te encontré·…·… ··—Y sonreía, supercontento.↓
+Por la boca también le caía sangre.
+--
+—¡S-socorro! ·—La chica pataleaba para soltarse.↓
+Pero yo no me podía mover. ¿Eso era lo de quedarse paralizado por un espíritu?
+--
+Para eso había un truco, ¿no? ¿Cuál era?·{OPC}Mover el dedo meñique
+Rezar un sutra
+@bc72b
+Eso, lo mismo que hice yo. Pensé solo en el meñique, aguanté la respiración y lo moví despacito.↓
+Y…·…· se movió· un poquito. Y el cuerpo se me quedó suelto.↓
+¡Bien, ya podía moverme!
+--
+—¡Uaaaah! ·—Me tiré gritando contra el fantasma del samurái.↓
+<d8><c0>Pero, justo cuando iba a chocar, desapareció. Perdí el equilibrio y me caí.↓
+El fantasma ya no estaba. Y la chica que venía con nosotros, tampoco.
+--
+Ya no aguantábamos más. Salimos todos corriendo y chillando.↓
+<4b03><880e>Al día siguiente la encontró el profe. Estaba muerta al lado del túmulo.↓
+<be503020><7715><4d38>Tenía los ojos abiertos como platos. Y no había pupilas.
+--
+No es que los tuviera en blanco. Es que las pupilas habían desaparecido.↓
+<9f06><c0><a2><d702><5a>No sé por qué pasó. Ni por qué el samurái la cogió a ella…↓
+No sabemos nada.
+--
+Este año el campamento será en otro sitio, digo yo.↓
+Bueno, se acabó. ¿Quién va ahora?
+--
+
+@bc8b1
+Sí, yo también me acordé de eso. Solo me sé un trocito, pero lo repetí todo el rato.↓
+Y de repente se me soltó el cuerpo. ¡Ahora!
+--
+<dd03><9f3b><c0><4d00><5a>Salí corriendo. Y los demás, detrás de mí.↓
+No podíamos ni mirar atrás. Cuanto más corríamos, más miedo nos entraba, y ya no podíamos parar.
+--
+Sí. Dejamos tirada a la chica.↓
+¿Qué pasa?·
+¿Qué íbamos a hacer nosotros contra eso?↓
+Si hubiéramos podido, lo habríamos hecho. Pero no podíamos, jo.
+--
+<4c0003><880e>…·…·Al día siguiente la encontró el profe. Estaba muerta al lado del túmulo.↓
+Tenía los ojos abiertos como platos. Y no había pupilas.↓
+No es que los tuviera en blanco. Es que las pupilas habían desaparecido.
+--
+No sé por qué pasó. Ni por qué el samurái la cogió a ella…↓
+No sabemos nada. Yo creía que este año el campamento sería en otro sitio.
+--
+Pero antes de las vacaciones nos lo dijeron. <ae><500e><a2><4e02><5a>Que este año volvemos al mismo albergue del lago.↓
+En mi cole van de campamento los de quinto y los de sexto. O sea, que tenemos que volver allí.
+--
+Y me da miedo. <9f38><be503020><7715><4d00>Porque este año no solo estará el samurái. Seguro que ella también nos está esperando.↓
+Nos odiará, por haberla dejado tirada…↓
+Bueno, se acabó. ¿Quién va ahora?
+--
+
+@bcacb
+Me miró con esos ojos. Se me heló la sangre.↓
+Desenvainó la espada, la levantó y se me echó encima.↓
+—¡Uaaah! ·—Iba muy rápido. ¡No la podía esquivar!
+--
+Ya me daba por muerto, y la espada me atravesó. Era como un truco de magia.↓
+Me pasó por dentro del cuerpo, te lo juro. Pero no tenía ni un rasguño.↓
+Me fijé un poco y vi que el samurái no nos miraba a nosotros.
+--
+Bueno, como no tenía pupilas, no se sabía adónde miraba. Pero apuntaba con la espada a otro…↓
+Era como si peleara con alguien invisible. Nos atravesaba a nosotros y seguía dando espadazos.
+--
+Era muy raro de ver. Daba miedo, y a la vez hacía gracia… y a la vez daba pena.↓
+Estaríamos mirándolo una hora. El samurái se iba volviendo cada vez más transparente.↓
+Y, peleando contra un enemigo invisible, desapareció poco a poco.
+--
+<d8><c0><8a1e>Volvimos al albergue como si lo hubiéramos soñado. <4c0602><880e>Y al día siguiente, a todos los de la prueba de valor nos dio fiebre.↓
+Justo el día de volver a casa. Nos tuvieron dos días en el hospital de allí.
+--
+Vaya suerte. Y allí me lo contaron.↓
+El túmulo está donde hubo una batalla hace mucho. El samurái sin pupilas moriría en la guerra.↓
+A lo mejor no se ha enterado de que está muerto y sigue peleando todas las noches.
+--
+Da un poco de pena.↓
+Bueno, se acabó. ¿Quién va ahora?
+--
+
+@bccd6
+Vale, pues te la cuento. Era del bloque de pisos donde vive él.↓
+El agua de allí sabe fatal. Ni con filtro, ni hirviéndola. Tienen que comprarla. Dice que huele raro, como a pescado.
+--
+<be402020><7715><4d33><880e>Un día se estaba bañando.↓
+Le echan sales de baño para que no huela, y así se aguanta.↓
+Se lavó y se fue a meter en la bañera.
+--
+<cf46><4e3a><691f1f1f1f001f5030><7709><7a><cf47>Y en el agua turbia vio que brillaba algo.↓
+Pensó que a su madre se le habría caído un colgante o algo, y fue a meter el brazo.↓
+Y entonces eso parpadeó. <691f1f1f001f1f5030><7709><7a>Era un ojo.
+--
+Volvió a parpadear y fue subiendo despacito. Ya se le empezaba a ver la forma.↓
+Mi amigo pegó un salto y un grito. Cuando llegó su familia, estaba en el suelo y no se podía ni levantar.
+--
+<d9>Pero el ojo ya no estaba. Se rieron de él y le dijeron que estaría medio dormido.↓
+Pero él estaba seguro de que lo había visto. Le daba tanto miedo que ya no se metía en la bañera.
+--
+Normal. <d8><c0>No quería ni mirarla.↓
+Al cabo de un tiempo limpiaron el depósito de agua del bloque.↓
+Lo vaciaron, y en el fondo había unas tijeras oxidadas.
+--
+Hasta ahí, vale. <4e4e>Pero las tijeras tenían enredado un montón de pelo largo.↓
+Y no eran diez o veinte pelos. Eran dos o tres puñados bien gordos. Si era de persona, daba para dejar calva a una mujer entera.
+--
+No había nada más.↓
+En esos depósitos siempre se cuelan pájaros, gatos, basura y eso.↓
+Pues aparte de las tijeras y el pelo, no había ni una piedrecita.
+--
+<d9>Y, en cuanto lo sacaron, el agua dejó de oler. Ya se podía beber del grifo.↓
+Tampoco hacían falta las sales, así que el agua del baño estaba transparente. Y el ojo no volvió a salir.
+--
+Seguro que era por las tijeras y el pelo.↓
+Ah, y las tijeras se las llevó el portero del bloque.↓
+Se murió esa misma noche, de repente.
+--
+<e3>De quién eran las tijeras y el pelo, y qué hacían allí, no se sabe.↓
+Pero tenía que ser algo malísimo… Eso decía él.↓
+Y esa es la historia que contó. Pero eso da igual.
+--
+<d9><8a1e>
+@bd068
+<8900><4c0605>Anda. O sea, que a ti te gusta que te echen la bronca, {N}.↓
+Qué rarita. ¿No serás masoca?
+--
+A partir de ahora te voy a llamar· Su·per·ra·ri·ta.↓
+<d702><5a>Pues a mí no me gusta. No quería decírselo al profe.
+--
+<da><8800>
+@bd0da
+<4f0604>No digas tonterías. Si no estabas allí, ¿cómo lo vas a saber?↓
+No me sigas la corriente. Jo, qué pesadas sois las chicas.↓
+<4c1f00>El caso es que no teníamos ni idea de qué pasaba.
+--
+Pensamos en ir a buscarlos. Pero ¿qué íbamos a hacer nosotros?↓
+Si les pasaba algo, la culpa era del profe, por no despertarse. ¿A que sí?↓
+
+Así que decidimos esperar hasta la mañana.
+--
+Nos juntamos en medio de la habitación y nos quedamos despiertos. <d8>Había un ambiente muy chungo.↓
+Nadie hablaba. Estábamos todos mirando al suelo, como si diera miedo mirarnos. Era como si el aire fuera de piedra y te aplastara los hombros.
+--
+No lo aguanté más y me levanté.↓
+—¡Yo voy a buscarlos! ·—Y se levantaron todos, como aliviados.
+--
+Es que también estaban preocupados. Como iba yo, al final fuimos todos a buscarlos.↓
+
+@bd217
+<d704>Fallo. Fui a la izquierda. ¿Me estás escuchando o qué?↓
+
+<d602><5a>A la izquierda había una cabaña vieja. ¡Si nos escondíamos allí, a lo mejor nos librábamos!
+--
+
+@bd258
+¿Ah, sí?·
+Me suena que no era eso, pero bueno. El caso es que torcí a la derecha.↓
+
+@bd276
+<dd04><4c2c00><5a>El camino seguía por la orilla, muy largo. Al fondo se perdía en la oscuridad.
+--
+A la izquierda, el lago. A la derecha, árboles. No había donde esconderse.↓
+¡De tanto correr, ya no podía con las piernas!·
+¡Me iba a coger!↓
+
+<890a><930f><8835>Y entonces me tropecé con algo y me caí.
+--
+<8815><933c>Iba a volverme cuando oí risas encima de mí.↓
+¿Qué era eso?·
+<8812>Miré para arriba. Había un árbol enorme, lleno de hojas, que lo tapaba todo.↓
+Y de entre las ramas, tirando hojas por todas partes, cayeron un montón de cosas del tamaño de un balón de playa.
+--
+Se reían a grito pelado. <4c003e>¡Eran cabezas!↓
+
+Unas cabezas enormes, de persona, que no paraban de reírse. De viejos, de jóvenes… Había más de diez colgando. Y todas me miraban y se reían.
+--
+Pero con los ojos no se reían… Mirándolas, me desmayé sin darme cuenta.↓
+<8a64><d364><6864><7908><a10602><c0><a4><880e><d5>Cuando me desperté, el profe me estaba sacudiendo. A mis amigos y a mí nos habían encontrado tirados en el suelo.
+--
+Creí que nos iba a caer una bronca por habernos escapado, pero nada. No estaban para eso.↓
+Porque… los tres que habían salido primero no aparecieron.
+--
+Los buscaron por el bosque y por el lago. Pero no encontraron ni una zapatilla.↓
+Dijeron que a lo mejor los habían secuestrado. Pero yo no me lo creo. <da><cf44><d0><513e><53><5a><514c><53><7801><7802><9301><cf47><7a>Seguro que los cogió la mujer sin cabeza, o el árbol de las cabezas.
+--
+No sé qué son, pero buenos no. Serán monstruos de esos.↓
+<4c0602>Ah, por cierto. En mi cole ya no va a haber campamento a partir de este año.↓
+Igual se quejaron los padres, o vieron que aquel sitio era chungo…
+--
+El caso es que a ese lago no vamos más. Yo creo que es lo mejor.↓
+Bueno, se acabó. ¿Quién va ahora?
+--
+
+@bd556
+Que no. Yo no fui a la izquierda.↓
+Por eso ahora ni se me ocurrió ir para allá. Torcí a la derecha.
+--
+
+@bd583
+Mentira. Yo fui al bosque.↓
+Por eso no me conocía el lago. No tenía ni idea de por dónde tirar.
+--
+¿Qué hacía?·
+¡¿Por dónde iba?!↓
+
+Me lo pensé un poco y torcí a la derecha.
+--
+
+@bd5cf
+Claro, muy bien pensado. Por más que tirara, el cerrojo no se iba a cerrar. Lo dejé.↓
+Me metí corriendo detrás de unos trastos. Y, por un pelo, se abrió la puerta.
+--
+Como estaba encogido, no vi quién era. Pero algo vivo no era, seguro.↓
+Casi me desmayo del miedo.↓
+Y entonces… <8882>oí un grito a mi lado.
+--
+Era un grito de esos que se te escapan sin querer. Era uno de mis amigos.↓
+No había aguantado el miedo.↓
+<883c>Pasó un momento y se oyeron unos tacones. Se acercaban.
+--
+¡Venía hacia aquí!·
+Me tapé la boca con las dos manos.↓
+Si no, se me escapaba un grito a mí también.↓
+Los pasos se pararon delante de mí. Entre eso y yo solo había unas cuantas cajas de madera rotas.
+--
+¿Qué hacía? ¿Qué hacía?↓
+<8a1e><5b180800a000a00001><7701><7a><8827>De golpe, una mano que era todo hueso y pellejo atravesó las cajas delante de mis narices. <8882>Mi amigo volvió a gritar.↓
+<8804>Antes de que acabara, la mano lo agarró de la cabeza. Y lo levantó.
+--
+Gritaba algo, pero no se le entendía.↓
+Qué fuerza tenía. A mi amigo no le tocaban los pies al suelo.↓
+Se oyó un ruido sordo. Y su cuerpo cayó encima del montón de cajas.
+--
+
+@bd791
+Sí… Solo estaba el cuerpo. Le había arrancado la cabeza.↓
+<4b4c>La de la mano era la mujer sin cabeza, claro. La tenía cogida, con la mano llena de sangre.
+--
+Y se la puso encima del cuello. <4c2b00>Los ojos se abrieron y sonrió.↓
+Yo aguantaba las ganas de gritar. Bueno… ya no me quedaban fuerzas ni para eso.
+--
+Me quedé mirando, alucinado. La mujer del vestido salió de la cabaña con la cabeza de mi amigo. <8a78><d8>¿Me había salvado…?↓
+
+Me quedé sin fuerzas. Tenía el cadáver al lado. Lo sabía, pero no me podía mover.
+--
+Ni miedo tenía. Estaría como anestesiado.↓
+Al día siguiente nos encontraron. <4c0603><880e>Dijeron que nos habría atacado un oso o algún bicho grande.↓
+En el bosque de al lado encontraron a los otros, destrozados igual.
+--
+Los de la prueba de valor. No tenían cabeza, y dijeron que era porque los osos se comen los sesos.↓
+Yo no les dije que no. ¿Para qué?
+--
+Habrían sospechado de mí, o me habrían encerrado en algún sitio. <d702><5a>Este año cambian el campamento de sitio.↓
+Así que a mí ya me da igual. Yo no quiero saber nada.
+--
+Bueno…, se acabó.↓
+Vamos con la siguiente.
+--
+
+@bd964
+Mira que eres tonta, {N}. ¿Y qué arreglas con eso? Si no tenía cabeza.↓
+Tampoco tenía orejas, así que no te iba a oír. Además, no me dio tiempo.
+--
+<d9>Al caerme, se rompió la tapa de una nevera de playa vieja que había en la lancha.↓
+Y salió algo rodando que me dio en el brazo. Era una llave inglesa.↓
+¿Me la jugaba y le atizaba con eso?
+--
+La agarré bien fuerte. Tenía que esperar el momento justo y tirarme encima.↓
+Contuve la respiración. Se acercaba.↓
+¡Ahora!·
+Levanté el brazo y salté.
+--
+<5b180800a000a00001><7701><7a>Pero fue más rápida y me agarró del brazo.↓
+¡Mierda!·
+¡¿Se lo esperaba?!↓
+
+Sin darme tiempo a nada, la mujer sin cabeza me abrazó. Me apretaba tanto que no podía respirar.
+--
+Pero se me pasó enseguida.↓
+«Dame tu cabeza·…·…».·· Me pareció que me lo decía al oído.↓
+Y me desmayé. <5b1808000020200001><7701><7a><5c00000018><5a><8a64><d364><6864><7908><a10603><c0><a4><880e><d5>Cuando me desperté, ya era de día.↓
+Los de la prueba de valor estaban en la cabaña, durmiendo.
+--
+Volvimos al albergue y nos cayó una bronca de las gordas. Lo raro es que los demás no se acordaban de nada.↓
+Se acordaban de que habíamos quedado para la prueba, y ahí se acababa.
+--
+Y yo me acuerdo de todo.↓
+Todavía me quedo raro cuando lo pienso. ¿Qué sería aquello?↓
+<8a1e><ae><d8><4e02><5a>Así terminó Yoshio su historia.
+--
+¿Será verdad? Yoshio es un payaso. Con tal de que le hagan caso, miente sin problema.↓
+Me quedé mirándolo de perfil.↓
+…·…·…·…·¿Eh?·
+<4c2e00><9303><dd02><502e><52><5a>Tiene una marca ahí.
+--
+Claro, con lo trasto que es. Pero una raya recta, de lado a lado del cuello… Ni que le hubieran cortado la cabeza.↓
+¿Cortado la cabeza…?·
+Me dio mala espina.↓
+<4b4c><8804>La mujer sin cabeza le dijo a Yoshio:
+«Dame tu cabeza»·<a6074a>…
+--
+N-no, qué va. Eso no puede ser.↓
+Será casualidad. Pero ¿y si a Yoshio la cabeza se le…?
+--
+Ay, basta. Mejor no lo pienso. Hay que seguir con las historias.↓
+No va a pasar nada.
+--
+
+@bdc9d
+<dd04><4a2c><5a>Salí de la cabaña a mirar. ………… No había nadie.↓
+Menos mal, me había salvado de verdad. Respiré hondo y volví a entrar.↓
+<d8>Por el suelo… corría un líquido negro.
+--
+Mis amigos, que se habían escondido conmigo, estaban tirados… <8824>Ninguno tenía cabeza.↓
+Y el líquido… era sangre. 
+@bdd0f
+<8818>¡¿En los segundos que había estado fuera les había cortado la cabeza a todos?!↓
+
+Si me llego a quedar dentro, a mí también…
+--
+Salí corriendo. Me daba igual que me explotara el corazón o que se me rompieran las piernas.↓
+Tenía que volver al albergue, con los demás, cuanto antes.↓
+Cuando llegué, ya se estaba haciendo de día. Me metí en mi habitación, debajo del futón, y allí me quedé, temblando.
+--
+Por la mañana, el profe vio que faltaban. Salieron a buscarlos… y encontraron los cuerpos.↓
+Sí. Solo los cuerpos… <8a30><d8><9403><b009><d0><514c><a3><5a><5103><a3><880e>Decían que había sido un asesino, y se armó una… Pero no lo iba a contar, ¿no?
+--
+¿Que a mis amigos los mató una mujer sin cabeza…·…· con un vestido rojo?↓
+Así que me callé. Y nadie se enteró de que yo estaba con ellos.↓
+Quién era esa mujer y quién les cortó la cabeza…
+--
+eso me da igual. Yo no me quiero morir.↓
+Paso de investigar ningún secreto. <ae><5006><a2><4e02><5a>Solo pido una cosa: no volver a verla en toda mi vida.
+--
+Y ya está. Bueno, se acabó.↓
+¿Quién va ahora?
+--
+

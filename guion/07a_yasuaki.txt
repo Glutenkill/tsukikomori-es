@@ -1,0 +1,974 @@
+@a0608
+Así que el segundo soy yo. Hum, a ver cuál os cuento…·…·↓
+Las cadenas de tele están llenas de historias de fantasmas. Ah, ya sé: esa.↓
+<8903><931e>Vaya, el teléfono. ¿Me disculpáis un momento?
+--
+<8904><931e>“¿Sí? Aquí Sanada.· Ah, eres tú.· ¿Qué pasa?· ¿Cómo que se ha puesto en plan caprichoso?· Ya…·…·, ya…·…·, qué le vamos a hacer. Luego lo llamo yo. Sí, sí.· Venga, hasta luego.”··<8904><931e><d713> Perdonad, perdonad. Un problemilla del trabajo.
+--
+En cuanto pasa algo, llaman al productor. Tendría que haber tres como yo.↓
+En fin, sigo. Por cierto, ¿os gustan las series y los dramas de la tele?·
+{OPC}¡Me encantan!
+Ni fu ni fa
+Si son de Yasuaki, ¡sí!
+@a06fd
+Vaya. Será que a vuestra edad es lo normal. Tetsuo no ve ni uno, ¿a que no? Jaja.↓
+
+@a071d
+<d612>Los hay de varias clases, ¿no? Telefilmes de dos horas, series por capítulos…
+--
+¿Y a los de tu edad qué os gusta más? Dímelo, que me interesa como profesional.{OPC}Los telefilmes
+Las series
+@a0776
+Ya. Aunque ahora se puedan grabar en vídeo, tener que estar pendiente todas las semanas es un engorro.↓
+Un telefilme lo ves de una vez. Y, si lo grabas, también es más cómodo.↓
+Yo mismo, con el trabajo que tengo, en casa como mucho veo telefilmes.
+--
+Claro que luego están las estrategias para tener audiencia. Lo que decide la cadena es otro cantar.↓
+
+@a0807
+<d713>Por cierto, {N}, ¿te gustaría venir a ver un rodaje?·
+{OPC}¿De verdad puedo?
+¿No molestaré?
+@a082a
+No te cortes, mujer. Ya te llamaré. ¿Eh? ¿Tú también quieres venir, Tetsuo?↓
+No te veo yo a ti en un plató. Jaja, es broma.
+--
+
+@a0862
+<d612><5a>Bueno, vamos al grano. Esto pasó el año pasado.↓
+Durante el rodaje de una serie hubo un incidente. En el mundo del espectáculo hay una competencia feroz. Es un mundo aparte.↓
+Hasta el más tranquilo tiene más carácter que la gente normal. Más ego, digamos.
+--
+Y son más agresivos, creo yo. Por eso, cuando quieren o cuando odian, lo hacen a lo grande.↓
+Y encima se les consiente. Pero vamos con el incidente. El protagonista de la serie iba a ser Mamoru Sakata.
+--
+<8a1e><a100c2><a3><883e>Había sido cantante juvenil, y ahora triunfaba como actor.↓
+Pero su elección trajo cola. Al principio, el papel era para Tomoki Katagiri.↓
+<4bc3>¿Os suena?·
+Un actor con muchas tablas, bastante bueno.
+--
+En el último momento le dieron el protagonista a Sakata, y Katagiri pasó a hacer de malo. Es que Sakata estaba de moda.↓
+Para la audiencia era una decisión sensata.<d9><cf44><971800><9719ff><9301><9d0dc8><9d0dff><51c2><53><9d0f20><9d0f00><d0><51c3><53><5a><d418><7809><7801><9301><cf47><5709> Mira, aquí tengo unas fotos que me hice con ellos. ¿Cuál te gusta más, {N}, Katagiri o Sakata?
+--
+Aunque igual no sabes ni quién es quién.·
+Desde aquello casi no han vuelto a poner nada en lo que salgan los dos.↓
+Katagiri es el de la izquierda, y Sakata, el de la derecha. 
+@a0a73
+{OPC}Katagiri
+Sakata
+¡Yasuaki es mejor!
+@a0a7f
+<a10613><5a><d5><9d0d00><9d0d00><9d0f00><9d0f00><e4>Vaya, así que prefieres a Katagiri. Y no me dices que el protagonista debería ser yo, ¿eh? Jaja.↓
+Es broma. Pero qué buena eres. Te ha dado pena, ¿no?↓
+¿O es que de verdad es tu tipo? Jaja.
+--
+<8a1e><4c00dc>Pues, como os decía, por desgracia para él, el protagonista era Sakata. Y aquello siguió coleando cuando empezó el rodaje.↓
+El orgullo de Katagiri no lo toleraba. Tenía más experiencia y era muchísimo mejor actor.↓
+Así que decidió matar a Sakata.
+--
+Un actor mata a alguien en la ficción casi todas las semanas. Igual se les embota la sensibilidad.↓
+En aquella serie había varias escenas de asesinato. Pensó aprovechar una de ellas y que pareciera un accidente.↓
+Curioso, ¿no? Iba a matarlo delante de todo el mundo, enseñando que quería matarlo.
+--
+A cualquiera le estallaría la cabeza. ¿No crees, {N}?{OPC}Sí
+Qué va
+Suena divertido
+@a0bdc
+Claro que sí. Yo todavía hoy no sé qué fue aquello.↓
+Bueno, os lo cuento por orden.
+--
+
+@a0bff
+<d9><8802>Había tres escenas en las que el malo intentaba matar al protagonista. En una, con veneno. En otra, empujándolo por un precipicio. Y en la tercera, con un cuchillo.↓
+Katagiri pensó en la del veneno.
+--
+En un rodaje entra y sale gente sin parar, y hay decorados y utilería por todas partes.↓
+Le pareció la más fácil de disimular. Y, además, era la primera que se rodaba.↓
+<be402020><7715><4f36c3>Supongo que no soportaba verlo vivo ni un día más.
+--
+Ensayó la escena una y otra vez hasta que llegó el día. No podía fallar. Iba a ser la actuación de su vida.↓
+Incluido el dolor que fingiría cuando Sakata muriera de verdad. Y llegó el día del rodaje.
+--
+<a100dc><c0><a3>—¡Escena 68!··
+Katagiri había cambiado el veneno de mentira por uno que traía preparado. Y lo echó en el café con toda la tranquilidad del mundo.↓
+En la historia lo hacía a escondidas del otro, claro. Lo bordó, porque lo sentía de verdad.
+--
+Dejó la taza en la mesa, delante de Sakata. Con el veneno, por supuesto.↓
+Hablaban, muy tensos. Y Sakata se bebió el café.↓
+<8a3c>—·…·…·…·…··…·…··
+<8821><933c><882d><931e><a134c2><be406040><7715><e4>Se le cayó la taza al suelo.
+--
+Dio un grito que no parecía de este mundo y empezó a retorcerse, con las manos en el pecho.↓
+(Je, qué actuación tan convincente·…·…··…·)·
+Eso pensaba Katagiri mientras lo veía sufrir.↓
+Hasta que Sakata se quedó inmóvil.
+--
+—¡Corten!· ¡Buena!··
+<da><c0><8811>Katagiri se preparó para el revuelo.↓
+El equipo iría a ver por qué no se levantaba y descubriría que estaba muerto de verdad.↓
+(Y ahí empieza mi auténtica actuación)·
+Eso pensaba.
+--
+(Corro hacia él
+y grito: «¡Una ambulancia, rápido!».·· Luego lo cojo en brazos y me desespero, preguntándome cómo ha podido pasar·…·…. Je, jejeje·…·…·)
+--
+<933c>Pero no pasó nada.<8a1e><e3> Sakata se levantó y echó a andar tan tranquilo.↓
+Todos lo felicitaban. El director, con una sonrisa de oreja a oreja, le dijo:
+--
+—¡Qué maravilla de escena!· Sabía que actuabas, y aun así he creído varias veces que lo estabas pasando mal de verdad.··
+Después se acercó a Katagiri.
+--
+<a0c3><a3><8803>—Parecía que lo ibas a matar en serio. ¡Qué odio! Y esa sonrisa al final ha sido lo mejor··—dijo, entusiasmado.↓
+(¿Sonrisa? ¿Yo he sonreído·…·…·?)·
+Estaba atónito de ver a Sakata vivo, y aun así le preocupó aquel fallo de interpretación.
+--
+—¡Esta serie va a quedar de miedo, jaja!··
+Y el director se puso a preparar la siguiente escena.↓
+(¿Me habré equivocado de frasco·…·…?)·
+Pensó Katagiri. Pero no, era imposible.<be402020><7715><4d36> Se quedó allí plantado.
+--
+—¡Eh, Katagiri!· ¿Qué te pasa? ··—lo llamó el director.↓
+—¡Es que todavía está metido en el papel, jaja! ··—contestó riéndose un ayudante veterano.
+--
+—¡Jaja, no me extraña, después de esa actuación! ··—dijo el director, encantado.↓
+(¿Qué está pasando·…·…·?)·
+Katagiri miró de reojo a Sakata.↓
+<4c38c2>·…·Y Sakata le sonrió como un demonio.
+--
+O al menos eso le pareció a él. Aquel día se acabó el rodaje.↓
+<8a78><da><c0>Desde entonces, Katagiri iba como si le hubieran arrancado el alma. Le hablaran o no, no contestaba.
+--
+—Como actor, Katagiri está muy por encima.··
+—Sí. Igual nos hemos equivocado en el reparto, jaja.··
+Esa noche se oían comentarios así.↓
+Al día siguiente, Katagiri llegó al autobús del equipo.<883e><4ec3> Estaba lívido y algo demacrado.
+--
+Pero todos lo achacaron a que preparaba el papel, y nadie le dio mucha importancia.↓
+—Katagiri, hoy también espero mucho de ti ··—le dijo el director, que seguía encantado con lo de la víspera.↓
+Aquel día tocaba, entre otras, la escena en que intenta tirar a Sakata por el precipicio.
+--
+En aquel lugar se rodaban muchas escenas. La última era esa, la del precipicio.↓
+Katagiri iba cumpliendo en todas. Pero lo del día anterior no se repetía.
+--
+Lo hacía mejor que la media, sí, pero sin aquella fuerza. Y llegó la última escena, la de empujar a Sakata.↓
+<d9>—Hoy Katagiri no está muy fino.··
+—No.· Pero será que ya se ha convertido en el asesino.· Igual en la siguiente nos sorprende.
+--
+—Es verdad. En la del precipicio seguro que lo da todo.··
+Eso se comentaba en voz baja por todas partes.↓
+Y empezó el rodaje de la última escena.<8800><890e><4d2b> A Katagiri le brillaron los ojos.↓
+Bueno, más que brillarle, se le inyectaron en sangre.
+--
+Empezaron a discutir. Fue tremendo. Luego llegaron a las manos.↓
+Katagiri acorraló a Sakata al borde del precipicio. El plano acababa ahí.
+--
+
+@a131b
+Pero Katagiri siguió y lo empujó al vacío.<b7806000><7618><5607><d8><d5><5a><890a><931e><8819><9305><8a60> El grito de Sakata resonó como un eco.↓
+Se armó un gran revuelo.<8800> Katagiri siguió actuando. Ahora hacía de actor que ha matado a alguien sin querer.↓
+(Por fin. He matado a Sakata·…·…, jaja)
+--
+<7715><4f34c3>Se acercó al borde y miró. Era un tajo vertical, lleno de rocas.↓
+(De ahí no sale vivo·…·…. Jejejeje·…·…·)·
+Buscó el cadáver.↓
+Las rocas no le dejaban ver el fondo.↓
+—¡Sakata!· ¡Sakata!· ·…·…··…·… ··—gritaba. Y entonces…
+--
+<a100dc><8835><c0><e3>—¡Corten! ¡Buena!··
+Todos se pusieron en movimiento. El director corrió hacia Katagiri.↓
+—¡Ya eres un asesino hecho y derecho!··
+Katagiri lo miró, estupefacto.↓
+(¿Eh? ¿Por qué·…·…··…·?)·
+Y le clavó una mirada de demonio.
+--
+<4bc3>—Jaja, es broma.· Has estado tan bien como esperaba.··
+Le dio una palmada en el hombro y se alejó.↓
+—¡Eh! ¿Sakata está bien?··
+—¡Sí, ni un rasguño!··
+El director sonrió.
+--
+Sacaban a Sakata de una red que había debajo.<883b><933c><8804> (¿Eh·…·…? Sakata·…·…·)↓
+
+Katagiri lo miraba con la boca abierta.<4bc2> (Sakata·…·…·…·…·)↓
+
+Y Sakata lo miraba a él, con una sonrisa siniestra. A Katagiri se le heló la sangre.
+--
+(Tengo que matarlo·…·…. No, si tendría que estar muerto·…·…·)·
+Katagiri iba perdiendo la razón.↓
+<8a78>La realidad y la serie se le empezaron a mezclar.
+--
+<a136c3><7715><a4><883e>Le quedaba una escena de asesinato, la del cuchillo. ¿No es curiosa la mente humana?↓
+Si tantas ganas tenía de matarlo, ¿para qué esperar al rodaje?↓
+Habría tenido mil ocasiones. Pero él se empeñaba.
+--
+O, más bien, no concebía otra manera. Ya no sabía dónde acababa la serie y empezaba la realidad.↓
+<9f4c><c0><e2>Al día siguiente llegó puntual a la habitación de hotel donde se rodaba. Era el mismo hotel donde nos alojábamos.
+--
+El protagonista y el malo se veían allí. Era una escena fuerte, justo antes del final.↓
+<4c00dc>Empezó el rodaje. No había diálogo. Los dos estaban sentados en los sofás, con la mesa en medio.↓
+La tensión iba subiendo en silencio hasta estallar en una pelea brutal. Y empezó la pelea.
+--
+Katagiri lanzaba cuchilladas, y Sakata las esquivaba.↓
+Una vez, y otra, y otra. Volcaron la mesa y los sofás. La habitación quedó patas arriba.
+--
+Ni se les pasaba por la cabeza que no debían romper nada.↓
+Era como si no vieran ni al equipo.
+--
+
+@a171f
+Y Katagiri le clavó el cuchillo a Sakata. La sangre empezó a gotear.↓
+El plano no llegaba hasta la cuchillada, así que nadie había preparado sangre falsa.↓
+Se quedaron todos blancos, rígidos, sin poder decir palabra.
+--
+Sakata cayó. Se hizo el silencio. (Por fin. Por fin lo he matado·…·…·)↓
+
+Eso pensó Katagiri.<a14cc2><8804><e4> Pero Sakata se levantó despacio.↓
+—Vaya, he manchado el suelo.··
+Y el tiempo volvió a ponerse en marcha.
+--
+—Sakata, ¿qué significa esto·…·…? ··—preguntó el director con un hilo de voz.↓
+—Es que, viendo a Katagiri estos días, me imaginaba que acabaría así.· Perdón por meterme donde no me llaman. Y por lo del suelo, jaja.··
+Katagiri seguía clavado en el sitio.
+--
+—Pues sí que… Con lo justos que vamos de presupuesto, esto nos va a doler ··—dijo el director, ya aliviado.↓
+—Pero ha quedado una escena impresionante, así que esta vez que llore el productor.··
+Y se sentó en el sofá volcado.
+--
+—De verdad, Katagiri, estás tremendo.· Que es un cumplido, ¿eh?· Fuera bromas.··
+Y sonrió.↓
+<4c00c3>Katagiri seguía en la misma postura, como una figura de cera. El equipo empezó a tranquilizarse.
+--
+Se oyeron murmullos.<8a1e><930f><886d> Y los murmullos se convirtieron en aplausos.↓
+La habitación se llenó de aplausos. Quizá por eso, Katagiri se movió al fin.↓
+Pero no fue para agradecerlos. Salió de allí sin decir nada.
+--
+<8a3c><a13400><7715><e2><8804>(No puedo matar a Sakata·…·…·)·
+Seguramente pensaba eso. Aún llevaba en la mano el cuchillo manchado de sangre falsa.↓
+Dobló la esquina del pasillo, pegó un alarido y lo clavó en la pared.↓
+Y siguió andando, tan callado.
+--
+<8a78><a10612><c0><e4>{N}, ¿sabes en qué acabó el rodaje?·
+{OPC}Siguieron adelante
+No lo sé
+@a19e7
+Ya, te lo he preguntado muy de golpe. Pues se rodó hasta el final.↓
+Pero aquello no podía quedar así, ¿no? Me refiero a Katagiri.
+--
+¿Qué crees que hizo después?·
+{OPC}Yo me volvería loca
+Creo que se suicidó
+Hum, no lo sé
+@a1a3f
+Pues murió. En pleno rodaje.<a100dc><a3><8802> Era una escena en la que Katagiri se tomaba un café que le servía Sakata, el protagonista.↓
+—¡Escena 168!··
+Cogió la taza y se la llevó despacio a los labios.↓
+—¡U-uaaagh!··
+Y empezó a retorcerse.
+--
+Todos estaban cautivados por aquella actuación. Katagiri se desplomó.↓
+—¡Corten, buena!··
+Tardaron un poco en decirlo.↓
+El cámara estaba tan embobado que se olvidó de parar de grabar.
+--
+Todo el equipo lo felicitaba. Estaban eufóricos a su alrededor.↓
+Pero él no se levantaba. Alguien se acercó.
+--
+<8aff>—Katagiri, que te están esperando·…·…·. Katagiri, Katagiri·…·…·. Está muerto·…·…·. Director·…·…, está muerto de verdad·…·…··…·… ··—dijo.↓
+<a13400><be406040><7715><a2><8804>Se hizo un silencio total. Nadie se movía.
+--
+Hasta que el director gritó:↓
+—¡Una ambulancia!··
+Lo llevaron enseguida al hospital, pero ya no había nada que hacer.↓
+No lograron averiguar la causa de la muerte. Y ese mismo día desapareció Sakata.
+--
+Se esfumó en medio de todo aquel jaleo. A la policía le pareció sospechoso y lo buscó por todas partes para interrogarlo, pero no dio con él.↓
+Y, además, su habitación del hotel llevaba días sin usarse.↓
+<8a1e><a10612><c0><a4><880a>¿Que cómo sé todo esto?
+--
+Es que en la habitación de Katagiri encontraron una agenda. Allí estaba escrito lo que os he contado.↓
+«He intentado matar a Sakata una y otra vez».·
+Bueno, en realidad decía que lo había matado.
+--
+Como después de eso lo había visto un montón de gente, se concluyó que Katagiri había perdido la cabeza.↓
+Tampoco se pudo demostrar que Sakata lo hubiera matado.↓
+Pero la historia tiene una segunda parte.
+--
+Cuando ya casi lo habíamos olvidado, más o menos un año después, encontraron a Sakata.↓
+<4c2900>Apareció muerto en el lugar del rodaje. Llevaba un año muerto.↓
+Lo que no se supo es si había muerto antes o después que Katagiri.
+--
+Por las circunstancias, casi todos pensaron que lo había matado y luego se había suicidado.↓
+Murió envenenado. Con el mismo veneno que, según la agenda, había usado Katagiri para matarlo.↓
+Pero no pudo morir en la escena del veneno, como decía la agenda, claro.
+--
+Porque después siguió actuando delante de todos. No me puedo creer que aquel Sakata fuera un fantasma.↓
+<4c0612>·…·Un momento. Ahora que caigo, la serie se canceló y nadie ha vuelto a mirar la grabación.↓
+¿Cómo no se le ocurrió a nadie?
+--
+Igual habría que comprobarlo. ¿Tú qué crees, {N}? ¿Saldrá Sakata?·
+{OPC}Sí que sale
+No sale
+Ojalá salga
+Ojalá no salga
+@a1e30
+Claro. Si no saliera, no habría explicación.↓
+Pero que salga tampoco demuestra que estuviera vivo.↓
+Podría ser un fantasma. Como en esas fotos en las que aparece un espíritu.
+--
+¿Y por qué se empeñarían los dos en hacerlo durante el rodaje? Puede que para ellos la serie fuera más importante que la realidad.↓
+Un final interpretado con el alma·…·…··…·… Pero, como se canceló, no descansarán en paz.
+--
+Por cierto, el director de aquella serie murió en un accidente·…·…·. ¿Le guardaría rencor Sakata por cancelarla·…·…··…·…?↓
+Entonces el siguiente soy yo·…·…··…·….<d713> No, hombre, no·…·… Bueno, que siga otro.
+--
+
+@a1f0f
+Ya. Si no sale, sería lo que dice el diario. Y entonces el que siguió actuando, el que mató a Katagiri y el que vio todo el mundo era un fantasma.↓
+Pero ¿por qué no lo mató directamente, y sí dentro de la serie? Puede que para ellos la serie fuera más importante que la realidad.
+--
+Y al final se canceló. Así no hay quien descanse en paz. Por cierto, el director de aquella serie murió en un accidente·…·…·.↓
+¿Le guardaría rencor Sakata por cancelarla·…·…·? Entonces el siguiente soy yo.↓
+<d713>No, hombre, no·…·… Bueno, que siga otro.
+--
+
+@a1fc6
+<d3f0><d4f0><5709><8af0><da><5a><d5>·…·…··…·Al rato, todos habían contado su historia. Me tocaba a mí la última, pero decidieron dejarlo, porque contar siete trae mala suerte.↓
+(Menos mal. Si yo no me sé ninguna.· Y no quería hacer el ridículo delante de Yasuaki·…·…·…·…·)↓
+
+Nos fuimos todos a dormir.
+--
+<880e><4d03>Al día siguiente, los parientes se marcharon cada uno a su casa. Nosotros nos fuimos pasado el mediodía.↓
+Volvió la vida de siempre. Las vacaciones de primavera se acababan, y ya tenía casi todo listo para el instituto.↓
+<d8>Y un día me llamó Yasuaki.
+--
+“{N}, ¿cómo estás?··
+¿Tienes algo que hacer mañana?· ¿Vienes a ver el rodaje de una serie?”··
+Se había acordado.↓
+Le dije que sí. A la mañana siguiente vino a buscarme.
+--
+<4f1800>—Hola, {N}. Perdona por la hora ··—dijo con su sonrisa de siempre. Me abrió la puerta del coche.↓
+—Venga, vamos.· Acabaremos por la tarde. Luego te invito a cenar.··
+Y arrancó.↓
+Unas horas después llegamos al estudio.
+--
+<4c4300>Aquel día rodaban en un decorado, iluminado por unos focos enormes.↓
+—Yasuaki, ¿es su hija? Jaja ··—le dijo uno del equipo.
+--
+<e3>—¡Qué dices!· Es de la familia.· ¡Si sabes de sobra que sigo soltero! ¡Jajajaja!↓
+—Bueno, podría ser una hija secreta.··
+—¡Serás idiota!··
+Bromeaban así todo el rato.
+--
+—{N}, quédate aquí un ratito mirando, ¿vale·…·…?··
+—Ah, sí·…·…··
+Me ofreció una silla y se fue hacia el decorado.↓
+—Hoshino, sobre aquel asunto·…·…··…·… ··—le dijo a un señor con pinta de importante. Y, de pronto, se oyó un estruendo en el techo.
+--
+<da><8842><933c>Uno de los focos se balanceaba.↓
+—¡Yasuaki, cuidado! ··—grité con todas mis fuerzas. El foco cayó justo sobre él.↓
+
+@a226c
+Cuando volví a abrir los ojos, Yasuaki estaba en el suelo, sangrando por la cabeza. Corrí hacia él.
+--
+Le sujeté la cabeza y empecé a gritar sin saber lo que decía.↓
+—¡A Yasuaki lo ha matado la maldición·…·…! ¡Lo han matado·…·…!··
+Y perdí el conocimiento.↓
+<d478><d378><5709><8a78><da><933c><b009><4f0612><5a><d5>—{N}, {N}·…·…··
+Abrí los ojos y vi la cara de Yasuaki.
+--
+(¿Eh·…·…? ¿Era un sueño·…·…·?)·
+Estaba en la habitación cerrada, la de aquel día.↓
+<883e><d713><5a>—¿Qué, {N}, te has dormido·…·…? ¿Tan aburrida era mi historia? Jaja.· Qué disgusto ··—dijo, riéndose.
+--
+—Perdona·…·… Si te estaba escuchando·…·… Era la de suspense, ¿no?↓
+<4b16>—¿Qué dices?· ¡Si era la de la actriz que murió en un rodaje! ··—dijo el tío Tetsuo.↓
+(¿Eh·…·…? Pero si·…·…·)·
+<a13800><7715><e2>¿Me había quedado dormida desde el principio·…·…?
+--
+(¿Qué·…·…? ¡Tengo sangre en la ropa·…·…·!)·
+Pero la mancha se fue borrando ante mis ojos hasta desaparecer.↓
+(¿Y si ha sido un sueño premonitorio·…·…·?)·
+La historia de Yasuaki acababa de terminar. Le toca al siguiente.
+--
+
+@a2406
+Sí, yo también lo creo. Si no saliera, mal asunto.↓
+Pensándolo bien, igual es mejor no ver esa grabación. Podríamos alterar a unos espíritus que ahora están tranquilos. A saber lo que pasaría.↓
+Mejor que nadie la toque ni la vea.
+--
+Puede que por eso no cayera nadie en la cuenta. En el mundo hay muchas cosas así. Pues ya tenemos otra más·…·…·.↓
+Hasta aquí mi historia. Que siga otro.
+--
+
+@a2496
+<d714>Oye, no pidas cosas tan siniestras. Si no sale, ¿qué es lo que estuvimos viendo?↓
+¡Si lo veíamos tan claro, a plena luz del día!<d612> Aunque·…·podría ser.↓
+En el mundo hay cosas en las que el hombre no debe meterse. Hasta en la vida más corriente·…·…
+--
+Puede que esa grabación sea una de ellas. Una caja de Pandora que no hay que abrir por curiosidad·…·….↓
+Hasta aquí mi historia. Que siga otro.
+--
+
+@a2539
+Eso es, siguieron adelante y terminaron sin problemas. Pero, la noche en que acabó el rodaje, Sakata fue a la habitación de Katagiri.↓
+<a100c2><8913><931e><a3><8803>Katagiri abrió la puerta y allí estaba. Sakata le sonrió y entró muy despacio.
+--
+Katagiri ya casi había perdido la razón. Lo dejó pasar sin resistirse.↓
+Sakata preparó un café.<a134c3><be402020><7715><e4> Y él se lo tomó sin más.↓
+Era igual que la última escena de la serie.
+--
+Notaba que perdía el conocimiento, pero no le quedaban ganas de luchar.↓
+Al día siguiente, como ninguno de los dos aparecía para dejar el hotel, fueron a la habitación. Katagiri estaba muerto.↓
+<da><c0>Llegaron la policía y la ambulancia. Se armó un gran alboroto.
+--
+Miraron también en la de Sakata, pero no estaba. Ni había señales de que hubiera dormido allí.↓
+Desde aquel día no se supo más de él. Lo que quedó en la habitación de Katagiri fue un diario incomprensible.↓
+Allí estaba escrito todo lo que os he contado.
+--
+Sí, hasta el momento en que se toma el café y se le acaba la vida·…·….<8a78><4f0612> ¿Tú qué crees?·
+{OPC}Lo escribió y luego se suicidó
+Lo amañó Sakata
+¿Seguro que era un diario?
+@a26fc
+<8834>Yo pienso lo mismo. Había algunas contradicciones, pero la policía llegó a la misma conclusión y cerró el caso.↓
+Que, trastornado, fue escribiendo cosas sin sentido. Que al final escribió su propia muerte y se suicidó en un arrebato.
+--
+Estaba el asunto de la desaparición de Sakata, claro. Pero, si no aparecía…↓
+Hasta que, un año después, lo encontraron.↓
+En el lugar del rodaje.<4c2900> Muerto.↓
+Llevaba así un año. Lo que no se supo es si había muerto antes o después que Katagiri.
+--
+Por las circunstancias, la policía concluyó que lo había matado y luego se había suicidado.↓
+Murió por el mismo veneno que, según el diario de Katagiri, se usó en la escena del envenenamiento.
+--
+Pero, como después de esa escena todos lo habían visto, se dijo que era casualidad.↓
+Además, estaban las escenas posteriores para probarlo.
+--
+
+@a283f
+<8834>No. Hicieron una prueba caligráfica, y no era la letra de Sakata. Pero, curiosamente, tampoco pudieron asegurar que fuera la de Katagiri.↓
+Se parecía a la suya, pero mezclada con los rasgos de otra persona.↓
+Dejando aparte el diario, sospechaban de Sakata, que había desaparecido.
+--
+Pero no lograron averiguar su paradero. Hasta que, un año después, lo encontraron.↓
+En el lugar del rodaje.<4c2900> Muerto.↓
+Llevaba así un año.↓
+Lo que no se supo es si había muerto antes o después que Katagiri.
+--
+Por las circunstancias, se concluyó que lo había matado y luego se había suicidado.↓
+Con el mismo veneno que había servido para intentar matarlo a él. Como después de la escena del veneno todos lo habían visto, se dijo que era casualidad.↓
+Además, estaban las escenas posteriores para probarlo.
+--
+
+@a296c
+<8834>Eso. Se llegó a la conclusión de que era una novela que escribía alguien, sin relación con el caso.↓
+La letra se parecía a la de Katagiri, pero no era igual. Y contaba cosas que no habían ocurrido. O que todos creíamos que no habían ocurrido.
+--
+También se investigó a Sakata, pero, sin encontrarlo, no había nada que decir.↓
+Hasta que, un año después, dieron con él, en el lugar del rodaje.↓
+<4c2900>Apareció muerto. Llevaba así un año.
+--
+Lo que no se supo es si había muerto antes o después que Katagiri. Por las circunstancias, se concluyó que lo había matado y luego se había suicidado.↓
+Con el mismo veneno que había servido para intentar matarlo a él. Como después de la escena del veneno todos lo habían visto, se dijo que era casualidad.
+--
+Además, estaban las escenas posteriores para probarlo.↓
+
+@a2a92
+<8a1e><a10612><a4><880a>Un momento. Ahora que caigo, la serie se canceló y nadie ha vuelto a mirar la grabación.↓
+
+¿Cómo no se le ocurrió a nadie? Igual habría que comprobarlo.
+--
+¿Tú qué crees, {N}? ¿Saldrá Sakata?·
+{OPC}Sí que sale
+No sale
+Ojalá no salga
+@a2b00
+Claro. Si no saliera, no habría explicación. Pero que salga tampoco demuestra que estuviera vivo.↓
+Lo que sale podría ser un fantasma. Aunque, si lo era, ¿por qué siguió actuando?
+--
+·…·Ah, claro, era su primer papel protagonista·…·… Igual por eso no quería irse.↓
+Pero, como se canceló, no descansará en paz. Hasta aquí mi historia. Que siga otro.
+--
+
+@a2b91
+Ya. Si no sale, sería lo que dice el diario. Y entonces el que siguió actuando, el que mató a Katagiri y el que vio todo el mundo era un fantasma.↓
+Pero, si lo era, ¿por qué no lo mató directamente? ¿Por qué siguió con la serie?↓
+·…·Igual no quería dejar a medias su primer papel protagonista.
+--
+Hasta aquí mi historia. Que siga otro.
+--
+
+@a2c03
+<a138c3><be406040><7715><a4><8806>Ya, pues algo así le pasó. Cuando íbamos a rodar, se negaba y se ponía violento.↓
+No había quien lo controlara. Y no hubo manera de rodar la última escena.↓
+Hubo que cambiar el guion.
+--
+Desde entonces está ingresado.↓
+Dicen que en el hospital murmura:↓
+«A ese lo maté yo·…·…. Y él quería matarme a mí en la última escena·…·…».··↓
+<a10612><c0><e4>Sakata desapareció después del último día de rodaje. A veces lo pienso.
+--
+¿Y si lo que decía Katagiri era verdad y el que seguía actuando era el fantasma de Sakata?↓
+Nunca lo sabremos. Bueno, que siga otro.
+--
+
+@a2ce6
+<a138c3><be406040><7715><a4><8806>Eso es, se suicidó. Antes de que lo matara el otro, prefirió hacerlo él. Estaba al límite.↓
+Fue en pleno rodaje. En la escena en que lo mata el protagonista, el que hacía Sakata, se tomó un veneno de verdad.↓
+Una interpretación con toda el alma, desde luego.
+--
+Al final la serie se emitió como su última obra.<a10612><c0><e4> Pero la historia tiene una segunda parte.↓
+Resulta que tenía cáncer y le quedaban tres meses de vida. La gente interpretó que lo había dado todo en su último trabajo.
+--
+Pero, cuando murió, todavía le estaban haciendo pruebas. Los resultados llegaron después de su muerte.↓
+<8a1e><930f><880a>Es curioso. Parece que el tiempo va en orden, como las cuentas de un collar, pero igual no es así.↓
+Porque él se adelantó a los resultados.
+--
+En aquel momento le di muchas vueltas. Por cierto, Sakata desapareció después del rodaje.↓
+Decían que por la impresión de perder a su rival delante de sus ojos. Y, más o menos un año después, apareció algo muy raro.
+--
+La agenda de Katagiri. Estaba entre el material del rodaje. Contaba cómo había intentado matar a Sakata.↓
+Pero de la enfermedad no decía ni una palabra. Un caso extraño, ¿verdad·…·…?↓
+Por cierto, el lugar del rodaje está aquí cerca.
+--
+Si queréis, mañana vamos.{OPC}Vamos los dos solos
+Vamos todos
+No quiero ir
+Me lo pienso hasta mañana
+@a2eeb
+<d713>Claro que sí. Mañana vamos tú y yo. Hasta aquí mi historia. Adelante el siguiente.
+--
+
+@a2f0b
+<d713>Claro que sí. Pues mañana vamos todos. Hasta aquí mi historia. Que siga otro.
+--
+
+@a2f2d
+¿No quieres?·
+Haces bien. A saber lo que podría pasar.↓
+En el mundo hay cosas en las que el hombre no debe meterse. Hasta en la vida más corriente·…·…·. Puede que este caso sea una de ellas.
+--
+Una caja de Pandora que no hay que abrir por curiosidad.↓
+·…·Bueno, que siga otro.
+--
+
+@a2f92
+Vale, pues espero hasta mañana. Hasta aquí mi historia. Adelante el siguiente.
+--
+
+@a2fad
+No digas esas cosas, que das miedo. Bueno, a lo que íbamos.
+--
+
+@a2fbf
+¡Anda! Con lo modosita que pareces, {N}, y las cosas que dices.↓
+Será que has leído muchas novelas y has visto muchas películas. Jaja.
+--
+
+@a2ffe
+<da>Pero la lucha no acabó ahí. El equipo se alborotó.↓
+Aquella actuación tan intensa los fue atrapando. Era como si estuvieran viendo una película.<4ec3> Katagiri acorraló a Sakata al borde del precipicio.
+--
+Tenía una sonrisa siniestra, de las que ponen los pelos de punta.↓
+Y, con sus últimas fuerzas, quiso empujarlo.↓
+Pero atravesó el cuerpo de Sakata, como si no estuviera allí, y cayó él al vacío.
+--
+<c801><5706><6660><8819><9305><8a60><d9><5a><d5>El equipo sintió una extraña calma, como cuando acaba una película.↓
+Pero Sakata rompió aquella calma.<8811><4ec2> Miró a la cámara y sonrió de un modo espeluznante.↓
+Y entonces recordaron que aquello no era una escena de cine.
+--
+Sakata fue hacia el precipicio y saltó. Parecía que volara.↓
+<8a1e><d9>El tiempo se detuvo. Eran como espectadores que, terminada la película, no consiguen salir de ella.
+--
+O puede que no quisieran admitir que lo que habían visto era real.↓
+En medio del silencio, por fin alguien se atrevió a hablar.↓
+<8804>—Sakata·…·… ··—murmuró con un hilo de voz, y corrió al precipicio.
+--
+<be406040><7715><4d38>Y el tiempo volvió a andar. Todos corrieron a asomarse.↓
+Katagiri estaba tendido abajo. Pero a Sakata no se lo veía.↓
+—¡Eh, una ambulancia! ··—gritó alguien.
+--
+Unos cuantos bajaron. Pero, igual que desde arriba, allí solo estaba Katagiri.↓
+La ambulancia llegó enseguida, pero ya no respiraba. Y a Sakata, por más que lo buscaron, no lo encontraron.<8a1e><a10612><c0><a4><880a> Hasta aquí mi historia.
+--
+Todavía hoy no se sabe dónde está. Puede que muriera de verdad en la escena del veneno y que el de después fuera un espejismo.↓
+Que hubiera vuelto solo para vengarse de Katagiri·…·…. No es más que una suposición.
+--
+Pero igual un día aparece de repente. Entonces le preguntaré↓
+cuál era el truco. Bueno, que siga otro.
+--
+
+@a3320
+<8835><890e>Los dos empezaron a pelear por el cuchillo, que pasaba de uno a otro de una forma muy peligrosa.↓
+Aquello le daba a la escena una tensión increíble. El plano tenía que haber acabado ya.↓
+Pero nadie los paró.
+--
+Y de pronto se quedaron quietos. Se había decidido.<8b1e> El equipo había olvidado que aquello era una serie con guion.↓
+Todos pensaban lo mismo: ¿quién ha ganado?↓
+El cuerpo de Katagiri tapaba el cuchillo.
+--
+El tiempo se detuvo, como a la espera de un veredicto. Y llegó.↓
+Cuando se separaron, vieron que Sakata tenía el cuchillo clavado.↓
+<4bc3>Había ganado Katagiri. Eso pensaron.
+--
+Volvió el silencio. Pero lo rompió Katagiri.↓
+Se había desplomado.<8800><d9> Corrieron hacia él. Estaba boca abajo. Al darle la vuelta, vieron que tenía un cuchillo clavado en el vientre.
+--
+
+@a3466
+En el mismo sitio exacto en que había apuñalado a Sakata.↓
+—¡Una ambulancia, rápido! ··—gritó alguien. Llegó enseguida, pero Katagiri ya no respiraba.
+--
+<d8>Por cierto, {N}, ¿sabes qué hizo Sakata después?{OPC}Se suicidó
+Desapareció
+@a34bd
+Eso es. Cuando todos recobraron la calma, ya no estaba allí.
+--
+
+@a34d8
+La policía lo buscó.<4d29> Y encontró su cadáver. Llevaba una semana muerto.↓
+Estaba en la habitación del hotel donde se había rodado la escena del veneno.↓
+Y, si hubiera muerto en aquella escena, habría pasado justo una semana. Era de locos.
+--
+Porque hasta hacía un momento había estado actuando en otra habitación.↓
+Además, los empleados del hotel limpiaron aquella después del rodaje. Y declararon que no habían visto nada.
+--
+<8a1e><a10612><a4><880a>La policía sospechó del equipo y nos interrogó, pero no llegó a ninguna parte.↓
+Tampoco creerían en serio que el hotel y nosotros nos habíamos puesto de acuerdo para matar a dos actores.↓
+Todavía hoy no sé qué fue aquello.
+--
+Bueno, a veces es más sano no hurgar demasiado.↓
+Hasta aquí mi historia. Que siga otro.
+--
+
+@a3614
+No exactamente. Si hubiera sido así, el caso habría quedado más redondo.↓
+Suena raro decirlo de un suicidio, ya lo sé. En realidad, Sakata desapareció.↓
+Y no huyó para librarse de la cárcel.
+--
+
+@a3661
+<a10613><5a><d5><9d0d00><9d0d00><9d0f00><9d0f00><e4>Vaya, así que prefieres a Sakata. Jaja. Y no me dices que el protagonista debería ser yo, ¿eh?↓
+Es broma, jaja.<d712><5a> Pues, como os decía, el protagonista era Sakata.↓
+Pero solo estaba contento a medias.
+--
+Katagiri era un veterano, y encima de su misma agencia. Lo normal habría sido tenerlo en cuenta, pero esta vez mandaban los patrocinadores.↓
+Así que empezamos a rodar con el problema sin resolver.<da> Sakata entraba por fin en primera división. Tendría que haber estado feliz.
+--
+Trataba a Katagiri con una deferencia casi servil. Pero él no le dirigía la palabra.↓
+Aun así, Sakata le sonreía siempre, sin una mala cara. Hasta que un día pasó una cosa.↓
+<8a78><4ec3>Vio a Katagiri preguntarle por venenos al encargado de utilería.
+--
+En aquella serie había varias escenas de asesinato. Una con veneno, otra en un precipicio, otra con un cuchillo… Más o menos eso.↓
+<a138c2><be402020><7715><a4><8803>Al verlo, Sakata tuvo un mal presentimiento. Pero quiso quitárselo de la cabeza.
+--
+—Con todo lo que ha pasado, y parece que Katagiri se está volcando en la serie.↓
+—Sí.· El otro día vino a preguntarme por los venenos.
+--
+—Pues yo pasé ayer por su habitación y estaba ensayando la escena del veneno.··
+Sakata oyó esa conversación por casualidad y se quedó preocupado.↓
+(Está preparando el papel·…·…. Es que Katagiri es muy buen actor·…·…·)·
+Se lo repetía una y otra vez.
+--
+Estaba confuso, pero aparentaba tranquilidad. Quería librarse de aquella angustia.↓
+(Voy a hablar con él cara a cara·…·…·)·
+<da><c0>A los pocos días de empezar el rodaje se decidió y fue a su habitación. Llegó ante la puerta.
+--
+Se armó de valor y llamó. No contestó nadie. Se rindió y se puso a pasear sin rumbo por el hotel.↓
+Hasta que llegó al patio de atrás.<be406040><7715><8835><890e><4f34c3> Allí, en la terraza, estaba Katagiri, ensayando la escena del veneno.↓
+Ponía los pelos de punta. Era como presenciar un asesinato de verdad.
+--
+Al final se le oyó decir muy bajito: «¿Estás bien, Sakata? ¡Sakata!».↓
+Y esa frase no estaba en el guion.<da><c0><9403> (Me va a matar·…·…·)↓
+
+Eso pensó Sakata. Y llegó el día de la escena del veneno.
+--
+<8b1e><4edc>La gente iba y venía sin parar. Sakata estaba allí plantado, con su angustia.↓
+Intentaba quitársela de encima una y otra vez. Pero volvía siempre, y no había manera.
+--
+En esa escena tenía que beberse un café que le preparaba Katagiri. Se decía que nadie iba a matarlo tan tranquilo delante de una cámara.↓
+Pero eso no le garantizaba nada. Cuanto más lo pensaba, peor. Miró de reojo a Katagiri.
+--
+<a14cc3><a4><883e>Estaba apartado de todos, con la mirada perdida. Aquello no lo tranquilizó en absoluto.↓
+Sakata se decidió y habló con el encargado de utilería.↓
+<4c00c2>—¿Y qué veneno se supone que sale en la escena? ··—preguntó con aire despreocupado.
+--
+—Uno de cianuro.· ¡Usted también se está volcando, eh, Sakata! ¡Jajajaja! ··—contestó él, sin sospechar nada.
+--
+—¿Y es fácil conseguir uno de verdad·…·…?··
+—Pues no sé. Si uno se empeña, supongo.· ¿Por qué?· Ahora que lo dice, Katagiri me preguntó lo mismo.
+--
+—¿Cómo·…·…?··
+—Decía que quería ver uno de verdad, para preparar el papel.↓
+—·…·…··…·…··
+—Y se lo di.· El veneno·…·…··
+—¿Qué·…·…?
+--
+—¡Jaja, jajaja, que es broma!· ¡Unos polvos iguales que los de verdad! ··—dijo, y se marchó.↓
+<4bdc>Empezó el rodaje de la escena.↓
+—¡Escena 68!··
+Sakata estaba rígido. En esa escena apenas tenía que moverse.
+--
+Katagiri echaba el veneno en el café, a escondidas. Sakata lo sabía y no podía hacer nada.↓
+(¿Y si·…·…? ¿Y si son imaginaciones mías·…·…·?)·
+Por eso no se atrevía a interrumpir. Katagiri le trajo el café.
+--
+Era un plano largo. La cámara los seguía desde que se servía el café hasta que se lo bebía.↓
+<a138c2><7715><a4><8811>Miró la taza. No había diálogo. Todo se contaba con aquel duelo mudo entre el héroe y el malo. Y Sakata se lo bebió.
+--
+El instinto le avisaba a gritos del peligro, pero no fue capaz de dejar de actuar.↓
+(¿E-eran imaginaciones mías·…·…·?)·
+Sintió un alivio inmenso.↓
+<8a1e><a100dc><c0><e3>—¡Corten!· ¡Buena!··
+Se oyó un murmullo. El director corrió hacia él.
+--
+—¡Magnífico, Sakata! ¡Con esta serie entras en la lista de los buenos actores, jaja! ··—dijo con una gran sonrisa.↓
+Luego fue a hablar con Katagiri. Sakata lo miró.
+--
+<a134c3><7715><a4><890e>Y Katagiri le devolvió una mirada espantosa. Como si viera a un demonio.↓
+Sakata se alejó. A su espalda se oía al director:↓
+—¡Venga, que nos va a quedar una serie estupenda!··
+Ese día ya no tenía más escenas.
+--
+<8b78><da><c0>Por la noche estuvo pensando. (¿Qué significa esto·…·…? ¿Me lo he imaginado todo·…·…·?)↓
+
+Estaba sentado a oscuras, con la lamparita de la mesilla.↓
+Intentaba apagar una angustia que no dejaba de renacer.
+--
+Si seguía allí solo, se volvería loco. Al día siguiente, Katagiri llegó al autobús del equipo.↓
+<883e><4ec3>Estaba lívido y algo demacrado. Pero todos lo achacaron a que preparaba el papel, y nadie le dio mucha importancia.
+--
+—Katagiri, hoy también espero mucho de ti ··—le dijo el director, que seguía encantado con lo de la víspera.↓
+Aquel día tocaba la escena en que Katagiri intenta tirar a Sakata por el precipicio.
+--
+Pero primero rodaron otras: aquella en que el asesino, Katagiri, mata al amigo del protagonista, la discusión en lo alto del precipicio…↓
+Y al final del día, la caída.↓
+Katagiri iba cumpliendo en todas.
+--
+Lo de la víspera no se repetía.<d9> Aquella fuerza de asesino poseído no se notaba.↓
+(Claro, eran imaginaciones mías·…·…·)·
+Eso pensó Sakata.↓
+Y llegó la última, la del precipicio.
+--
+—Hoy Katagiri no está muy fino.··
+—No, pero igual en la siguiente nos sorprende.↓
+—Es verdad. En la del precipicio seguro que lo da todo.··
+Eso se comentaba en voz baja por todas partes.
+--
+Empezó el rodaje de la última escena.<8a1e><4edc><8802> A Katagiri le brillaron los ojos.↓
+Discutieron de una forma tremenda. Luego llegaron a las manos.↓
+Katagiri acorraló a Sakata al borde del precipicio. El plano acababa ahí. Pero él no paró.
+--
+(¿Qué hace? Si esto terminaba aquí·…·…·)·
+Sakata se resistía con todas sus fuerzas.↓
+El director no daba la orden. Y Katagiri lo empujó al vacío.↓
+<890a><931e><8819><9305><8a60><d9><936c><8840><4ec2>Cuando Sakata volvió en sí, estaba en una red.
+--
+La roca que sobresalía era un decorado. Y lo había guiado con suavidad hasta la red.↓
+(¿Qué es esto·…·…? ¿Estaba previsto·…·…·?)·
+No entendía nada.↓
+—Sakata, ¿está bien? ··—Alguien del equipo le tendió la mano, muy amable.
+--
+No parecía que nada de aquello le extrañara. Todos actuaban con tanta naturalidad que Sakata no se atrevió a preguntar.↓
+El director felicitaba a Katagiri.
+--
+—¡Eh! ¿Sakata está bien?··
+—¡Sí, ni un rasguño!··
+Sakata no pudo hacer otra cosa que sonreír.↓
+<8a1e><a134c3><be402020><7715><a4><8804>Katagiri lo miraba con una cara siniestra. A Sakata se le heló la sangre.
+--
+Pero lo disimuló y le devolvió la sonrisa.↓
+Quería convencerse de que Katagiri no pretendía matarlo. No lo consiguió.↓
+Quedaba otra escena en la que intentaban matarlo. Temblaba de miedo.
+--
+Ese día, al despedirse en el hotel, Sakata miró a Katagiri. Y él, con unos ojos fríos, que no parecían humanos, le sonrió.↓
+Aquello no se podía llamar sonrisa.<da><c0> Por la noche, Sakata temblaba, solo en su habitación.
+--
+(Me va a matar. Me van a matar·…·…·)·
+Estaba convencido.↓
+Lo de la red no estaba previsto. Y ahora tocaba el cuchillo.↓
+Si superaba eso, se salvaría. Decidió plantarle cara.
+--
+Al día siguiente llegó a la habitación de hotel donde se rodaba. Katagiri no estaba.↓
+Era el mismo hotel donde se alojaban.<8a78><4f4cc2> Se quedó un rato mirando cómo el equipo corría de un lado a otro.↓
+Debajo de la ropa llevaba una especie de chaleco antibalas que se había fabricado él.
+--
+(Con esto estoy a salvo·…·…·)·
+Se lo repetía por dentro. Solo así aguantaba las ganas de salir corriendo.↓
+Cuando ya estaba todo listo, apareció Katagiri. Venía pálido, con algo que parecía una sonrisa siniestra.
+--
+A nadie le extrañó. Terminaron los preparativos.↓
+(Si salgo de esta·…·…·)·
+Se dijo Sakata. En aquella escena los dos peleaban en la habitación. Era un momento fuerte, justo antes del final.<8834><4edc> Empezó el rodaje.
+--
+La cámara se puso en marcha. No había diálogo. Los dos estaban sentados en los sofás, con la mesa en medio.↓
+La tensión iba subiendo en silencio hasta estallar en una pelea brutal. Y empezó la pelea.↓
+Katagiri lanzaba cuchilladas, y Sakata las esquivaba.
+--
+Una vez, y otra, y otra. Volcaron la mesa y los sofás.↓
+La habitación quedó patas arriba. Ni se les pasaba por la cabeza que no debían romper nada.
+--
+Era como si no vieran ni al equipo. Siguieron luchando a muerte por el cuchillo.↓
+El arma iba y venía entre los dos. Y le rozó la mano a Sakata.↓
+<8a1e><a134c2><be406040><7715><a4><884d>Al verse la sangre, supo que el cuchillo era de verdad.
+--
+O lo mataba él, o lo mataban. La pelea se volvió aún más violenta.↓
+Sakata iba quedando acorralado. Ya no veía al equipo.
+--
+Cogió el jarrón que había en la mesilla de noche, lo levantó y se lanzó contra Katagiri.↓
+Le dio de lleno en la cabeza. 
+@a452f
+Katagiri se desplomó. Volvió el silencio.
+--
+Hasta que alguien gritó:↓
+—¡Una ambulancia·…·…! ¡Que alguien llame a una ambulancia!··
+El equipo reaccionó.↓
+Corrieron hacia Katagiri. Estaba muerto.
+--
+Sakata perdió la razón y lo ingresaron.↓
+El caso se cerró como manía persecutoria.
+--
+
+@a45a1
+<a10612><a4><880a>¿Qué te parece, {N}? Extraño, ¿no? Pues la historia tiene una segunda parte.↓
+Un hombre fue a visitar a Sakata al hospital. Un rato después, una enfermera entró en la habitación y lo encontró muerto al pie de la cama.
+--
+En el suelo había un café derramado. Lo estaba tomando cuando murió. Fue un infarto.↓
+Por si acaso, buscaron al hombre que lo había visitado. No dieron con él.↓
+Según los testigos, era idéntico a Katagiri.
+--
+Igual era su fantasma, que había ido a vengarse.↓
+Bueno, es mucho imaginar, ya lo sé. Hasta aquí la historia.↓
+Lo demás os lo dejo a vosotros. Que siga otro.
+--
+
+@a46aa
+<a10612><a4><880a>El cuchillo era de mentira. La herida de la mano se la haría en algún momento de la pelea.↓
+¿Qué sería aquello·…·…? Puede que Sakata fuera una víctima, atrapada en ese mundo extraño que es una serie.↓
+Hasta aquí mi historia. Adelante el siguiente.
+--
+
+@a4715
+<a10612><5a><d5><9d0d00><9d0d00><9d0f00><9d0f00><e4>¿Eh? ¿Yo?·
+¿Que quieres que el protagonista sea yo?·
+G-gracias.↓
+Vaya, me has pillado desprevenido.<d713> Pero yo soy de los de detrás de la cámara. No me gusta llamar la atención, jaja.↓
+Uf, qué dolor de cabeza. No es nada, dadme un momento.
+--
+<8a78><933c><d614>¿Qué le pasaba a Yasuaki? Se sujetaba la cabeza.↓
+—Yasuaki·…·… ··—lo llamé, preocupada. Pero no contestaba.
+--
+Nadie decía nada.↓
+<933c><8803><d715>—Vaya cerdo, aquel productor ··—soltó de pronto.↓
+Estaba raro. Tenía una mirada que daba miedo y hablaba de malas maneras. Parecía otra persona.
+--
+<931e>Yo a ese productor no lo trago.↓
+No soportaba a Katagiri y se pasaba el día refunfuñando. Que si no era para tanto, que si iba de estrella solo porque tenía fama…
+--
+Entre nosotros: el cambio de protagonista fue una maniobra suya.↓
+Metió a los patrocinadores por medio y montó todo el numerito.↓
+A Sakata le cayó del cielo.<d614><5a> Pero lo de Katagiri fue una faena.
+--
+Que te quite el papel un crío que no se sabe ni si vale…↓
+El ambiente quedó hecho una porquería. El orgullo de Katagiri no lo toleraba.↓
+Tenía más experiencia y era muchísimo mejor actor. Y el otro, tan fresco.
+--
+«Yo te apoyé a ti, pero esos patrocinadores idiotas…».·· Eso le decía el productor, para enfrentarlo con Sakata.↓
+Y siguió azuzándolo. Hasta que Katagiri quiso matarlo.
+--
+Un actor mata a alguien en la ficción casi todas las semanas. No les costará mucho que se les ocurra.↓
+O es que el productor sabía muy bien qué decir. Un tipo asqueroso·…·….↓
+<8a1e><a100dc><a3><880e>En aquella serie había varias escenas de asesinato.
+--
+Katagiri decidió matar a Sakata en la del veneno.↓
+Como si fuera un accidente. En un rodaje entra y sale gente sin parar, y hay decorados y utilería por todas partes.↓
+Pensaría que era la más fácil de disimular.
+--
+El productor se lo olió. Y, como quien no quiere la cosa, le iba hablando del veneno de la escena y de cómo se conseguía.↓
+Hasta le dijo que, si quería saber más, preguntara al de utilería.↓
+<a138c3><be402020><7715><e4>Y Katagiri, cada vez más convencido.
+--
+Cuando le surgía alguna duda, se la consultaba de pasada. Era de lo más habitual.↓
+El productor llegó a cambiar el guion para facilitarle el plan.↓
+<4bc2>Pero también andaba malmetiendo con Sakata.
+--
+«Sakata, ¿lo sabías?· Katagiri te guarda un rencor tremendo».·· Así los enfrentaba.↓
+Y lo hacía de maravilla.<da><c0> Como en la serie eran enemigos, aprovechaba aquel odio de verdad para la historia.
+--
+Y los cambios de guion lo resaltaban todavía más.↓
+Incluso puso la escena del veneno al final del calendario. Estaba en todo, el tío.↓
+Es que era un asco. Y llegó el día de la escena.
+--
+<8a1e><4edc>—¡Escena 68!··
+Katagiri había cambiado el veneno de mentira por uno que traía preparado. Y lo echó en el café con toda la tranquilidad del mundo.↓
+En la historia lo hacía a escondidas del otro, claro. Lo bordó, porque lo sentía de verdad.
+--
+Dejó la taza en la mesa, delante de Sakata. Con el veneno, por supuesto.↓
+Hablaban, muy tensos.<a138c2><be402020><7715><a4><8800> Y Sakata tenía que bebérselo.↓
+Parecía que le temblaba un poco la mano.
+--
+Tardó un instante, pero se llevó la taza a la boca.↓
+<a12f00><c0><e2>Al productor, que estaba mirando, le brillaron los ojos. Y sonrió de una forma siniestra.
+--
+(Con esto acabo con los dos.· Lo importante ya está rodado.· El resto se arregla en el montaje.· Aunque baje un poco la calidad, dará que hablar.· Y, si la emitimos antes de que se demuestre el crimen·…·…·)↓
+
+<a134c2><be406040><7715><a4>A Sakata se le cayó la taza.
+--
+—¡Uaaagh!··
+Empezó a retorcerse, con las manos en el pecho.↓
+(Je, qué actuación tan convincente·…·…··…·)·
+Eso pensaba el productor mientras lo veía sufrir.↓
+(Se acabaron los dos·…·…. Jeje)·
+Estaba seguro de que su plan había salido bien.
+--
+Sakata se quedó inmóvil.↓
+<da><c0>—¡Corten!· ¡Buena!··
+Pero, como estaba previsto, no se levantó.↓
+Alguien se acercó corriendo.↓
+—E-está muerto·…·…··
+Se armó un revuelo tremendo.
+--
+Llegó una ambulancia y se lo llevaron. No sirvió de nada.↓
+Katagiri desapareció. Unos días después lo encontraron muerto por allí cerca.
+--
+Se suicidaría, desesperado. Justo lo que quería el productor.↓
+¡Ay, qué dolor! Si todavía no he terminado·…·….
+--
+<8a78><933c><d460><d360><b009><4f0614><d5><5a>Yasuaki volvió a sujetarse la cabeza.↓
+—Me duele, me va a estallar·…·…··
+Y se calló.↓
+—Yasuaki, Yasuaki, ¿estás bien·…·…? ··—le pregunté, preocupada.
+--
+<880e><d712>—·…·Perdona. Hoy no me encuentro muy bien.· Quería contaros la historia de una serie que produje yo, pero ¿os importa si lo dejamos para otro día?· Lo siento, se me pasará en un rato.· Me dan de vez en cuando·…·…··
+Parecía que el dolor iba remitiendo.↓
+¿Qué había sido aquello?
+--
+Mientras contaba la historia era como otra persona. Y yo diría que esa serie la produjo el propio Yasuaki.↓
+Yo la veía todas las semanas. Pero ese otro Yasuaki hablaba de un productor que no era él.
+--
+Y el Yasuaki de siempre dice que iba a contarnos una historia de una serie suya.↓
+·…·Bueno, seguro que era una broma.
+--
+Una de esas puestas en escena tan suyas. ·…·Le toca al siguiente.
+--
+
+@a4f6b
+Ya. A las chicas de tu edad os suelen gustar más.↓
+Es verdad que esperar a la semana siguiente tiene su encanto. Yo también he producido alguna de esas series románticas. ¿La viste?↓
+
+¿En serio? Gracias. O sea que me sigues de verdad.
+--
+
+@a4fc6
+Vaya, ni fu ni fa. Yo pensaba que te gustaban, jaja. Bueno, sigo con la historia.↓
+
+@a4fea
+Jaja, gracias. Pero no me hagas la pelota, que os voy a asustar igual.↓
+¿Cómo? ¿Que lo dices en serio?·
+Pues me alegra mucho oírtelo, {N}, jaja.↓
+
+@a501c
+¿Te da apuro?·
+Bueno, si un día te apetece, dímelo. Estás más que invitada.
+--
+

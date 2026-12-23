@@ -1,0 +1,1005 @@
+@aa0a1
+<d717>—Uf, qué a gusto me he quedado…·…··
+Ya ha vuelto el tío Tetsuo.↓
+En cuanto terminó la historia anterior, se fue corriendo al baño.↓
+Mientras tanto, los demás decidimos que la siguiente la contara él.
+--
+Y él, encantado de que lo hayamos elegido.↓
+
+@aa0f9
+El tío Tetsuo es un poco raro. Va por ahí diciendo que es «aventurero».↓
+Pero a mí me parece un señor que no da ni golpe.↓
+Y creo que los demás piensan lo mismo…·…·
+--
+Además, estamos en marzo y va en camiseta de tirantes.· ¿Serán así todos los aventureros?
+--
+<e51c><d616>…·…·Bueno, pues empiezo.↓
+Hay que ver, esto sigue siendo un pueblo perdido.· ¿No te parece, {N}?↓
+
+Pues lo que os voy a contar me pasó en otro pueblo perdido, muy parecido a este. ¿A ti te gusta el campo, {N}?
+--
+Es una maravilla, ¿eh?· En el campo hay aventura en cualquier rincón.↓
+A mí, desde crío, me encantaba corretear por el monte.↓
+Tú también lo habrás hecho, ¿no, {N}?· 
+@aa1f8
+{OPC}Sí
+No
+@aa1fe
+¿Eh? ¿No? ¿De verdad?··
+Venga, dilo sin miedo, que no pasa nada.↓
+…·…·Ah, ya. O sea que no.· Hum…·…··↓
+Oye, ¿seguro que no?·
+…·…·…·…·…·…·…·…·…·…··…·…·
+--
+…·…·Bueno, da igual.↓
+Yo, a tu edad, me iba mucho a explorar el bosque.↓
+Y allí me hacía una «base secreta».
+--
+
+@aa27a
+<e53b><d716><5a>Era mi escondite, solo mío.· Allí guardaba mis tesoros…·…··↓
+Casi todos los críos, cuando se hacen una base, la comparten con los amigos.↓
+Yo no.↓
+Ni a mis mejores amigos les hablé de ella.
+--
+
+@aa2e2
+Ah, ahora que lo pienso, Yasuaki sí que la conocía.↓
+Yasuaki, ¿te acuerdas?··
+De la base que me hice…·…··↓
+El tío Tetsuo lo miraba con los ojos brillantes.
+--
+—Claro que me acuerdo, Tetsuo.·· Me prometiste que no se la enseñarías a nadie más. Y lo has cumplido, ¿eh?↓
+Conque se llevaban bien…·…·· No tenía ni idea…·…··
+--
+
+@aa364
+La mía era una base secreta de verdad.· Un hombre no va por ahí en manada.↓
+Un hombre es un lobo solitario.· Tú me entiendes, ¿a que sí, Yoshio?
+--
+—A mí me gusta más jugar con mis amigos.·· ¡Es más divertido!↓
+
+Ah, tío Tetsuo, ¿no será que no tenías amigos?↓
+Uy…·…·, le tiembla el puño…·…·· Me parece que ha dado en el clavo…·…··
+--
+
+@aa3ed
+Qué recuerdos…·…·· La base secreta del bosque…·…·· Ahí están las raíces de Tetsuo Yamazaki, el aventurero.↓
+Pues resulta que hace poco volví a meterme en un bosque, después de mucho tiempo.· Y esto es lo que me pasó…·…··
+--
+<8a0c><880e><5709><5c00000030><4c0000><5a><5c00000018>
+@aa45c
+<4a1c>Fui con los tres compañeros de siempre a un pueblecito perdido.↓
+¿Y qué hacían tantos aventureros en un sitio así…·…·?· ¿Tú qué crees, {N}?·{OPC}Irse de vacaciones juntos
+Buscar aventuras
+@aa4b4
+¡Exacto!·
+Qué bien lo has visto, {N}.↓
+¡Un aventurero sin aventuras no es un aventurero!
+--
+
+@aa4d5
+Nos habían dicho que en aquel pueblo había un bosque en el que no entraban ni los vecinos.↓
+Estaba al pie de una montaña.· Y en ella había una pared de roca cortada a pico.↓
+Perfecta para escalar.
+--
+En cuanto lo supe, no podía estarme quieto.· Reuní a los demás y salimos para allá.↓
+Llegamos al atardecer.↓
+Era un pueblo pequeñísimo, tal como nos habían dicho. En el quinto pino.
+--
+Fuimos directos a la posada que teníamos reservada y nos pusimos a preparar el día siguiente.↓
+Entonces entró en la habitación el dueño, un tal Kazama.
+--
+<8a0c>
+@aa5c5
+<880c><4c162e>—Hola, bienvenidos.· ¿Qué tal la cena? ¿Estaba rica?··
+Era un hombre joven, más o menos de nuestra edad, y muy simpático.
+--
+—Por cierto, ¿qué vais a hacer mañana?·
+¿Tenéis algún plan?·
+Le dijimos que íbamos a escalar la pared del bosque.↓
+Y el tal Kazama casi pegó un salto del susto.
+--
+No quería que fuéramos de ninguna manera.· —¡Señores, por favor! Háganme caso.· Allí mejor no.· Es peligroso.↓
+Ni la gente del pueblo se acerca a ese bosque.· Déjenlo.
+--
+Nosotros nos reímos y le dijimos que no se preocupara.· Que no éramos unos cualquiera.↓
+No es por presumir, pero hemos vivido aventuras en todas partes.↓
+Hasta en selvas tropicales decenas, cientos de veces más grandes que aquel bosque.
+--
+Al lado de eso, el del pueblo era una birria.· Así se lo dijimos.↓
+Kazama soltó un gran suspiro y contestó:
+--
+«No os enteráis de nada. Creéis que lo digo porque os podéis perder, ¿verdad?·
+Pues en ese bosque vive algo muy raro. Por eso es peligroso».
+--
+<4c0000>{N}, ¿qué crees que nos dijo que vivía allí?·
+
+@aa7a1
+{OPC}Un tanuki
+Un monstruo
+Un extraterrestre
+@aa7ad
+¡¿Qué?!··
+¿Cómo lo sabes?↓
+
+No me lo puedo creer. Qué casualidad.↓
+{N}, ¿tú no tendrás de eso…, poderes paranormales?↓
+
+¡Eso es! Yasuaki,· ¿y si sacamos a {N} en la tele?
+--
+«¡Impactante! ¡La niña prodigio de los superpoderes!·
+¡Descubra toda la verdad en Psicokinews!».↓
+
+…·…·El tío Tetsuo está como una cabra.· ¿Cómo que la niña de los superpoderes?
+--
+Si salgo en la tele con eso, no puedo volver a pisar la calle en la vida.↓
+…·…·Bueno, sigo.· Kazama nos dijo:
+--
+
+@aa875
+—En ese bosque vive un tanuki.↓
+…·…·Vosotros reíros. Pero no es un tanuki cualquiera.·· Tiene unos poderes muy extraños.↓
+Por eso nadie del pueblo va por allí.·· ¿Y aun así queréis ir?
+--
+<4c0000>Le contestamos que sí, sin dudarlo.
+--
+
+@aa8ec
+Kazama se fue, dándonos por imposibles.· Solo dijo: «Luego no digáis que no os avisé».↓
+<8a0c>Nosotros no nos creímos ni una palabra.↓
+Nos reíamos diciendo que, si salía el bicho, lo cazaríamos para exhibirlo en las ferias.
+--
+Pero yo tenía un mal presentimiento…·…··↓
+A la mañana siguiente· preparamos las cosas y salimos sin desayunar siquiera.↓
+Hacía un tiempo espléndido.↓
+El bosque estaba a una hora a pie.
+--
+No había otra forma de llegar,· así que fuimos andando.↓
+<8839><4a3b>Al cabo de un rato lo vimos aparecer, oscuro y siniestro.· Tenía un aire húmedo y sombrío.
+--
+Encima daban vueltas unos cuantos cuervos…·…·· A mí me dio mala espina.↓
+Bajo aquel cielo tan azul, la entrada parecía una boca negra, abierta de par en par.↓
+Los demás también lo notarían, porque nos quedamos todos parados, mirando.
+--
+Pero nos armamos de valor y entramos.↓
+Por dentro era tan siniestro como por fuera.↓
+Las copas de los árboles lo tapaban todo.· Apenas había luz, y daba grima.
+--
+(Aquí sí que podría vivir un tanuki con poderes…·…·)↓
+
+Eso pensé.
+--
+<8a0c>Por cierto, {N}, conoces el refrán «vísteme despacio, que tengo prisa», ¿no?· ¿Tú eres de las que le hacen caso?· 
+@aab0e
+{OPC}Sí, le hago caso
+Me da igual
+@aab20
+Anda.· Pues sí que eres de las que embisten sin mirar, {N}.↓
+
+@aab3e
+Te lo pregunto porque, al cabo de un rato, nos cortó el paso un río.↓
+<8836><4a0f>Si lo cruzábamos, iríamos rectos hasta la pared de roca.
+--
+Siguiendo la orilla también se llegaba.· Pero dando un buen rodeo.
+--
+
+@aabaa
+Tú lo habrías cruzado, {N}. Pero nosotros decidimos no hacerlo.↓
+<8a0c><8833><4a3b>Al rato nos arrepentimos.· El terreno subía y bajaba mucho más de lo que creíamos.↓
+Y encima había árboles caídos por todas partes.
+--
+Queríamos ir rectos, pero no había quien pasara.· Era un sitio malísimo para andar.↓
+Fuimos avanzando a trancas y barrancas.↓
+<8a0c>Y, de pronto, uno de los compañeros pegó un grito.
+--
+Corrimos hacia él, asustados.↓
+—Eh, mirad esto…·…··
+<8801>Señalaba al suelo.
+--
+
+@aac80
+<8806><4c006b>Miramos, ¡y había un tanuki muerto!↓
+
+¿Te das cuenta, {N}?· Un tanuki, un tanuki…·…··↓
+¡De los que nos había hablado Kazama!
+--
+—Eh, es un tanuki…·…· ··—dijo el que estaba a mi lado.↓
+Yo asentí en silencio.· Estaba tan tenso que no me salían las palabras.↓
+No tenía ninguna herida, pero estaba en los huesos.· ¡Medio momificado!
+--
+¡¿Tendría algo que ver con el que nos contó el dueño?!↓
+
+¡Solo de pensarlo me sudaban las manos!··
+¡¿Te lo imaginas, {N}?!↓
+
+Pero allí parados no hacíamos nada.· Así que seguimos adelante.
+--
+Tampoco íbamos a cavarle una tumba y rezarle un responso.· <8a0c><4c3b00>Al cabo de un rato…↓
+¡Atención!··
+<890e>¡Uno de los nuestros echó a andar, tambaleándose, en otra dirección!
+--
+—¡Eh! ··—lo llamamos. Pero no contestó y siguió andando.↓
+Nos asustamos. Tenía que haberlo poseído el tanuki.· No había otra explicación.
+--
+Había que seguirlo antes de perderlo de vista.↓
+¡Ya lo sabíamos!··
+¡Pero teníamos un mal presentimiento y no se nos movían los pies!↓
+
+Y él cada vez se metía más adentro.
+--
+¡Si no nos dábamos prisa, lo perderíamos!··
+¡¿Qué hacíamos?!↓
+
+¡{N}!·
+¡¿Tú irías tras él?!·
+
+@aae7d
+{OPC}Ir tras él
+Esperar a ver qué hace
+@aae8d
+C-claro que sí.· Abandonar a un amigo es de canallas.
+--
+
+@aaeaa
+<8b0c><8802>Así que salimos corriendo detrás de él.↓
+Pero ya era tarde.· Se había metido entre los árboles y no sabíamos por dónde había ido…·…··↓
+Lo buscamos por todas partes.
+--
+—¡Eh, Morikawaaaa! ··—Se llamaba así.↓
+—¡Morikawaaaa! ··—Pero no contestaba.↓
+Oye, oye, que esto pinta mal…· Y entonces…
+--
+el que iba a mi lado me llamó.↓
+Miré hacia donde señalaba.↓
+Allí estaba Morikawa, quieto, debajo de un árbol enorme.
+--
+—¡Eh, ¿qué te pasa?! ··—le grité.↓
+Se volvió muy despacio y dijo:↓
+<8a0c>—¿Es que uno no puede ni mear tranquilo…·…·?··
+Pues eso. Se había alejado un poco para hacer pis.
+--
+¡Juajajajá!↓
+¿A que tiene gracia, {N}?· Con el susto que nos había dado…↓
+Nos quedamos más tranquilos.· No lo había poseído ningún tanuki.↓
+Y seguimos sin más contratiempos.
+--
+
+@ab02b
+<880e>Pero al final no encontramos ninguna pared para escalar.↓
+Lo que nos habían contado era mentira.↓
+Menudo chasco.· Decidimos volver a la posada.
+--
+Volvimos por otro camino.· No queríamos ni acercarnos al tanuki muerto.↓
+Por suerte, no nos pasó nada.· En aquel bosque no había nada de nada.
+--
+Vamos, que hicimos el viaje en balde.<8a0c> …·…·…·…·…·…·…·…·…·…··…·…·↓
+<4c0616>—…·…·Un momento, tío Tetsuo.· ¿Y dónde está el miedo? ··—se me escapó.
+--
+Y el tío Tetsuo…·…·· «Tranquila, {N}, no te embales. Que aún no he acabado.↓
+¿O es que ya te has cansado de oírme?».·{OPC}Me he cansado
+Claro que no
+@ab146
+<d719>Qué mala eres, {N}.· Con el cariño con que os lo cuento…·…··↓
+Aquí donde me ves, tengo un corazón muy delicado.· Si me dices esas cosas, me haces daño…·…··
+--
+(…·…·Uy.· Creo que me he pasado.·· Se ha quedado hecho polvo.·· ¿Le pido perdón…·…·?)·
+
+@ab1bb
+{OPC}Pedirle perdón
+No pedírselo
+@ab1c5
+—Tío Tetsuo, perdo…·…··
+<d617><5a>¡Juajajajá!· ¡Que era broma!· A mí no me hacen daño esas cosas.↓
+¿Qué pasa, {N}? ¿Te he asustado?
+--
+(¡Jo, con el tío Tetsuo!·
+Siempre me está tomando el pelo.· ¡No lo soporto cuando se pone así!)
+--
+
+@ab231
+Bueno, a lo que iba…·…·· Volvimos a la posada sanos y salvos.↓
+<4c142e>En la entrada nos esperaba el dueño, Kazama.· Nos preguntó, tan campante, si lo habíamos pasado bien.
+--
+Le contamos lo que había pasado.↓
+Y él, con cara de admiración, dijo:
+--
+—¡Vaya, qué cosas!· Menuda paliza…·…·.·· Pero hay que ser tonto, ¿eh?· Venir desde tan lejos por un rumor sin pies ni cabeza…· Yo es que a los hombres de sangre caliente no os entiendo.
+--
+Me pareció que se burlaba de nosotros. Le clavé la mirada. Y entonces puso cara de terror y gritó:
+--
+<8a0c><890e><be503020><9f38><7715><e2>—¡Aaah!·
+¡Lo sabía, os ha poseído!·· ¡Ya os dije que no fuerais!
+--
+Yo no entendía de qué hablaba.↓
+Nos quedamos pasmados, y él lo repitió a gritos:↓
+¡estábamos todos poseídos!· No me lo podía creer.
+--
+No podía ser.· ¡Si yo no notaba nada!↓
+
+Nos mirábamos unos a otros, blancos como el papel.
+--
+—Oye, ¿lo dices en serio?·
+¡Si yo me siento como siempre!·· ¿Eso es normal?·
+Le pregunté a Kazama.↓
+—P-pero…·…·· Os ha poseído y ni os habéis enterado. Es gravísimo…·…·
+--
+<8841><4c0000><c0>¡Aaah, {N}, qué hago!· ¡Estaba poseído!↓
+
+Kazama estaba pálido y le corría el sudor.↓
+—¿D-de verdad no lo notáis?·
+Mirad las piernas.· …·…·¡Fijaos cómo os tiemblan!
+--
+Era cierto, me temblaban. Pero eso era de andar por aquel bosque.↓
+—Ah…·…··
+¿Y si lo que quería decir Kazama…·…·?↓
+<8b0c><880c><4b2f>Lo miré. Se estaba riendo.
+--
+—¡Uy, ya lo ha pillado!· ¿Tenía razón o no?··
+Os ha poseído… el cansancio.· Normal, después de meteros en un bosque sin caminos.
+--
+Mira que andar hasta que os tiemblan las piernas…· Qué burros sois.·· Haberme hecho caso.↓
+…·…·Anda, ¿y también se os han cansado las manos?·
+Que os tiemblan.
+--
+Yo casi nunca me enfado.· Pero aquello fue la gota que colmó el vaso.
+--
+
+@ab585
+No aguanté más y le lancé un puñetazo.↓
+Kazama lo esquivó con una rapidez que no era humana. Me volví al instante, listo para el contraataque…
+--
+<8a0c><8806><4c1c00>—¿Eh…·…·?··
+…·…·No dábamos crédito.↓
+¡Kazama había desaparecido!↓
+
+Y no solo eso…·…· ¡La posada tampoco estaba!↓
+
+¿Te lo puedes creer,· {N}? A que no.
+--
+Estábamos en la entrada de la posada, seguro.↓
+¡Y, de repente, nos encontramos en medio de un huerto, al lado del camino!↓
+
+Preguntamos a la gente del pueblo por la posada de un tal Kazama.
+--
+Pero nos dijeron que allí no había ninguna posada así.↓
+Ni nadie que se apellidara Kazama.↓
+Qué misterio, ¿eh?
+--
+<4c0616>Nosotros habíamos dormido en la posada Kazama, seguro.↓
+Y nos decían que no existía.↓
+<8a0c><d719>Ay…·…·, Kazama, Kazama.· Nozomu Kazama…·…··<8816> ¿Quién sería aquel tipo?↓
+¿Nos habría engañado un tanuki?
+--
+
+@ab703
+¿Tú qué crees, {N}?·{OPC}Fue cosa del tanuki
+El raro eres tú, tío Tetsuo
+@ab71d
+<d616>De raro, nada.↓
+Eso lo dices tú, {N}. Pero· ¿y si ninguno de los que estamos aquí fuera humano, menos tú, y esta casa fuera una ilusión?»,↓
+me preguntó el tío Tetsuo, muy serio.
+--
+—Eso es imposible.↓
+<d718>—¿Tú crees? Pues apaga la luz.·· A ver si pasa algo…·…· ··—dijo, con una sonrisita.
+--
+Y yo…·…·<8a0c>·
+{OPC}Apagué la luz
+Ni caso
+@ab7c5
+—…·…·…·…·…·…·…·…·…·…··…·…·
+<5a><4c0000>¿Y qué?·
+No pasa nada.↓
+…·…·…·…·…·…·…·…·…·…··…·…·. …·…·…·…·…·…·…·…·…·…··…·…·. …·…·…·…·…·…·…·…·…·…··…·…·
+--
+—…·…·¿Tío Tetsuo?·
+¿Puedo encender ya?··
+—…·…·Sí, claro.··
+(¡Jo, no ha pasado nada!··
+…·…·Bueno, era de esperar)
+--
+
+@ab828
+<890f><4a06>—¿Eh? ¿Dónde estáis todos?··
+No quedaba nadie más que yo.↓
+—¿Tío Tetsuo…·…·? ··—Nadie contestaba…↓
+—¡Y-Yoshio! ¿Dónde estás?·
+¡Contéstame!··
+…·…·…·…·…·…·…·…·…·…··…·…·
+--
+(Uy, qué mal rollo…·…·.·· Me están tomando el pelo entre todos.↓
+¡Seguro que se han escondido!·
+¡Ya sé! ¡En el pasillo!·· Están todos en el pasillo)
+--
+<8b0c><8825>
+@ab8b7
+<8816><dd04><4c1417><5a>Lo que yo decía.· Allí estaban.↓
+—Bah, qué aburrimiento.· {N} no se asusta con nada…·…· ··—dijo el tío Tetsuo, decepcionado.↓
+Como si fuera a picar con algo tan tonto.
+--
+—Pero qué raro.· Tío Tetsuo, ¿has estado aquí fuera todo el rato?··
+<d716>—Sí. ¿Por qué?↓
+—Es que me ha parecido oírte dentro de la habitación…·…··
+—¿Eh? Si yo no he dicho nada…·…·
+--
+Ya está otra vez queriendo asustarme…·…··↓
+—¡Venga yaaa!· Te he preguntado si podía encender la luz y me has dicho que sí.↓
+—Pues no. No he dicho nada…·…·
+--
+(…·…·¿Eh? Entonces, ¿quién me ha contestado?··
+Era la voz del tío Tetsuo, seguro…·…·.·· Ahora que me acuerdo, en esta habitación se aparecían cosas…·…·)··
+Sentí que un sudor frío me bajaba por la espalda.
+--
+<d617><5a>—¡Bueno, pues hasta aquí mi historia!↓
+Con lo bien que lo teníamos preparado entre todos para asustar a {N}, y nos ha salido el tiro por la culata.↓
+Está claro que ya no eres una niña.·· ¡Juajajajajá!··
+—…·…·…·…·…·…·…·…·…·…··…·…·
+--
+
+@aba2f
+<d716>¡Lo sabía!··
+De niños, a todos nos encanta corretear por el monte.↓
+Y yo no iba a ser menos.· Lo que más me gustaba era explorar los bosques.
+--
+Para mí, hasta el bosquecillo que había detrás de casa era una selva desconocida.↓
+Y, cuando encontraba un buen sitio,
+me hacía una «base secreta».
+--
+
+@abab4
+¿Eh?·
+¿Aventureros de vacaciones?··
+¡Juajajajá!↓
+Qué cosas tienes, {N}.· Pues no.↓
+¿Dónde has visto tú a un aventurero de vacaciones?
+--
+¡Aventuras, mujer, aventuras!↓
+Aunque, bien pensado, vamos por todo el mundo en busca del sueño de todo hombre.↓
+La aventura ya es un viaje de por sí.
+--
+
+@abb2d
+¿Eh? ¿Un monstruo?··
+Bueno, como estamos contando historias de miedo, es normal que lo pienses.↓
+Era un tanuki.· Y no uno cualquiera.· Por lo visto, tenía poderes.↓
+Kazama nos dijo:
+--
+
+@abb7d
+¡Juajajajá!· ¡Esa sí que es buena!↓
+
+Si hubiera extraterrestres, los cazaríamos y nos daría una medalla el presidente de los Estados Unidos.↓
+Pero, por desgracia, no.· Era un tanuki.
+--
+Pensarás que un tanuki en un bosque no tiene nada de raro, ¿no?↓
+
+Pues resulta· que aquel no era un tanuki cualquiera.↓
+Kazama nos dijo:
+--
+
+@abbf5
+Ah, vale.· Muy propio de ti, {N}.↓
+
+@abc11
+¿Y qué crees que había allí, {N}?↓
+
+<880e><4b6b>¡Pues un tanuki!· El que nos había dicho Kazama.↓
+Nos miraba fijamente.↓
+«En ese bosque vive un tanuki con unos poderes muy extraños…·…·».
+--
+Me acordé de lo que nos había dicho Kazama.↓
+Los demás estarían pensando lo mismo.· Nadie decía nada. Solo lo mirábamos.↓
+Quizá era porque ya íbamos sugestionados,
+--
+pero hasta parecía que los ojos le brillaban de un color raro.↓
+A mí me daba grima.· Estuvimos un buen rato mirándonos el uno al otro.· Yo, sin mover ni un músculo.↓
+<d9>Y al final el tanuki salió corriendo.
+--
+Se me escapó un suspiro de alivio.↓
+Y a los demás, otro.↓
+Estaba empapado en sudor.· Me había puesto más nervioso de lo que creía.
+--
+Nos rehicimos y seguimos adelante.↓
+Una media hora después llegamos a la famosa pared para escalar.↓
+Bueno, al sitio donde nos habían dicho que estaba.
+--
+Porque allí no había nada.· Por más que buscamos.↓
+Aquello de la pared era mentira.↓
+Tanto viaje para nada.
+--
+Pero enfadándonos no íbamos a arreglar nada.· Así que nos volvimos.↓
+Yo no estaba tranquilo, por si nos cruzábamos otra vez con el tanuki.↓
+Sin darnos cuenta, íbamos cada vez más deprisa.
+--
+<8a0c><4c0616>De repente ya estábamos fuera del bosque.↓
+Cuando llegamos a la posada, no podíamos con el alma.↓
+En aquel bosque no había nada de nada.· Vamos, que hicimos el viaje en balde.
+--
+—…·…·Un momento, tío Tetsuo.·· ¿Y dónde está el miedo?↓
+—Tranquila, {N}, no te embales.· Que aún no he acabado.↓
+Aquella noche, el tanuki vino a la posada.
+--
+<8803><4c166b>El mismo que habíamos visto por la mañana.↓
+Estábamos cenando y bebiendo en la habitación.↓
+Como hacía calor, teníamos la ventana abierta.↓
+Y se coló por ahí.↓
+Pensarás que podía ser otro, ¿no?
+--
+Pues yo lo reconocí en cuanto lo vi.↓
+¿Que cómo?··
+Por los ojos.· Brillaban igual que por la mañana.↓
+—¡Eh, el tanuki! ··—gritó el que estaba junto a la ventana.
+--
+—¡Es el de esta mañana! ··—Los demás también lo reconocieron.↓
+Nos miraba con cara de querer algo.↓
+Y los ojos le brillaban como aquella mañana.↓
+¿Tendría de verdad poderes?
+--
+Vino a pasitos hacia donde yo estaba sentado.↓
+Yo contenía la respiración. No sabía qué hacer.↓
+Se sentó a mi lado, muy formalito,· y me miró a la cara.
+--
+Y yo a él.↓
+Por la boca le asomaban unos dientecillos afilados.↓
+A lo mejor tenía hambre.· Así que le ofrecí un trozo de sashimi.
+--
+Y el tanuki…·…·· ¿Tú qué crees que hizo, {N}?·{OPC}Se lo comió
+No se lo comió
+@ac084
+Pues sí, se lo comió.↓
+Pero ¡cómo!· Como si llevara días sin probar bocado.↓
+Y, cuando acabó, se nos quedó mirando, como pidiendo más.
+--
+Le di otro trozo.· Y otra vez lo devoró.· Y de qué manera…·…··↓
+Terminaba y volvía a mirarme.↓
+¡Era como si me estuviera amenazando!
+--
+Se le caía la baba. ¡Me ponía las patas en las rodillas y se me echaba encima, como diciendo que me diera prisa!↓
+
+<9f34><c802><be503030><7715><e2>Yo le iba dando todo lo que había en la mesa.↓
+¡Y él no paraba de comer!
+--
+¡Hasta que no quedó nada!↓
+
+La cena de cuatro personas, casi sin tocar.· Y se la comió un solo tanuki.↓
+¡Y todavía se me echaba encima, babeando!
+--
+Yo tenía la sensación de que me obligaban.· ¡De que tenía que darle algo como fuera!↓
+
+¡Pero ya no quedaba nada!··
+Y, cuando me quise dar cuenta, ¡le estaba ofreciendo mi propia mano!
+--
+<8a0c><8819>
+@ac23f
+<883a>Me había mordido el dedo corazón.↓
+Yo sacudía la mano, pero lo tenía bien agarrado y no soltaba.↓
+Daba vueltas por la habitación moviendo el brazo como un loco.↓
+¡Hasta que pegué un tirón con todas mis fuerzas!
+--
+El tanuki salió volando contra la pared.· Por fin me había soltado.↓
+La mano derecha me ardía.↓
+Y, al apretarme la herida, me di cuenta.
+--
+¡No tenía dedo corazón!↓
+
+¡El tanuki me lo había arrancado!↓
+
+Lo miré. Estaba intentando masticarlo.↓
+Los dientes le rechinaban contra el hueso. Qué ruido más desagradable.
+--
+Pensar que lo que tenía en la boca era mi dedo…·…·· Estaba a punto de desmayarme.· ¿Te lo imaginas, {N}?↓
+Al final se lo tragó.· Le debió de gustar, porque se relamió.
+--
+<4b6b>Y se me quedó mirando.· Le caía una baba mezclada con sangre.↓
+Supe que estaba en peligro.· ¡Me iba a comer!··
+Y en ese momento…↓
+¡saltó sobre mí!
+--
+—¡Uaaaah!·<8a0c><8825>
+@ac3f6
+<4c1600>Entonces entró alguien.· ¡Y el tanuki se esfumó!↓
+
+<4b2e>—¿Qué pasa aquí?·
+Se oía un jaleo…·…··
+Era Kazama.↓
+Miré a mi alrededor y no me lo podía creer.
+--
+La cena seguía en la mesa, sin tocar.↓
+Y mi dedo corazón estaba en su sitio.↓
+<4c0616>Parecía que nos hubiera engañado un tanuki.· O a lo mejor nos había engañado de verdad.
+--
+Kazama nos pidió que no gritáramos, que molestábamos a los demás huéspedes, y se fue.↓
+<8816>Pero nosotros no estábamos para eso.↓
+¿Qué sería aquel tanuki?· Se nos quedó el cuerpo fatal.
+--
+Imposible probar bocado.↓
+Pues eso nos pasó.· ¿Te lo puedes creer,··
+{N}?
+--
+<d718>No fue un sueño.· Mira aquí. En la base del dedo corazón.↓
+¿Ves que me queda una cicatriz?··
+Es del mordisco.↓
+Y fíjate bien, {N}.· El dedo se me ha quedado un poco torcido.
+--
+Por qué lo tengo así, no lo sé.↓
+Igual aquella noche me lo arrancó de verdad.↓
+Si Kazama no llega a entrar…·…·· a lo mejor me habría comido entero.
+--
+Todavía me acuerdo del ruido que hacía al masticar el hueso.↓
+Se me pone la piel de gallina.↓
+Por aquí también tiene que haber un montón de tanukis.· Ten cuidado, {N}.
+--
+Que eres menudita y te zampan de un bocado.↓
+<d617><5a>¡Juajajajá!· Pues ya está.· A ver, el siguiente.
+--
+
+@ac630
+¡Eso no, {N}!··
+Tú eres mucho más buena.↓
+A un amigo no se lo abandona, mujer.· ¿Eh?↓
+
+Irías tras él, ¿a que sí?··
+¿Eh?↓
+{OPC}Está bien, voy tras él
+Aun así, esperar a ver
+@ac684
+¡Pero bueno, {N}!··
+¡Que te he dicho que eso no!↓
+
+A los amigos no se los abandona.· …·…·…·…·…·…·…·…·…·…··…·…·. Hum, conque tú eras de esas, {N}…·…··↓
+Ya veo, ya veo…·…··
+--
+Bueno, yo tampoco puedo hablar.· <8b0c><8802>Porque la verdad es que no fuimos tras él.↓
+Pero no fue porque no quisiéramos, ¿eh?↓
+Es que nos daba un miedo que no veas.
+--
+Estaba tan normal· y, de repente, se puso a hacer cosas raras.↓
+A cualquiera le daría miedo.↓
+Así que decidimos esperar a ver.↓
+Él andaba tambaleándose, como si buscara algo.
+--
+Fue un segundo de descuido.· Se metió no sé por dónde y, por más que miramos, ya no lo vimos.↓
+Corrimos a buscarlo por donde se había ido.↓
+Pero no hizo falta.
+--
+Salió de detrás de un árbol.↓
+—Oye, ¿qué te ha pasado? ··—le preguntó uno.↓
+—…·…·¿Hum? Nada, nada ··—contestó, sin querer explicarse.
+--
+<8a0c>¿Le insistía un poco más…·…·?· 
+@ac7f8
+{OPC}Insistir
+Esperar un poco más
+@ac809
+No paré hasta sacárselo.· Al final, un poco avergonzado, contestó:↓
+—Perdona…·…·.· Tendría que haberlo dicho, pero…·…·· …·…·he ido a hacer mis necesidades…·…··
+—…·…·…·…·…·…·…·…·…·…··…·…·
+--
+Y seguimos sin más contratiempos. 
+@ac859
+<8816><d717><5a>¡Juajajajá! Claro que no.· Era solo por preguntar.
+--
+
+@ac877
+<8816><d617><5a>¡Juajajajá!· ¡Que era broma!· A mí no me hacen daño esas cosas.↓
+(…·…·¿En qué estará pensando este hombre…·…·?·· Menos mal que no le he pedido perdón.↓
+Por poco no se ríe de mí)
+--
+
+@ac8d3
+<d616><5a>¿Verdad?·
+¿Tú también lo crees, {N}?↓
+
+Yo también me lo imaginaba.↓
+Conque es verdad que los tanukis engañan a la gente.· Qué sorpresa.↓
+Kazuko, ¿tú no has oído ninguna historia de esas?
+--
+De alguien engañado por un tanuki…·…·· Al tío Tetsuo ya solo le interesan los tanukis.↓
+Y todavía quedan muchas historias por contar…·…·· A este paso, la noche de miedo va a acabar siendo la noche de los tanukis.
+--
+<4b05>—Oye, tío Tetsuo.··
+—¿Qué, Yoshio?··
+Yoshio…·…·, por favor, haz que cambie de tema…·…··
+--
+—¿Tú te crees de verdad que los tanukis engañan a la gente?·
+¡Qué bobada!··
+¡Así no! ¡Yoshio, idiota!↓
+
+—Con lo mayor que eres, seguro que eres el único de todo Japón que se lo cree.
+--
+<4b16>—Vaya, conque te parezco bobo, Yoshio…·…··
+—¡Sí!··
+¡Jooo!↓
+
+¡Así lo va a enfadar!··
+¿Veis? No dice nada…·…··
+--
+<d717><5a>—¡Juajajajajá!·· Conque sí, ¿eh?· Me caes bien, Yoshio.··
+Menos mal…·…·· No se ha enfadado.
+--
+—Pues ahora verás algo divertido.· Se coge esta hoja, se pone así…·…··
+…·…·Es igual que un tanuki de verdad.· ¿Qué hará con una hoja en la cabeza?↓
+—Mira bien, Yoshio.· Fíjate bien…·…··
+…·…·…·…·…·…·…·…·…·…··…·…·
+--
+—¡Hop!·<8a0c><d9>
+@acabd
+¡¿Eh?!··
+¿Qué? ¿Qué ha pasado?↓
+
+—Ay, Tetsuo ha desaparecido…·…·· 
+La tía Kazuko y los demás también lo han visto.↓
+¡El tío Tetsuo se ha esfumado!
+--
+Se han quedado todos con la boca abierta…·…·· Pero ¿cómo…·…·?·↓
+¿Adónde se ha ido?··
+Donde estaba sentado solo queda la hoja…·…··
+--
+<8825>
+@acb3d
+<883e><4c0817>—Uf, perdonad.· No había manera, no salía ni a tiros.·· Y eso que yo suelo ir como un reloj.↓
+—¡Tío Tetsuo!··
+—¿Qué os pasa?·· ¿A qué viene esa cara…·…·?
+--
+—¡Tío Tetsuo, dime cómo has desaparecido!··
+¡Si aprendo a hacer eso, voy a ser el héroe del cole!↓
+<d716><5a>—¿Cómo? ··—El tío Tetsuo no entendía nada.↓
+—¡Pero si acabas de desaparecer, puf!
+--
+—Yo he estado todo el rato en el baño.··
+Entonces, ¿quién era el tío Tetsuo de hace un momento…·…·?·↓
+Si estaba ahí mismo.· ¿Nos ha engañado un tanuki?↓
+
+¿Es verdad que engañan a la gente?
+--
+¿O ha sido el fantasma de esta habitación?↓
+
+La noche avanza en silencio.
+--
+
+@acc3c
+<d616><5a>(Ajá, el tío Tetsuo está tramando algo otra vez.·· De pequeña siempre me andaba asustando…·…·)↓
+
+—Tío Tetsuo, tú estás tramando algo…·…·
+--
+—Vaya, qué lista te has vuelto, {N}.· Con lo bien que lo habíamos preparado Yoshio y yo para asustarte…·…··
+—¡Jo! ¡Qué rollo…·…·!··
+—¡Yoshio!··<4b95><8815><880f><9378>
+@acccf
+<d330><b009><4c0616>…·…·…·…·…·…·…·…·…·…··…·…·. —M…·…·, mmm…·…··
+—¡{N}! ¡{N}!·
+—¡Ah…·…·!
+--
+
+@accfa
+<8837><5a><d5>—¿Estás bien,·
+{N}…·…·?·
+—Tío Tetsuo…·…·.·· ¡Ah! ¿Y Yoshio?↓
+<4b05>—Bah, qué floja.·· Mira que desmayarse por una careta…
+--
+Yoshio, con una careta en la mano, se reía de mí.↓
+—¿Una careta…·…·? ··—dije. Yasuaki, con cara de apuro, me lo explicó:↓
+<4b12>—Es que hace poco me la pidió Yoshio.
+--
+Tengo un amigo que hace efectos de maquillaje, y le encargué una máscara terrorífica con su cara.↓
+Es esa.↓
+No me imaginaba que fuera a pasar esto.·· Lo siento mucho, {N}.↓
+Yasuaki cargaba con la culpa para proteger a Yoshio.
+--
+<4b16>—No, el culpable soy yo.· Yasuaki no tiene nada que ver.·· Perdóname, {N}…·…·.·· Tienes mala cara. ¿Quieres que lo dejemos por hoy?·{OPC}Dejarlo
+Seguir
+@ace1c
+<4c0900>—Será lo mejor.· Estás muy pálida, {N}.·· ¿Por qué no te echas un rato?··
+—¡Jo, jo, jo!··
+¡Qué rollo, qué rollo, qué rollo!
+--
+—¡Tú calla!· ¡Que luego ya hablaré yo contigo largo y tendido!··
+—¿Eeeh? ¿Tú, mamá?·
+¡Paso! ¡Tu cara sí que da miedo…·…·!↓
+—¡Eh! ¡Ven aquí!·
+¡Yoshio!
+--
+—¡Aaah! ··—…·…·Ay, qué escándalo.↓
+¿Por qué me habré preocupado por Yoshio, con lo mal que me cae?↓
+No sé en qué estaría pensando.
+--
+<d8>En fin.· Estoy cansada. Me voy a dormir…·…··↓
+
+@acf07
+Yasuaki ya ha contado su historia, así que por hoy me doy por satisfecha. 
+@acf1a
+Lo único que me da pena es no haber oído la historia de Yasuaki. Ya se la pediré cuando estemos los dos solos. 
+@acf40
+Buenas noches.
+--
+
+@acf49
+¡La rabia pudo conmigo y le pegué un puñetazo con toda mi alma!↓
+
+<8a0c><884b>
+@acf70
+<a13800><be502020><7715><e2>—¡Ugh! ··—¡Un dolor sordo me recorrió todo el brazo!↓
+
+Parecía que me lo hubiera roto yo.
+--
+Pero Kazama también había salido despedido y se retorcía en el suelo.↓
+(Ay…·…·.·· ¿Qué ha sido eso…·…·?·· Es como pegarle a un bloque de hierro)··
+Eso pensé.↓
+—E-eh, mirad…·…· ··—dijo uno de los nuestros.
+--
+Miré a Kazama.↓
+<884c><4e2f>—¡! ··—No me lo podía creer.↓
+¡Del golpe, el cuello se le había girado en una postura imposible!↓
+
+Tenía la cara mirando hacia la espalda.
+--
+Casi del todo hacia atrás.↓
+Y aun así seguía en el suelo, pataleando.↓
+¿Te lo puedes creer?··
+¡Qué aguante!↓
+
+Y no eran convulsiones.· Se movía como una cucaracha a la que le han echado insecticida.· Ponía los pelos de punta.
+--
+En ese momento me arrepentí en el alma.· ¡Había matado a un hombre!· Eso pensé.↓
+Bueno, todavía estaba vivo.· Pero de esa no salía, estaba claro.
+--
+¡Que el tiempo vuelva atrás!··
+¡Jamás volveré a cometer un error así!··
+Lo deseé con todas mis fuerzas.↓
+Tú me entiendes, ¿verdad, {N}?· Sabes cómo me sentía.↓
+…·…·Entonces se oyó un chisporroteo.
+--
+Aquel ruido me devolvió a la realidad.↓
+¿Qué hago? ¿Salgo corriendo?· ¿Tú qué harías, {N}?·{OPC}Huir
+Ayudar a Kazama
+@ad19d
+¡{N}, si haces eso, te detiene la policía!··
+Bueno, si no huyes, también.↓
+Pero te entiendo.· Yo también tenía ganas de salir corriendo.
+--
+Y no podía, del remordimiento.↓
+Pero lo que pasó a continuación hizo que todo eso diera igual.↓
+¿Qué crees que pasó?··
+¡Que Kazama· se puso de pie!
+--
+Del cuello retorcido le salían unos cables eléctricos.↓
+¡Y saltaban chispas!··
+¡Eso es! ¡No era humano!↓
+
+—…·…·CRRR·…·…· BIENVE·…·…·NIDOS·…· CRR·…·. QUÉ·…·…· BIEN·…· QUE HA·…·…·YÁIS·…·…·…
+--
+¡Era una voz rarísima, como la de los robots de las películas!↓
+
+Y entonces…·…··↓
+<8a0c><890d><931e><8b02><8852><691f1f1f2000200001><5b1f1f1f2000201070><7701><7709><7a>
+@ad2e4
+<933c><9403><9404><c0><af00><4d14><691f1f1f0020200001><5b1f1f1f0020201070><7701><7709><7a><6a00000030><5c00000018><5a>¡Kazama explotó!↓
+
+Por suerte, nadie resultó herido.↓
+—¡¿Qué ha sido eso?! ··—gritó uno, muy nervioso.· —…·…·¿Un robot?
+--
+¡Y justo entonces··
+se oyó un ruido al fondo de la posada!↓
+<882c>¡Venía alguien!··
+Qué apuro.↓
+Por mucho que hubiera explotado, se veía a la legua que el del suelo era Kazama.
+--
+Solo tenía un agujero enorme en la barriga.↓
+Los pasos se acercaban a la entrada.↓
+¡Qué hago! ¡Qué hago!··
+Y, a medida que se acercaban, empezó a oler muy raro.
+--
+Era un olor asqueroso, que se te metía en la nariz.· Como a pescado y a huevos podridos, todo junto.↓
+¡Pero no era momento para eso!··
+¡Había que largarse, y rápido!··
+Y entonces…
+--
+alguien nos gritó algo a todos.↓
+¿Qué crees que gritó?·{OPC}¡Corred!
+¡Hay que esconder el cadáver!
+@ad46a
+<8a0c>Eso. Uno de los nuestros gritó eso.↓
+¡Salimos todos disparados!··
+Dejamos hasta el equipaje.↓
+Y, en el instante en que pisamos la calle…<8826><8906><d8><5b1f1f1f2000200001><7701> ¡todo se llenó de una luz cegadora!
+--
+<7a>—¡Ah! ¿Qué es esa luz?··
+Conseguimos abrir los ojos y vimos una cosa que brillaba muchísimo.↓
+Sí. ¡Era un ovni!··
+¿Te lo puedes creer,·
+{N}?
+--
+Crees que es mentira, ¿a que sí?··
+¡Que no, {N}, que no!↓
+
+Nos quedamos allí plantados, con la boca abierta.· Tenía la mente en blanco.
+--
+Era como si el cerebro se me hubiera parado.↓
+Creía que llevábamos allí un buen rato, pero serían unos segundos.↓
+Entonces oímos detrás una especie de idioma muy raro.↓
+Nos volvimos a toda prisa.
+--
+<5b1f1f1f0010100001><7701><7a><5c00000010>
+@ad5bf
+Había un monstruo que medía por lo menos tres metros.↓
+Llevaba una especie de traje espacial plateado.↓
+La cabeza recordaba a la concha de un caracol gigante.↓
+Se veía a la legua que no era de este planeta.
+--
+Tenía que ser el extraterrestre del ovni.· Qué miedo, ¿no,··
+{N}?↓
+Y lo teníamos ahí delante.· Solo de acordarme me echo a temblar.
+--
+
+@ad66d
+¡El extraterrestre nos apuntó con una especie de pistola!↓
+
+¡Y se puso a gritar!··
+¡Aquello sí que era estar entre la espada y la pared!↓
+
+Había una peste tremenda.
+--
+Aquel olor, que te daba dolor de cabeza, venía de él.↓
+No sabíamos qué hacer.↓
+Para que no disparara, levantamos las manos.↓
+No íbamos a tirarnos encima de él.
+--
+¡Y entonces!·
+<8b02><881a><5b1f1f1f2000201070><7701><7a><5c00000018><b51070><5709><d418><da><b4><c0><d5><7a>¡Sentí una sacudida brutal en todo el cuerpo!↓
+
+¡Nos había disparado!··
+No me dio tiempo ni a gritar.↓
+Perdí el conocimiento al instante.↓
+…·…·…·…·…·…·…·…·…·…··…·…·
+--
+<4f3916>Cuando despertamos, estábamos tirados en la hierba.↓
+Al principio no sabía ni dónde.· Lo raro es que nos faltaban los recuerdos de un día entero.↓
+Intenté recordar qué hacía allí.
+--
+Pero, cada vez que lo intentaba, me entraba un dolor de cabeza terrible.· No había manera.↓
+Pregunté a los demás,· y tampoco se acordaban de nada.
+--
+Pero a ellos no les dolía la cabeza.↓
+¿Por qué solo me pasaba a mí?↓
+<8816><4a06>Ahora ya lo sé.· Con los días, los trozos de memoria se me fueron juntando.
+--
+Y así lo recordé todo.↓
+Seguro que después de aquello nos operaron para borrarnos la memoria.· Por eso no nos acordábamos.↓
+Pero lo mío les salió mal, y por eso pude recordarlo.
+--
+Aunque últimamente pienso que a lo mejor me la dejaron a propósito.↓
+Porque todavía hoy hay ratos que se me borran.· Me eligieron de conejillo de Indias, seguro.↓
+Y de vez en cuando me cogen…·…· y me hacen algo.
+--
+Ahora mismo lo oigo.· Una máquina funcionando dentro de mi cabeza.↓
+Igual hasta me están vigilando mientras os cuento esto.↓
+Solo de pensarlo me muero de miedo.↓
+Tú también ten cuidado, {N}.
+--
+A ti también te podrían secuestrar.· O a lo mejor ya lo han hecho.↓
+…·…·El tío Tetsuo está más serio que nunca.· Y no me quita ojo…·…··
+--
+<8a0c><8835><8906>
+@ad9d1
+<a13600><be502020><7715><e2>…·…·¿Uy? Ya me vuelven a pitar los oídos.↓
+Me pasa mucho últimamente…·…··↓
+No creo que tenga nada que ver con la historia del tío Tetsuo, ¿no…·…·?·↓
+Bah, es mejor no pensarlo.· Que siga otro.· A ver, le toca a…·…··
+--
+
+@ada3a
+Hum. Conque un tanuki…·…·· ¡Claro, un tanuki!· ¡Fue cosa del tanuki!↓
+
+<d617><5a>¡Juajajajá!· ¡Por fin he resuelto el misterio!↓
+Conque es verdad que engañan a la gente.
+--
+Son increíbles, los tanukis.· ¿Qué te ha parecido, {N}? Un misterio, ¿eh?··
+¡Juajajajajá!
+--
+
+@adaaa
+—No, estoy bien.· Sigamos con las historias de miedo…·…·↓
+—Vale…·…·.· Pero no hace falta que te fuerces.··
+—No, de verdad.· Vamos con el siguiente.· Le toca a…·…·
+--
+

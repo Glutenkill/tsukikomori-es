@@ -1,0 +1,659 @@
+@9633b
+Pero todos los montacargas dan un asco que no veas. 
+@96352
+Aaah, así que te gustan los ascensores, {N}.↓
+A mí también, un poco. Es que esa sensación de flotar es una gozada.↓
+Pero, por mucho que te gusten, no creo que haya nadie a quien le gusten los montacargas.
+--
+<d70c><5a>
+@963b2
+¿Los odias y aun así lo has elegido?·
+Pues les tienes que tener una manía… Pero manía de la buena.↓
+Eso de estar encerrada en un sitio tan pequeño, medio flotando…· Es que marea.↓
+Y, de todos, los peores son los montacargas.
+--
+
+@9641c
+¿En la tercera?·
+{N}…·…·, si no lo sabes, dilo y ya está.↓
+Y, si vas a preguntar por lo bajo, mejor a Yasuaki que a Yoshio.↓
+Lo normal es que «B3» sea el tercer sótano.
+--
+Pero aquello no era el tercer sótano de verdad. Si te fijabas bien, la «B» estaba torcida.↓
+Algún gracioso la había pintado al lado del «3» de la tercera planta. Nosotras trabajábamos en la cuarta, así que habíamos bajado un piso, como tocaba.
+--
+Al montacargas no le pasaba nada raro.↓
+Pero la alegría duró poco. No se podía entrar en la tienda. Estaba todo cerrado con llave.↓
+
+@9651a
+Así que no hubo más remedio que bajar en el montacargas hasta el último piso.
+--
+Los almacenes suelen estar por ahí.↓
+<4a0c>El último era el tercer sótano. En la pared de enfrente había un cartel como es debido que decía «B3».↓
+Ahora sí, el tercer sótano de verdad.
+--
+
+@96594
+¿Ni idea?·
+No contestes tan rápido, mujer. Piensa un poquito.↓
+¿Qué?·
+Di algo, aunque sea a boleo.{OPC}En la tercera
+En el tercer sótano
+Ni idea, de verdad
+@965d2
+¡Aaaah!·
+¡Déjalo!·
+¡Qué sosa eres!↓
+
+Con lo maja que eras antes. ¿De quién se te habrá pegado?
+--
+
+@9660b
+Lo normal es que «B3» sea el tercer sótano. ¿Te enteras?↓
+
+El montacargas nos había llevado de un tirón hasta el tercer sótano.
+--
+
+@96641
+¿En la tercera?·
+{N}, por muy perdida que estés, no le preguntes a Yoshio. Mejor a Yasuaki. 
+@96667
+¿Ves como lo sabías? No te hagas la tonta. Era el tercer sótano.↓
+Si es un cartel de lo más normal.
+--
+
+@9669e
+Eso, las piernas. Por más que buscáramos, no había ni una.↓
+Era una locura pretender encontrar algo en aquel almacén.↓
+Matsuo y yo ya estábamos hartas.
+--
+<4b24>—¿Lo dejamos…·…·? ··—dijo ella, que estaba reventada.↓
+—Sí ··—contesté yo, sin fuerzas.↓
+Estábamos molidas. Piernas no había, pero teníamos el resto. Según cómo lo colocáramos, se podía disimular.
+--
+El maniquí pesaba, aunque, como estaba incompleto, no tanto como yo creía.<8a23><4c0a00> Aun así, no estábamos para charlas y lo llevamos en silencio.↓
+Y entonces…·…·<b14ac8> detrás de nosotras empezó a oírse algo que se arrastraba. Ras, ras.
+--
+Si nos parábamos, el ruido se paraba.· Mirabas atrás y no se veía nada, de lo oscuro que estaba.· Echabas a andar, y otra vez.· Parecía que algo nos estaba siguiendo.
+--
+Matsuo también lo oía, creo, porque cada vez andaba más deprisa.↓
+Y yo también, claro.↓
+Pero el ruido, en vez de alejarse, estaba cada vez más cerca. Ras…·…· Ras…·…· Justo detrás.
+--
+¿Qué hacía?·
+Si estaba tan cerca, igual se veía algo…·…·
+--
+Pero darse la vuelta en un momento así podía ser peligroso…·…· No sabéis lo que me costó aguantarme la curiosidad.↓
+<8a0a>¡Y entonces…!↓
+
+<5124><a3><880f>—¡Aaaaaaah!<930f><890e>
+Matsuo chilló a mi lado.
+--
+Yo no era la única que se moría por mirar. Ella también era muy curiosa.↓
+Se había dado la vuelta. Y, al oírla gritar, me la di yo. Y allí…·…·
+--
+<da><d0><5128><a3><8824>había un hombre tirado en el suelo. 
+@96917
+¡No tenía nada de cintura para abajo, y venía hacia nosotras arrastrándose con los brazos!↓
+
+Salimos las dos corriendo. La puerta estaba ahí mismo, pero no llegábamos nunca. El maniquí lo habíamos soltado sin darnos ni cuenta.
+--
+Yo sentía ya sus manos en los tobillos. Pero, no sé cómo, llegamos a la puerta.↓
+Todavía no estábamos a salvo. Seguíamos en el sótano…·…·
+--
+¡Había que salir de allí cuanto antes!↓
+
+Teníamos dos opciones. ¿Cuál te parece más segura?·{OPC}La escalera
+El montacargas
+@969e6
+Bueno, eso si está en la planta. Pero te lo doy por bueno. Porque el nuestro seguía en el rellano.
+--
+¡Y con la puerta abierta!·
+¡Si nos metíamos ahí…·…·!·
+Justo entonces me agarraron del tobillo y me caí.<890a><4e0a> Miré, y era el hombre, que me tenía bien sujeta.↓
+—Mis piernas…·…·, mis piernas…·…· —decía, y no me soltaba.
+--
+Sin pensarlo, le grité:
+—¡Pero qué dices! ¡Esta pierna es mía!↓
+Y ya de paso le pegué un pellizco con toda mi alma.
+--
+¡Bien, me soltó!·
+<4c0b00>Aproveché para saltar dentro del montacargas.↓
+Matsuo se había quedado atrás, así que tiré de su brazo. Y entonces…·…·
+<4a0c>—¡Ay! —Pegó un gritito y se cayó ella.
+--
+Aquel tío no nos quería dejar marchar. Ahora la tenía agarrada a ella.↓
+—Mis piernas…·…·
+Si yo tiraba de Matsuo, venía él detrás. ¿Y ahora qué…·…·?
+--
+Lo único que pude hacer fue sujetarla para que no se la llevara.↓
+Estaba pálida y tenía la cara desencajada del dolor. ¡Así no íbamos a ninguna parte!↓
+
+<8a10><e50b><8847>En eso estaba pensando cuando se cerró la puerta.
+--
+<882d>Le pilló la mano y dejó de moverse. Nosotras nos caímos de culo, pero por fin nos había soltado.↓
+<8846>Y el montacargas empezó a subir con la mano enganchada. Por la rendija se le oía gemir.
+--
+Cuando dejamos de oírlo, el brazo se enganchó con algo y se cayó fuera.↓
+Por fin pudimos respirar. Pero no decíamos nada.↓
+Supongo que las dos pensábamos lo mismo: que aquello no podía ser real.
+--
+Pero en los tobillos teníamos la marca roja de una mano enorme.<4c0024><8835> —¡Ay!·
+<8803>De pronto, Matsuo se agachó, sujetándose el tobillo.↓
+De la marca le salía sangre.
+--
+—¡Me duele! —Se retorcía, apretándose la herida.↓
+Le dolería una barbaridad, porque empezó a rascarse.↓
+—¡Me duele! ¡Me duele!·
+Tenía los dedos rojos de sangre y se arrancaba la carne a trozos. Hasta a mí me dio un escalofrío.
+--
+
+@96d5e
+Las paredes y el suelo estaban llenos de salpicaduras de su sangre.↓
+Al final se golpeaba los brazos, las piernas y la cabeza contra la pared. Supongo que para tapar un dolor con otro…·…·↓
+Y cuando, entre el cansancio y la sangre que había perdido, ya casi no se movía…·…·
+--
+<8841><c903><770b>el montacargas pegó una sacudida y se paró.↓
+¿Habíamos llegado a alguna planta?·
+La puerta se abrió de golpe.↓
+<8847><5b0000002000209010><7701><d8><7a><b6>Al otro lado no se veía nada. Todo negro.
+--
+Nada más ver aquel agujero negro,
+<4e24>—¡Hiiiiii! —Matsuo, que estaba encogida en el suelo, pegó un chillido y se tiró de cabeza a la oscuridad.↓
+Desapareció en un segundo.
+--
+<5710><4c0b00><5a><8847>En cuanto la oscuridad se la tragó, la puerta se cerró y el montacargas arrancó otra vez. Fue tan rápido que no pude mover ni un dedo.↓
+<8835>Otra sacudida, y volvió a pararse.
+--
+
+@96ef6
+Eso. El montacargas es rápido, sí, pero, si no está ahí, la has fastidiado.↓
+No teníamos tiempo de esperarlo. Así que nos lanzamos escaleras arriba.↓
+Arriba…·…·, más arriba…·…·
+--
+Subíamos sin parar. Por mucho que corriéramos, parecía que nos iba a alcanzar.↓
+Pero la escalera no se acababa nunca. Ya sé que salíamos de un sótano, pero aquello no era un rascacielos…·…·
+--
+<4e24>Matsuo y yo no podíamos ni con el alma. Más que correr, subíamos agarradas a la barandilla.↓
+Con todo lo que habíamos corrido, ya estaríamos a salvo, ¿no…·…·?·
+Eso pensé.
+--
+¡Y en ese momento…!
+<880f><cd00>—¡Aaaaaaaah!<931e><ce>
+Matsuo se cayó por la escalera.↓
+Alargué la mano. Llegué a tocarla, pero se me escapó.↓
+<c801><5706><4b0a><5a>Y yo también pisé en falso y rodé escaleras abajo.
+--
+¡Me voy a estampar!·
+Eso pensé, pero el golpe no llegaba. Seguía cayendo y cayendo.↓
+Si caigo así, ¿adónde iré a parar?·
+Me daba tiempo hasta de pensar en eso.
+--
+<d70b><5a>Es que yo soy de las que disfrutan con los líos.↓
+Pues tampoco está mal seguir así, me dije. Y entonces…
+«¡A ti no te quiero!»,·
+dijo una voz, y reboté contra una pared invisible.
+--
+<4c0c00>De golpe, todo se deformó, y me encontré sentada en un sitio conocido.↓
+Era el rellano de la planta donde habíamos empezado a trabajar.↓
+Me dolían la espalda y los riñones. ¿Sería del golpe contra la pared?
+--
+Matsuo no estaba. ¿Se la habrían llevado otra vez al almacén? ¿O habría caído en otro sitio…·…·?{OPC}Ir a buscarla al almacén
+Volver a la tienda
+@9717f
+Me preocupaba Matsuo, claro, pero no tenía ninguna gana de volver a bajar.↓
+
+@9719e
+¡Pero qué dices!·
+Si llego a hacer eso, a saber cómo habría acabado.↓
+Yo ni volví al almacén ni a la tienda. Me fui directa a casa. Me preocupaba Matsuo, sí, pero lo primero soy yo. No me iba a jugar el cuello por ella.
+--
+<d70b>Todo lo que hago, lo hago por mí.↓
+<882f>Sigue desaparecida. Seguro que a ella sí la querían.
+--
+Todavía andará por esos almacenes, digo yo.·
+<4a0d>Lo más probable es que esté en el sótano.↓
+Tú también pareces de las que gustan, {N}. Ten cuidado.↓
+<4a06>Mira, si hubieras sido tú, sí que habría ido a buscarte.
+--
+Tranquila, que somos familia.↓
+Tú no vas a desaparecer como Matsuo. ¿Contenta?↓
+
+…·…·Pues ya está. ¿Quién va ahora…·…·…·…·?
+--
+
+@972cd
+<8849>—¡Aaaaaah!<9328>
+Gritamos las dos a la vez.↓
+¡El suelo del almacén estaba lleno de cabezas cortadas!
+<8801><9320>O eso me pareció.<92><8800> Hasta yo me quedé paralizada un momento. Matsuo cerró los ojos con fuerza y se agachó allí mismo.
+--
+Igual es que le fallaron las piernas.↓
+Estuvimos así unos minutos, sin movernos.↓
+Luego los ojos se te acostumbran, y fui viendo lo que había.
+--
+<a10d44><d3e0><a4>Aquello parecía el pie de una guillotina. Pero lo que rodaba por el suelo eran cabezas de maniquí.↓
+«Bah, vaya cosa». Esa cara estáis poniendo.↓
+Pues sí, comparado con una cabeza de verdad,
+«vaya cosa».· Pero las de maniquí también dan lo suyo.
+--
+Tienen una cara tan realista y a la vez tan falsa… Y esos ojos que sonríen, con un brillo tan raro.↓
+¿No parecen seres de otro planeta que se hacen pasar por personas?·
+Pues imaginaos un montón de cabezas de esas, rodando por ahí.
+--
+Con los fluorescentes medio fundidos, parpadeando, ni Matsuo ni yo queríamos quedarnos.↓
+Si no me apetecía ni dar un paso, ¡como para ponerme a buscar maniquíes!·
+Así que fuimos a cerrar la puerta sin entrar.
+--
+Y entonces…·…·
+<4b24>—¿Ah…·…·…·…·? —murmuró Matsuo.↓
+Pero, con el ruido de la puerta al cerrarse, no lo oí bien.
+--
+Ella parecía hablar sola. No esperaba que le contestara.↓
+<d5><4c0c00>Así que no le di importancia y decidimos subir.↓
+Por suerte, el montacargas seguía allí. Nos metimos.
+--
+<8847><4a0b><8846>Tardó tanto como a la bajada. ¿Hasta dónde pensaba subir?↓
+Ya empezaba a creer que nos habíamos quedado encerradas…·…· cuando<8848> se paró.↓
+<8847>Sonó un «tilín», se abrió la puerta…·…·
+--
+Era la azotea. En la pared ponía bien clara una «R».· Dicen que la puerta de la azotea es la que más cierran, así que no tenía ninguna esperanza de salir.
+--
+<4a0c>Por eso me sorprendió tanto que se abriera.↓
+—Vaya birria de seguridad.·
+Lo dije, pero yo estaba emocionadísima.↓
+Como no había podido ver las otras plantas, pensaba explorar la azotea a gusto.↓
+<5401000301><e527><8826><7a><5a>Al abrir entró una ráfaga de aire helado.
+--
+<8840>Donde estábamos antes tampoco hacía calor, pero una azotea en una noche de diciembre es para congelarse.↓
+No podía ser tan tarde, pero N parecía dormida. No se veía ni una casa con luz, ni una farola.
+--
+Miré al cielo…·…· Estaba nublado. Ni luna ni estrellas.↓
+—Pues no es tan divertido como yo creía.·
+<4e24>—Ya…·…·…·…·
+Matsuo asentía, medio ausente. Seguiría dándole vueltas al almacén.
+--
+¿Qué habría visto allí?·
+Pero, por mucho que lo pensara, me aburría igual, así que dije:
+—Está refrescando. ¿Nos vamos?↓
+Y entonces…·…·
+—¡Ah!
+--
+Matsuo pegó un grito.↓
+Señalaba un punto del cielo:
+—¡Por ahí acaba de pasar algo!↓
+Yo también miré…·…·· ¿Dónde…·…·?·
+¿Dónde…·…·?·
+¿Dónde…·…·? ¡Ah!·
+¡Ahí!
+--
+Algo cruzó por delante de nosotras a toda velocidad. —¿Qué es eso?·
+—…·…·…·…·
+Matsuo no me contestó. Tenía la vista clavada en un punto. De repente estiró el brazo, y al momento tenía en la mano una cosa que se movía.
+--
+¡Era…·…· una cabeza humana!
+<8815><9337>La había agarrado por el pelo. La cabeza gruñía y se retorcía.↓
+—¡Ay…·…·!·
+Matsuo no se esperaba que fuera eso, y la soltó enseguida.
+--
+<4b0d><8806>La cabeza volvió a elevarse y se puso a volar despacio a nuestro alrededor.↓
+En cuanto nos movíamos un poco, se nos plantaba delante, como amenazándonos. No nos podíamos ni ir de allí.
+--
+Y empezaron a llegar más: dos, tres, cuatro…·…·↓
+En un momento estábamos rodeadas de cabezas. Y ahí ya se le notó que era una chica.↓
+Matsuo temblaba, muerta de miedo, agarrada a mi espalda.
+--
+Yo me puse delante para protegerla y les aguanté la mirada.↓
+Es como en cualquier pelea. Aunque no sé si tú entiendes de eso, {N}.
+--
+¿Te has peleado alguna vez?·
+No hace falta que fuera nada del otro mundo.{OPC}Sí
+No
+@9798a
+Anda, pues sí. Entonces ya sabes de qué va. Casi siempre pierde el primero que aparta la vista.↓
+
+@979b7
+No me iba a poner a buscar pelea con unas cabezas. Pero, si me buscan, me encuentran.↓
+Eso sí, solo si voy a ganar.
+--
+La verdad es que nunca me había peleado con una cabeza, así que no tenía ni idea de qué hacer.↓
+No sé cuánto rato estuvimos mirándonos…·…·↓
+<4b24>—Antes…·…·, en el almacén, también había…·…· —me llegó la voz temblorosa de Matsuo.
+--
+¿En el almacén…·…·?·
+<4c0044>¡¿Las cabezas de los maniquíes?!↓
+
+Al pensarlo, aparté la vista sin querer. Cuando me di cuenta, ya era tarde.↓
+<5401000301><4b39><5a>Justo delante de mí brillaban los ojos de una de ellas. Unos ojos que no sonreían.
+--
+Aquel brillo me tenía atrapada…·…· 
+@97ac9
+Fue un descuido de nada, pero lo aprovecharon. Se nos echaron todas encima.↓
+Nos mordían los brazos y las piernas sin piedad. Matsuo y yo dábamos manotazos a ciegas para abrirnos paso.
+--
+Pero así no las íbamos a espantar. Yo no podía ni abrir los ojos. Me encogí allí mismo.↓
+No veía nada, así que agucé los otros sentidos.
+--
+Entonces…
+<a024><a3><b10f0c>«¡Nooooooo!»<9319> Se oyó un chillido y pasó una ráfaga de viento.↓
+Bueno, a mí me lo pareció, porque tenía los ojos cerrados. La ráfaga era Matsuo.
+--
+<4c1b00>Había echado a correr para librarse de las cabezas, saltó la verja y se tiró al vacío, a la noche de diciembre. Yo no lo vi, claro.↓
+Solo pude abrir los ojos y moverme cuando las cabezas levantaron el vuelo detrás de ella.
+--
+Daban vueltas por encima de los almacenes, como cuervos alrededor de la comida.↓
+<5401000301><4a27><5a>Corrí a la verja y miré abajo. Estaba todo negro y no se veía nada, claro.
+--
+Pero, de donde debía de haber caído, empezó a subir flotando una cosa redonda. —¡…·…·!·
+<a10025><a3><8808>Era la cabeza de Matsuo.
+--
+Tenía la cara deformada por el golpe, y por la nuca le asomaba algo amarillo. El cuello estaba cortado de mala manera, y del borde desgarrado goteaba sangre.↓
+Cada vez que soplaba el viento, se le movía la melena.↓
+
+@97d3c
+Se me acercó, llorando a lágrima viva.
+--
+—Yukari, ¿por qué…·…·?· ¿Por qué ha tenido que pasar esto?·
+A mí qué me preguntas.↓
+—¡Y yo qué sé!· ¡Cómo lo voy a saber!·
+Matsuo puso cara de pena…·…·,
+--
+
+@97dab
+murmuró algo y empezó a elevarse. Lo dijo tan bajito que no la oí. Pero creo que se estaba despidiendo.↓
+Miré al cielo. Todavía volaban por allí montones de cabezas. La suya se unió a ellas y desapareció entre las nubes.
+--
+<8aa0><d380><a1060a><d5><a4>No se ha vuelto a saber de su cabeza.↓
+El cuerpo lo encontraron enseguida los de seguridad, y quedó como un suicidio. La cabeza no estaba, claro. Si se había ido volando…
+--
+<4c0d00>Ah, por cierto. Hace mucho hubo unos asesinatos horribles en ese almacén.↓
+<9f34><be402020><c802><7715><a2><882f>El guardia que se encargaba de aquello no estaba bien de la cabeza. Creía que todas las mujeres se reían de él. Por lo visto, le habían dado calabazas y no lo superó.
+--
+Al principio se desahogaba destrozando maniquíes viejos. Pero luego empezó a llevarse allí a clientas y a dependientas para matarlas.↓
+Era otra época, y solo había un guardia. Por eso tardaron tanto en descubrirlo.
+--
+Cuando entró la policía, había trozos de cadáveres podridos por todas partes y un hedor que tiraba de espaldas.↓
+Después de aquello, llevaron a alguien a purificarlo y lo cerraron.
+--
+Rellenaron de hormigón el tercer sótano entero, así que nosotras no podíamos haber entrado. Qué cosa más rara.↓
+Total, que ni siquiera sé si las cabezas que vi eran de persona o de maniquí…·…·↓
+Ah, y otra cosa…
+--
+<a1060a><c0><a4>Hace nada dijeron en las noticias que un chico de no sé qué instituto se había tirado al tren…·…· Y al cuerpo también le faltaba la cabeza.↓
+La policía todavía la estará buscando.
+--
+¿La encontrarán? A mí me haría más gracia que no.↓
+<d0><7901><5125><7a><5509b00001><e3><5a><d70b><5a>Igual está con Matsuo…·…· Uno se lo imagina, ¿no? En fin, me da igual.↓
+Pues ya está. ¿Quién va ahora?
+--
+
+@980c6
+¿Seguro?·
+Bueno, si tú lo dices, te creo.↓
+En una pelea, casi siempre pierde el primero que aparta la vista. Hay quien sabe aprovecharlo, pero eso no es para novatos.
+--
+
+@98111
+Se me nubló la vista de golpe. 
+@9811d
+—Yukari, Yukari…·…·
+Matsuo me llamaba.↓
+Uf, creo que me había desmayado.↓
+—Yukari.·
+¿Qué le pasaba? Parecía que lloraba…·…·
+--
+
+@9815e
+Abrí los ojos despacio.↓
+Todavía era de noche. No habría pasado tanto tiempo.
+--
+Las cabezas ya no estaban. Solo estaba Matsuo, encogida a mi lado, llorando.↓
+—¿Qué te pasa, Matsuo?·
+Ella levantó la cabeza.
+--
+<4c0025><cd00>—¡…!<ce><8824><932d>
+¡No tenía cuerpo!
+--
+<8808>Del cuello para abajo no había nada.↓
+Tenía el cuello cortado limpiamente, y detrás se le movía la melena. 
+@9821b
+—Mira…·…· —dijo, y volvió los ojos.<5401000301><4c270a><5a> Allí había una mujer.↓
+—¡¿Quién…·…·?!·
+No la conocía de nada. Pero la ropa sí que me sonaba…·…·
+--
+Cuando me miró, puso una sonrisa como pegada a la cara y se perdió en la oscuridad.↓
+<4c0025>—Ese cuerpo es mío…·…· —murmuró la cabeza de Matsuo.· Y empezó a elevarse.
+--
+Miré al cielo y había un montón de cabezas volando. La suya se unió a ellas y desapareció entre las nubes.↓
+<8aa0><5401000301><4c2700><5a>Claro…·…·, aquella mujer llevaba el cuerpo de Matsuo…·…·. Por eso me sonaba.
+--
+Al final no me enteré de qué eran aquellas cabezas. Ni si tenían algo que ver con las de los maniquíes del almacén.
+--
+A la mujer no la he vuelto a ver.↓
+<4a0c>El guardia me dijo que nunca había oído hablar de ningún tercer sótano. No existía.↓
+Por mucho que buscáramos, solo había dos. Más abajo no se podía ir.
+--
+En los botones del montacargas tampoco había ningún «B3».↓
+Matsuo consta como desaparecida.<4a0d> Yo creo que, si pudiéramos entrar en aquel almacén, encontraríamos alguna pista.
+--
+Pero estaría en otra dimensión, digo yo.·
+Por lo visto, esos espacios raros aparecen en muchos sitios.↓
+
+¡¿Eh?!·
+¿Matsuo?·
+Ah, sí. Lo que os voy a decir ahora, grabáoslo bien.
+--
+<a10025><a3><b12fa0>Dicen que su cabeza se le aparece a quien escucha esta historia.↓
+Y le dice: «Dame tu cuerpo».· Se la he contado a unos cuantos, y a todos se les ha aparecido y se han llevado un susto de muerte. Uno se cayó por la ventana de un segundo piso al escapar.
+--
+La herida no fue gran cosa. Lo peor fue el trauma.↓
+Dice que la cabeza de Matsuo
+gritó: «¡Un cuerpo herido no lo quiero!»,· y se marchó volando.
+--
+Desde entonces, siempre añado esto al final.↓
+Cuando la cabeza se os aparezca y os diga: «Dame tu cuerpo»,· tenéis que contestar:↓
+«Mi cuerpo está lleno de heridas.· Tengo un tobillo torcido y un brazo roto».
+--
+¿Entendido?·
+Que esto me lo contó el único que la vio y vivió para contarlo.· Ah, ¿no os lo había dicho?·
+Pues eso. A todos los demás que escucharon la historia ya los han enterrado.
+--
+Casi todos se cayeron de algún sitio alto o se tiraron a la carretera. Estarían huyendo de la cabeza, supongo.↓
+
+<4c060a>Tranquilos, que si os acordáis de la frase no pasa nada.· Creo.↓
+Pues ya está. Venga, el siguiente.
+--
+
+@98609
+Fuimos por las escaleras mecánicas. Era lo que teníamos más a mano. Como estaban paradas, servían igual para subir que para bajar.↓
+Bajamos una planta y era la de los juguetes. Muñecas, robots, maquetas… Un montón de cosas que hacía siglos que no veía.
+--
+Pero de noche no tiene nada que ver con verlo de día. Hasta el peluche más mono parece un bicho vivo.↓
+Con el reflejo de la luz de emergencia, es como si le brillaran los ojos.
+--
+Íbamos andando sin hacer ruido.<4e0a> Y entonces…·…·↓
+<8a19>«Tap, tap, tap, tap…·…·…·…·». Se oía correr a alguien.↓
+Eran unos pasitos muy pequeños.
+--
+«Tap, tap, tap, tap…·…·…·…·». Se oían de verdad. Nos miramos para asegurarnos. No eran imaginaciones.↓
+Los pasos pararon, y entonces se oyó una vocecita.
+--
+«¿Ya estáis?».· «¡Todavía nooo!».·
+Eran voces de niños jugando al escondite.↓
+<d70d>Y otra vez los pasos…·…· No se veía nada, pero era como si varios críos corrieran a nuestro alrededor.
+--
+«¿Ya estáis?».·
+Esas voces y esos pasos no eran de nadie vivo. Tenían que ser fantasmas, o algo por el estilo.↓
+«¿Ya estáis? ¿Ya estáis?».·
+Los pasos habían parado. Solo se oía el eco del que la ligaba, esperando que le contestaran.
+--
+Nosotras no huimos. Nos quedamos escuchando. La voz era cada vez más fuerte y retumbaba por toda la planta.↓
+Pero lo raro es que los otros niños no contestaban.↓
+Solo se oía
+«¿Ya estáis?».· al que la ligaba.
+--
+Y por eso, sin querer, se le escapó la respuesta. A mí no, ¿eh? A la otra persona…·…· A ver, ¿con quién iba yo?↓
+
+Bueno, a quien iba conmigo se le escapó: «Ya estamos».·
+--
+Creería que lo había dicho muy bajito. Pero al niño le llegó perfectamente. Porque lo que vi entonces…·…·↓
+
+
+@988bb
+Tenía los ojos como platos, y la oscuridad envolvía su cuerpo…·…· De detrás salían brazos negros, muchísimos, que se le iban enroscando hasta taparlo entero.
+--
+Parecían hormigas encima de la comida. Y luego se fundió con la oscuridad y desapareció. 
+@98921
+En un segundo.↓
+<4e0d>Me quedé sola. Por encima de mi cabeza daban vueltas las risas de los niños.↓
+Al rato se apagaron también…·…·
+--
+Volví corriendo por donde habíamos venido. Subí las escaleras mecánicas a buscar a los otros dos, que tenían que estar trabajando.↓
+<e72327><8800>Pero allí solo había uno…·…·: el encargado. Estaba nerviosísimo y respiraba muy fuerte.
+--
+Al verme pareció tranquilizarse un poco.↓
+—Yukari, ¿estás sola?·
+—¿Y usted? ¿Por qué está solo?·
+—Es que…·…·
+No quiso contestar y se calló.
+--
+—¿No me digas que…·…·? —Solo le salió eso. Yo asentí sin decir nada.↓
+—Ya…·…·…·…· —dijo, y volvió a callarse.↓
+Las risas de los niños nos pasaron por encima.
+--
+<8a78><4c060a>De los dos que se tragó la oscuridad no se supo más. Unos dicen que se fugaron juntos; otros, que se suicidaron. Todo mentira.↓
+Se los llevaron los espíritus.
+--
+¿Qué, {N}? ¿Tú crees que hoy en día todavía pasan esas cosas?·{OPC}Sí
+No
+@98ab6
+Aaah, vale. Pues os cuento una cosa más.<b12fa0><4c0027> Al encargado, que se llamaba Miyamoto, lo detuvieron después por asesinato.↓
+Por lo visto mataba a gente y escondía los cadáveres dentro de los maniquíes.
+--
+En los maniquíes de los almacenes T encontraron unos cuantos.↓
+Aquella noche…·…·, es verdad que no me quiso contestar. Así que yo no sé qué pasó en la planta de arriba.
+--
+
+@98b52
+Lo que vi yo fue cosa de espíritus. Pero me parece que lo de arriba fue un asesinato de los sangrientos.↓
+Aunque lo de los espíritus es más romántico, ¿no crees?·
+--
+<4e0b>Bueno, tú quédate con lo que quieras, {N}.↓
+…·…·Pues ya está. ¿Quién va ahora…·…·…·…·?
+--
+
+@98bbf
+Tan inocente como siempre. A mí eso de ti me gusta.↓
+La gente que se lo cree todo es adorable.↓
+Que no digo que sea mentira, ¿eh? Se los llevaron los espíritus de verdad.
+--
+Si quieres, un día te llevo. Esos almacenes son famosos entre los que buscan fantasmas.↓
+Un día de estos.↓
+…·…·¿Os ha valido esta historia?·
+Pues venga, el siguiente.
+--
+
+@98c40
+Es lo más rápido, sí. Yo se lo grité sin pensar.↓
+—¡Matsuo, mira detrás de ti!↓
+Pero me equivoqué.
+--
+Se dio la vuelta, vio todas aquellas manos y se le fue la olla. Empezó a correr por el almacén, dando golpes con el brazo del maniquí.↓
+Yo me quedé tan pasmada de verla así que no reaccioné a tiempo.
+--
+Cuando me di cuenta, una mano me tenía agarrada del hombro.↓
+Y Matsuo estaba en el suelo, sujeta por un montón de ellas.↓
+Estuvimos así horas. Hasta que los otros, preocupados, vinieron a buscarnos con un guardia.
+--
+<8aa0><a10d00><c0><a2>Bueno, nos salvamos. Pero resulta que aquel almacén llevaba muchísimo tiempo cerrado.↓
+Corrían toda clase de rumores: que si se había muerto gente, que si desaparecían cosas…↓
+Por eso lo tenían cerrado a cal y canto.
+--
+Pero allí no había ninguna cerradura. Qué raro todo.↓
+Eso sí, el guardia dijo: «Otra vez…·…·».↓
+Ja, o sea que pasa a menudo.
+--
+<b12fa0><4c0024>Ahora Matsuo está perfectamente, pero se queja de que le duelen mucho los hombros.↓
+Como ella no las ve, cree que son contracturas. Pero aquello tiene que pesar un montón. Lleva un cargamento encima.
+--
+<d0><5509b00001><4e31><5a>Yo le veo un montón de manos en los hombros. Y a mí ya me cansa llevar una sola…·…· Pues sí. Desde aquel día me tiene agarrada del hombro.
+--
+<4c060c>¿No la veis?·
+Miradme bien el hombro.↓
+¿Qué?·
+¿Creéis que es una mano humana?↓
+
+Tiene un brillo como de maniquí.
+--
+Bah, me da igual. Total, va a pesar lo mismo.↓
+Uf, cómo me duele el hombro.<d70a> …·…·¿Os ha valido esta historia?↓
+
+Pues ya está. Venga, el siguiente.
+--
+
+@98ee9
+Lógico. Es que ya me tenía harta.↓
+Le solté la mano y salí disparada.↓
+Yo sola iba mucho más rápido. Llegué a la puerta del almacén como si nada.
+--
+Detrás de mí había un silencio que daba grima. Quería saber qué estaba haciendo Matsuo, pero no me atreví a mirar.↓
+<4a0c>El montacargas seguía en el rellano.
+--
+¡Y con la puerta abierta!·
+¡Si me metía ahí…·…·!·
+Y justo entonces…
+<880f>«¡Aaaaaaaaah!».·<931e> ¡Un grito espantoso!↓
+
+<4a0b>Salté dentro del montacargas y cerré la puerta<8847>.
+--
+Mientras se cerraba, vi un montón de manos moviéndose en el aire, como si nadaran.↓
+<8846>El montacargas arrancó, y por fin pude respirar.
+--
+Me sentía un poco culpable por haber dejado allí a Matsuo. Pero se lo había buscado ella, así que tampoco me arrepentía. 
+@99061
+Cuando se abrió la puerta, allí estaba Matsuo. Era la planta donde habíamos empezado a trabajar.↓
+¿Qué hace esta aquí…·…·?·
+Eso pensé.↓
+Era imposible que hubiera salido antes que yo.
+--
+Me miraba fijamente, con cara de pena, y me dijo:
+—¿Es que te caigo mal…·…·? —como echándomelo en cara.↓
+Hasta entonces no me caía tan mal.↓
+Pero, vamos, es que a mí la gente que pregunta
+«¿Te caigo mal?».· ¡me cae fatal!
+--
+Así que se lo dije bien claro. «Sí».↓
+<5709><d460><e8><d9><e9>Y ella se echó a llorar y desapareció.↓
+Era un fantasma.<4a0d> Seguro que se había muerto en el almacén.
+--
+Pero, como el cuerpo no apareció, nadie me cree. Y, si insisto mucho, igual sospechan de mí, ¿no?·
+La busqué con los guardias y con los otros dos, pero no estaba.
+--
+Y lo raro es que en esos almacenes no hay tercer sótano. Desde que los construyeron, solo ha habido dos.↓
+<4c060c>Entonces, ¿dónde nos habíamos metido?↓
+Matsuo sigue desaparecida.
+--
+A veces me da la impresión de que me mira…·…· Bueno, a mí qué.↓
+<d70a>…·…·¿Vale con esto?·
+Pues ya está. ¿Quién va ahora?
+--
+
+@99226
+Allí estaban los otros dos. Como tardábamos tanto, iban a salir a buscarnos.↓
+<4a0b>Llamamos a un guardia y bajamos todos juntos. Pero él decía que nunca había oído hablar de ningún tercer sótano.
+--
+Que no existía, vamos.<b12fa0> Por mucho que buscáramos, solo había dos. Más abajo no se podía ir.↓
+En los botones del montacargas tampoco había ningún «B3».↓
+Matsuo sigue desaparecida.
+--
+<4a0d>Como no podemos entrar en aquel almacén, no tenemos ni una pista.↓
+Estaría en otra dimensión, digo yo.·
+Por lo visto, esos espacios raros aparecen en muchos sitios.
+--
+En un pueblo como este, dirían que se la llevaron los espíritus. Suena mucho mejor que «desaparecida».↓
+A partir de ahora lo voy a contar así.
+--
+<4c060d>«A una chica que conozco se la llevaron los espíritus».· Tal cual.↓
+<d70b>Pues ya está. ¿Quién va ahora?
+--
+

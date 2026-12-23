@@ -1,0 +1,6 @@
+*.sfc
+*.smc
+*.srm
+__pycache__/
+build/
+rom/

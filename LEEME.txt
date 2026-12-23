@@ -1,11 +1,11 @@
-TSUKIKOMORI (Super Famicom, 1996) - Traducción al español - Beta 1
+TSUKIKOMORI (Super Famicom, 1996) - Traducción al español - Beta 4
 Traducción: Glutenkill
 Juego original: Pandora Box / Banpresto
 
 CÓMO APLICARLA
   Parche BPS (Floating IPS, beat, o el parcheador de tu emulador).
   ROM base: Tsukikomori (Japan).sfc, 4 MB, sin cabecera, CRC32 41ADF18F
-  Resultado: 8 MB (ExHiROM), CRC32 5E379B35
+  Resultado: 8 MB (ExHiROM), CRC32 33A7F55F
 
 EMULADORES
   Probada en snes9x (libretro), snes9x2010 y snes9x2005.
@@ -15,12 +15,14 @@ EMULADORES
 
 QUÉ ESTÁ TRADUCIDO
   - Prólogo, menús, ajustes, guardado, carga, borrado, elección de narrador.
-  - Historia de Yasuaki Sanada (segmento 1), con todas sus ramas.
+  - La primera y la segunda historia de la noche con los seis narradores
+    (segmentos 1 a 12),
+    con todas sus ramas: Yasuaki, Kazuko, Tetsuo, Yukari, Masami y Yoshio.
+  - Logotipo del título y créditos finales completos.
   - Teclado latino para el nombre (hasta 8 letras).
 
 QUÉ FALTA
-  - El resto de historias (segmentos 2 a 48). Salen en japonés, en horizontal.
-  - Logotipo del título (se añade el nombre romanizado) y créditos finales.
+  - El resto de historias (segmentos 13 a 48). Salen en japonés, en horizontal.
 
 PARA SEGUIR (carpeta del proyecto)
   rom/jp.sfc            poner aquí la ROM japonesa
@@ -29,6 +31,12 @@ PARA SEGUIR (carpeta del proyecto)
   guion/*.txt           textos en español, por dirección (@xxxxx)
   motor.asm             motor horizontal proporcional (asar)
   tools/parches.py      cambios en el guion de los menús
+  tools/arte.py         dibuja logotipo y rótulos (ejecutar antes de build.py)
+  tools/gfx.py          formato gráfico del juego: descompresor y compresor
   tools/build.py        compila todo; tools/bps.py crea el parche
   Códigos: · pausa   ↓ espera botón   -- página   {N} nombre   {A} apellido
            {OPC} opciones   <hex> comando del guion (no tocar)
+
+NOMBRES DE LOS CRÉDITOS
+  Pasados del japonés a letras latinas sin lista oficial. Un mismo kanji puede
+  leerse de varias maneras, así que alguno puede no ser exacto.

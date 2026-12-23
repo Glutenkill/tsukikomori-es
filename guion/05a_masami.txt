@@ -1,0 +1,277 @@
+@9957d
+De modo que empiezo yo.· Bien…·…· Como sabes, {N}, soy enfermera.↓
+Entre atender a los pacientes y encargarme de los medicamentos, no paro ni un momento. Es un trabajo duro.· Pero a mí no me pesa en absoluto.
+--
+Me basta con ver la cara de alegría de un paciente para sentirme recompensada.↓
+Por esa cara pongo todo mi empeño.· <d711><5a>…·…·Sin embargo, a veces la medicina no alcanza, y el paciente muere.↓
+Esto sucedió hace tiempo, cuando yo todavía estaba en prácticas.
+--
+<4c1800><8837>Era un hospital grande, de más de quinientas camas.↓
+En el último piso había una habitación enorme y lujosísima, que ocupaba toda la planta.· Tenía baño, aseo, una salita para las visitas y hasta un dormitorio para los acompañantes.
+--
+<4a43>Las compañeras la llamábamos «la suite VIP».↓
+En aquella habitación especial estaba ingresada una anciana.
+--
+Se llamaba…·…· la señora Nakayama.· No es que tuviera nada concreto. Era muy mayor, y el cuerpo ya no le respondía.↓
+Apenas se levantaba de la cama.
+--
+<4e0e>Con ella me ocurrió algo curioso.· Fue la primera vez que entré en su habitación.↓
+Se incorporó para recibirme.· Y, en cuanto la vi, me vino a la cabeza un paisaje.· ¿No es extraño?
+--
+¿A ti te ha pasado algo así alguna vez, {N}?{OPC}Sí
+No
+@9977e
+Ya veo.· Entonces entenderás la inquietud que sentí.↓
+¿Queréis saber lo que vi?· <4c1900><883f>Una colina cubierta de flores y, en lo alto, una vieja mansión de estilo occidental.· A lo lejos, una cordillera de un azul brillante.
+--
+Era un paisaje precioso, y al mismo tiempo tenía algo siniestro.↓
+Qué raro, ¿verdad?·
+Pero lo más raro es que yo no recordaba haberlo visto jamás.↓
+¿Cómo es posible?·
+Que te venga a la cabeza un lugar que no conoces.
+--
+<8a1e><4a43>—¿Le ocurre algo?·
+Volví en mí. La señora Nakayama me miraba, extrañada.↓
+A pesar de aquel mal comienzo, le caí en gracia.↓
+Siempre me estaba llamando: Masami por aquí, Masami por allá.
+--
+Quizá me veía como a una nieta.· Me sentía muy agradecida.↓
+¿O sería que la enfermedad la había vuelto más débil?· ¿Vosotros qué creéis?{OPC}Estaba débil, nada más
+Le tenía cariño a Masami
+@998d5
+¿Verdad que sí?· Yo también lo creo.↓
+Y un día,· <d711>desde la cama, empezó a decir cosas raras.↓
+—En realidad no estoy enferma.·
+Pensé que bromeaba, por supuesto.
+--
+Todos los días le tomábamos la tensión y la temperatura.· Si hubiera fingido, habríamos sido las primeras en notarlo.↓
+<d60e>Pero ella lo decía completamente en serio.
+--
+—No me crees, ¿verdad?· Pues es cierto, no tengo ninguna enfermedad.· A mí me han envenenado.
+--
+Me agarró de la bata con aquel brazo tan flaco.· Le brillaban los ojos como a una poseída. Estaba convencida de lo que decía.
+--
+—…·…·De acuerdo, señora Nakayama.· Si usted lo dice, la creo.·
+No podía responder otra cosa.· No quería que se alterara más.· Por su salud, me pareció lo mejor.
+--
+En mi lugar, {N}, tú habrías hecho lo mismo, ¿no?{OPC}Sí
+No
+@99a25
+Pero, al oírme, la señora Nakayama frunció el ceño.↓
+—…·…·No levantes tanto la voz.·
+Ella hablaba en susurros.↓
+—Por favor, haz como si no supieras nada.· No solo yo estoy en peligro: tú también.
+--
+…·…·Eso me dijo.· ¿Habría perdido el juicio?·
+Yo pensé que sí.↓
+De hecho, estuve a punto de pulsar el timbre de la cabecera para que trajeran un sedante.↓
+Pero lo que dijo a continuación me detuvo.
+--
+—Mis parientes van detrás de mi dinero.· Si me ayudas, te dejaré la herencia a ti.·
+Tenía miedo, pero hablaba con serenidad.↓
+Tanto que me hizo dudar…·…· ¿Y si era cierto?· <e506><d610>Ah, y que quede claro: no fue la herencia lo que me convenció.
+--
+Su dinero no me interesaba lo más mínimo.· No tenía ningún motivo para aceptarlo.↓
+Soy enfermera, y atender a los pacientes es mi deber.· Jamás se me ocurriría pedir nada a cambio.↓
+La enfermería es una vocación sagrada.· Lo entendéis, ¿verdad?
+--
+<d70e><5a>…·…·En cualquier caso, aquello sonaba a verdad.↓
+¿Tú qué harías, {N}?·
+¿Le harías caso?{OPC}No
+Sí
+@99bda
+Qué amable eres.· Así es como hay que ser.↓
+Yo también lo hice, naturalmente.↓
+<4c4300>—¿Qué quiere que haga? Si puedo ayudarla en algo, dígamelo.·
+Era lo lógico.· Ella era mi paciente, y yo, enfermera.
+--
+—Gracias.· Entonces, ¿me recogerías un paquete? —me pidió.· 
+@99c4c
+Por lo visto, estaba en la oficina de correos de su barrio, a la espera de que lo recogieran.↓
+<4c001f>Era una caja de cartón de medio metro de lado.↓
+Venía muy bien envuelta, pero dentro algo hacía ruido, como un crujido de hojas.
+--
+Se puso tan contenta que casi se frotaba la mejilla con ella.↓
+—Por fin…·…· Llevaba tanto tiempo esperando esto…·…· —repetía una y otra vez.
+--
+<d9>Debí de poner cara de no entender nada.· Porque entonces me contó una historia…·…·↓
+Cuando la señora Nakayama era niña,· <4e1e><880d>en su vecindario vivía un hombre de salud delicada.
+--
+Se pasaba medio mes en cama, pero era inteligentísimo.↓
+Con aquella cabeza habría podido vivir muy bien.↓
+Sin embargo, lo que a él le interesaba eran los insectos.· Estudiaba sus costumbres.
+--
+Corrían malos tiempos, y la guerra podía estallar en cualquier momento.· Por lo visto, los militares lo reprendían.↓
+Supongo que le dirían que investigara algo más útil para la patria…·…·
+--
+Pero él no cedió.· Quién sabe de dónde sacaba tanta voluntad un cuerpo tan débil.· Ni con amenazas ni con halagos lograron que lo dejara.
+--
+Ahora bien, tanto esfuerzo es malo para la salud.· Y más para alguien tan delicado.↓
+Imaginadlo.· Un hombre enfermizo que apenas duerme ni come, siempre concentrado en su trabajo.
+--
+Yo habría enfermado de gravedad.· Y a ti te habría pasado lo mismo, ¿verdad?{OPC}Creo que sí
+No, qué va
+@99e84
+Qué resistente eres, {N}.· Yo no aguantaría.↓
+En esos casos, ser tan delicada es una desventaja.↓
+<4c001e>A él le sucedió eso mismo.· Era frágil de por sí y se entregó demasiado a sus estudios.
+--
+O quizá sabía que le quedaba poco tiempo y por eso se daba tanta prisa.· Un día, en pleno trabajo, vomitó sangre y se desplomó.↓
+Las hojas verdes con las que alimentaba a las larvas se tiñeron de rojo.· Y, por desgracia, vivía solo.
+--
+Cayó en coma sin que nadie se enterara.↓
+Días después, los vecinos lo echaron en falta y entraron en la casa.· La pequeña Nakayama se coló detrás de los mayores.
+--
+Allí encontraron lo que quedaba del joven.↓
+Pero ella, curiosamente, no tuvo miedo. 
+@99fad
+Porque por toda la habitación revoloteaban incontables mariposas, como si lo envolvieran.↓
+Decía que era una visión de ensueño.
+--
+A ella le pareció que las mariposas lloraban su muerte.· Me lo contaba con ojos soñadores.
+--
+—Para mí que era él mismo, convertido en mariposa.· Daría lo que fuera por una muerte tan hermosa…·…·
+—No diga eso.· Si no pone de su parte, no se curará nunca —la regañé.
+--
+Pero ella se limitó a sonreír.↓
+<a1430e><b4><4f0000><8837>Poco después empeoró de golpe.· Ya no podía ni incorporarse.↓
+Avisamos a la familia, que acudió enseguida.
+--
+Pero ninguno se preocupaba por ella.↓
+Junto a su cama no hacían más que discutir por la herencia y por cómo repartirla.↓
+<d711><5a>Daba asco ver tanta mezquindad.· Y, por supuesto, nadie se ofreció a cuidarla.
+--
+Lavarla y darle de comer seguía siendo cosa mía.↓
+No me malinterpretéis:· no me quejo de eso.↓
+Pero es indignante.
+--
+¿Os parece admisible?·
+Rodeada de parientes que solo pensaban en el dinero… Cómo se sentiría la pobre…·…·↓
+No suelo enfadarme, pero aquello me sacó de quicio.· Y que ella no se enfadara también me disgustaba.
+--
+<d9>Supongo que se dio cuenta.· Un día, mientras la lavaba, me susurró:↓
+—No te enfades, mujer…·…· Esos no van a ver ni un céntimo de la herencia…·…·
+Le brillaban los ojos como a una niña.
+--
+Hacía mucho que no la veía así.· <4c001f>Desde el día en que le traje el paquete de correos.
+--
+<4c4300>—Por cierto, Masami…·…· Cuando me muera, quiero pedirte un favor.· Ven tú antes que mi familia y antes que los médicos.· Quiero que seas tú quien vea mi cara de muerta…·…·
+Sonreía.· Al verla así, no supe qué responder.
+--
+Y, en aquel silencio, oí un sonido extraño.· <8807>Ris, ras…·…·, ris, ras…·…·· Algo seco que se rozaba.↓
+En ese momento no supe qué era.· Ahora pienso que quizá fuera un presentimiento.
+--
+<4c060e>Dos o tres días después, la señora Nakayama murió.· Fue de madrugada, durante el cambio de turno, en los cinco minutos escasos en que no hubo nadie con ella.↓
+Los aparatos de la habitación avisaron al puesto de enfermeras de que algo grave ocurría en la suite.
+--
+<4c2200><8804>Corrí por los pasillos a oscuras.· No sé por qué, pero sabía que ya estaba muerta.↓
+Quería llegar la primera, como le había prometido.
+--
+Al llegar ante su puerta, noté algo extraño.· Dentro se percibían muchas presencias.↓
+La familia no se quedaba a dormir, y ningún médico ni enfermera podía haber llegado antes que yo.· Entonces, ¿qué era aquello?
+--
+Abrí la puerta de un tirón. 
+@9a43e
+Y salió a borbotones una especie de humo blanco.↓
+Retrocedí, pero seguía brotando sin parar, como si me persiguiera.· Me fijé bien y no era humo.
+--
+Era una nube de mariposas blanquísimas, grandes como la palma de la mano.· Llenaban la habitación, revoloteando por todas partes.↓
+Era inquietante, pero me preocupaba más la señora Nakayama.· Así que me armé de valor y entré.
+--
+<7a><5c00000018><a14300><b4><a2><8800>…·…·…·…·En la cama estaba ella.· O, mejor dicho, lo que había sido ella.· Tenía desgarrada toda la piel: los brazos, las piernas, el tronco.
+--
+En el lugar de los músculos se veían unos hilos blancos y finos, que se extendían por todo el cuerpo.↓
+Al fondo quedaba algo de carne, reseca y dura como la goma.↓
+Yo estaba helada. Entonces el cadáver se movió.· Y, apartando los hilos, salió de dentro una mariposa.
+--
+
+@9a593
+Y luego otra·, y otra más·…··…·.· Blancas, grandes, de una especie que yo no había visto nunca.↓
+Eran como las que volaban por la habitación.· Entonces, ¿todas habían salido de su cuerpo?
+--
+Sentí que las paredes se me venían encima.· <c803><68dc><5b000000dc00dc1050><7908><7701><8afa>Antes de desmayarme, alcancé a verle la cara. Era lo único que estaba intacto.↓
+Tenía una expresión serena, casi sonriente, satisfecha.· Parecía decirme, orgullosa: «¿Qué, a que es hermoso…·…·?».
+--
+<7a><9403><9404><b4><6801><7808><7a><cf47><9d3133><5a><4e0e>¿Pensáis que digo cosas raras?·
+Pues es verdad.· La señora Nakayama murió feliz.· Yo lo sé,· porque vi aquella cara dichosa, rodeada de mariposas blancas.· Yo nunca pierdo la calma, así que no pude equivocarme.
+--
+Lo juro por Dios: murió feliz.↓
+<4c1900>…·…·Y, justo antes de perder el sentido, volvió a aparecérseme aquel paisaje.· La vieja mansión en la colina de las flores…··…··.·↓
+<4c060e>Cuando desperté, estaba en una camilla del puesto de enfermeras.
+--
+Todo había terminado.· Habían recogido la suite y no quedaba ni rastro.↓
+<d711>Imagino que el hospital y la familia se pusieron de acuerdo.· A ninguno le convenía que aquello se supiera.↓
+No volví a ver a la señora Nakayama.
+--
+Sin embargo, al cabo de un tiempo me llegó un rumor.· Cuando murió, la familia se abalanzó sobre la fortuna.↓
+Pero las cuentas estaban canceladas. Había vendido la mansión, los cuadros, las joyas.· Y el dinero no apareció por ninguna parte.
+--
+<d610><5a>¿Adivináis qué había pasado?·
+Y la tía Masami sonrió.↓
+—Pues…·…· no —contesté con sinceridad. Entonces ella sacó un libro no sé de dónde.↓
+<4c0900>En la tapa había una mariposa dibujada
+y un título:· «La vida de las mariposas».
+--
+—Yo tampoco lo sabía.· Así que lo busqué en este libro.· Y resulta…·…·
+La tía empezó a hablar con más vehemencia.↓
+En él encontré algo muy interesante.
+--
+
+@9a8b8
+Sabes que las mariposas comen plantas, ¿verdad, {N}?· Pues, si en vez de hojas se les da otra cosa, acaban alimentándose de ella.↓
+Aunque sea carne cruda…·…·· Y el joven del que hablaba la señora Nakayama estudiaba las mariposas.
+--
+No sé si era eso lo que buscaba o si fue un accidente, pero creó una mariposa carnívora.· Quizá hasta dejó a propósito que las larvas se comieran su cuerpo.
+--
+La señora Nakayama lo vio de niña y quedó fascinada.· Al saberse enferma, removió cielo y tierra para encontrar aquellas mariposas.↓
+Y se gastó en ello toda su fortuna.
+--
+<7909><7a><b4><4e1f>En el paquete que recogí en correos había huevos o larvas, sin duda.↓
+Quería repetir aquella visión de ensueño de su infancia.↓
+Y lo consiguió. 
+@9a9f0
+Si me pidió que fuera yo, creo que fue porque quería que alguien lo viera.
+--
+Era un mundo espantoso y bellísimo.· …·…·Ahora bien, hay algo que no me explico.↓
+<4c1900><883f>El paisaje que me venía a la cabeza al mirarla.↓
+¿Por qué veía yo una mansión en la que nunca había estado…·…·?
+--
+Quizá fuera un recuerdo suyo.· La casa de aquel joven, por ejemplo.↓
+Lo que no sé es por qué pude verla yo.↓
+La tía Masami había terminado.· ¿Cómo podía existir una historia tan extraña?
+--
+En esas estaba cuando…· <8a24><a10617><b4><a4><8816>—¡Juajajá!· ¡Masami, te has pasado un poquito!↓
+El tío Tetsuo soltó una carcajada.· —¡{N} se lo ha creído y está muerta de miedo!· ¡Eso no se hace, juajajá!
+--
+…·…·Ah, ¿era mentira?·
+Sentí que se me aflojaba todo el cuerpo.↓
+—He recorrido el mundo entero y jamás he oído hablar de mariposas carnívoras.·
+Con aquel tono tan alegre, el ambiente se relajó.· Por lo visto, todos se lo habían creído.
+--
+Como la tía Masami nunca bromea, me la había tragado entera.↓
+<8a1e><4b11>…·…·Pero ella se mordía el labio, con una cara muy seria.· Contuve la respiración, y ella pareció darse cuenta.
+--
+<d710><5a>—…·…·Claro.· Perdonad —dijo con su sonrisa de siempre.· Volvía a ser la tía Masami de toda la vida.· Pero ¿y esa expresión de antes·…··…··?·· Me quedé pensando, y ella me tendió la mano.
+--
+—¿Me devuelves el libro, {N}?·
+—Ah, sí…·…·
+<4c0900>Fui a ponérselo en la mano.↓
+Y entonces<8807><9314> oí un ruidito.↓
+Ris, ras…·…·, ris, ras…·…· Un sonido seco, como de hojas muertas.
+--
+Venía del brazo de la tía Masami.· De dentro del brazo.· Fue como si se helara el aire.· <8811><4c060e>De pronto me dio miedo mirarla, y se me puso la piel de gallina.· ¿Sería verdad lo que había contado?
+--
+Había dicho que se desmayó en la habitación.· ¿Y si entonces las mariposas pusieron huevos en ella?·
+Si comen carne, seguro que también ponen los huevos en seres vivos.· Y en ese caso…·…·
+--
+—¿Te pasa algo, {N}?·
+La tía Masami me miraba fijamente.↓
+Era como si me leyera el pensamiento. No me salían las palabras.
+--
+<d710>—Jujuju…·…· Qué rara estás, {N}.· A ver, ¿quién quiere contar la siguiente?··
+Su sonrisa era dulce.· Pero sus ojos no sonreían.
+--
+Tenía la sensación de que, si decía en voz alta lo que pensaba, pasaría algo terrible.↓
+Aguantándome el temblor, miré al siguiente.
+--
+

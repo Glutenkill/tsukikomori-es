@@ -6,13 +6,17 @@
 **La noche del séptimo aniversario, alguien propone contar historias de miedo.**<br>
 **Dicen que, si lo haces, el muerto vuelve.**
 
-![Estado](https://img.shields.io/badge/estado-beta_1-orange)
+![Estado](https://img.shields.io/badge/estado-beta_4-orange)
 ![Plataforma](https://img.shields.io/badge/plataforma-Super_Famicom-8A2BE2)
 ![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-red)
-![Guion](https://img.shields.io/badge/guion-4%25-yellow)
+![Guion](https://img.shields.io/badge/guion-31%25-yellow)
 ![Parche](https://img.shields.io/badge/parche-BPS-blue)
 
-**⏳ El parche `.bps` se subirá en breve.**
+**⬇️ [Descargar el parche (beta 4)](tsukikomori-es-beta4.bps)**
+
+![Título y créditos](capturas/titulo-y-creditos.png)
+
+![Capturas del juego](capturas/juego.png)
 
 </div>
 
@@ -36,14 +40,16 @@ Esta traducción está hecha **directamente desde el japonés**.
 | Menús, ajustes, guardar, cargar y borrar | ✅ |
 | Elección de narrador | ✅ |
 | Teclado para el nombre | ✅ |
-| Historia de Yasuaki, con todas sus ramas | ✅ |
-| Resto de historias | ⏳ |
-| Logotipo del título | ⏳ |
-| Créditos finales | ⏳ |
+| Primera historia de la noche, con los seis narradores y todas sus ramas | ✅ |
+| Segunda historia de la noche, con los seis narradores y todas sus ramas | ✅ |
+| Tercera a sexta historia | ⏳ |
+| Desenlaces | ⏳ |
+| Logotipo del título | ✅ |
+| Créditos finales | ✅ |
 
-> ⚠️ **Es una beta.** Se juega en español desde el prólogo hasta el final de la primera historia. A partir de ahí, el texto sigue en japonés.
+> ⚠️ **Es una beta.** Se juega en español desde el prólogo hasta el final de la segunda historia, elijas a quien elijas. A partir de ahí, el texto sigue en japonés.
 
-El guion completo ronda los **890.000 caracteres japoneses**: más de mil páginas de libro en español.
+El guion completo ronda los **890.000 caracteres japoneses**: más de mil páginas de libro en español. Esta beta cubre alrededor del **31 %**.
 
 ## 🔧 Qué hay bajo el capó
 
@@ -66,11 +72,11 @@ El original se lee **en vertical y de derecha a izquierda**. Para que funcionara
 | **CRC32** | `41ADF18F` |
 | **SHA-1** | `da07af2af6f9d57fc65861703e18dbf61937e962` |
 
-**2.** Descarga el archivo `.bps` (pendiente de subir).
+**2.** Descarga [`tsukikomori-es-beta4.bps`](tsukikomori-es-beta4.bps).
 
 **3.** Aplícalo con Floating IPS u otro programa compatible con BPS.
 
-**4.** Comprueba el resultado: 8 MB y CRC32 `5E379B35`.
+**4.** Comprueba el resultado: 8 MB y CRC32 `33A7F55F`.
 
 **5.** Apaga la luz y juega. 🌑
 
@@ -116,6 +122,7 @@ Abre una [issue](../../issues) e incluye:
 | **Juego original** | Pandora Box / Banpresto, 1996 |
 | **Ensamblador** | [asar](https://github.com/RPGHacker/asar) |
 | **Fuente** | Basada en la Helvetica de mapa de bits de X11 (Adobe / DEC) |
+| **Letras del título y los créditos** | Rock Salt, Kaushan Script y Merienda (licencias en [`arte`](arte)) |
 
 ## ⚖️ Aviso legal
 

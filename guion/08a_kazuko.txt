@@ -1,0 +1,1271 @@
+@a51aa
+¿Ahora yo?↓
+
+Ay, qué bien, me moría de ganas de contaros una.↓
+Este pueblo parece muy tranquilo, pero no veáis la de historias que tiene.· Y la que se lleva la palma es la de Hinaki.↓
+<e539><d606>…·…·Por lo visto, por aquí hay un terreno privado muy raro.
+--
+No tiene ningún edificio, ni lo usan de aparcamiento.· Vamos, que es un descampado.↓
+Pero dueño sí que tiene. Está lleno de malas hierbas, abandonado del todo.
+--
+Y, claro, siempre hay niños que se cuelan a jugar en esos sitios.↓
+<d708><5a>Pero digo yo: ¿por qué lo tendrán así?· Yo me haría un caserón.· Porque dicen que es bastante grande.
+--
+Que si es de unos ricachones, que si murió alguien y no hay quien lo venda… Se cuentan muchas cosas.· Vete a saber cuál es la verdad.↓
+Pero hay un rumor en el que todos coinciden.
+--
+…·…·Dicen que allí se aparece una chica, Hinaki.↓
+Bueno, a lo mejor está mal decir «se aparece». Si no se sabe ni de dónde es.↓
+<8a3c><4b35><880e>Es una chica muy mona, como de instituto.· Pero no es una chica normal.
+--
+Siempre lleva un uniforme de marinera azul de arriba abajo.↓
+El lazo, azul. La falda, azul. El cuello, azul.↓
+De esos no hay, ¿verdad?↓
+Pero dicen que le sienta de maravilla.
+--
+Y está ahí sola, en medio de un descampado que no se sabe ni de quién es.· Uy, qué escalofrío.↓
+Una chica preciosa, vestida de azul.· Con el pelo negro y suave, hasta los hombros.
+--
+<8a1e><4c0606>…·…·Por cierto, cuando os cuentan algo así, ¿sois de los que quieren ir a comprobarlo?·{OPC}Sí
+No
+No sabría decir
+@a53f6
+Ah.· Entonces contigo no hay problema, {N}.· Si llegas a decir que sí, no sé qué habría hecho.↓
+Pero aquí hay unos cuantos curiosos.· Bueno, ya me lo figuraba.↓
+Tetsuo, no hace falta que levantes tanto el brazo.
+--
+Que sí, que sí, que ya te he visto.↓
+Escuchadme bien: ni se os ocurra ir a buscar a Hinaki por hacer la gracia.· Eso os lo digo muy en serio.↓
+Porque…·…· a saber lo que os podría pasar.
+--
+De verdad.↓
+<8837><da>A ver, os voy a contar la historia de un niño tristísimo que se la encontró.· Atentos.↓
+Es de un compañero que tuvo Yoshio en clase hace un año, Nakazawa.↓
+…·…·Estaba en cuarto de primaria.
+--
+Decían que tenía un amigo grande y un amigo pequeño.↓
+El amigo grande era su cartera del colegio.· Y el pequeño, el llavero que llevaba colgado.· Un poco raro, ¿no?
+--
+Pero tenía su explicación.↓
+El amigo grande se lo compraron por sacar buenas notas.· Hasta entonces había usado una cartera vieja de su hermano, toda desgastada.
+--
+La nueva tenía una correa fuerte para colgar llaveros, y le encantaba.↓
+Y de ella colgaba el amigo pequeño…·…·, un llavero con forma de animal.↓
+<4a3a>Por el trabajo del padre, Nakazawa cambiaba mucho de colegio.
+--
+El llavero se lo había cambiado a un amigo del colegio anterior.· Era un recuerdo muy especial.↓
+Pero llevaba un tiempo sin llamarlo.↓
+Lo que pasaba es que en el colegio nuevo no se había adaptado.
+--
+Si llamas a un amigo de antes, te pregunta qué tal te va. Y eso no le apetecía.↓
+Ya sabéis…·…·, hay niños en los que nadie se fija.↓
+Calladitos, con notas del montón. Pues así era Nakazawa.
+--
+No es que cayera mal. Pero, cuando eres nuevo, los primeros días son los que cuentan.↓
+Si dejas pasar la ocasión de hacer amigos, luego te quedas siempre solo.
+--
+Será eso, ¿no?·
+Por eso estaba tan solo aquí.↓
+Todos los días, en cuanto acababan las clases, se iba a casa.· Los demás se lo pasaban en grande charlando hasta en mitad de la clase.↓
+Y él, siempre callado.· Y se volvía solo.
+--
+Seguro que pensaba que este sitio era un aburrimiento.↓
+
+Y un día,· volviendo del colegio, se encontró con Hinaki.↓
+<8a06><880e><4a39>Todo empezó por el amigo pequeño.· Se le soltó la cadena de golpe y fue a parar dentro del terreno.
+--
+—Ah…·…··
+Y Nakazawa entró a buscarlo.↓
+Había una maraña de hierbas de todos los tamaños.· El llavero se habría quedado escondido debajo y no lo veía.
+--
+—¿Dónde se habrá metido…·…·?↓
+Mientras buscaba, oyó una canción de corro, muy bonita, que venía de alguna parte.↓
+«Ayer con esa niña, hoy con esa niña, mañana también a jugar…·…»,· decía.
+--
+Pero la canción era un poco rara.↓
+«Pasado mañana ya no jugaremos,· porque esa niña ya no estará».· Así acababa.↓
+<4b35>La que cantaba era una chica con un uniforme azul.· …·…·Hinaki.
+--
+Estaba jugando sola a hacer figuras con un cordel.↓
+Nakazawa la miraba de reojo y seguía buscando.· Pero el llavero no aparecía.↓
+Y todo ese tiempo estuvo oyendo la canción.
+--
+Cada vez que Hinaki llegaba a
+«porque esa niña ya no estará»,· cambiaba la figura del cordel.↓
+«Porque esa niña ya no estará».·· «Porque esa niña ya no estará».·· «Porque esa niña ya no estará».·· No se oía otra cosa en todo el descampado.
+--
+Pero ¿qué hace una chica de instituto…·…· cantando eso?↓
+En un niño lo entendería. Cuanto más rara es una canción, más gracia les hace.↓
+<8a1e><da>…·…·Al rato, Hinaki dejó de cantar.
+--
+Si alguien se calla de golpe, te llama la atención, ¿no? Piensas que igual es por ti.↓
+Pues a Nakazawa le pasó lo mismo.↓
+Levantó la cabeza sin querer, y sus miradas se cruzaron.
+--
+<4a2f><8804>Hinaki tenía una sonrisita.↓
+Ay, qué horror, se me pone la piel de gallina. Por muy mona que fuera, eso da miedo.↓
+Pero Nakazawa quiso devolverle la sonrisa. Le salió una mueca torcida.
+--
+Hinaki, sin dejar de sonreír, movió los ojos hacia un lado.↓
+Él le siguió la mirada…·…· y vio un gatito.↓
+Hinaki se acercó y empezó a acariciarle el cuello.
+--
+<d8><8a1e><ca33><7902><d0><5157><7a><53><5a><4e06><ca03>…·…·Por cierto, ¿os gustan los gatos?·
+<7a>{OPC}Sí
+No
+@a5a09
+Ah, a ti sí, {N}.↓
+Pues entonces…·…· igual lo que viene ahora no te hace mucha gracia.· Perdóname de antemano.↓
+<d9><b10478>…·…·Hinaki lo acariciaba, y el gato empezó a ronronear.
+--
+Nakazawa los miraba de lejos. Lo malo vino después.↓
+Hinaki le puso el cordel alrededor del cuello y empezó a darle vueltas y vueltas.↓
+—E-espera…·…·
+Se le escapó a Nakazawa.
+--
+—…·…··· —Hinaki no dijo nada. Movió solo las pupilas para mirarlo.↓
+—¿Por qué haces eso? —se atrevió a preguntar.↓
+—Porque no lleva collar.· Si no se lo pongo, se escapará.
+--
+Eso contestó ella.<4a2b> Y en sus pupilas no se reflejaba nada más que Nakazawa.↓
+No miraba ni las hierbas ni al gato. Solo a él, fijamente.↓
+Como si estuvieran los dos solos en otro mundo.
+--
+—Yo me llamo Hinaki.· ¿Y tú?↓
+—…·…···
+Él no contestó y se dio la vuelta para marcharse.↓
+Sentía que se había metido donde no debía.<d8> —¿Te da pena el gato? ¿Es eso?
+--
+Le dijo Hinaki por la espalda.↓
+—Pero, si se lo quito, se escapará…·…··
+Lo dijo con una calma tremenda.↓
+La voz era aguda, de niña, pero tenía un peso de persona mayor.
+--
+Nakazawa se volvió, asustado. Hinaki sonreía.↓
+Y le quitó el cordel al gato.↓
+Él la miró de reojo y echó a correr.↓
+Hasta se olvidó de su amigo pequeño, el llavero.
+--
+<8a1e><4a39>…·…·Y llegó el día siguiente.↓
+Nakazawa se acordó del llavero y volvió al terreno.↓
+Iba rezando para que ella no estuviera. Aunque igual, en el fondo, deseaba que sí.
+--
+Porque desde que se mudó no había tenido ningún amigo humano.↓
+Uy, qué mal ha sonado eso. Pero debía de aburrirse como una ostra.↓
+Digo yo que algo le atraería aquella chica tan misteriosa.
+--
+Me da esa impresión.↓
+<4b35><880e>«Porque esa niña ya no estará…·…».··
+Hinaki volvía a cantar su canción.↓
+A su lado estaba el gato, tumbado. Nakazawa se escondió para mirar.
+--
+<4c2b00>Y entonces…·…· ella se volvió despacio hacia él. Con esos ojos que te hacen sentir que no hay nadie más en el mundo.↓
+(¡Me ha visto!)··
+Pensó Nakazawa.
+--
+Hinaki le hizo señas para que se acercara. —Yo me llamo Hinaki.· ¿Y tú?··
+Y sonrió un poquito.↓
+Como una chica normal.· Una sonrisa dulcísima.
+--
+Vamos, que a mí no me la habría dado.↓
+<8a1e><d8>Pero Nakazawa…·…·· se confió.↓
+Entró entre las hierbas diciéndole su nombre.· Y entonces se fijó en el gato que estaba a su lado.
+--
+Y no veáis.↓
+<8824>—¡Aaah! 
+@a5dde
+<8834>El gato estaba muerto, con los ojos abiertos.↓
+Hinaki sonreía tan tranquila.↓
+—¿De qué te asustas, Nakazawa? Ya te dije ayer que, sin collar, se escaparía.
+--
+—…·…·Pero…·…· pero ¡no dijiste que se fuera a morir!↓
+—Es lo mismo. Ya no está.↓
+Volvió la cara y se puso a cantar.· «Ayer con esa niña, hoy con esa niña, mañana también a jugar…·…».
+--
+¿Qué será
+esa canción?↓
+A Nakazawa le dio mala espina. Decidió marcharse otra vez sin buscar el llavero.↓
+Pero, de repente, Hinaki le dijo:
+--
+<4c2f00>—¿Y qué pasa con tu amigo pequeño?··
+—…·…·¿Q-qué?↓
+¿Cómo sabía que el llavero era su amigo pequeño?· A Nakazawa se le heló la sangre.↓
+Se volvió hacia ella, con la cara tensa.
+--
+Hinaki sonreía.↓
+Y le enseñó el llavero.↓
+—¡Ah…·…·!··
+Gritó él.↓
+El llavero tenía el cordel enrollado, dando vueltas y vueltas.
+--
+Con tanto hilo, el animalito parecía estar pasándolo fatal.↓
+—¿Qué hacemos, Nakazawa? ¿Le quito el collar a tu amigo pequeño…·…·?··
+Y sonrió de oreja a oreja.↓
+—…·…·¡Devuélvemelo!
+--
+Él quiso arrebatárselo y salir corriendo.↓
+Pero lo que agarró fue el cordel.↓
+Tiró con tanta fuerza que se rompió con un ruido muy desagradable.
+--
+—Ah…·…··
+Al verlo, Hinaki se guardó el llavero a toda prisa.↓
+—Qué bruto eres.··
+Él no supo qué decir.↓
+—Nakazawa, vuelve mañana.
+--
+Y ya no lo miró más.↓
+«Ayer con esa niña, hoy con esa niña, mañana también a jugar…·…».·· Cantaba su canción, como siempre.
+--
+<8a1e><4c0606>…·…·Por cierto. En esa canción, «esa niña» desaparece al cuarto día.↓
+A Nakazawa le dijo que volviera «mañana». ¿Qué día sería ese, contando desde que se conocieron?·{OPC}El tercero
+El cuarto
+El del juicio
+@a609e
+Eso, el tercero. La canción era siniestra, pero al día siguiente todavía no era el cuarto.↓
+<4c3900><8802>Así que Nakazawa volvió al terreno.↓
+Tenía que recuperar el llavero…·…·, eso pensaba.
+--
+Pero Hinaki no estaba.↓
+Esperó y esperó, y no vino.↓
+Por ir allí no siempre te la encuentras.↓
+Se volvió a casa un poco decepcionado.
+--
+Ya estaba oscureciendo.· Cerca de casa, se paró en seco.· Había alguien delante de la puerta.
+--
+
+@a6159
+Notó que alguien lo miraba acercarse.↓
+<8a1e><8804><4c0035>…·…·Era Hinaki.· Llevaba en la mano el llavero.↓
+—…·…·¿Cómo sabes dónde vivo?↓
+—…·…·
+--
+No contestó. En vez de eso, lo miró fijamente…·…· y dijo:↓
+—¿A qué jugamos hoy?·
+…·…·A ver, ¿qué os parece?·
+Si os dicen eso,↓
+no se os ocurre más que un «¿Eh?».
+--
+Nakazawa se quedó un rato callado.↓
+—…·…·Hinaki, ¿tú qué eres? ··—consiguió decir. Ella no contestó.↓
+Se quedaron los dos allí, en silencio.
+--
+Pasaron unos diez minutos, y Hinaki le dio la espalda.↓
+Y murmuró:↓
+—¿Has llamado a tu amiguito?··
+—¿Eh?↓
+<d9>Antes de que pudiera preguntarle nada, se fue corriendo.
+--
+Le pareció raro ir tras ella, así que se quedó mirando cómo se alejaba.↓
+«Pasado mañana ya no jugaremos,· porque esa niña ya no estará».·· La canción le dejó una angustia que no sabía explicar.↓
+<8a0a>Así que llamó enseguida al amigo que le había dado el llavero.
+--
+Y el amigo le dijo:↓
+“Mañana cambio de colegio…·…”.··
+(Ah, así que era eso lo de «no estará»)↓
+
+Nakazawa se quedó más tranquilo. Le pidió el teléfono nuevo y colgó enseguida.
+--
+“¿Y a ti qué tal te va en el cole nuevo?”,·· le había preguntado el amigo. Pero él le dio largas.↓
+Y…·…·· de eso se iba a arrepentir.↓
+<8806><be502020><7715><4a34>Al día siguiente, durante la mudanza, el coche de su amigo tuvo un accidente.
+--
+Murió toda la familia en el acto. Pobrecitos.↓
+A lo mejor lo que quería Hinaki era avisarlo.↓
+Nakazawa volvió varias veces a buscarla, pero no la vio nunca más.
+--
+Eso sí, a partir de entonces tuvo con quien hablar.↓
+El día en que murió su amigo, el cordel que tenía enrollado el llavero se soltó solo.↓
+Y, desde ese día, dicen que el llavero le habla de vez en cuando.
+--
+«¿Y a ti qué tal te va en el cole nuevo?»,·· le pregunta…·…·↓
+Y se acabó. ¿A quién le toca…·…·?
+--
+
+@a643b
+<d707><5a>¿No? Pero si son monísimos. A mí me encantan…·…·↓
+Cuando veo a alguien paseando a un perro o a un gato, no puedo evitar acariciarlo.↓
+Es mi debilidad.
+--
+Es que son una ricura. Pero a ti no, {N}.↓
+¿Será porque salen mucho en las historias de miedo?·
+Tranquila, que esta no va de gatos fantasma.↓
+<b10478><da>…·…·Al verla mimando al gato, a Nakazawa le entró miedo y se dio la vuelta para irse corriendo.
+--
+Entonces oyó una voz detrás.↓
+—Nakazawa, ¿adónde vas?·
+Hinaki lo miraba fijamente, con la cabeza un poco ladeada.↓
+(Si no le he dicho cómo me llamo…·…·)·
+Se quedó parado de la sorpresa.
+--
+<4a2f>—Mira…·…·
+Y Hinaki se le acercó.↓
+Él no podía moverse. Ella sonrió y alargó el brazo.↓
+—…·…·¡!··
+En la mano tenía a su amigo pequeño…·…·, el llavero.
+--
+—G-gracias…·…··
+Fue a cogerlo, con la mano temblando.↓
+Pero Hinaki la apartó.↓
+—¿A ti te gustan estas cosas, Nakazawa?··
+Y añadió:↓
+—Pasado mañana ya no jugaremos…·…
+--
+Otra vez aquella canción tan rara.↓
+«Porque esa niña ya no estará…·…».·· Por muy bonita que sea la voz, eso no hay quien lo aguante mucho rato.↓
+Nakazawa salió corriendo. Sin recuperar el llavero.
+--
+Aun cuando ya estaba lejos, le parecía que seguía oyéndola.↓
+<8a1e><8843><4a39>…·…·Al día siguiente↓
+fue al colegio arrastrando los pies. Es que el camino pasaba justo al lado del terreno.
+--
+Le latiría el corazón a mil, digo yo.· (Paso corriendo y ya está…·…·)↓
+
+…·…·Pero allí no había nadie.· Solo soplaba el viento.↓
+<8b1e><d8>Nakazawa no volvió a ver a Hinaki.
+--
+Y no pudo recuperar el llavero.↓
+Hasta que un día…↓
+<884c><be502018><7715><4a38>algo le habló dentro de la cabeza.↓
+“Oye…·…”.··
+Dicen que era una voz forzada, como un violín mal tocado.
+--
+Si los espíritus tienen voz, será así, supongo.↓
+—¿H-Hinaki…·…·? ··—fue lo primero que le salió.↓
+“…·…··…”.··
+La voz no contestó a eso.
+--
+En cambio, empezó a decirle cosas muy raras.↓
+“Nakazawa, ¿tú hasta cuándo piensas vivir?”.··
+—¿Cómo que hasta cuándo…·…·? Yo quiero vivir siempre.··
+“…·…·Ah, ¿y por qué? ¿Tan bien te lo pasas?”.
+--
+—Bueno…·…·, tanto como eso no.··
+“Ya”.··
+Y la voz se calló.↓
+<a10606><c0><8a1e><e4>Oye, ¿vosotros habéis pensado alguna vez en el suicidio?·
+Dicen que hay ideas a las que es mejor no dar vueltas.
+--
+Qué pasará cuando muera, qué pensarán los que se quedan…↓
+Pero todo eso son imaginaciones.· No sirve de nada darle tantas vueltas.↓
+Y, de tanto pensarlo, hay gente que acaba queriendo morirse de verdad.
+--
+<884c><da>“Oye, Nakazawa, ¿por qué no te cuelgas tú también, como el llavero?”.·· Desde entonces, la voz le hablaba de vez en cuando.↓
+—…·…··…··
+Pero no se lo podía contar a nadie.
+--
+Ni siquiera a sus padres.↓
+…·…·Es normal.· Seguramente lo habrían tomado por un bicho raro.↓
+Tampoco se lo podía decir al amigo que le había dado el llavero.↓
+¿Cómo iba a contarle que lo había perdido?
+--
+<4a3a>(Ya podría decirme cosas más bonitas)·
+Eso pensaba, mirando la cartera sin su amigo pequeño.↓
+En el colegio seguía siempre solo. Los días se le hacían aburridísimos.
+--
+Por eso, cuando oía la voz, el corazón se le aceleraba. Por lo menos ese día era distinto de los demás. Aunque muy sano no sería.↓
+<be503020><9f38><7715><e2>“Nakazawa, vente a ser como el llavero”.··
+—¿Por qué me dices eso? …·…·No quiero.
+--
+“¿Y hasta cuándo vas a seguir así? Si te aburres todos los días”.··
+—Qué malo eres.·· —Nakazawa sonrió sin ganas.↓
+“Te lo digo porque me preocupo por ti”.··
+—…·…··…
+--
+“Mejor yo que esos que ni te hablan”.··
+—…·…··…··
+<8a1e><d8>Aquello no podía seguir así.↓
+Lo sabía, pero no encontraba la solución.↓
+Un día ya no pudo más y llamó al amigo del llavero.
+--
+Y le salió…·…· una grabación que decía que ese número ya no existía.↓
+No le quedaba nadie con quien hablar.↓
+Nunca se había sentido tan solo.↓
+<4a38>“Nakazawa, decídete ya…·…”.
+--
+Otra vez la voz.↓
+—Hinaki, ¿por qué quieres que me muera? ··—dijo él, casi llorando.↓
+Y la voz contestó:↓
+“Yo no soy Hinaki”.
+--
+<8824>—¿Q-qué…·…·?··
+<92><8804>“Has llamado a mi casa y no había nadie, ¿verdad? …·…·Es que tuvimos un accidente.· Murió toda mi familia”. 
+@a6add
+—¡No…·…·!··
+“Venga, Nakazawa,· ven conmigo.· Así seremos amigos en el otro mundo…·…”.
+--
+<4b06>La voz que oía era la del amigo que le había regalado el llavero.↓
+Parece mentira que un amigo te diga algo así.↓
+Pero imaginaos que ahora mismo hubiera una catástrofe y supierais que os vais a morir.
+--
+No creo que todos los que estamos aquí siguiéramos siendo los de siempre.↓
+Unos se pondrían violentos, otros perderían los nervios.· Seguro.↓
+Yo la primera, menudo escándalo montaría.↓
+Digo yo que la muerte tiene el poder de cambiar a la gente.
+--
+Ay, perdón.· Que no he acabado.↓
+<4c3942>A Nakazawa lo encontraron al día siguiente en el terreno.↓
+Estaba muerto.· Colgado, balanceándose como un llavero.↓
+A su lado había una chica con un uniforme azul.
+--
+…·…·Hinaki.↓
+«Nakazawa, ¿ves como sí que te gustaban estas cosas…·…?»,·· dicen que murmuró.↓
+<8a1e><8837><4c0606>Y ahora…·…·, aunque me ponga pesada, os lo repito.
+--
+Ni se os ocurra buscar el terreno de Hinaki.· Bueno, después de oír esto, no creo que le queden ganas a nadie.↓
+…·…·¿Verdad?·{OPC}Claro que no
+La verdad es que quiero verla
+@a6c65
+<d708><5a>¡Oye, {N}!·
+Pero ¿cómo dices eso?· Ay, para qué habré contado nada.↓
+Mira, {N}: alrededor de Hinaki siempre hay muertos.↓
+Hay quien dice muy en serio que es la muerte en persona.
+--
+Yo no creo que sea algo tan simple.↓
+Pero hay que tener cuidado.· Mucho cuidado.↓
+Si no, un día podrías acabar como el pobre Nakazawa.↓
+Y los demás, lo mismo.
+--
+No vayáis nunca al terreno de Hinaki.· ¿Entendido?↓
+
+Bueno, pues a ver la siguiente…·…·
+--
+
+@a6d25
+No te embales, mujer.↓
+Si solo he contado dos días.· Era el tercero.↓
+<8802>…·…·Pero Nakazawa estaba intranquilo.· Porque dentro de nada sería el cuarto.
+--
+
+@a6d67
+<da>Al día siguiente no se atrevió a ir al terreno, ni mucho menos.↓
+Pero se la encontró igualmente.↓
+Volvía a casa y, cerca de la puerta, se paró en seco.↓
+Había alguien allí de pie.
+--
+
+@a6db5
+Eso, el del juicio.↓
+<d708><5a>…·…·Pero ¿qué me haces decir?↓
+Hija, con lo bien que me estaba quedando.· Nada de chistes malos, {N}.↓
+Con lo mona que eres, así no vas a ligar nunca.
+--
+Ejem. A ver, era el tercero.↓
+<8802>…·…·Por eso Nakazawa estaba intranquilo.↓
+Porque dentro de nada sería el cuarto.
+--
+
+@a6e24
+<d707>Claro. Por muy mona que digan que es,↓
+eso no significa que no dé miedo.↓
+Qué alivio que nadie quiera ir.
+--
+<d606><5a>…·…·¿Hum?↓
+
+Tetsuo.· Bah, tú haz lo que quieras.↓
+Vete de aventura adonde te dé la gana. Con ese cuerpo no hay quien te mate.
+--
+…·…·Uf, de tanto hablar me he cansado.· Me apetece escuchar otra.· A ver, ¿a quién le toca…·…·?
+--
+
+@a6eb1
+<d708><5a>¡Eh, eh, eh!··
+Ni hablar.↓
+¿No veis las noticias?· Siempre sale algún niño al que le ha pasado algo horrible.↓
+No lo soporto.· De verdad que no lo soporto.
+--
+Me imagino que fuera alguien de mi familia…·…· y me pongo mala.↓
+{N}, ¿quieres salir tú en una de esas noticias?··
+Que esa Hinaki es peligrosa de verdad.
+--
+…·…·Y no lo digo solo por ti.↓
+Ni se os ocurra a ninguno ir a buscarla por hacer la gracia.
+--
+
+@a6f60
+Eso os lo digo muy en serio.↓
+A cambio, escuchad la historia como si os estuviera pasando a vosotros.↓
+Es de unos chicos del instituto al que irá Yoshio dentro de poco.↓
+<880e><4c3a00>Pasó el año pasado.
+--
+Eran dos chicos de tercero, Tasaki y Akiyama.↓
+Uña y carne. Pero armaban un jaleo tremendo,↓
+y los profesores siempre les estaban llamando la atención.· Un par de trastos, vamos.↓
+Eran alegres, y en clase caían bien a todo el mundo.
+--
+—Oye, Akiyama,· ¿sabes lo de Hinaki?··
+—Ah, sí.· Una chica muy mona, ¿no? De instituto, más o menos.· Mayor que nosotros.↓
+—Dicen que da miedo.· ¿Cómo será?··
+—Tasaki…·…·,· ¿no me digas que quieres ir a verla?
+--
+Habrían oído el rumor por ahí.↓
+Que en un terreno salía una chica mona, pero que daba miedo.↓
+Así que fueron a ver si era verdad.
+--
+<4a39>La primera vez que se colaron no la vieron.· Pero no se rindieron.↓
+Volvieron una y otra vez, hasta que la encontraron.↓
+—…·…·Eh, ¿esa no es Hinaki?
+--
+<4b35>Entre las hierbas asomaba una ropa azul.· Tasaki le dio un codazo a Akiyama.↓
+{OPC}Acercarse
+Esperar a ver
+Proponer irse
+@a7109
+—Sí, seguro que es ella ··—dijo Akiyama, y se quedó mirando.↓
+El que siempre se lanzaba primero era Tasaki.↓
+Los dos eran muy movidos, pero Tasaki era un gamberro, y Akiyama, más tranquilo.
+--
+—Akiyama, ven ··—le apremió Tasaki. Y Akiyama fue acercándose con cuidado.↓
+
+@a7177
+La chica de azul estaba tumbada en la hierba.↓
+—Mira que tumbarse ahí…·…·, con la de bichos que habrá ··—dijo Akiyama, arrugando la frente.↓
+Es que de Hinaki se decía de todo.
+--
+Que si era rarísima, que si a quien se la encontraba le pasaba siempre algo espantoso…↓
+Akiyama estaba un poco acobardado, y Tasaki le dio un empujón.↓
+—Venga, vamos a acercarnos ··—dijo.↓
+Hinaki tenía los ojos cerrados.
+--
+Cuando llegaron a su lado, dijo sin abrirlos:↓
+<4c2f00>—¿Qué? ¿Teníais ganas de verme?·{OPC}Sí
+No decir nada
+@a7249
+Akiyama retrocedió un poco, callado. El que contestó fue Tasaki.↓
+—Pues sí.· ¿Tú eres Hinaki?··
+—…·…·Sí ··—dijo ella. Sonrió y alargó la mano.
+--
+Tasaki pensó que quería estrechársela y fue a darle la suya.↓
+Pero ella le pellizcó la mejilla.↓
+
+@a72b0
+—¡Ay, ay, ay!··
+Qué mala, ¿no?· Tasaki protestó enseguida.↓
+—¡Pero qué haces!··
+—¿No tenías ganas de verme?··
+—¿Y por eso me pellizcas?
+--
+Tasaki la fulminó con la mirada.↓
+—Venga, Tasaki…·…·, déjalo ··—intentó calmarlo Akiyama.↓
+Pero el otro no cedía.↓
+—¿Por qué me has pellizcado?··
+—Quién sabe…·…
+--
+Y ya no dijo más.· Solo sonreía con malicia.↓
+—…·…··…··
+Hasta a Tasaki le dio mala espina.· Se miraron los dos.↓
+Entonces Hinaki dijo:
+--
+—Tasaki, dentro de poco te va a pasar algo que duele más que un pellizco…·…↓
+—¡Vámonos, Tasaki! ··—Akiyama tiró de él y se marcharon.↓
+…·…·Al día siguiente,↓
+<8a0c><8837><4a3a>toda la clase se arremolinó alrededor de la mesa de Tasaki.
+--
+Akiyama también estaba. —…·…·Qué fuerte lo de ayer.· Resulta que la tal Hinaki…·…··
+Tasaki les estaba contando su encuentro.↓
+—¡Qué pasada!· ¿De verdad la habéis visto?··
+—¿No sería una broma de alguien?
+--
+Cada uno decía lo suyo.↓
+—Me ha dicho que dentro de poco me va a pasar algo que duele ··—dijo Tasaki, sin creérselo.↓
+—¡Jajaja! ¿Y para eso has ido a verla?
+--
+—¿Y a Akiyama no le dijo nada?··
+—…·…···
+Akiyama no abría la boca.↓
+Y, después de clase…↓
+<8a0c><8841>se cumplió lo que había dicho Hinaki.
+--
+Tasaki se cayó por las escaleras y se hizo daño.↓
+—Tasaki…·…·, esa chica no es normal ··—le dijo Akiyama, preocupado.↓
+—Menuda chorrada.· Déjate de bromas.· Yo paso.
+--
+Estaba de morros.· Nada que ver con lo ufano que iba por la mañana.↓
+—Tasaki…·…·, hay algo que me preocupa.··
+—¿Qué?
+--
+—Tengo un mal presentimiento.· Como si la cosa no acabara aquí…·…·.·· Oye…·…·, ¿y si vamos a verla otra vez?↓
+—Ni hablar.· Si eras tú el que estaba cagado.· No te metas en líos ··—dijo Tasaki, y se fue.
+--
+Aquel día, después de clase…↓
+<880e>—¿Eh? ¿Akiyama ya se ha ido?··
+Tasaki daba vueltas alrededor del aula.· Akiyama se había marchado sin esperarlo.↓
+<4a39>En ese momento iba camino del terreno.
+--
+Andaba a buen paso por los caminos del pueblo.↓
+Y, cuando llegó…·…·, allí estaba Hinaki.↓
+<4b35>Se le movía la falda azul con el viento.· Esta vez no estaba tumbada.↓
+—…·…·Esto…·…··
+Se acercó despacio…·…·
+--
+—¡Ay, ay, ay!··
+Hinaki le tiró del pelo.· Qué chica más desagradable, oye.↓
+—¿P-por qué…·…?··
+Akiyama la miró a los ojos.
+--
+Ella no sonreía.· —Pronto te pasará algo más doloroso que esto ··—se limitó a decir, muy tranquila.↓
+Al día siguiente,↓
+<8a1e><8806><4c3a00>nada más llegar al instituto, Tasaki lo paró.
+--
+—Akiyama, ¿por qué te fuiste ayer sin mí?··
+—Eh…·…··
+Tasaki lo miraba con una cara que daba miedo.↓
+—¿Fuiste a ver a Hinaki?··
+Akiyama apartó la vista.
+--
+—…·…·Sí.··
+—¿Y por qué no me dices nada?··
+—Si te lo dije.· Que volviéramos.↓
+—No me dijiste que ibas a ir ese mismo día.··
+—Como dijiste que no querías ir…·…
+--
+—No vayas por libre ··—le soltó Tasaki, muy serio.↓
+—¿Cómo que…·…· por libre?· Es que tengo un mal presentimiento.··
+—Ni te acerques a esa.· Te va a pasar algo a ti también.↓
+—No sé si algo, pero…·…· me ha dicho que me pasará algo doloroso.
+--
+Al oírlo, Tasaki se quedó callado un momento.↓
+—…·…·Mira que eres idiota.· Te dije que no fueras.··
+—Pero…·…· piénsalo al revés: ¿no es increíble que sepa que va a pasar algo malo antes de que pase?↓
+A mí me da miedo lo que venga.· Pero, si lo sabes de antemano, a lo mejor puedes evitarlo.
+--
+—…·…·Conque algo doloroso.· Pues igual me mantengo lejos de ti una temporada.· No me vaya a salpicar.··
+—…·…·Tasaki,· aunque sea broma, te has pasado.↓
+—No es broma.· A mí ya me ha tocado.· Tú también ve con cuidado.
+--
+Y se largó.↓
+<d8>(Así que era esto lo que iba a doler…·…·)··
+Con lo amigos que eran, acabar peleados por una cosa así.↓
+Hinaki había acertado.
+--
+Pero, si Akiyama no hubiera ido a verla, no se habrían peleado, ¿no?↓
+
+Yo, en ese punto, lo habría dejado correr.↓
+Es que fue él solito a buscarse la desgracia.
+--
+Pero él no lo veía así.↓
+Aquel poder tan misterioso lo atraía cada vez más.↓
+…·…·Hinaki veía el futuro.↓
+A lo mejor hasta sabía de antemano que ellos iban a ir a su terreno.
+--
+Cuando lo pensaba, no podía estarse quieto.↓
+—…·…·Tasaki,· voy a ir a verla otra vez ··—murmuró para sí.↓
+<8a0c><880e><4a39>Aquella tarde volvió a irse solo al terreno.↓
+Con lo bien que habría hecho en no ir.
+--
+<4b35>…·…·Hinaki estaba de pie, con la falda azul movida por el viento.↓
+{OPC}Acercarse
+Mejor irse
+@a79b2
+—Te estaba esperando ··—dijo en cuanto lo vio.↓
+Y alargó la mano.↓
+Jiji, ¿qué creéis que le hizo esta vez?↓
+
+—¡Eh…·…·! ¿Qué ha…·…?··
+Le pellizcó la nariz.
+--
+(¡N-no puedo respirar…·…·!)↓
+
+Akiyama cerró los ojos, agobiado. Estaban los dos solos.↓
+Y ella apretaba con muchísima fuerza.↓
+En ese momento se arrepintió.· Era como un castigo por meterse donde no lo llamaban.
+--
+No podía ni decirle que parara.· En esos casos no te sale la voz.↓
+Yo también se lo hago mucho a Yoshio.· Pero lo suelto enseguida.↓
+—…·…·Ugh…·…·
+Akiyama pensó que le iba a romper la nariz.
+--
+Y que lo iba a matar allí mismo.· Solo le apretaba la nariz, pero era como tener la cara metida en el agua.↓
+—Jajaja…·…· ¡Qué cara pones! ··—dijo Hinaki, riéndose, y lo soltó.
+--
+Y añadió:· —Dentro de poco pasará algo más angustioso todavía…·…↓
+<da>Akiyama le dio muchas vueltas.↓
+¿Qué sería?· ¿Le pasaría a él?· ¿O…·…· a Tasaki, que había ido con él a buscarla?
+--
+Lo primero era hacer las paces con Tasaki.↓
+Supongo que, si le ocurría algo, quería estar ahí para ayudarlo.↓
+
+<8a0c><8837><4a3a>—Tasaki…·…·, ¿viste ayer el programa?· —Akiyama le sacó el tema de la tele que veían siempre.
+--
+Una charla de lo más corriente.· Quería arreglarlo así, con naturalidad.↓
+—Ah…·…·, sí, lo vi.··
+Tasaki se daba cuenta↓
+de que Akiyama quería hacer las paces.
+--
+Volvieron a hablar tan a gusto como antes.↓
+Akiyama estuvo una temporada pendiente de él.↓
+Pensaba que en cualquier momento tendría un accidente.↓
+Pero los días pasaban sin novedad.
+--
+«A lo mejor esa Hinaki solo me pellizcó en broma…·…».·· Y, cuando empezaba a creer eso,↓
+ocurrió.↓
+Akiyama se había confiado.↓
+<8a1e><8802><9f33><be503020><7715><e2>Un día de calor, en la playa, nadó mar adentro y se lo tragaron las olas.
+--
+—¡Socorro! ··—gritaba, desesperado.↓
+Tasaki estaba cerca. Habían ido juntos.↓
+—¡Akiyama!··
+Al oír su voz, tuvo un mal presentimiento.
+--
+Vio que se acercaba…·…·· (¿Y si es Tasaki quien se ahoga por salvarme…·…·?)↓
+
+Dicen que para rescatar a alguien del agua hay que saber.· Si no, se te agarra y os ahogáis los dos.
+--
+Hay que sujetarlo por detrás.· Pero Tasaki venía de frente.↓
+(¡Tasaki…·…·!)··
+Akiyama ya no podía ni pensar.↓
+Solo daba manotazos en el agua.
+--
+Tasaki llegó delante de él.↓
+Y dijo: —…·…·Es lo que me dijo Hinaki.↓
+<9f36><c0><be502020><7715><e2>Akiyama creyó que había oído mal.· No entendía nada.
+--
+—Akiyama, después de pelearnos fui a ver a Hinaki.· Como dijiste que, si uno sabe el futuro, a lo mejor puede evitarlo…↓
+Tasaki veía cómo se hundía la cabeza de su amigo.↓
+—Me pellizcó la nariz.· Y me dijo que dentro de poco habría algo más angustioso todavía…·…
+--
+—Per…·…· Ta…·…··
+Akiyama quiso pedirle perdón.↓
+—Akiyama,· me dijo que lo iba a VER ··—siguió Tasaki.↓
+—Que le pasaría algo horrible a alguien cercano y que yo lo vería con mis propios ojos…·…
+--
+<8a0c><884d><9f29><c0><e2>Eso dijo.↓
+Y todo cambió.· En ese instante, Akiyama supo que iba a morir.↓
+{OPC}Rendirse
+No quiero morir
+@a7edf
+En esos momentos es cuando más ganas de vivir le entran a uno.↓
+Akiyama se agarró a Tasaki con todas sus fuerzas.↓
+—¡Suel…·…·, ugh…·…·! ··—Tasaki se hundía con él.↓
+A ese paso se moriría.
+--
+Quiso quitárselo de encima.· Pero Akiyama no lo soltaba.↓
+—¡Mal…·…·dito…·…·!··
+Tasaki ya estaba fuera de sí.↓
+O lo mataba, o moría él también.
+--
+No veía otra salida.↓
+Le echó las manos al cuello y apretó con toda su alma. 
+@a7f8b
+—¡Ugh…·…·!··
+Cada uno hacía justo lo peor para los dos.↓
+Así no se podía salvar ninguno.
+--
+Al día siguiente encontraron los dos cuerpos.↓
+<8a1e><8814><4c0608>…·…·Qué horror.· Con lo amigos que eran.↓
+Pero una amistad no tiene por qué durar siempre.↓
+Cuando me lo contaron, estuve una temporada vigilando a los amigos de Yoshio.
+--
+Por si había alguno raro.↓
+Y además…·…· ¿quién será esa Hinaki?↓
+Ni se os ocurra ir a verla por curiosidad.· No busquéis ese descampado.↓
+No sé si os la encontraríais de verdad.
+--
+Pero, si os la encontráis…·…··, a saber lo que puede pasar.↓
+…·…·Bueno, vamos con la siguiente.· ¿A quién le toca…·…·?
+--
+
+@a8081
+<d708><5a>¡{N}, por favor!··
+Seguro que luego se lo dices a una amiga y vais las dos. Ni hablar.↓
+Que Hinaki no es una chica normal.· ¿Me oís todos?↓
+Nada de ir a verla por hacer la gracia.
+--
+
+@a80ce
+…·…·Akiyama se fue acercando a ella con cuidado.↓
+Tasaki lo siguió.
+--
+
+@a80e7
+<880e>—…·…·Tasaki, vámonos ··—dijo Akiyama, tirándole de la manga.↓
+—¿Qué? ¿Ahora que estamos aquí?··
+—Es que es una propiedad privada. No se puede entrar así como así.··
+Akiyama quería llevárselo.
+--
+Pero Tasaki no cedía.↓
+—Igual la dueña es ella. Solo voy a decirle algo ··—contestó, y entró.↓
+Y es que dicen que Hinaki es guapísima.
+--
+Cuando entraron, estaba tumbada, con la ropa azul extendida como una flor.↓
+—Oye, ¿tú eres Hinaki? ··—le preguntó Tasaki. Ella no contestó.↓
+Vamos, que no le hizo ni caso.↓
+—Eh…·…
+--
+Tasaki lo intentó otra vez.↓
+Pero ella, callada.↓
+—Tasaki, que nos vayamos ··—insistió Akiyama, tirándole del brazo.↓
+—¡Oye…·…·! Akiyama, ¿adónde me llevas?
+--
+Fueron dejando atrás a Hinaki, tumbada en la hierba.↓
+Y se marcharon del terreno.↓
+Al día siguiente,↓
+<8a1e><8837><4c3a00>la mesa de Tasaki estaba rodeada de compañeros.↓
+—Tasaki, ¿has visto a la tal Hinaki?
+--
+—Pues sí. Es una tía rara.· Estaba tumbada en la hierba.··
+Akiyama también estaba,↓
+y contestaba a lo que le preguntaban.↓
+—Akiyama, ¿tú también hablaste con ella?··
+—No, yo no le dije nada.
+--
+—¿Y Tasaki sí?··
+Akiyama miró de reojo a Tasaki.↓
+—Le hablé, pero pasó de mí ··—dijo él, arqueando las cejas.
+--
+Se rieron todos.· Akiyama puso cara de apuro.↓
+Porque Tasaki se reía, pero se notaba que no le hacía ninguna gracia.↓
+<d8>Y, al acabar las clases, Tasaki se fue solo a casa.
+--
+Siempre volvía con Akiyama.↓
+…·…·Al día siguiente,↓
+<8a0c><4a3a>Tasaki no fue a clase.↓
+(¿Habrá ido a ver a Hinaki?)··
+Pensó Akiyama.↓
+Sobre ella corrían muy malos rumores.
+--
+Si habían ido a verla era, en parte, para demostrar que eran valientes.↓
+Akiyama, preocupado, volvió al terreno.↓
+<880e><4c3935>Y…·…· allí estaba· Tasaki.
+--
+Estaba haciendo una corona de flores con Hinaki.· Tenía la mirada vacía.↓
+—…·…·Hola, Akiyama.··
+Ella lo vio enseguida.
+--
+<4c2b00>Y se quedó mirándolo fijamente, con el ceño algo fruncido.↓
+<8a0c>{OPC}Apartar la vista
+Sostenerle la mirada
+@a840f
+Akiyama sintió que se ahogaba y apartó la vista.↓
+Hinaki tenía ojos de serpiente que ha atrapado a su presa.↓
+<d8>
+@a8443
+{OPC}Volver a mirarla
+Quedarse así
+@a8453
+……·……·……·……·……·……·……·……·……·……·
+@a846a
+No podía pasarse la vida sin mirarla.↓
+Akiyama se armó de valor.↓
+Y, cuando se volvió hacia ella…·…·↓
+<8811><cbc0><af03><4a39><5a>Hinaki ya no estaba.
+--
+La buscó por todo el terreno.↓
+Pero no la vio.· —…·…·Tasaki, Hinaki estaba aquí ahora mismo, ¿no?··
+—…·…···
+Tasaki no contestó.↓
+Seguía concentrado en su corona de flores.
+--
+
+@a8507
+—¡Tasaki, Tasaki! ··—lo llamó una y otra vez.↓
+Pero él solo hacía la corona.· Vaya papelón, ¿no?↓
+<d8>…·…·Y entonces vio que a los pies de Tasaki había una tumba muy pequeña.
+--
+—¿Y eso? ··—Se acercó a mirar.↓
+Y de la tumba salió una mano diminuta, como de bebé.↓
+<8a0c><8815> 
+@a8583
+Se movió como si buscara algo a tientas y desapareció.
+--
+En la tumba ponía, en letra pequeña:· «Se ruega no dar de comer»…·…·↓
+—¡T-Tasaki…·…·! ··—Akiyama lo sacudió con fuerza.↓
+¿De comer qué? Solo de pensarlo se le encogía la espalda.
+--
+Pero Tasaki murmuraba algo entre dientes y seguía con la corona.↓
+Akiyama salió corriendo de allí.↓
+…·…·Al día siguiente,↓
+<d9><b4><4d3a>Tasaki volvió a faltar a clase.
+--
+Akiyama no sabía qué hacer.↓
+Lo veía en el terreno, murmurando, con sus flores.↓
+Qué tonto, este Akiyama.· Porque volvió a ir.
+--
+<8803><4c3935>—Akiyama, ¿has venido? ··—dijo Hinaki con una voz helada.↓
+
+@a868a
+—¿Por qué desapareciste ayer? ··—preguntó él. Hinaki sonrió sin contestar.↓
+Señaló la tumba y dijo:
+--
+—Aquí dentro hay enterrado un niño.· Uno que se ahogó en el mar.··
+¿A qué venía aquello?· Akiyama frunció el ceño.
+--
+—Encontré una caracola en la playa.· ¿Sabes que, si te las pones al oído, se oye el mar?· Pues la mía gritaba con voz de persona.·· Así que hice esta tumba y la enterré. Enterré la caracola.··
+Y lo llevó hasta allí.
+--
+De la tumba colgaba una corona de flores preciosa.· —La ha hecho Tasaki.· Cuando le conté lo de la caracola, se puso a hacerla con mucho empeño.··
+<da>Y volvió a clavarle aquellos ojos de serpiente.
+--
+—Pero el niño no descansaba en paz.· Decía que quería compañía.↓
+<882d><4b29>De la tumba salió una mano.· Y esta vez no era de niño.↓
+—T-Tasaki…·…··
+Akiyama lo supo al instante.· La víctima había sido Tasaki.
+--
+<8804>Hinaki sonreía, divertida.· —Se lo prometí.· Que, si le traía compañía, se iría.· Es que es muy pesado.· No quiero que se quede mucho tiempo aquí.
+--
+—¿A-aquí…·…· también está enterrado Tasaki? ··—dijo Akiyama, aterrado. Hinaki soltó una carcajada.
+--
+—Sí.· Gracias a él, el niño ya descansa.· Oye, ¿te llevas el cadáver de Tasaki? Es que me estorba.· Si lo haces, a ti te perdono.·{OPC}Obedecer
+Negarse
+@a88c3
+<4c0006>Vaya. ¿Tú harías eso, {N}?↓
+
+¿Seguro que es lo que quieres…·…·?·{OPC}Obedecer
+Negarse
+@a88ed
+<d9>…·…·Akiyama cavó en la pequeña tumba.↓
+<8a0c><884d><4b40><5b1f00000020200100><7a><b50001><b8000100><5c00000018>Y de dentro saltó un niño.↓
+—¡Uaaaaah!··
+—¡Jajaja…·…·! ¡Has picado! ··—dijo Hinaki, muerta de risa.
+--
+Con una sonrisa que habría embobado a cualquiera.↓
+—Os odio a todos.· Odio a los que vienen a mirarme por curiosidad.··
+De la tumba salió el cadáver de Tasaki, cubierto de barro.
+--
+—¡N-no…·…·!··
+—No está bien querer salvarte tú solo.· Mira, Tasaki está enfadado.· Podrías haber dicho que no, aunque fuera mentira.··
+Tasaki y el niño agarraron bien fuerte a Akiyama y echaron a andar despacio. Hacia fuera del terreno.
+--
+—A ver si así el niño descansa de una vez ··—murmuró Hinaki, con su sonrisita.↓
+<8a1e><a10606><b9><7901><7a><940b><a4><880e>…·…·Y al día siguiente,↓
+en la puerta de la casa del niño que se había ahogado, aparecieron tres cadáveres.
+--
+Salió en todas las noticias.↓
+¿Por qué habían muerto? ¿Los había matado alguien?↓
+¿O habían matado Tasaki y Akiyama al niño…·…·?
+--
+Fue un escándalo.↓
+Pero nunca se supo la verdad.
+--
+Eso sí, a una revista le llegó una carta.↓
+Contaba lo que os acabo de contar.↓
+¿La mandaría Hinaki?↓
+Era muy rara.· «Oí gritar a una caracola.· Estuvo un tiempo conmigo, pero me estorbaba y quise que descansara en paz».
+--
+Algo así.↓
+<d708>Pero…·…· qué horror.· Que aparezcan muertos misteriosos donde vives…↓
+¿Me oís?· En este pueblo hay una chica que se llama Hinaki.↓
+Yo creo que existe de verdad.
+--
+La prueba es que ha habido más muertes sin explicación.· Y todo el mundo dice lo mismo:↓
+que son cosa de Hinaki.↓
+Una chica misteriosa que vive en un descampado.· ¿Qué será en realidad?
+--
+<d606><5a>…·…·Así que mucho cuidado.· Mientras estéis en este pueblo,↓
+ojo con los uniformes azules…·…·↓
+Bueno, que siga otro.· ¿A quién le toca?
+--
+
+@a8bb3
+Akiyama le sostuvo la mirada.↓
+<4a39>Entonces Hinaki le dio una palmadita en el hombro y se marchó.↓
+—…·…·¡Tasaki! ··—Akiyama corrió hacia él.
+--
+<8811>—…·…···
+Pero no contestaba.↓
+Seguía concentrado en su corona de flores.
+--
+
+@a8c17
+<4c3935>—¿Qué le has hecho a Tasaki? ··—gritó Akiyama sin poder contenerse.↓
+—¡Eh! ¿Dónde está?··
+Parecía que le fuera a pegar.↓
+Yo creo que en el fondo estaba muerto de miedo.
+--
+Pero, si no se ponía duro, no iba a conseguir nada.↓
+A Hinaki no le gustó nada aquel tono.↓
+<4c2b00>—¿Quieres entrar tú también en la tumba? ··—dijo, entornando los ojos.
+--
+Y señaló la que tenían delante.↓
+—Tasaki está aquí dentro.· Se estará haciendo muy amigo del niño.··
+—…·…·¿Qué niño?··
+—Quién sabe…·…··
+—¿Cómo que quién sabe?··
+—…·…··…
+--
+<d8>(Ay…·…·, ¿la he hecho enfadar?· Tendría que habérselo dicho con más calma)··
+Se arrepintió, pero ya era tarde.↓
+Hinaki no dijo nada más y se puso a cavar en la tumba.
+--
+Así, en cuclillas.↓
+Qué escena más extraña, ¿no?↓
+—E-eh…·…··
+Akiyama no sabía qué hacer.↓
+Entonces Hinaki sacó de la tumba una pequeña caracola.
+--
+<4e4b>—Toma ··—dijo, y se la puso en la mano.↓
+—Akiyama, ya puedes irte.··
+Hablaba con suavidad, pero el aire se cortaba con un cuchillo.↓
+Era como si, de haberse negado, lo fuera a matar.
+--
+Él obedeció sin rechistar.↓
+Seguro que quería salir de allí cuanto antes.↓
+Nada más llegar a casa, decidió acostarse.· Dejó la caracola encima de la mesa.↓
+<8a0c><d9>Apagó la luz, se tumbó…·…· y entonces se oyó un grito espeluznante.
+--
+«¡Socorro!».··<8806> Era la voz de un niño pequeño.↓
+Parecía que la mesa vibrara.↓
+Y a la vez se oyó también la voz de Tasaki.↓
+«¡Socorro! ¡Socorro!».
+--
+…·…·Sonaba como si lo estuviera pasando fatal.{OPC}Encender la luz
+No hacer nada
+@a8eaa
+<8a0c>Akiyama encendió la luz enseguida.↓
+Y las voces callaron de golpe.↓
+—…·…·Qué raro.··
+Volvió a apagarla para dormir.↓
+<8806>«¡Socorro!».
+--
+«¡Socorro! ¡Socorro…·…·!».·· Otra vez las voces.↓
+—¡A-ah…·…·!··
+Sin encender la luz, fue hacia donde sonaban.↓
+Tanteó en la mesa, como si buscara el despertador, y agarró lo que gritaba.↓
+—¡Aaaaah!
+--
+Y lo estampó contra la pared.↓
+Aquello rebotó y le dio a él.↓
+—¡Ay! ··—Y, en ese instante, todo cambió ante sus ojos.↓
+<8a0c><884c><4a37>La oscuridad se había vuelto de un blanco lechoso.
+--
+Era como estar en una habitación con las paredes de perla.· …·…·Lo que gritaba era la caracola que le había dado Hinaki.↓
+O sea,· que Akiyama se había quedado atrapado dentro.↓
+<d8>A la mañana siguiente, su madre se llevó un susto al ver que no estaba.
+--
+Como no aparecía, denunciaron su desaparición.↓
+Más o menos a la vez que la familia de Tasaki.↓
+Pero no los encontraron.
+--
+—¿Y esto?↓
+<4b4b>La madre de Akiyama vio la caracola en el suelo de la habitación.↓
+Pero la caracola no dijo nada.↓
+Y eso que dentro tenían que estar las almas de los tres: la de Tasaki, la de Akiyama y la de aquel niño.
+--
+Parece ser que la tiró.↓
+Así que nadie sabrá··
+dónde está ahora esa caracola.↓
+Al final, en las noticias dijeron que se habrían fugado de casa.· Como eran tan amigos…
+--
+Que si se fugaron y les pasó algo por ahí…·…· Se dijo de todo.↓
+Pero yo sé la verdad.↓
+<8ac8><4b35>Sé que fue cosa de Hinaki.↓
+Porque…·…· la caracola la tengo yo.
+--
+Me lo ha contado ella misma…·…·↓
+<8804><d9>—…·…·¿T-tía Kazuko?··
+La tía sonrió con tristeza y, de repente, apagó la luz.↓
+…·…·Una mano me tocó.↓
+—…·…·{N} ··—me susurró.
+--
+Y noté en la palma algo pequeño y duro.↓
+—En esta caracola están los espíritus de tres chicos.·· Y dicen que se sienten solos.↓
+Que quieren también una amiga.
+--
+Oye, {N}.↓
+Siempre se dice que en las caracolas se oye el mar, ¿no?↓
+¿Sabías que en realidad es el sonido de tu propia sangre?↓
+
+<be503020><7715><4d34>El primero que entró en esta era un niño que naufragó y fue a parar, él solo, a una isla que no conocía nadie.
+--
+¿Y sabes por qué creía él que las caracolas suenan a mar?↓
+Porque, de tanto oír las olas, se les pega.↓
+Así que se pasaba el tiempo gritándole a la caracola.↓
+«¡Socorro, socorro…·…·!».
+--
+Quería grabar su grito y echarla al mar.↓
+Pero eso no puede ser, claro.↓
+Al menos, mientras el niño estuvo vivo.
+--
+Se murió gritando socorro, socorro.↓
+{N}, aquí dentro está todo su rencor…·…↓
+<9f37><c0><e2>De pronto lo vi todo blanco.· Como si estuviera en una habitación de perla.
+--
+…·…·¿P-por qué?··
+¿Me ha atrapado?↓
+
+¡T-tía Kazuko…·…·!↓
+
+—¡Socorro! ··—grité sin querer.↓
+Oí a los demás alborotados.
+--
+Decían que la caracola estaba gritando.↓
+Tía Kazuko, ¿por qué…·…·?↓
+
+Si decías que no fuéramos a ver a Hinaki.↓
+¿No estabas preocupada por mí?↓
+“Perdóname por engañarte, {N}…·…· Es que me lo dijo la caracola.· Que, si no le llevaba una chica, se quedaría con Yoshio…·…”.
+--
+¡No puede ser…·…·!↓
+
+“{N}”.·· “{N}”.·· “{N}·…·…”.··
+Dentro de la caracola, tres voces murmuraban mi nombre.↓
+—¡S-socorro…·…·! ··—Y grité, y grité, y seguí gritando…·…·
+--
+
+@a93db
+Pero Akiyama no podía hacer nada.↓
+«¡Socorro!».··
+Las voces seguían, pero quiso pensar que eran imaginaciones suyas.↓
+Le pesaba muchísimo el cuerpo.↓
+Y se quedó dormido…·…·
+--
+<8a1e><8824> 
+@a942b
+Al día siguiente lo encontraron cubierto de sangre.↓
+Tenía heridas por todo el cuerpo, como mordiscos de algún animalito.↓
+…·…·La caracola.↓
+<4b4b>Tasaki, atrapado dentro, lo había mordido una y otra vez para despertarlo.
+--
+Salió mucho en las noticias.↓
+«¡Misteriosa agresión! ¿Quién atacó al estudiante?».··
+Titulares así.↓
+Nunca encontraron al culpable.↓
+<880e><4c0606>Pero yo lo sé.
+--
+Fue por la caracola que le dio Hinaki.↓
+Lo que no sé es qué hacían allí dentro el espíritu del niño y el de Tasaki. Dicen que la familia de Akiyama hizo que purificaran la casa en secreto.↓
+Él decía que había sido Hinaki, pero solo lo creyeron los suyos.
+--
+Bueno, y yo.↓
+En este mundo pasa de todo.↓
+Hasta cosas que parecen imposibles.↓
+Por eso hay que andarse con ojo.↓
+Mirad…·…· hoy mismo.
+--
+De tanto hablar de esto, igual algún espíritu siente curiosidad y se nos acerca.↓
+Ay, qué escalofrío me ha dado.· A ver, ¿quién va ahora…·…·?
+--
+
+@a959c
+<d9>—¡Ni hablar! ¿Por qué tengo que hacer yo eso…·…·? ··—Akiyama se negó en redondo.↓
+Quería creer, aunque fuera a la fuerza, que Hinaki estaba gastándole una broma.↓
+—Vaya.· ¿No me vas a hacer caso? Pues muy bien.· Tú también serás una víctima.
+--
+Hinaki sonrió con crueldad.↓
+
+@a9602
+Y de la pequeña tumba empezaron a salir la mano de Tasaki y la mano del niño.↓
+Se movían a tientas, como si buscaran algo.↓
+—Aquí, aquí.· Aquí está la comida…·… ··—les decía Hinaki, guiándolas hacia Akiyama.
+--
+Las manos lo agarraron y empezaron a abrirse y cerrarse.↓
+Y a cada movimiento se oía un crujido, como si masticaran.↓
+<8a1e> 
+@a968e
+<8819>—¡Aaah, aah…·…·!
+--
+Akiyama desapareció, como si aquellas manos se lo hubieran comido…·…·↓
+<880e><4c3906>…·…·Resulta que alguien lo vio, y fueron a investigar el terreno.↓
+Pero parece que Hinaki los asustó y salieron corriendo.
+--
+Les dijo que se los echaría de comer, o algo así.↓
+Y dicen que todavía hoy está allí la pequeña tumba.↓
+Y que por la noche, a veces, se oye una voz:↓
+«Socorro…·…».
+--
+No se sabe si sale de la tumba o si es de una nueva víctima.↓
+Pero Hinaki la ha dejado donde estaba.↓
+Seguro que, cuando entra alguien que no le gusta, deja que se encarguen esas manos.
+--
+<e506><d708><5a>Qué horror, yo no quiero acabar así.↓
+Y vosotros también, mucho ojo.↓
+En este pueblo, nada de rondar por los descampados.↓
+Aunque digo yo…·…·, ¿habrá alguien que le caiga bien a Hinaki?
+--
+Porque no sé de nadie que se la haya encontrado y haya salido bien parado.↓
+Bueno, me apetece escuchar otra.· ¿A quién le toca?
+--
+
+@a97f7
+—…·…·Sí ··—dijo Akiyama. Hinaki sonrió y se le acercó.↓
+—¡Y yo, y yo! ··—Tasaki, que siempre quería ser el centro de atención, se metió por medio.
+--
+Ella volvió despacio los ojos hacia él.↓
+Y le pellizcó la mejilla.
+--
+
+@a985e
+<da>—…·…··…··
+A lo mejor era mejor irse.↓
+Al verla, Akiyama se puso nervioso de repente.↓
+Pero vio que había alguien más en el terreno.↓
+Se quedó quieto un momento.
+--
+¿Quién sería?··
+Mientras lo pensaba, la silueta salió corriendo.↓
+—No puede ser…·…··
+Le había parecido Tasaki.↓
+Con aquella sensación tan rara, se fue acercando a Hinaki.
+--
+No podía marcharse así.
+--
+
+@a98f3
+<da>Akiyama dejó de luchar.↓
+El agua se le fue metiendo por los ojos, por los oídos, por la boca.↓
+Era como si la sal se lo llevara todo.↓
+Hasta a las puertas de la muerte te escuece la garganta.
+--
+Casi se emocionó al notar que el cuerpo seguía sintiendo hasta el final.↓
+Y se lo tragaron las olas.↓
+<9f33><be503020><7715><e2>Pero…·…· entonces llegó la ayuda.↓
+Alguien los habría visto desde la playa.
+--
+Por suerte, los rescataron a los dos.↓
+Dicen que es dificilísimo salvar a alguien que se ahoga.↓
+Porque se te agarra y os hundís juntos.↓
+Pero Akiyama ya se había resignado.
+--
+Como no hacía fuerza, fue más fácil.↓
+Los dos sobrevivieron, y parecía que ahí acababa la cosa.↓
+<8a1e><9f3a><c0><e2>Pero nunca volvieron a ser amigos.↓
+En el instituto hacían como que no se conocían.
+--
+Un día, Akiyama se acordó de Hinaki.↓
+<880e>¿Quién sería aquella chica?· Si volvía al terreno, ¿la vería otra vez?↓
+Y echó a andar hacia allí.
+--
+<4a39>Había alguien.· Se acercó, muy tenso…·…·↓
+<4b35>Era Hinaki.· Lloraba, con la cabeza gacha.↓
+Akiyama tragó saliva y le habló.
+--
+—…·…·¿Q-qué te pasa?··
+Entonces ella levantó los ojos llenos de lágrimas y sonrió.↓
+—Estaba triste porque no venías.··
+En la mano tenía algo.↓
+<8a0c><8804><4c0036>Lo vio de refilón. Era…·…· una especie de cabeza reducida, igualita que la cara de Tasaki.
+--
+—Tasaki vino hace mucho.· Tú sí que eres frío, Akiyama ··—dijo, con aquella sonrisa siniestra.↓
+—¡P-pero…·…· qué dices! Tasaki va todos los días al instituto…·…··
+No le dejó acabar. Alargó la mano hacia él.
+--
+<9f38><be502030><7715><e2>En cuanto le tocó el cuello, Akiyama no pudo ni gritar.↓
+Sentía que le chupaban toda el agua del cuerpo.↓
+La misma angustia que cuando se ahogaba en el mar.↓
+Pero esta vez no lo ayudó nadie.
+--
+Notó cómo el alma se le escapaba del cuerpo.↓
+—¿Por qué no te resististe cuando te ahogabas en el mar?·· Por tu culpa he tardado tanto en quedarme con tu alma ··—dijo Hinaki, sonriendo despacio.
+--
+—Tranquilo.· Te dejaré igual que a Tasaki.··
+Y apretó en la mano el alma de Akiyama, seca como una pasa.↓
+No siempre son bonitas, las almas de los muertos.↓
+Yo creo que, cuanto más sufres al morir, más feas se quedan.
+--
+En el cuerpo vacío de Akiyama debió de entrar el espíritu de otro.↓
+Porque dicen que por entonces le cambió el carácter.↓
+<8a0c><880e><a10006><c0><e3>¿Quién será Hinaki?· ¿Y para qué querrá las almas de la gente?
+--
+La historia no acaba ahí.↓
+Un día la vieron en el terreno, haciendo malabares.↓
+<4b36>Y lo que lanzaba al aire…·…· eran como cabezas humanas reducidas.↓
+Ay, qué asco, qué asco.
+--
+<4c0606>Hinaki salió una vez en el periódico de por aquí.↓
+Habían llegado unas cuantas cartas, a cuál más siniestra.· Estuve una temporada que veía un descampado y me echaba a temblar.↓
+A Yoshio se lo tengo dicho.
+--
+Que, para jugar, al parque.↓
+Y que ni se le ocurra meterse en sitios que no conoce.↓
+…·…·Bueno, a ver la siguiente.· ¿A quién le toca…·…·?
+--
+

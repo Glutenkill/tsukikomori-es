@@ -40,6 +40,24 @@ def apply(d,enc):
     p(0x80266,b'\x85\x04\x03','850203');p(0x8027a,b'\x85\x04\x03','850203')
     p(0x80289,'978c0e','978c08');p(0x80292,'978c16','978c10');p(0x80295,b'\x85\x10\x05','850e05')
     # --- titulo: nombre romanizado y firma (BG3)
-    sub=(b'\x97\x8c\xc8\xa5\x00\x85\x02\x04'+rel(0x80420)+b'\x85\x05\x18'+rel(0x80424)+b'\x97\x8c\x00\x21')
+    sub=(b'\x97\x8c\xc8\xa5\x00\x85\x05\x19'+rel(0x80424)+b'\x97\x8c\x00\x21')
     p(0x80500,sub)
     p(0x7dd8d,b'\x20'+rel(0x80500),'978c00')
+
+    # --- rollo de creditos: centrado, vuelta de tiles
+    import font,re,pickle,struct
+    w=font.widths();X=bytearray()
+    for i in range(37):
+        a=S0+d[S0+0x1811+2*i]+256*d[S0+0x1812+2*i]
+        t=re.search(r'@%x\n<a5..><a6..>(.*)'%a,open(R+'guion/creditos.txt',encoding='utf8').read())[1]
+        X.append(round((256-sum(w[font.IDX[c]] for c in t))/2)>>3)
+    open(R+'build/rollx.bin','wb').write(X)
+    p(0x7ed57,'0be004','0bf004');p(0x7ed5a,'9301','9429')
+    p(0x7ed83,'0be002','0be602');p(0x7eda5,'0be002','0be602')
+    # --- graficos nuevos (logotipo y rotulos) en $46+
+    import gfx
+    at=0x7a0000
+    for (b,i),x in pickle.load(open(R+'build/arte.pkl','rb')).items():
+        if (at&0xffff)+len(x)>0xfff0:at=(at|0xffff)+1
+        d[at:at+len(x)]=x;t=gfx.tabla(b)+3*(i-1);d[t:t+3]=bytes([at&255,at>>8&255,at>>16]);at+=len(x)
+    print('graficos hasta %x'%at)

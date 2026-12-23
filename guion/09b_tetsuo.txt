@@ -1,0 +1,748 @@
+@adae5
+¡Esa es mi {N}!··
+Qué buena eres.↓
+Así tiene que ser una chica.↓
+Me da un poco de vergüenza contártelo a ti.· Porque nosotros pensamos en dejar allí a Kazama y salir corriendo.
+--
+Vaya tío más penoso te ha tocado, ¿eh?· Pero no fui capaz.↓
+Se ve que hasta yo tengo conciencia.· Quería huir, pero otro «Tetsuo» me gritaba por dentro:
+--
+«Tú no eres de esos.· Si eres el Tetsuo que yo conozco, no puedes dejarlo tirado».··
+Eso.↓
+Mientras lo pensaba, mis compañeros corrieron hacia Kazama↓
+y se pusieron a mirar cómo estaba.
+--
+Yo también iba a ir.↓
+—¡Eh, este tío no es humano! ··—<8a0c>Y, justo cuando uno gritó eso…·<8852><691f1f1f2000200001><5b1f1f1f2000201070><7701><7709><7a><9403><9404><c0><691f1f1f0020200001><5b1f1f1f0020201070><da><6a00000030><5c00000018>
+@adc44
+—¡Ay!··
+—¡Uaaaah!··
+¡Kazama explotó!↓
+
+A mis compañeros se los llevó por delante la onda expansiva.
+--
+Yo no estaba tan cerca y me salvé.↓
+<b11678><a10616><b004><ca33><e4><ca03><5a>Cuando desperté, estaba en la cama de un hospital.· La policía me interrogó.↓
+Les conté la verdad, pero no hubo manera de que me creyeran.↓
+Normal: a ver quién se traga que ha explotado una persona.
+--
+Pensaron que estaba mal de la cabeza, y lo pasé fatal.· Qué falta de respeto, ¿no, {N}?↓
+Lo raro es que no encontraron ni un solo trozo de Kazama.
+--
+Gracias a eso, tampoco sospecharon que lleváramos explosivos.↓
+Un tiempo después quise volver a la posada.· Para rezar por mis compañeros.↓
+Pero ya no existía.
+--
+Por lo visto, cerró después de aquello.· Así que no pude averiguar nada sobre Kazama.↓
+¿Qué demonios sería?
+--
+Bueno, pues ya he terminado.· {N}, ¿quién va ahora?
+--
+
+@addbf
+—¡Hay que esconder el cadáver!·
+Gritó alguien. Nos pusimos a arrastrar a Kazama entre todos, a toda prisa. Pero pesaba muchísimo más de lo que creíamos.
+--
+Tirábamos los cuatro y no se movía. No nos iba a dar tiempo…·…·· ¡Y entonces!·
+<8a0c><8841><8906>
+@ade35
+Por la esquina del pasillo apareció un monstruo que medía por lo menos tres metros.
+--
+Llevaba una especie de traje espacial plateado· y la cabeza recordaba a la concha de un caracol gigante.↓
+¿Te lo puedes creer, {N}?
+--
+Aquello no era humano, desde luego.↓
+Quisimos salir corriendo,· pero el cuerpo no nos obedecía.↓
+No pudimos escapar.
+--
+
+@adec4
+¡Eso es! ¡Claro que sí, {N}!··
+Así tienes que ser tú.↓
+Nosotros también fuimos tras él.· ¿Cómo íbamos a abandonar a un compañero?
+--
+<8a0c>
+@adf03
+No insistí más y decidí esperar a ver.↓
+Pero después de aquello no volvió a hacer nada raro.
+--
+
+@adf33
+—Oye, ese Kazama de la historia…·· Yo también conozco a uno.·· A un tal Kazama…·…··↓
+Pues nada, os cuento lo que me pasó con él.
+--
+
+@adf65
+Tú habrías dado el rodeo, {N}.· Pero nosotros decidimos cruzarlo.↓
+Se veía que por ahí era más corto.↓
+Era un río pequeño y poco profundo, así que no había problema.
+--
+Resbalamos unas cuantas veces, pero lo cruzamos sin novedad.↓
+<8a0c><8906><4a3b>Después, otra vez el bosque.· Tan oscuro, húmedo y desagradable como antes.↓
+Al cabo de un rato empecé a notar algo raro.
+--
+Me daba la sensación de que había alguien más.↓
+Pero no podía ser.· Allí no entraba casi nadie.↓
+Procuramos no pensar en ello y seguimos.
+--
+Aguantamos así un rato.· Pero la sensación no se iba.↓
+Justo cuando comentábamos lo raro que era,· apareció.
+--
+¿Quién crees que era?··
+<8b0c><8801><4b2e>¡Kazama!↓
+<8806>Nos quedamos de piedra.· No nos lo esperábamos allí ni en broma.↓
+Estaba delante de nosotros, mirándonos con cara de pasmo.
+--
+Mucho decirnos que no entráramos, y él también estaba allí.↓
+Le daría apuro que lo hubiéramos pillado.· —¡Hombre, Kazama!· ¡Qué casualidad encontrarnos aquí!
+--
+Se lo dijimos con toda la mala idea.↓
+Y Kazama, temblando de pies a cabeza, dijo:· —¡Aaah! ¡U-un tanuki que habla!··
+Y empezó a retroceder.
+--
+No entendíamos nada.↓
+Le pregunté qué hacía allí.↓
+Y él, como si no se lo creyera,· gritaba fuera de sí que cómo podía hablar un tanuki.
+--
+Fui a acercarme.· Y entonces pegó un alarido:↓
+«¡Aaaaah!··
+¡El tanuki ha hablaaaado!».↓
+Y salió disparado hacia el fondo del bosque.
+--
+<d9>Nos miramos unos a otros.· Por lo visto, era a nosotros a quienes llamaba tanukis.↓
+Y por eso había salido corriendo.↓
+¿Se habría vuelto loco? ¿O veía algo que nosotros no veíamos…·…·?·
+--
+¿Lo dejábamos así?· Muy normal no parecía.↓
+¿Tú qué harías, {N}?··
+¿Irías tras él?·{OPC}Ir tras él
+Seguir como si nada
+@ae286
+Qué buena eres, {N}.↓
+¿Yo?· Nosotros también fuimos, claro.· No era un desconocido.· No podíamos dejarlo así.↓
+Corríamos detrás de él, llamándolo.
+--
+Pero él huía dando unos chillidos penosos.↓
+Y gritaba que lo perseguían los tanukis.↓
+O sea, que nos veía como tanukis de verdad.↓
+Ya casi lo teníamos cuando…
+--
+¡aparecieron delante de él unos hombres con escopetas!↓
+<8a0c><4c00b6>—¡S-socorro!·
+¡Me persiguen unos tanukis que hablan! ··—les dijo.↓
+¡Y aquellos hombres nos apuntaron!
+--
+<883a>¡N-ni hablar!··
+No nos dio tiempo ni a decir nada.· Nos escondimos corriendo detrás de los árboles.↓
+Los oíamos buscarnos.↓
+—¡P-pero qué les pasa!··
+—¡¿Están locos o qué?!
+--
+Mis compañeros estaban blancos.↓
+Y yo tampoco quería morirme allí.· ¿Qué crees que hicimos?·{OPC}Decir que éramos humanos
+Huir en silencio
+Tamborilear en la barriga
+@ae407
+¡Que te peguen un tiro porque te confunden con un tanuki! ¡Ni hablar!↓
+
+Así que levantamos las manos y gritamos: «¡No disparen, somos personas!».↓
+
+@ae438
+Pero ellos solo se asombraban de que un tanuki hablara. No había manera de que nos entendieran.↓
+Es más, ¡nos dispararon!
+--
+—¡Uah! ··—La bala me pasó rozando el costado derecho.
+--
+Salimos pitando de allí.↓
+<4c3b00>«¿Por qué dicen que somos tanukis?· ¡¿Es que nos ven así?!».↓
+
+Decíamos todos a la vez,· de los nervios.↓
+Detrás se oía a aquellos hombres.
+--
+Decían que dispararan a matar en cuanto nos vieran.↓
+Corríamos con toda el alma.↓
+Sonaba un tiro, y los pájaros levantaban el vuelo.· Las balas nos pasaban silbando por los lados.↓
+Seguimos corriendo, lo más agachados que podíamos.
+--
+Detrás se oían las voces de los cazadores.↓
+
+@ae54b
+Corríamos como locos,· pero nos iban acorralando.↓
+Cada vez había más hombres con escopetas, estaba claro.· Fuéramos adonde fuéramos, siempre había alguno esperándonos.
+--
+Y los que venían detrás no podían adelantarnos.· Por lo menos serían veinte o treinta.↓
+Mis compañeros lo decían sin dejar de correr:· que aquello no parecía una broma.
+--
+Y era verdad.↓
+Aquellos hombres querían matarnos en serio.· Y encima nos llamaban tanukis…·…··↓
+Yo ya me sentía como si lo fuera.
+--
+¿Te imaginas, {N}, lo que es que te vayan acorralando?·
+Fuéramos adonde fuéramos, nos salía un cazador.↓
+Parecía imposible escapar.↓
+Pero había que seguir corriendo.↓
+Si no, éramos hombres muertos.
+--
+
+@ae675
+Bajamos resbalando por una cuesta.<8a0c><8841><4c00b6> ¡Y, de pronto, nos cortó el paso un tío enorme con una escopeta!
+--
+Nos estaba apuntando.· ¡¿Qué haces, {N}?!·{OPC}Cargar contra él
+Reducirlo
+Huir en dirección contraria
+@ae6e9
+<890e>¡Huir!··
+Nosotros también dimos media vuelta y echamos a correr.↓
+
+@ae704
+<4c3b00>Una bala hizo saltar la corteza de un árbol,· ahí al lado.↓
+Uno de los nuestros chilló.· —¡Por aquí! ··—¡Nos tiramos detrás de un árbol grande!
+--
+—¡Anda, si tengo visita…·…·! ··
+—¡!··
+<8b0c><8801><4b2e>¡Allí estaba Kazama, esperándonos!↓
+
+Quisimos volver atrás, pero el tío enorme nos cerraba el paso con la escopeta.↓
+¡No había escapatoria!
+--
+<8834>¡Lo único que podíamos hacer era convencer a Kazama!↓
+
+Le hablé a la desesperada.· Le dije que éramos personas.↓
+Pero él solo gritaba que el tanuki hablaba. No nos entendía.↓
+Y el de la escopeta, igual de asombrado:
+--
+«¡Un tanuki que habla!».↓
+
+Nos miraba con los ojos como platos.· ¡¿De verdad nos veían como tanukis?!↓
+
+Se nos cayó el alma a los pies.· ¿Qué habíamos hecho para merecer aquello?
+--
+Entonces dijo Kazama:· «Unos clientes míos iban a venir al bosque y me he acercado a ver cómo estaban. ¡Y me encuentro con estos tanukis!».↓
+—¡Pero si los clientes de tu posada somos nosotros! ··—le solté, fuera de mis casillas.
+--
+Y él contestó:↓
+«¡Me han oído y ahora me siguen la corriente!··
+¡Tanukis tan astutos hay que matarlos!».↓
+
+¡Los hombres asintieron y nos apuntaron!
+--
+—¡! ··<8a1e><8857><da><92>
+@ae906
+…·…·…·…·…·…·…·…·…·…··…·…·. …·…·…·…·…·…·…·…·…·…··…·…·. …·…·…·…·…·…·…·…·…·…··…·…·.<4e16> —¿Te dispararon,·
+tío Tetsuo?··
+Pues sí, {N}.↓
+Yo creí que nos habían dado, seguro.
+--
+Pero…·…··<883e><4c3b00> cuando abrí los ojos, ¡estábamos tirados a la entrada del bosque!↓
+
+¿Te lo puedes creer?··
+¡En un instante!↓
+
+Y no teníamos ni un balazo.
+--
+Mis compañeros también estaban bien.· (¿Qué ha sido eso…·…·?)··
+Seguro que todos pensaban lo mismo.↓
+Es que es increíble.· ¿A que no te lo crees, {N}?
+--
+Si no me lo creo ni yo.↓
+<4a14>Volvimos a la posada, muertos de miedo.↓
+Después de aquello, no queríamos ver a Kazama ni en pintura.↓
+Pero teníamos allí el equipaje.
+--
+Había que entrar sin que nos viera.↓
+Pero estaba en la entrada.· <4e2e>¿Nos estaría esperando?··
+Eso parecía.↓
+Tampoco podíamos colarnos por detrás.
+--
+Nos pusimos a discutir qué hacer.↓
+Y, claro, nos vio.· —¡Hombre, ya estáis de vuelta!· ¿Qué hacéis ahí hablando?·
+Pasad a descansar, hombre.
+--
+Y se metió para dentro.↓
+<4c0619>(¿No se acuerda de nada?·
+Entonces…·…· ¿ha sido un sueño?)··
+¿O nos habría engañado un tanuki?· ¿Tú qué crees, {N}?
+--
+Hasta que nos fuimos no pasó nada más.↓
+¿Qué sería lo que nos pasó…·…·?· Para mí sigue siendo un misterio.↓
+Bueno, pues ya he terminado.· Que siga otro.
+--
+
+@aeb1c
+Ese es el Kazama que yo conozco.↓
+
+@aeb29
+Nosotros también seguimos como si nada.· Íbamos comentando que aquel tío estaba mal de la cabeza.↓
+Al cabo de un rato· volvimos a notar que había alguien.↓
+Pero esta vez parecía que era mucha gente.
+--
+¡Qué raro!··
+¿Allí no era donde no entraba nadie?↓
+
+En eso estaba pensando cuando· vimos una silueta a lo lejos.↓
+Nos habría visto, porque gritaba algo.
+--
+Nos quedamos mirando.· Y el hombre echó a correr hacia nosotros.↓
+<8a0c><8801><4c00b6>Llevaba una escopeta.↓
+Detrás oímos que alguien decía: «¡Los tanukis están aquí!».↓
+¡Me volví y venía otro, también armado!
+--
+Tuve un mal presentimiento.· Primero Kazama y ahora estos… Me daba que los tanukis éramos nosotros.↓
+<883a><4c3b00>Echamos a correr sin pensarlo.· El instinto nos decía que aquello era peligroso.
+--
+«¡Que se escapan!», gritaban.· ¡Venían a por nosotros, seguro!↓
+
+«¡¿Es que nos confunden con tanukis?!»,··
+gritó uno, sin dejar de correr.↓
+¿Cómo podía ser una cosa así…·…·?·
+--
+Me volví y les hablé.↓
+«¡¿Qué broma es esta?!·
+¡Nosotros no somos tanukis!».↓
+Y ellos: «¡El tanuki ha hablado!».· ¡Y parecían asombrados de verdad!
+--
+¡Y nos apuntaron!↓
+
+¡Ni hablar!··
+Volvimos a echar a correr.
+--
+
+@aed39
+¡Eso es!··
+Huimos sin decir nada.· No estábamos para charlas.↓
+<4c3b00>Pero fue un error. —¡Eh! ¡Que se escapan! ··—gritó Kazama.↓
+¡Y todos echaron a correr detrás de nosotros!
+--
+«¡¿Tanukis, nosotros?!»,··
+gritó uno, furioso.↓
+Era muy raro.↓
+Allí todos estaban convencidos de que éramos tanukis.· Y se veía a la legua que éramos personas.↓
+Oíamos voces por todas partes.
+--
+¡Nos estaban acorralando!··
+«¡Así no nos libramos!»,··
+gritó otro.↓
+Yo pensaba lo mismo. ¡No había forma de escapar!
+--
+¿Tú qué harías, {N}?·{OPC}Seguir corriendo
+Pedirles que paren
+@aee37
+Ya. Lo mismo que mis compañeros.↓
+Decían que, como estaban convencidos de que éramos tanukis, hablar no serviría de nada.↓
+Así que seguimos corriendo.
+--
+<4a0f>Por fin llegamos al río de antes.↓
+Si lo cruzábamos, ya casi estaríamos fuera del bosque.· Íbamos a hacerlo a toda prisa cuando…↓
+«¡Alto!».·<8a06><8824><4c3b2e> Nos volvimos. ¡Era Kazama!
+--
+—Con lo bien que os lo estaba haciendo pasar, y os queréis ir. Qué desagradecidos ··—dijo.↓
+Le contesté que el desagradecido era él, que nos llamaba tanukis.↓
+Y Kazama dijo:
+--
+—Es que creí que así me seguiríais hasta el fondo del bosque.↓
+<8834>—¿O sea que era para atraernos…·…·?··
+—Bingo.· Si se me escapan las presas de la cacería humana, incumplo el contrato.
+--
+—¿Qué contrato?··
+—El que tengo con los que os persiguen.· Les prometí que podrían cazar personas.· Y las presas sois vosotros.·
+<4a29>¿Te lo puedes creer, {N}?· ¡Aquella gente mataba a tiros a los que Kazama atraía hasta allí!
+--
+Qué salvajada, ¿no?··
+¿Eh, {N}?↓
+
+Eso no tiene perdón.· Y se lo dije.↓
+Que si se creía que podía hacer algo así.↓
+Pero él, tan fresco, me contestó:
+--
+—A la gente le encanta hacer lo que no se debe.· Por eso pagan tanto dinero por venir.·
+Yo no daba crédito.↓
+Se le veía en la cara que, mientras él se divirtiera, los demás le importaban un pimiento.
+--
+¿A que tú también lo ves así, {N}?··
+Estábamos pasmados cuando, de repente, dijo:↓
+—Bueno, venga.· A vosotros os dejo marchar.·
+Creí que había oído mal.
+--
+—¿Cómo que nos dejas…·…·? ··—le pregunté.↓
+Y lo que nos contó era espantoso.· Habían puesto precio a nuestras cabezas.↓
+Quien se las llevara a Kazama se ganaba un premio.
+--
+El premio era un pase gratis de un año para la «cacería humana».↓
+A los que se apuntan a un juego así se les haría la boca agua.↓
+Y lo peor es que daba igual quién llevara la cabeza.
+--
+Aunque no hubiera matado él a la presa.· O sea, que se la podían robar unos a otros.↓
+Con llevar la cabeza bastaba.↓
+Así que, en cuanto alguien nos matara, los cazadores empezarían a matarse entre ellos.
+--
+De todos los que había allí, solo quedaría vivo uno…·…·· Nos recorrió un escalofrío.↓
+¿Qué me dices, {N}?· Increíble, el tal Kazama.↓
+Para él, la vida de la gente no era más que un juego.
+--
+Sacó un silbato del bolsillo y lo tocó bien fuerte.↓
+Era la señal de que alguien había cobrado una presa.↓
+Vamos, el principio de la segunda parte del juego.· Kazama me echó el brazo por los hombros, dijo «Venga, a casa» y echó a correr.
+--
+Me daba tanto miedo que le hacía caso en todo.↓
+<8a0c><4c0616>…·…·Un rato después· <8816>oímos tiros y más tiros en el bosque.↓
+Cuánta gente moriría aquel día…·…··
+--
+Por cierto, hace poco me llegó una carta de Kazama.· Dice que organiza un juego de supervivencia.↓
+Y han quedado en aquel bosque.<d718><5a> Eso no es un juego cualquiera…·…·, seguro que no.
+--
+…·…·El tío Tetsuo tenía una cara muy seria, pero a mí no se me escapó· el brillo sospechoso de sus ojos.↓
+Oye «juego de supervivencia» y no puede quedarse quieto.
+--
+¿No pensará apuntarse…·…·?·↓
+—Bueno, {N}.· Ya he terminado.·· ¿Quién va ahora?··
+Tenía la voz más animada que de costumbre…·…··
+--
+
+@af375
+Oye, oye, {N}.· ¿Por qué iba yo a hacer una cosa así?↓
+
+Pero uno de los nuestros lo hizo.· No sé en qué estaría pensando. Salió de detrás del árbol y se puso a tamborilear en la barriga.
+--
+Y cantaba: «¡Pom, poco, pom, poco, pom!».↓
+—¡Eh, ahí está! ··—Todos lo apuntaron. —¡No, que soy una persona!
+--
+
+@af401
+Vaya.· Pues nosotros también cargamos contra él.↓
+<884d><d9>Tuvimos suerte y logramos escapar.· Pero…·…··↓
+
+@af434
+La bala me pasó rozando.
+--
+—¡Quietos! ··—Ya no podíamos dar ni un paso más.↓
+
+@af45d
+<884d>Nos lanzamos sobre él.· De cerca, la escopeta no sirve de nada.↓
+—¡Uoh!·
+¡Para ser tanukis…·…·, qué fuerza tienen…·…·! ··—Lo sujetamos como pudimos.
+--
+—Mmf…·…·.· ¡S-socorrooo!·
+¡Los tanukis…·…· están aquí…·…·!··
+—¡Mierda! ··<d9>
+@af4d0
+Por todas partes gritaban que nos habían encontrado.↓
+En un momento nos rodearon.↓
+—Vaya, ¿por fin los habéis cogido?
+--
+<8a1e><4c3b2e>Me volví y era Kazama.↓
+Me pareció un milagro.· Le hablé enseguida:↓
+—¡A-ayúdanos, Kazama!· Esta gente dice que somos tanukis y nos ataca.
+--
+—¡¿C-cómo?! ¡Este tanuki…!·
+Ha dicho mi nombre.· ¡¿Cómo lo sabe?!··
+—¿Eh…·…·?
+--
+<8834>—Qué tanuki más insolente.· Mira que llamar por su nombre al gran Kazama, con esa confianza…·…·.· Unos clientes míos iban a venir al bosque y me he acercado, por si acaso. Y me encuentro con esto.· Menos mal que lo hemos cogido antes de que les pasara algo.↓
+Eso decía.
+--
+Yo, desesperado:· —¡Un momento!·
+¡Que esos clientes somos nosotros! ¿Qué estás diciendo?··
+Kazama pegó un grito de lo más exagerado:
+--
+—¡Aaah!·
+¡Qué tanuki!· ¡Me ha oído y me sigue la corriente!· ¡Qué astuto!· Cuanto antes lo matemos, mejor.· Venga, cargáoslo…·…··
+Vamos, ni hablar.
+--
+Aquel tío estaba para que lo encerraran.↓
+Y entonces grité:· —¡Alto!·
+¡Voy a demostrar que somos clientes de la posada Kazama!
+--
+—Vaya…·…·.· Eso sí que tiene gracia.· ¿Y qué truco nos vas a enseñar?·
+Lo había dicho por decir. ¿Cómo iba a demostrarlo…·…·?·
+--
+¿Tú qué harías, {N}?·
+
+@af6d9
+{OPC}Decir qué hubo ayer de cena
+Decir qué hubo hoy de desayuno
+Describir la posada
+@af704
+¡Anda, igual que yo!··
+¡Esa es mi {N}!↓
+
+@af71b
+—¡Sopa de maíz y arroz con setas! ¡Y luego estofado de pollo y hamburguesa!· ¡Tofu, pilaf…·…·, y a ver, ah, sí, ramen y una cabeza de besugo! ··—Le solté toda la cena del día anterior.↓
+Kazama se puso rojo.
+--
+—¡¿C-cómo…·…· sabes tú eso?!·
+…·…·Ah, claro, ya lo entiendo.· ¡Los que revuelven siempre en la basura de la cocina sois vosotros!··
+—¡N-no…·…·! ¡Que no!
+--
+—Jejeje…·…·.· Qué suerte tengo.· Cazo al monstruo del bosque y, de paso, me libro de los tanukis que me revuelven la basura.· Dos pájaros de un tiro.··
+(Nada.· A este idiota no hay quien le haga entender nada…·…·)
+--
+Me quedó clarísimo.↓
+Todos nos apuntaron a la vez.· (Se acabó)↓
+
+—¡Fuegooo!· 
+@af844
+<8a1e><8857><da>¡A la señal de Kazama sonaron todos los disparos!↓
+
+—…·…·…·…·…·…·…·…·…·…··…·…·
+(…·…·¿Eh?)
+--
+<ca33><af04><4d3b><5a><ca03>Abrí los ojos y allí no había nadie.·
+¡Con toda la gente que había un segundo antes!
+--
+Y a Kazama lo teníamos delante de las narices.· Si se hubiera escondido, lo habríamos visto.↓
+Pues se esfumaron todos en un instante.↓
+…·…·¿Qué había sido aquello…·…·?·
+--
+Era como si nos hubiera engañado un tanuki.↓
+Decidimos que habría sido un sueño y volvimos a la posada.↓
+No es que nadie se lo creyera.· Pero no había otra explicación.
+--
+<880c><4c142e>Kazama nos esperaba en la entrada.↓
+Nos habíamos convencido de que era un sueño,· pero daba miedo mirarlo a los ojos.↓
+—¡Hombre, ya estáis de vuelta!· ¿Qué tal? ¿Lo habéis pasado bien?
+--
+Nos hablaba como siempre.↓
+—¿Qué os pasa?·
+Estáis pálidos ··—dijo, preocupado.↓
+Respiramos.· Entonces sí que había sido un sueño.
+--
+De golpe nos cayó encima todo el cansancio.↓
+Le dijimos que no era nada y nos fuimos para la habitación.↓
+Y, cuando pasábamos por su lado,· dijo:
+--
+<da>—¿Qué queréis cenar esta noche?·
+¿Estofado de tanuki?·
+Jejejeje…·…··
+<4c0616>Y se marchó.
+--
+Nunca había sentido un escalofrío así.↓
+Bueno, pues ya he terminado.· {N}, ¿quién va ahora?
+--
+
+@afa57
+¡{N}! ¿Me estabas escuchando?··
+Si salimos sin desayunar.↓
+Pues no, no era eso.· ¿Qué crees que hice?·{OPC}Decir qué hubo ayer de cena
+Describir la posada
+@afaa2
+¡Anda, a mí también se me ocurrió eso!↓
+
+@afab2
+Si le describíamos la posada, entendería que habíamos dormido allí.↓
+—Pues hablemos de la posada Kazama.·· Es un edificio que se cae a pedazos. Con buena voluntad, digamos que tiene solera.
+--
+—Hum.· ¿Y qué más?··
+—En el folleto ponía que tenía aguas termales, pero es agua del grifo con sales de baño. Un timo.↓
+—Ya.· ¿Algo más…·…·?··
+—También presumía de su «exquisita cocina». El menú era un disparate digno de verse.
+--
+—Vaya.· Impresionante…·…··
+—Y el dueño es un tipo raro, de esos con los que no te irías de copas ni loco.↓
+—Hum.· ¿Eso es todo?·
+¿No quieres añadir nada antes de morir?
+--
+Nos callamos, y Kazama dijo sin inmutarse:↓
+—Qué manera de mentir.· Menudo tanuki.· Mejor lo matamos y listo.
+--
+<8a0c><8841>
+@afc24
+<da>—¡Eso, eso!·
+¡Los de las escopetas nos apuntaron todos a la vez!↓
+
+—¡N-no…·…·!·<8857>
+@afc54
+—…·…·…·…·…·…·…·…·…·…··…·…·
+(¿E-eh…·…·?)↓
+
+<ca33><af04><4d3b><5a><ca03>Abrí los ojos con cuidado.· ¡Y ya no había nadie delante de nosotros!
+--
+¡Lo que había eran decenas de tanukis corriendo!↓
+
+—¡¿Q-qué?! ··—Desaparecieron en un momento.↓
+Entonces me acordé de lo que nos había dicho Kazama.
+--
+«En ese bosque vive un tanuki con unos poderes muy extraños».↓
+Nos había engañado un tanuki.↓
+Si nos quedábamos allí, a saber qué más nos haría.· Volvimos corriendo a la posada.
+--
+Pero…·…··<8816><4c0619> resulta que nuestra habitación ya no existía.↓
+Bueno, la posada seguía allí, eso sí.
+--
+Pero según ellos no habíamos dormido allí la noche anterior.↓
+Por más que miraron, no estábamos en el registro.· Pedimos que llamaran al dueño, a Kazama.↓
+Y nos dijeron que allí no trabajaba nadie con ese nombre.
+--
+No pudimos hacer nada.· Nos volvimos a casa…·…··↓
+{N}, ¿te lo puedes creer?··
+¿Desde cuándo nos estarían engañando?↓
+Yo dormí en esa posada y hablé con Kazama, seguro.· Pero ese hombre no existe, y no consta que estuviéramos allí.
+--
+Todavía hoy me pone mal cuerpo acordarme.· ¿Dónde estaba yo y qué estaba haciendo en realidad?↓
+
+Solo de pensarlo me dan escalofríos.↓
+Bueno, {N}.· Ya he terminado. Que siga otro.
+--
+
+@afe59
+Eso, exacto. Decidí decirles lo que habíamos cenado la víspera.
+--
+
+@afe70
+Eso es. Decidí describirles la posada.
+--
+
+@afe84
+<8a1e><8855><92>—…·…·¿Eh?··
+—Jejejeje…·…·.· ¡Pff, jajajajaja!· Ay, ay…·…··
+<880c>Abrí los ojos y Kazama se estaba tronchando de risa.↓
+—¡¿Q-qué es esto?! ··—grité.
+--
+—¡Jajajaja!· ¿Todavía no te has enterado?·
+Mira que eres inocente.· Habéis picado hasta el fondo.· ¡Era una broma mía!··
+—¡¿C-cómoooo?!
+--
+—Ay, ay…·…·.· No puedo parar de reír.· En cuanto os vi, supe que erais fáciles de engañar.· Pero no me imaginaba que saldría tan bien.·
+—¿Lo tenías todo preparado?
+--
+—¡Pues claro!· Ha sido buenísimo.· Unos tiarrones con esos músculos, temblando con lágrimas en los ojos.· Ha valido la pena.··
+Los otros también se reían a carcajadas.· (Será cabrito…·…·)
+--
+Lo que más odio en el mundo es que se rían de mí.· Me hervía la sangre.↓
+—¡Toma…·…· estooo!··
+Apreté el puño y le aticé con toda mi alma.
+--
+<5709><5b1808001000101070><691808001000100001><8909><890a><7709><7701><7a>
+@b002f
+<5b1808000010101070><691808000010100001><7709><7701><7a><5c00000018><6a00000030><5a>—¡Ugh…·…·! ··—Kazama salió rodando.↓
+—¡A Tetsuo no se le toma el pelo!··
+Eso le dije.↓
+En ese momento me daba igual enfrentarme a todos los que había allí.
+--
+—Vosotros…·…·.· ¿Creéis que esto va a quedar así? ··—dijo Kazama, levantándose.↓
+Yo pensé que se estaba haciendo el duro.· Pero no.
+--
+—Luego no digáis que no os avisé.· Mi padre es…·…··
+<4c0616>Cuando me lo dijo, me arrepentí en el alma.↓
+Su padre era un hombre muy peligroso.· Por su profesión, vamos…·…··
+--
+Todavía hoy no pego ojo, pensando en cuándo vendrán a por mí.↓
+La que lié.· Esa es mi historia de miedo.· {N}, ya he terminado. ¿Quién va ahora?
+--
+
+@b0175
+—…·…·…·…·…·…·…·…·…·…··…·…···
+—¿Qué os pasa?· Disparad de una vez.↓
+Los hombres estaban raros. Se miraban unos a otros, dudando.
+--
+—¿A qué esperáis?· Esta gente son unos idiotas que no me hacen caso.· Y encima se burlan del gran Kazama.· Merecen morir.·· Cargáoslos ya.··
+<8834>Al oírlo, pensé:
+--
+(Ha dicho «esta gente».· ¡Lo sabía! ¡Hacía ver que éramos tanukis para darnos caza!)↓
+
+Entonces habló uno de los hombres:↓
+—…·…·Kazama.· Ya estamos hartos de hacer lo que tú digas.
+--
+—¿Qué dices?··
+Si gracias a mí os lo habéis pasado en grande.↓
+—…·…·…·…·…·…·…·…·…·…··…·…···
+—Además, queríais disparar a personas. Hoy os lo había montado todo para eso.
+--
+¡Nos había estado tomando el pelo!↓
+
+Bueno, más que eso.· Quería matarnos de verdad.↓
+Aquel hombre era increíble.
+--
+¿A que sí, {N}?·
+Eso no tiene perdón.↓
+Y el hombre siguió:↓
+—…·…·Es verdad que gracias a ti lo hemos pasado muy bien.· Pero…·…··
+--
+—¿Pero?··
+—¡Pero ya no vamos a obedecerte más!··
+<4c00b6>¡Y todos apuntaron a Kazama!↓
+
+En la cara se les veía que estaban decididos.
+--
+—…·…·¿Q-qué broma es esta?· Si lo dejáis ahora, os lo perdono y tan amigos.·· Venga, pensadlo un poco, ¿eh?· ¿Eh?··
+—¿Lo sabías?·
+Aquí no te tragaba nadie.
+--
+<8a1e><8857><5c1f000002><da>
+@b03ba
+<883e><5c00000018><da>Dispararon todos a la vez.↓
+No fui capaz de mirar a Kazama.· Con tantos disparos, no podía quedar nada de él.↓
+Estábamos vueltos de espaldas, temblando.
+--
+—Oigan.· Perdonen las molestias…·…·.·· Todo esto lo organizó Kazama.· No nos guarden rencor ··—dijo aquel hombre, y nos hizo una reverencia. Parecía arrepentido de verdad.
+--
+—V-váyanse ustedes.· Nosotros tenemos que encargarnos de este.· Ya se imaginan que esto no puede saberse.··
+Asentimos y nos fuimos corriendo.↓
+Cuando llegamos a la posada, el corazón me iba a mil.
+--
+Acababan de matar al dueño delante de nosotros.· No sabía si podría disimular.↓
+Pero…·…·· lo que nos esperaba dejó eso en nada.· Fue al cruzar la puerta.
+--
+<4d29>—¡Hombre, ya estáis de vuelta!· ¿Qué tal? ¿Lo habéis pasado bien?··
+—¡! ··<8a03><8824><92><883e>Era la voz de Kazama, sin ninguna duda.↓
+El que habíamos visto hecho pedazos estaba allí mismo.
+--
+—¿Qué pasa?·
+¿A qué viene esa cara…·…·?· ¿Tengo algo en la mía?··
+Vaya si tenía.↓
+Lo miramos.
+--
+<4e37><b000><de02><5137><53><5a>En la cara…·…· tenía tantos agujeros de bala que no se podían contar…·…··↓
+…·…·Y esa es mi historia.
+--
+
+@b05b9
+¿A que sí?··
+Los demás estaban de acuerdo.↓
+Así que me decidí a decírselo.· Que éramos personas.↓
+Y…·…·· —¡Aaah!
+--
+¡E-el tanuki ha hablado de verdad! ··—se asombró.↓
+—¡Maldito! ¡Tanuki del demonio!·
+¡Te vas a enterar! ··—dijo, y me apuntó.↓
+—¡Cuidado! ··—Uno de los nuestros se me echó encima.
+--
+
+@b0646
+Nos fue por un pelo. Quién iba a pensar que dispararía de verdad.↓
+—¿Estás bien, Tetsuo?··
+—Sí, ¿y tú…·…·? ··—Por suerte, estábamos los dos enteros.↓
+Y, mientras el hombre llamaba a los demás, salimos corriendo.
+--
+
+@b0697
+Pues no, {N}.· Ni miró el sashimi que le ofrecía.↓
+Me clavó una mirada muy dura.· Era como si me amenazara.↓
+Entonces probé con un trozo de pollo frito.
+--
+Tampoco lo quiso.↓
+Me puso las patas en las rodillas y me volvió a clavar la mirada.↓
+Parecía decirme: ··
+«Como me des otra cosa que no me guste, te como a ti».
+--
+¿Qué le podría gustar?· No podía permitirme otro fallo.↓
+<8a0c>Mientras le daba vueltas, uno de los nuestros, por hacer la gracia, le dio sake.↓
+¡Y se lo bebió encantado!
+--
+<880c>No es tan raro que a un animal le guste el alcohol.↓
+Pero yo no lo había visto nunca.· Nos animamos y le dimos más y más.↓
+¿Y qué dirás que hizo?· Se puso tan contento que empezó a tocar el tambor con la barriga.
+--
+«¡Pom, poco, pom, poco, pom!».· Sonaba de maravilla.↓
+En ese momento no nos extrañó…·…··<8a0c><8816><4c0616> Pero, {N},· ¿tú crees que los tanukis tocan el tambor con la barriga de verdad?↓
+
+A mí me parece que no.
+--
+Y mucho menos que suene tan bien…·…··<d718><5a> ¿Qué me dices, {N}?· Da miedo, ¿no?·
+Aquel tanuki tenía poderes, está claro.↓
+Ahora que lo pienso, igual era un espíritu.
+--
+A veces lo creo.· Bueno, pues ya he terminado.↓
+¿A que da miedo?·
+…·…·La historia del tío Tetsuo, mejor la olvidamos…·…··
+--
+

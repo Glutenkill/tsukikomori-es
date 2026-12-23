@@ -1,0 +1,624 @@
+@934b7
+¿Empiezo yo?·
+Vale. A mí me encanta ser la primera.↓
+Tú ya casi eres de instituto, ¿no, {N}?·
+Me han dicho que vas a uno privado de chicas. ¿Idea de tu padre, o qué?·
+No pongas esa cara, que ya me imagino. Bah, son tres años de aguante.
+--
+Y el uniforme es mono, ¿no? Pues ya está. Tú piensa en lo bueno.↓
+A ver…·…· ¿Qué es lo primero que quieres hacer cuando empieces, {N}?·{OPC}Divertirme a tope
+Enamorarme
+Estudiar en serio
+@93563
+Te entiendo perfectamente.↓
+Con la paliza de estudiar que te has dado… Tres años pasan volando, así que te recomiendo que te diviertas cuanto antes.↓
+Entonces, lo primero es hacer amigas.↓
+Salir por ahí con ellas a hacer el tonto. ¡No hay nada mejor!
+--
+A ver…·…·· Pues os cuento una historia de miedo de un sitio al que se va con las amigas…·…·: unos grandes almacenes.
+--
+
+@935f2
+Aquí todos habéis estado en unos, ¿no? Si hasta en este pueblo hay unos delante de la estación.↓
+Comida, ropa, electrodomésticos… Tienen casi todo lo que hace falta para vivir.↓
+Esto me pasó una vez que trabajé en unos.
+--
+<4a24>Fue hace dos años, a finales de diciembre. Me salió un trabajillo montando la decoración. Vamos a llamarlos almacenes T. Si digo el nombre, no tiene gracia.↓
+Los almacenes T, los de N. A ver, pensad si cerca de casa tenéis unos que se parezcan.
+--
+¿Ya?·
+Pues allá voy.↓
+<4a1b>N es una ciudad pequeña de las afueras. Pero la estaban convirtiendo en ciudad dormitorio, y había más ambiente del que me esperaba.
+--
+De todas formas, lo nuevo era solo la plaza de la estación y las casas que habían construido en el monte. El resto estaba a medio hacer.↓
+Los almacenes T estaban en pleno centro. Eran un edificio viejísimo y pasado de moda.
+--
+A saber de cuándo era. Un mazacote de piedra, tan sucio que no pegaba nada con las calles nuevas.↓
+<4c240a>No se me olvidará nunca. Era domingo, 25 de diciembre…·…·
+--
+Cómo se me va a olvidar, si llevaba tiempo esperando ese día. Las reformas y los cambios de decoración se suelen hacer cuando está cerrado.↓
+Y, a finales de año, seguro que les tocaba trabajar en festivo. A mí me picaba la curiosidad por ver unos almacenes sin gente.
+--
+<4c0900>Eh, os estáis riendo todos. Vais a decir que soy una cotilla, ¿no?↓
+«La curiosidad mató al gato».·· Que sí, que ya me lo sé.↓
+Pues a mí no me importa que me mate.
+--
+Yo creo que todas las chicas somos así…·…·↓
+¿Y tú qué, {N}?·
+¿Eres curiosa?·
+¿O pasas bastante de las cosas?·{OPC}Soy curiosa
+Paso bastante
+@938b0
+¿Lo veis? Si es que eres una cotilla. Así tiene que ser una chica.↓
+
+@938cd
+Unos almacenes cerrados son rarísimos. Unas plantas enormes, y ni un alma.↓
+Solo encienden las luces imprescindibles. Lo demás está negro.
+--
+Y durante el día hay tanta luz y tanta gente…↓
+Aquel día estábamos yo y otros tres. Cuatro en total.↓
+Dicen que, en las zonas con mucha competencia, las ventas cambian un montón según el escaparate.
+--
+Por eso existen los decoradores,· que viven de eso.↓
+Bueno…·…·, nosotros éramos cuatro contratados por horas. Allí contaba más la fuerza que el buen gusto.
+--
+Solo había que quitar las coronas, los árboles y los Papás Noel, y poner los adornos de Año Nuevo.↓
+Yo pensaba que estaba chupado…·…· Pero no llevábamos ni una hora cuando surgió el primer problema.
+--
+<d70a>Faltaban maniquíes. Y eso que nos habían llamado ellos. O sea, que la culpa era suya.↓
+<d60c>Total, que dos de nosotros teníamos que ir al almacén a buscarlos.
+--
+
+@93a98
+Yo me ofrecí encantada. ¡Es que en el almacén solo entran los empleados! Y ahora podía colarme por toda la cara. ¡Como para no ir!
+--
+La cuestión era con quién…·…· ¿Tú a quién te habrías llevado, {N}?·{OPC}A una chica a la que conocía un poco
+A un chico al que acababa de conocer
+A un hombre que me caía mal
+@93b1a
+En estos casos, te fías más de una chica. Muy bien, {N}, tú sí que sabes.↓
+Los dos tíos eran unos cagados. Fue oír la palabra «almacén» y ponerse a temblar. ¡Vaya par de gallinas!·
+Es que no hay por dónde cogerlos.
+--
+La chica se llamaba…, creo que Matsuo. Del nombre de pila no me acuerdo.↓
+Tampoco éramos muy amigas. Seguro que ella no se sabía el mío…·…·↓
+
+El caso es que fuimos las dos hacia el almacén.
+--
+No tenía ni idea de dónde estaba. Pero como lo que yo quería era explorar, me puse a dar vueltas por la planta sin comerme el coco.↓
+Vale, aquí ya está todo visto. A lo lejos, los dos gallinas seguían trabajando. Como nos pillaran así, nos iba a caer una buena.
+--
+Así que, antes de que se liara, 
+@93c38
+a otra planta. Los ascensores del público estaban parados. Para moverse había que usar la escalera o el montacargas.↓
+También se podía subir y bajar a pie por las escaleras mecánicas, que estaban apagadas.
+--
+¿Adivinas por dónde fui yo, {N}?·
+Contesta como si fueras yo.{OPC}Por la escalera
+En el montacargas
+Por las escaleras mecánicas
+@93cb8
+Muy bien. Aunque, si de verdad hubieras pensado como yo, habrías dicho otra cosa…·…· Pero, bueno, has acertado, así que vale.↓
+<b14650>Yo quería ir por la escalera.
+--
+<8848>Pero a Matsuo no le apetecía andar y ya había llamado al montacargas.↓
+<92><8847>Bah, qué más da. A mí me daba igual, así que me subí.
+--
+<4c0b00><8846>Oye, si has elegido eso, ¿es que te gustan los ascensores, {N}?·
+Aunque en un montacargas no te habrás montado nunca, claro.{OPC}Me gustan
+Los odio
+Ni fu ni fa
+@93d86
+Ni fu ni fa…·…· Normal. No se puede ir por la vida teniendo opinión hasta de los ascensores y las escaleras.↓
+Pero, si me preguntas a mí, los montacargas los odio.
+--
+
+@93dc2
+¿Por qué? Porque dan un asco que no veas.↓
+
+@93dd3
+Y en aquel 
+@93ddf
+había una peste tremenda, mezcla de basura podrida y de hierro oxidado. Olía tan mal que no decíamos ni mu.
+--
+Es que no queríamos ni respirar.↓
+Solo se oía el zumbido del motor…·…·· Y al rato me di cuenta de una cosa rara.↓
+Yo había dado al botón para bajar una sola planta. Segurísimo.
+--
+¡Y para una planta no se tarda tanto!
+<884b><c903><770b>Entonces el montacargas pegó una sacudida y se paró.<8848><92><8847> Sonó un «tilín», se abrió la puerta…·…·↓
+Y en la pared del rellano ponía:
+<4c0c00>«B3».<8804>
+--
+
+@93ee6
+¿Sabes lo que significa eso?·
+Es el número de la planta. ¿En cuál estábamos?·{OPC}En la tercera
+En el tercer sótano
+Ni idea
+@93f1d
+¡Eso!·
+En el tercer sótano.↓
+¡Qué crack, {N}!·
+<d70c><5a>Bueno, tampoco es para tanto.↓
+Es un cartel de lo más normal…·…· El montacargas nos había llevado de un tirón hasta el tercer sótano.
+--
+
+@93f66
+—Ah, claro. De noche va directo —dijo Matsuo, como si eso lo explicara todo.↓
+
+@93f8b
+En el rellano solo estaban el montacargas, la escalera y una puerta bastante grande.↓
+Tenía la pintura desconchada y se le veía el metal. Aún se podía leer, más o menos, «Almacén».
+--
+<4e24>—Venga, vamos —me apremió Matsuo.· Intenté abrir, pero estaba oxidada y no se movía.↓
+Si nos hubiéramos traído a un tío…·…· En fin, empujando las dos, conseguimos abrirla.↓
+<8842>Y, al ver lo que había dentro…·…·,
+--
+
+@9403f
+—¡¿Pero esto qué es?!·
+Creo que lo dijimos a la vez.↓
+El almacén estaba lleno de polvo, sucísimo. Todo por el medio, puesto de cualquier manera.
+--
+«Puesto…·…·». No, esa no es la palabra. ¡Tirado de cualquier manera!↓
+
+Era como si hubiera pasado un tornado…·…·↓
+Allí no había entrado nadie a ordenar en años.
+--
+Yo no quería quedarme mucho rato, pero tampoco íbamos a subir con las manos vacías. Cogeríamos un maniquí cualquiera y listo.↓
+De los fluorescentes del techo, unos estaban fundidos y otros parpadeaban. Con esa luz de pena nos pusimos a buscar.
+--
+Costó más de lo que pensaba.↓
+Ya he dicho que allí no se ocupaba nadie de nada. Pues los maniquíes estaban desmontados.↓
+Había piezas por todas partes, y no había forma de juntar uno entero. Encima, una pieza no aparecía por ningún lado.
+--
+¿Cuál crees que era?·{OPC}Los brazos
+Las piernas
+@9419c
+Eso, los brazos.↓
+Por más que buscáramos, no había ni uno. Era una locura pretender encontrar algo en aquel almacén.↓
+Yo ya estaba harta y me iba a rendir…·…·
+--
+<4b24>—¡Aquí hay! ¡He encontrado un brazo! —gritó Matsuo, contentísima.↓
+Estaba en un rincón, agitando un brazo de maniquí. Detrás de ella estaba muy oscuro, y el brazo parecía flotar en el aire.
+--
+—Ya podemos subir.·
+Respiré aliviada, y justo entonces…·…·
+--
+<8818><a10031><be402020><c801><7715><a3>¡Detrás de ella había un montón de manos!↓
+
+Brillaban en la penumbra y se movían. Matsuo no se había enterado de nada y sonreía tan feliz.↓
+Si tú hubieras estado en mi lugar, {N}, ¿qué habrías hecho?
+--
+Ahora no pienses en mí. Contesta por ti misma.{OPC}Decirle: «¡Mira detrás de ti!»
+Llevármela corriendo sin decir nada
+@94309
+Acuérdate bien de esa respuesta. En estos casos, lo más listo es no avisar.↓
+Sobre todo a una chica. Si le entra el pánico, se pone histérica.↓
+Me acerqué a Matsuo muy concentrada, la cogí de la mano y salí disparada hacia la puerta.
+--
+<4d0d>Me hormigueaba la nuca. Se notaba la presencia de los espíritus. Las manos volaban a nuestro alrededor para cortarnos el paso.↓
+—Oye, ¿qué pasa?·
+Por suerte o por desgracia, Matsuo no veía nada de nada.
+--
+Ya se lo explicaría luego. Aceleré.↓
+<a10024><c0><a3>—¡Que me digas qué pasa!·
+Y se puso a dar tirones para soltarse.↓
+Mira que es egoísta la gente. Si yo me callaba era por su bien…·…·· ¡Pues ahora iba a decirle la verdad!
+--
+A ver, {N}. Yo creo que antes has hecho lo correcto.↓
+Pero la tía, con lo que te esfuerzas por salvarla, va y te lo paga así.
+--
+¿Aun así la ayudarías?·
+¿Seguirías huyendo con ella?·{OPC}Le diría la verdad
+Me la llevaría sin decir nada
+Que se apañe, me voy sola
+@944b9
+¿En serio?·
+¿De verdad crees que harías eso?·
+Una cosa es imaginárselo, y otra, estar allí. En la cabeza todo sale bien, pero a la hora de la verdad no sirve de nada.↓
+<a10a31><7715><a4>Yo, en cambio, me crezco en los momentos difíciles.
+--
+Y creo que hice bien.↓
+En vez de contestar, le apreté la mano más fuerte.↓
+Y se calmó. Habría notado que estábamos en peligro. O eso creí yo.
+--
+Pero me equivocaba de medio a medio.↓
+Empezó a pesar cada vez más. Era como arrastrar un cadáver.↓
+Y encima, con la puerta ahí delante, no llegábamos nunca.
+--
+Íbamos deprisa, y de repente cada paso costaba un mundo.↓
+Las manos, que al principio solo volaban, se me empezaron a enredar en las piernas. Cada vez me pesaban más. Pero llegué a la puerta a base de cabezonería.
+--
+<a10c00><c0><a2>El montacargas seguía en el rellano.↓
+¡Qué suerte!·
+¡Y con la puerta abierta!·
+¡Si nos metíamos ahí…·…·!↓
+
+Justo entonces, algo tiró de mí hacia el almacén con una fuerza bestial.
+--
+<4c0024>Bueno, en realidad tiraba de Matsuo.↓
+Pero no iba a soltarla ahora, ¿no? Con lo que me había costado llevarla hasta allí.↓
+<4c0c00>Así que tiré yo también, con todas mis fuerzas, y salté dentro del montacargas.
+--
+En ese momento dejó de pesar…·…· Eso me pareció.↓
+<9f0b><a2><8847>En cuanto entramos, la puerta se cerró…·…· Por fin pude respirar.↓
+<92><8846>Y entonces vi lo que llevaba en la mano.
+--
+¡Era…·…· el brazo de un maniquí!
+<883b>Yo no la había soltado ni un momento. Pero en algún punto me habían dado el cambiazo.↓
+O a lo mejor, desde el principio, lo que había agarrado era…·…·
+--
+La bajada se había hecho eterna, pero la subida fue visto y no visto.↓
+
+@9479a
+El montacargas se paró en alguna planta. 
+@947b1
+<8848><92><8847>Sonó un «tilín», se abrió la puerta…·…·
+--
+
+@947d1
+Y allí no había nadie. Era la planta donde habíamos empezado a trabajar.↓
+La puerta seguía abierta. ¿Bajaba otra vez al almacén o volvía a la tienda…·…·?
+--
+¿Tú qué harías, {N}?·{OPC}Bajar al almacén
+Volver a la tienda
+@9483a
+Sabía que dirías eso. Yo tampoco tenía ganas de volver a bajar.↓
+
+@94857
+Así que abrí despacio la puerta que daba a la tienda.↓
+<881b>Fue como si el tiempo, que estaba parado, se pusiera en marcha otra vez.
+--
+<8810><4a24>Aquello estaba lleno de gente, de luz, de música. Qué gusto. …·…·Ya era de día.↓
+<8a2d>Pero eso no era todo…·…·↓
+<8803>Resulta que yo llevaba tres días desaparecida.
+--
+Los otros dos habían bajado a buscarnos con los de seguridad, pero no estábamos.↓
+Y lo más raro: en esos almacenes no hay tercer sótano.<4a0d> Antes había un almacén, pero lo cerraron. Decían que si se había muerto gente, que si desaparecían cosas…
+--
+O sea, que nos metimos justo en ese almacén que ya no existía.↓
+¿Eh?·
+Ah, sí. Matsuo sigue sin aparecer.↓
+Lo registramos todo de arriba abajo, claro.
+--
+Hubo que abrir la puerta con un soplete, de lo sellada que estaba. Entré con los de seguridad y la policía, pero no había nadie.↓
+Estaba igual que aquel día: polvo y trastos por todas partes…·…·
+--
+Pero habían cortado la luz hacía años, así que los fluorescentes no podían funcionar. Y ya me diréis cómo entramos nosotras por una puerta que había que abrir con soplete.↓
+Total, que no encontraron ni una pista…·…·· Y volvieron a cerrarlo a cal y canto.
+--
+Esta vez lo rellenaron de hormigón. El tercer sótano entero.↓
+¿De verdad creerán que así se va a acabar? Yo creo que un buen amuleto haría mucho más.
+--
+<8a78><4e0d>…<930f>…<8840>A veces sueño con eso. Una mano blanca sale del hormigón·…··…··. No sé de quién es…·…·↓
+<d70a>Bueno, tampoco es que me quite el sueño.↓
+…·…·Y ya está. ¿Quién va ahora…·…·…·…·?
+--
+
+@94afb
+Anda, ¿en eso estás pensando, {N}?·
+Pero si vas a un instituto de chicas.↓
+Ya de por sí hay pocas oportunidades. Lo vas a tener complicado. Tendrás que buscarte el novio fuera.
+--
+Aunque, si te vale una novia, por mí perfecto. Yo con eso no tengo manías.↓
+Entonces, lo primero es encontrar a alguien que te guste. ¿O ya lo tienes?·
+<d60c><5a>¡Ay, qué roja se ha puesto!
+--
+A ver…·…· Pues os cuento una historia de miedo de un sitio donde acaban todas las parejas alguna vez…·…·: unos grandes almacenes.
+--
+
+@94bcf
+¡¿Queeeé?!·
+¡Qué muermo de chica!↓
+Acabas de quitarte los exámenes de encima, ¿y todavía quieres estudiar más?·
+¿O ya te estás preparando para la universidad?
+--
+Hay cosas que no salen en los libros…·…· Hacer amigos, enamorarse… Tienes que crecer como persona, enriquecerte.↓
+Si solo vas a tener recuerdos de la clase y de la academia, vaya plan. ¿Vale?
+--
+<d60a><5a>A ver…·…· Pues os cuento una historia de un sitio donde te sientes rica, aunque sea solo por lo que hay en venta…·…·: unos grandes almacenes.
+--
+
+@94c87
+¡¿Queeeé?!·
+¡Qué muermo de chica!↓
+Que solo tienes quince años. Hay que ser más activa, tener más sensibilidad.↓
+Así no vas a ligar en la vida.
+--
+
+@94cd3
+¿Sabes qué?·
+Los maniquíes pesan un montón. Dos chicas no pueden con ellos.↓
+Así que decidimos mandar a los dos tíos. Eran unos miedicas y no querían ni a tiros.↓
+Pues muy mal. Para una vez que podían lucirse…
+--
+Se perdieron en la oscuridad, muertos de miedo.↓
+<4c2324>Yo me quedé con la otra chica…·…·, creo que se llamaba Matsuo…·…·, trabajando mientras los esperábamos.
+--
+Pero no volvían. Y sin maniquíes no podíamos seguir. Yo solo quería acabar y largarme…·…· La ilusión del principio se me había pasado, y estaba aburridísima.↓
+Se me habían quitado las ganas de currar.
+--
+<8a50>A Matsuo le pasaba lo mismo.·
+De hecho, fue la primera que no aguantó más.↓
+—Oye, esto es un rollo. ¿Hacemos algo?·
+¡Bien! Justo lo que yo estaba esperando.↓
+Así que le contesté con una gran sonrisa:
+--
+—Vale. Mientras no salgamos de esta planta, no pasa nada.↓
+<da>Dejamos una nota y nos fuimos a dar una vuelta.↓
+Era la planta de los muebles y los electrodomésticos. Pero unos electrodomésticos apagados son un muermo.
+--
+Por muy grande que sea la tele, si solo ves la pantalla en negro…↓
+Cada vez nos aburríamos más…·…· Y nos acabamos durmiendo en una cama de la sección de muebles.↓
+Como dos troncos.
+--
+…·…·¿Cuánto tiempo pasaría?
+<9024>Hasta que alguien nos despertó de muy mala manera.
+--
+<b000><4e27><5a><a50c><91>—¡Vosotras<ab06>,<ab0c> se puede saber<9301>
+
+qué estáis<9301>
+
+haciendo aquí!·
+<a508>Era la voz del encargado.↓
+Uf, todavía lo veía todo borroso.<4b24> Ah, Matsuo también estaba.
+--
+<9407>Menos mal. Para una bronca, mejor dos que una. Y como lo del paseo había sido idea suya, le tocaba más a ella…·…·↓
+Pensando en eso, me bajé de la cama.
+--
+<4c2300>Cuando íbamos todos a seguir con el trabajo, me di cuenta de algo raro.↓
+Antes nos habíamos separado en dos parejas. Éramos cuatro. Pero ahora…·…·
+--
+Yo, Matsuo, el encargado y dos chicos…·…·· ¿Dos?·
+¡¿Eh?!
+<8801>¿No sobraba uno?
+<92><8800>Se lo pregunté a Matsuo en voz baja.
+--
+—¿Hoy éramos cuatro, no?·
+—Pues claro, ¿qué dices?·
+—Fíjate bien. Somos cinco.·
+—¡¿Eh?!··
+Ella también se puso a contar.
+--
+—Es verdad.· Sobra un chico.·
+<4e27>Así que fuimos las dos a decírselo al encargado:↓
+—Oiga, que hay uno de más.↓
+Al principio no nos hizo ni caso. Pero contó y lo entendió.
+--
+Sobraba uno, seguro.<4c2600> Lo más raro era que no sabíamos cuál de los dos chicos era el que había venido con nosotros.↓
+Yo no los conocía. Ni siquiera les había preguntado el nombre.
+--
+Pero es que tampoco lo sabían Matsuo, que había trabajado con él más veces, ni el encargado, que había ido con él al almacén.↓
+Y no es que se parecieran, qué va. Eran totalmente distintos. Los dos nos sonaban igual de conocidos e igual de extraños…·…·
+--
+Claro, los dos juraban que estaban desde el principio.<8a82><4a23> Como no íbamos a pasarnos la noche discutiendo, nos pusimos a trabajar.↓
+«Cuantas más manos, mejor», dijo el encargado. Qué tío más práctico.↓
+<8837>Y terminamos la decoración.
+--
+Seguíamos sin saber cuál era. Pero a mí ya me daba lo mismo. Solo me faltaba cobrar…·…·↓
+Uaaah, qué cansancio más tonto…·…· Cobrar e irme a casa a dormir.
+--
+Busqué al encargado, pero no lo veía. Hacía nada que estaba trabajando detrás de mí…·…·↓
+Ni rastro.<4e44> En su lugar había un maniquí que no me sonaba.
+--
+<8a0c>—¿Quién ha puesto esto aquí? —Pero nadie contestó. Normal, porque no había nadie.↓
+Habían desaparecido todos: el encargado, Matsuo y los dos chicos. Y donde estaban ellos había maniquíes.
+--
+Tres hombres y una mujer.<a13800><be402020><c802><7715><a2><8800> Al verlos, me acordé de golpe.↓
+Aquel día había ido yo sola desde el principio.↓
+Matsuo tenía una cita. El encargado estaba con su familia. Y el chico al que iba a conocer se había torcido un pie esquiando.
+--
+…·…·Y yo había aceptado hacer el trabajo de los cuatro a cambio de cobrar por todos.↓
+O sea, que me lo había imaginado todo. Creía que dormía, pero me habría levantado sonámbula y habría ido yo misma a por los maniquíes.
+--
+<a12344><c0><a4>Pero ¿para qué quería yo cuatro maniquíes que no servían para nada…·…·? Si me llega a ver alguien, vaya pinta de loca.
+--
+Bueno, ya estaba hecho. Y encima había acabado antes. Que no era solo una impresión, ¿eh? Habían pasado tres horas justas. Una persona sola no va tan rápido.
+--
+<8a14><4c0024><882f>Unos días después se lo conté a Matsuo.
+—¡Eso fueron duendes! ¡O Papá Noel! —me dijo.↓
+A mí me da igual que fueran fantasmas o monstruos. No me hicieron nada…·…·
+--
+<4c060b>¿Eh? ¿El dinero?·
+Pues cobré por los cuatro, faltaría más.↓
+…·…·Bueno, más que de miedo, ha sido una historia rara, ¿no?·
+La próxima vez os cuento una peor.↓
+Por hoy lo dejo aquí…·…·…·…·. ¿Seguimos?
+--
+
+@954a6
+Eso, si lo piensas un poco, está claro. Los maniquíes pesan demasiado para dos chicas.↓
+Pero tampoco me apetecía ir con uno que me cayera mal. Así que elegí al chico al que acababa de conocer.
+--
+La primera impresión no fue mala. Parecía un poco parado, pero, vamos, que no lo quería para novio.↓
+Creo que se llamaba Shimizu.↓
+—Bueno, ¿vamos, si te parece?·
+Educadito, ¿a que sí?
+--
+Total, que me fui con el tal Shimizu hacia el almacén.↓
+No tenía ni idea de dónde estaba. Pero como lo que yo quería era explorar, me puse a dar vueltas por la planta sin comerme el coco.↓
+Vale, aquí ya está todo visto. Shimizu me seguía sin decir ni pío.
+--
+Bueno, tampoco podíamos estar de paseo toda la noche. No teníamos tanto tiempo.↓
+
+@955c1
+¡Muy bien visto!·
+Esa es mi {N}.↓
+<8847>Podíamos haber bajado por la escalera, pero justo estaba ahí el montacargas.↓
+<4a0b><8846>Nos subimos sin pensarlo.
+--
+
+@95603
+Los montacargas son grandes, pero dan un asco que no veas. 
+@9561a
+¿Sabes lo que es eso?·
+El tercer sótano.↓
+<4e26>—Ah, claro. De noche va directo —dijo Shimizu, como si eso lo explicara todo.↓
+En el rellano solo estaban el montacargas, la escalera y una puerta bastante grande.
+--
+Tenía la pintura desconchada y se le veía el metal. Aún se podía leer, más o menos, «Almacén».↓
+—Venga, vamos —dijo Shimizu.· Intentó abrir, pero la puerta estaría oxidada, porque no se movía.
+--
+Empujaba con la cara roja como un tomate, y nada.↓
+Probamos los dos a la vez, y tampoco. Ni empujando ni tirando.↓
+Qué flojos son los tíos de ahora.↓
+<8a32><4c2300>…·…·No hubo más remedio que volver con los otros dos.
+--
+Cuando nos vieron llegar con las manos vacías, se partieron de risa. Bueno, de quien se reían era de Shimizu, así que me da igual.↓
+<4e24>Una chica que se llamaba Matsuo ocupó su puesto.<4b27> El otro era el encargado, que era un miedica de cuidado y se negaba a ir.
+--
+¡Es que no se salva ni uno!↓
+
+Aunque, bien pensado, tiene que ser divertido llevar a rastras a alguien así. Algún día lo pruebo.↓
+<4c0024>El caso es que esta vez fui con Matsuo. Y, entre las dos, conseguimos abrir la puerta.
+--
+
+@95814
+Eso, elegí la escalera. Para bajar una planta, no vas a llamar al ascensor.↓
+Bajamos solo un piso. Pero no se podía entrar en las otras plantas.
+--
+Estaban todas cerradas con llave. 
+@9587d
+Qué chasco. Se me quitaron las ganas de andar y llamamos al montacargas.
+--
+
+@9589d
+…·…·Oye, {N}, ¿tú sabes algo?·
+¿O ha sido pura intuición?·
+Bueno, da igual.↓
+Elegí al encargado, que me caía fatal. Se llamaba Miyamoto.
+--
+¿Que por qué…·…·? Porque sabía muy bien que era un gallina.↓
+Se puso a soltar excusas para no ir. Pero conmigo no cuela.↓
+<8a1e><a10b00><a2><8846>Lo metí a la fuerza en el montacargas. Y yo con él, claro.
+--
+…·…·Un ascensor es una habitación cerrada del todo.↓
+¿Nunca habéis pensado qué pasaría si se estropeara de golpe y os quedarais dentro…·…·?↓
+
+Aquel era viejísimo y estaba hecho polvo. Se podía romper en cualquier momento.
+--
+El zumbido del motor subía y bajaba, y te ponía de los nervios.↓
+<4e27>El encargado daba un respingo a cada ruido y no quitaba ojo de la luz del techo.↓
+Que no paraba de parpadear, como diciendo que estaba en las últimas.
+--
+Al principio me quedé callada. Estaba pensando qué contarle. Pero por lo visto eso lo puso todavía peor.↓
+Esperé al momento justo y le conté una historia. Una de miedo, de ascensores…·…·
+--
+<4b0b>…·…·Un chico se mató en un accidente de ascensor.↓
+Se cayó por el hueco y la cabina lo aplastó.↓
+Y lo más fuerte es que nadie se enteró de que había muerto.
+--
+Sus amigos, como mucho, decían:
+«Anda, a este hace días que no lo veo».·
+Y sus padres:
+«Ya estará otra vez por ahí de juerga».↓
+Es lo que tiene vivir solo. Da miedo, ¿eh?
+--
+Cuando por fin lo encontraron, no quedaban más que los huesos…·…·↓
+Y lo encontraron porque en aquel ascensor empezaron a pasar cosas raras.
+--
+¿Qué cosas raras crees que pasan en un ascensor, {N}?·{OPC}Se aparece un fantasma
+Hay cada vez más accidentes
+@95b6b
+Pues sí, eso es. Tú sabes algo, ¿a que sí?↓
+
+A la gente la pillaban las puertas, se quedaba encerrada… Un accidente detrás de otro.↓
+Y que se parara en un piso que no había marcado nadie era el pan de cada día.
+--
+Pasaba tan a menudo que llamaron varias veces a los técnicos. Pero ellos decían que no había ninguna avería, y seguía igual.↓
+Al final decidieron cambiar la cabina entera. Y entonces apareció el cadáver.
+--
+Y ese ascensor…·…· ¡Justo cuando iba por ahí…↓
+
+<8848>el montacargas se paró!
+--
+
+@95c4a
+<92><8847>Sonó un «tilín» y se abrió la puerta. El encargado pegó un bote, pero nada, es que habíamos llegado.↓
+<4a0d>Lo metí a toda prisa en el almacén, cogimos los maniquíes en un momento y volvimos al montacargas.
+--
+<4c0027>…·…·La puerta se había quedado a medio abrir.↓
+—Señor Miyamoto,· ¿puede abrirla usted? —le pedí con mi voz más dulce.↓
+Como ya había hecho el ridículo bastantes veces, se puso delante de mí para demostrarme lo hombre que era.
+--
+Hizo fuerza…·…· Y la puerta, al contrario de lo que él creía, se abrió como si nada.↓
+<c801><5706><8819><9306><8a4b><d9><5a><882d><4c060d>Con el impulso, se fue de cabeza al interior…·…·↓
+Qué mala pata.<880e> La cabina no estaba. La habrían llamado de otra planta.
+--
+Se cayó por el hueco.↓
+Yo, que soy muy buena persona, fui a avisar a los guardias. Pero cuando llegamos ya no le latía el corazón. Se había roto el cuello. Muerte instantánea.↓
+<4c2300>Lo curioso es que nadie sospechó de mí.
+--
+Nadie dijo que yo lo hubiera empujado, ni que yo supiera que no estaba la cabina.↓
+Total, que me quedé sin ser una asesina. Con la oportunidad que había tenido.↓
+<4e0c>Bueno, se quitó de en medio uno que me caía mal, así que perfecto…·…·
+--
+El encargado murió. Eso es un hecho, y no hay quien lo mueva.↓
+Pues hasta aquí mi historia. ¿Quién va ahora?
+--
+
+@95e72
+Tú sabes algo, ¿a que sí?·
+¿Tan famosa es esta historia?↓
+
+Bueno, tampoco es que sea muy original.↓
+Pues eso. Como no lo encontraba nadie, el chico se aparecía. Es simple, pero va al grano.
+--
+Ibas en el ascensor y te salía su fantasma.↓
+Se quedaba ahí de pie, con cara de pena, y decía con un hilo de voz:
+«Estoy aquí».·
+Señalaba el suelo y se esfumaba.↓
+Se corrió la voz enseguida.
+--
+Y entonces se dieron cuenta de que faltaba. Llamaron a los técnicos para que miraran debajo del ascensor. Que estaba allí, seguro.↓
+Y sí, allí estaba el cadáver. Llevaba por lo menos dos meses muerto.
+--
+Y en todo ese tiempo nadie se enteró. Muchos amigos no tendría, ¿no?·
+Y ese ascensor…·…·<4c0027> ¡Justo cuando iba por ahí…
+<8841><c903><770b>el montacargas pegó una sacudida y se paró! La puerta no se abría y se fue la luz.
+--
+Al encargado le entró el pánico. Se creyó que estábamos en el ascensor del fantasma.↓
+Y eso que yo no había dicho nada de eso. Hasta empezó a desvariar.
+--
+—¡Aaah, u-un fantasma!·
+Se puso a recitar todos los sutras y conjuros que se sabía.↓
+Así que lo tranquilicé, muy amable yo:↓
+—No pasa nada.· No hay ningún fantasma.
+--
+<b009><a03c><be204020><c801><7715><a3>En la oscuridad se veía algo borroso, que brillaba. El encargado se pensaría que era un fantasma.·
+Bueno, un poco de forma de persona sí que tenía.↓
+Al rato también se apagó.<5709><a10b00><c0><c802><a2><8846> Enseguida volvió la luz y el montacargas arrancó.
+--
+Pero para entonces el encargado ya no respiraba.<5a><880e> Estaba tirado en el suelo, con cara de haberlo pasado fatal.↓
+Ahora que lo dices, me suena que estaba delicado de algo…·…· O no me suena…·…·↓
+Le daría un ataque del susto.
+--
+<4a0c>Pero qué mala pata. Si la historia que le conté era de un hotel del extranjero. A saber lo que entendió él…·…·↓
+<4e0c>Yo se lo dije bien claro:↓
+«No hay ningún fantasma».<d70a> ¿O no?
+--
+Y no mentí, ¿eh?↓
+Es verdad que en la oscuridad se veía algo borroso. Pero de fantasma, nada. Era una pintada.↓
+¿Conocéis la pintura fosforescente?
+--
+Guarda la luz mientras está encendida y luego, a oscuras, brilla un poco.↓
+<d60d>¿Lo pilláis?·
+Lo que él tomó por un fantasma era un dibujo hecho en la pared con esa pintura.
+--
+Hay gente que se muere por cosas así. Yo avisé enseguida.↓
+Pero, vamos, si hubiera visto un fantasma de verdad, pase. Morirse por confundir una pintada con un fantasma… Qué ridículo más grande.
+--
+Se ve que ni los guardias ni los policías se podían aguantar la risa. Y a la familia no se lo contaron.↓
+Para salvarle el honor, supongo.↓
+
+Quedó como un accidente desgraciado. A mí eso no me convence mucho, la verdad.
+--
+Bueno, se quitó de en medio uno que me caía mal, así que perfecto…·…·<4a06><d70b> En cuestión de gustos, hay que ser clara.↓
+El encargado murió. Eso es lo único seguro. Por cierto, ¿quién haría aquella pintada? Mira que liar una así…
+--
+En fin, casi tendría que darle las gracias.↓
+…·…·Pues ya está. ¿Pasamos a la siguiente?
+--
+

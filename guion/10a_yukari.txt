@@ -1,0 +1,1108 @@
+@b0a7a
+¿Ya me toca?↓
+
+Qué rápido.↓
+Me da que, si cuento esta historia, va a pasar algo horrible…·…··↓
+¿Aun así la queréis oír?·{OPC}Sí
+No
+Mejor cuenta otra
+@b0abd
+<d70b><5a>Vale…·…·· Yo no me hago responsable de lo que pase.↓
+Es la historia de una madre y un hijo malditos.· <8a78><da>Una vez trabajé de canguro en una casa muy grande. Lo que viví allí fue una pesadilla.
+--
+
+@b0b0d
+<883e>…·…·La casa estaba sola, a las afueras de un pueblo de montaña.↓
+Era tan grande y tan antigua que los vecinos la llamaban «la mansión».↓
+<4a3c>Detrás tenía un monte, todo cubierto de bosque.
+--
+Al atardecer, el cielo, el monte y la mansión se ponían rojos. Parecía una casa encantada.↓
+Cada vez que lo veía, me entraba una angustia tremenda. Todavía me acuerdo.↓
+Ya entonces me daba miedo, sin saber por qué.↓
+Y es que allí vivían monstruos de verdad.
+--
+Pasé un mes en esa casa, rodeada de bichos de todas clases.↓
+Ahora que lo pienso, fue entonces cuando· empecé a ver cosas raras…·…··↓
+La casa era enorme, pero no vivía tanta gente.↓
+La abuela, su hijo, la mujer y el niño.
+--
+Y luego, parientes y conocidos que iban y venían.↓
+Ah, y el perro de la abuela.· Creo que también había un pájaro, y el gato…·…· ¿ese era callejero?↓
+
+<4a16>El caso es que· había un montón de habitaciones abandonadas, sin limpiar.
+--
+En esas habitaciones se instalan los monstruos.↓
+Abres un poquito la puerta para mirar.· Y entra una raya de luz en la oscuridad, ¿no?↓
+Pues de repente, algo cruza por esa raya.
+--
+Es un segundo, no te da tiempo a ver qué es.↓
+A veces era uno solo. A veces, un montón, huyendo en manada.· Igual eran ratones, o cucarachas.↓
+Pero, pensándolo bien,
+--
+eso me daría más asco.↓
+Además, los que os digo son espíritus de esos que viven en las casas viejas. No hacen casi nada.↓
+Al lado de lo que viene ahora, os van a parecer mascotas monísimas.
+--
+<4c006c>…·…·Mi trabajo era cuidar de un niño de tres años.↓
+Parece fácil, ¿verdad?·{OPC}Sí
+No
+@b0dc5
+Buf, ya estamos.· Qué bien viven los que no han trabajado en su vida.↓
+Ser canguro es una paliza.↓
+Hace falta una energía bestial.· Y antes de ir a la guardería, los niños son extraterrestres. No entienden ni el idioma.
+--
+¿Lo sabías y aun así dices que es fácil?·{OPC}Sí
+No
+@b0e3e
+Hum. O sea que sabes que es una paliza y te parece fácil.↓
+…·…·Entonces es que te gustan los niños, ¿no, {N}?·
+
+@b0e62
+{OPC}Me gustan
+No me gustan
+@b0e6a
+¿Que no?↓
+
+No hace falta que digas lo que no piensas.· Tú no eres como yo. Seguro que les caes bien.· Hay uno por aquí que te tiene mucho cariño…·…··
+--
+
+@b0ea0
+Yo los odio.↓
+¡Son caprichosos, ruidosos y se creen que llorando se les perdona todo!↓
+
+Por eso, aunque me case, hijos no pienso tener.↓
+Dicen que los hijos salen a los padres, ¿no?
+--
+Y yo creo que, si conociera a alguien igualito que yo, no lo aguantaría.↓
+Todavía no me ha pasado, eso sí.↓
+A mí este carácter me gusta porque es mío.· En otra persona me parecería insoportable.
+--
+Aunque fuera mi propio hijo.↓
+…·…·No siempre los he odiado, ¿eh?↓
+Creo que me di cuenta justo en ese trabajo.↓
+A los tres años ya andan y hablan bastante bien. Es cuando están todos más monos, ¿no?
+--
+Este también era una monada.· De aspecto, por lo menos…·…··↓
+¿El nombre?··
+Bah, ¿qué más da?··
+Ya no me acuerdo.↓
+Si os empeñáis, lo llamamos «Acchan».
+--
+Acchan, el diablillo.· O «Yocchan», el espectro.· ¿Cuál prefieres?·{OPC}Acchan
+Yocchan
+Ninguno de los dos
+@b1010
+Vale.· Pues «Kacchan», el monstruo.↓
+
+@b1024
+Alrededor de Kacchan siempre había bichos muertos.↓
+Al principio, insectos.· Luego, pajaritos.· Y después, gatos y perros…·…··
+--
+Ya sé que todos los críos hacen alguna crueldad como si nada.↓
+Es un juego, porque todavía no entienden lo que vale una vida.↓
+Jugar y ya está.
+--
+<da>Tú también habrás hecho alguna, ¿no, {N}?·{OPC}Sí
+No
+@b10a4
+No te asustes, mujer.· Todo el mundo lo ha hecho alguna vez.↓
+Yo también…·…··
+--
+
+@b10cb
+Pero lo de Kacchan era distinto.· Con tres años ya disfrutaba quitando la vida.↓
+Tener en las manos un animalito…·…· más débil que él y matarlo.· En ese momento, los ojos le brillaban como nunca.
+--
+…·…·Un día se murió el periquito de la casa.↓
+Estando en el campo, podía haber sido un gato o una comadreja.
+--
+Eso creyeron todos. Nadie sospechó nada.↓
+Pero yo lo había visto.· Lo había estrangulado Kacchan.↓
+<8a0c><8801><a1346f><be502018><7715><e4>El periquito no se resistió. Se quedó flojo enseguida.· Sin piar ni una vez.
+--
+Kacchan miraba cómo se iba enfriando en sus manos. Tenía una sonrisa que helaba la sangre.↓
+Al rato, al pájaro se le cayó la cabeza y él aflojó los dedos.↓
+Ya hacía mucho que no respiraba.
+--
+¿Qué crees que hizo con él?·{OPC}Enseñárselo a sus padres
+Enterrarlo en el monte
+@b1237
+Eso es.· Lo cogió con mucho cuidado y se fue corriendo con su madre.↓
+Yo fui detrás, claro.↓
+<8803><a10075><c0><e3>La madre…·…· esa sí que era un monstruo de cuidado. Pero como era mayor,
+--
+sabía disimular. Casi nunca se le notaba.· …·…·Y eso la hacía todavía peor.↓
+Estaba en el jardín.· Vio el pájaro muerto en las manos de su hijo y ni se inmutó.
+--
+—¿Quién ha sido? ··—preguntó con toda la calma del mundo.↓
+—Yo ··—contestó Kacchan, tan tranquilo.↓
+No le parecía que hubiera hecho nada malo.
+--
+«Inocente» suena muy tierno. Pero acordaos de que también puede dar mucho miedo.↓
+Un crío hace algo terrible y, si no distingue el bien del mal, no sirve de nada reñirle. Es menor, ¿no?
+--
+Al final, la mala eres tú.↓
+Oye, {N}…·…·· Por muy niño que fuera, había matado a un ser vivo.↓
+¿Qué hace una madre en un caso así?
+--
+Como a mí no me gustan los críos,· no sé qué siente una madre.↓
+¿Tú qué crees?··
+Si fueras la madre de Kacchan, ¿qué harías?·{OPC}Reñirle
+Felicitarlo
+@b1400
+¿Reñirle…·…·?··
+Ya. Los niños crecen a base de regañinas…·…··
+--
+
+@b1426
+Aunque, si no sabes hacerlo, puede ser peor.· La madre de Kacchan también le echó una buena bronca.↓
+—¡Que no se repita! ¿Me oyes? ··—le dijo. Le quitó el pájaro y se metió en casa.
+--
+Kacchan se quedó con la cabeza gacha.↓
+Pensé que algo se habría arrepentido.··
+Que le estaba bien empleado.· Pero fui una ingenua.↓
+Al poco de irse la madre, levantó la cara.
+--
+<8a0c><8800><d9><4d2f>Se estaba riendo…·…·· con la boca torcida. Una sonrisa siniestra, que no era de niño.↓
+En ese momento lo supe.· Que iban a morir muchos más.· Que aquello no acababa ahí.↓
+Y acerté.
+--
+Se murió otro animal.· 
+@b1530
+Esta vez, un gato callejero que rondaba la casa.↓
+Por un gato callejero no se preocupa nadie.↓
+Tampoco es tan raro encontrarse uno muerto, ni apetece quedarse mirando.
+--
+Pusieron cara de asco y ya está.↓
+Pero yo, nada más verlo, noté algo raro.↓
+¿Qué crees que era?·{OPC}Estaba despedazado
+Tenía cortes de cuchillo
+@b15dc
+Las heridas eran de cuchillo.↓
+Aquello no eran arañazos de un animal, seguro.↓
+Y además le habían sacado las tripas.· Como si quisieran que se viera bien.↓
+Eso solo lo hace una persona, ¿no?
+--
+Ya no me quitaba de la cabeza la sonrisa de Kacchan.↓
+<da>Esto no acaba aquí…·…·· Van a morir más…·…·· Me lo decía una vocecita por dentro.↓
+Y siguieron apareciendo animales muertos por todas partes.
+--
+Todos eran cosa de Kacchan, seguro.· Lo vi matar un montón de veces.↓
+Un día trajo de no sé dónde un montón de ranas y las encerró en un frasco de cristal.
+--
+Sin agua. Solo ranas.↓
+<be404040><7715><4a32>Y dejó el frasco fuera, a pleno sol, en verano.↓
+¿Sabes qué pasó?··
+El cristal se fue calentando y calentando. Una sauna, al lado de aquello, no es nada.
+--
+En un día se quedaron resecas, como momias.↓
+Sin escapatoria, achicharrándose. Se quedaron con la postura en que se retorcían, y parecía que me miraban con rencor.↓
+Eso es lo que se dice un infierno.
+--
+
+@b17c4
+Ah, y otra mañana abrí la puerta y el jardín estaba lleno de gorriones muertos, desplumados.↓
+Entonces también me fijé en las manos de Kacchan…·…·: tenía sangre en los dedos y en las uñas, y trocitos de plumas blancas.↓
+No se lo dije a nadie, claro.
+--
+<8a0c><4a16>Aquella casa era territorio enemigo.· Si lo hubiera contado, no me habría creído nadie.↓
+A esas alturas, estuviera donde estuviera, el aire me parecía pesado y viciado.
+--
+El papel amarillento de las puertas, las manchas de humedad del techo… Todo me parecía sangre de los bichos que había matado Kacchan.↓
+Empecé a pensar en serio en irme de allí.↓
+En el cielo había un atardecer de color sangre, como el del día en que llegué…·…··
+--
+A esa hora todo el mundo anda con prisas. Pero ni dentro ni fuera de la casa se notaba a nadie.↓
+<886c><d8>—¡UAAAAAGH! ··<92><8804>¡Un grito rompió el silencio!↓
+
+No se sabía si era de una persona o de un animal.
+--
+Fui enseguida hacia allí.↓
+Parecía que venía de la cocina.↓
+<4a3d>Bueno, cocina… Era un cuartucho oscuro con el suelo de tierra.· Me daba mal rollo, así que miré por la ventana sin que me vieran.
+--
+Estaban Kacchan y su madre.↓
+Ella me tapaba y no lo veía bien. Pero estaban los dos a los lados de una mesita baja, recitando una especie de conjuro…·…··
+--
+Encima había un perro, todo cortado. Daba pena verlo.↓
+(¡Es el perro de la abuela!)··
+Lo supe en el acto.↓
+La abuela, que era la que mandaba en la casa, y la madre de Kacchan se llevaban a matar.
+--
+Suegra y nuera, ya sabéis.↓
+
+Pero aquello no era una simple venganza. Era algo mucho más serio.↓
+<a10055><d418><d318><cf4c><b009><e3><d0><de01><5155><53><5a><7909><7801><9301><e8><7a><9404><e9><d5><5a>La madre tenía en la mano un cuchillo rojo de sangre. Y Kacchan sostenía en la palma, como un tesoro, un corazón que todavía latía.
+--
+Con cada latido caían gotas rojas.↓
+A Kacchan le daba igual mancharse los brazos y la camiseta. Miraba embobado el corazón que tenía en la mano.
+--
+Los espíritus y los bichos de la casa no eran nada al lado de aquellos dos. Daban cien veces más miedo.↓
+(¡Tengo que irme!)··
+Lo pensaba y lo pensaba, pero no me podía mover.↓
+Me quedé en cuclillas, temblando.· Y entonces…·…··
+--
+<8a3c><881b>la ventana de la cocina se abrió con un chirrido.↓
+<8804>Levanté la vista y…·…···
+<d8><4e75>¡allí estaba la cara de la madre, con una sonrisita!↓
+
+—Vaya, vaya, ¿qué haces ahí? ··—Las palabras eran amables, pero la voz, como siempre, tenía algo helado.
+--
+Y entonces…·…··
+—¡Yukari, toma! ··—oí la voz de Kacchan, pegada a mí.↓
+<a055><d418><d318><cf4c><b009><e3><d0><de01><5155><53><5a><7909><7801><9301><e8><7a><9404><e9><d5><5a>Lo tenía delante, con el corazón del perro en las manos.↓
+Y una sonrisa de lo más inocente.
+--
+(¡¿Cuándo ha salido?!)↓
+
+Quiso restregármelo por la mejilla.↓
+Me resistí como pude, pero la madre sacó los brazos por la ventana y me sujetó bien fuerte. Fin.
+--
+Me lo restregó a base de bien, una y otra vez. Estaba tibio.↓
+La sangre huele un poco a hierro.↓
+Con aquel olor y aquella cosa blanda en la cara, me fui desmayando.
+--
+<8a1e><d350><d8><d5>No es que soñara…·…·· Pero me pareció oír que hablaban.↓
+—¿Ves qué bien ha salido?··
+—Sí.
+--
+—Pero mira que matar al periquito por tu cuenta… Creí que no íbamos a juntar todos los ingredientes. Menos mal que he podido usar al perro de mi suegra. El ritual saldrá bien.··
+—Sí.
+--
+<8803><af10><ca30><4a7d><5a><ca03>…·…·Cuando desperté, estaba en el fondo de un agujero oscuro.↓
+Arriba se veía un redondel de cielo estrellado, como la salida de un túnel.↓
+Pensé que sería el pozo seco del patio.↓
+No me dolía nada ni estaba herida. O sea, que no me habían tirado.
+--
+Me bajarían con una cuerda, digo yo.↓
+No sé cuánto rato pasó…·…·· De repente, oí:
+—Mañana por la mañana serás un dios. El dios protector de esta casa.··
+Venía de arriba, de muy lejos.
+--
+Era la madre de Kacchan.↓
+—Hasta entonces, quédate ahí calladita.··
+—¡Eh, un momento! ¡Yo no quiero ser eso!··
+—Da igual, Yukari. Si ya tienes la marca.
+--
+Esa voz tan contenta era la de Kacchan.↓
+¿La marca…·…·?··
+Me dejaron allí y se fueron. Supongo que se meterían en casa.↓
+
+El fondo de un pozo es estrecho y oscuro. Y está frío hasta en verano.
+--
+Estaba dentro de la finca y no se oía ni una mosca.↓
+Solo veía cuatro estrellas, y eso me hacía sentir todavía más sola.↓
+—¿…·…·? ··
+@b1f81
+Creía que arriba ya no había nadie, pero empezó a caer algo blanco.↓
+Revoloteando, revoloteando…·…··
+--
+Brillaba un poco. Era como si bajara del cielo estrellado.↓
+(Qué bonito…·…·)··
+Qué idiota fui, aunque solo lo pensara un segundo.↓
+Eran alas de libélula, arrancadas.
+--
+¡Eso también era cosa de esos dos, seguro!↓
+
+A mí me enseñaron que las libélulas que salen en verano, cuando el Día de Difuntos, llevan dentro el alma de los antepasados. Que no hay que matarlas.↓
+Por eso me dio un escalofrío de los de verdad.
+--
+Y más por haberme parecido bonito.↓
+¿Tú crees que una libélula o una mariposa puede vivir sin alas?··
+Esos dos no solo mataban animales que no habían hecho nada. También insultaban a los muertos.↓
+Al rato, estaba cubierta de una capa de alas.
+--
+Y después de aquella nevada de alas…·…··↓
+<8a0c><882d><da><b4><c0><e9><5155><d418><d318><cf4c><b009><e3><d0><de01><5155><53><5a><7909><7801><9301><e8><7a><9404><e9><d5><5a>¡plaf!, cayó una masa de color rojo oscuro.↓
+Enseguida olió a sangre. Sería un trozo de tripa, o algo así.
+--
+No sé qué sentido tenía. Pero, de vez en cuando, me iban tirando más cosas.
+--
+Casi todo eran tripas de animales.· ¿Para qué sería?·{OPC}Era una ofrenda al dios
+Era tu comida, Yukari
+@b21a1
+Tienes unas ideas muy curiosas, {N}.· Conque una ofrenda…· Sí, puede que fuera eso.
+--
+
+@b21c8
+En ese momento ni se me ocurrió.· Me quedé encogida, sin moverme.↓
+<883e><d8><4d7d>Arriba no hubo silencio hasta bien entrada la noche.↓
+Volvía a estar sola.
+--
+Y, allí sola, me puse a pensar qué sería eso del dios protector.↓
+Viendo cómo eran esos dos, estaba claro que no hablaban de un dios normal y corriente.↓
+Y llegué a una conclusión…·…·: era un sacrificio humano.↓
+Antiguamente enterraban a alguien vivo en los puentes y los edificios para que no se cayeran.
+--
+Dicen que hasta en la Gran Muralla china hay gente enterrada.↓
+Como no tenían la técnica de ahora, era el último recurso.↓
+Justo cuando llegué a esa conclusión, cayó otra cosa.
+--
+<4c0032>Era una cuerda.↓
+(¿Quieren que me escape por aquí?)··
+Miré, pero estaba oscuro y no se veía quién era.↓
+(¿Qué hago…·…·?)··
+Solo dudé un segundo.↓
+Quedándome allí no iba a arreglar nada.
+--
+Comprobé que la cuerda aguantaba, fui apoyando los pies en la pared y salí del pozo.↓
+<d9>Arriba me esperaba la abuela.↓
+La dueña del perro que habían matado esos dos.
+--
+Me habían dicho que llevaba mucho tiempo enferma, casi sin levantarse…·…··↓
+Me cogió de la mano y nos alejamos deprisa de la casa, sin hacer ruido.↓
+Y me dijo:
+--
+—Si te quedas aquí, a ti también te matarán. El dios en el que creen esos dos pide vidas humanas. Al que eligen de ofrenda lo marcan con sangre fresca de corazón…·…·↓
+Sin querer, me toqué la mejilla.
+--
+Estaba un poco pegajosa.↓
+Con la oscuridad no se veía bien, pero me mancharía la mano de sangre, seguro.↓
+La abuela me llevó hasta la entrada del pueblo. Allí esperaba un camión.· Se lo había pedido a un conocido suyo para que me sacara de allí.
+--
+Al despedirse, me dijo:· —Yukari, a mí ya no me queda mucho. Tú puedes ver a los demonios que anidan en esa casa, ¿verdad?↓
+Son ellos los que me están chupando la vida. Quiero que me vengues. Te lo ruego.
+--
+Yo le decía que sí con la cabeza, una y otra vez, mientras se iba haciendo pequeña a lo lejos.↓
+<8a1e><880e><4c060a>…·…·Y así pude escapar de aquella casa de monstruos.↓
+Ya en casa, no podía quitarme a la abuela de la cabeza.
+--
+Todavía hay veces que me parece oír su voz.↓
+Por lo visto, murió como si se durmiera, año y medio después de que yo me fuera.↓
+Aunque yo me enteré hace poco, y de rebote.
+--
+Me acuerdo muy bien de lo que le prometí.· Si cumplo mi palabra, tengo que vengarla.↓
+<d70c>Pero, si os digo la verdad,· no quiero ni acercarme a esa casa.↓
+¿Que por qué? Porque tengo la marca.
+--
+En serio.↓
+Ahora no se ve. Pero, cuando me da la luz roja del atardecer, me sale una mancha oscura en la mejilla derecha.↓
+Por eso no salgo a la calle a esas horas.· A saber quién puede estar mirando.
+--
+¿Me encontrarán ellos a mí antes?· ¿O antes acabarán con la casa esos dos malditos, manchados de sangre?<d60a> A ver… También podría ponerles yo a ellos la misma marca.
+--
+Ojo por ojo.· Maldición por maldición.↓
+Claro que necesitaría algo más fuerte que un corazón de perro.· <d70b><5a>De persona…·…·, por ejemplo. Qué mal gusto, me encanta.↓
+Tal como está el mundo, si desaparecen uno o dos, tampoco pasa nada, ¿no?
+--
+Anda, mira.· Así también cumplo la promesa.↓
+¿Cómo no se me había ocurrido antes?
+--
+Bueno, pues ya está.· ¿Quién va ahora?
+--
+
+@b2750
+<d70b><5a>¿No queréis?↓
+
+Hum. Si me lo decís tan claro, me entran más ganas de contarla.↓
+Ya que estamos, la cuento.· Pero, pase lo que pase, yo no me hago responsable.
+--
+<da>Una vez trabajé de canguro en una casa muy grande. Lo que viví allí fue una pesadilla.
+--
+<8a1e>
+@b27c9
+¿Otra…·…·?··
+Pues a ver, una cortita.↓
+…·…·Me la contó un amigo del instituto.↓
+<8a1e><8837><da>Al acabar el curso quiso irse a vivir solo y se puso a buscar piso por todas partes.
+--
+Se llevaba mal con sus padres y no le iban a pasar dinero. Así que lo quería barato.↓
+En una inmobiliaria le enseñaron un apartamento tirado de precio.↓
+Era un bajo, pero no muy viejo y bien situado. Lo cogió sin pensárselo.
+--
+Pero esos pisos tan baratos casi siempre tienen su historia.↓
+Que si el inquilino de antes se suicidó, que si hubo un asesinato, que si aquello era un cementerio… A él también le daba que pensar.↓
+Y aun así lo cogió.
+--
+«A la fuerza ahorcan»,··
+que se dice.↓
+
+La mudanza fue bien.↓
+Yo fui a ayudar. El edificio estaba en un sitio un poco raro.↓
+No sé cómo explicarlo.
+--
+<8a0c><884c><be402020><7715><4d37>Era como si el espacio estuviera deformado…·…·· Como mirar por un ojo de pez.↓
+Su piso daba a la calle.· Pero el edificio estaba un poco más alto que la acera, y para llegar a la puerta había que subir una escalerita.
+--
+<d8><c0>Era de chapa, de seis escalones justos.· De esas que hacen clang, clang al pisarlas.↓
+No tenía casi nada, así que en un día acabamos.↓
+Luego nos fuimos a un karaoke de por allí a armar jaleo, y se acabó.
+--
+Los que habíamos ayudado nos fuimos a casa.· Y él, a la suya nueva.↓
+Estaba tan cansado que se durmió sin hacer nada más.↓
+No sabe cuánto rato durmió…·…·· <8a0c><8851>Lo despertó un ruido: clang.
+--
+<d8>Era la escalera.↓
+Solo sonó una vez.· O sea, que habían subido un escalón nada más.↓
+Y oyó clarísima la voz de un niño pequeño:· «Uno…».
+--
+Aquel día estaba reventado. No le dio más vueltas y se volvió a dormir.↓
+Cuando se despertó, estaba convencido de que lo había soñado.↓
+Pero enseguida vio que no.
+--
+<8800>Porque a la noche siguiente volvió a oír la escalera y al niño:· «Dos…».↓
+Le dio mal rollo, claro. Pero como no le hacía nada, lo dejó estar.
+--
+Ahora pienso que tendría que haber hecho algo entonces.↓
+Los pasos y la voz siguieron todas las noches, sin faltar una.↓
+A mí me lo contó por la mañana, después de oír lo de· 
+«Cinco…».
+--
+Decía que lo que fuera se estaba acercando a su piso.↓
+Y la sexta noche, la voz dijo:· 
+«Seis… Ya falta poco»…·…··
+--
+Ya no quedaban escalones.↓
+Me llamó por teléfono: “¿Tú crees que mañana por la noche estará delante de la puerta?”.↓
+“¿Y por qué no te vas de ahí?”.·· No es que no lo creyera, pero se lo dije así, por decir algo.
+--
+Si me hubiera hecho caso, otro gallo cantaría.↓
+Pero no se fue.· No saber qué era aquello le daba miedo. Pero no tener un duro le daba más.
+--
+Lo que pasó la séptima noche no lo sabe nadie.↓
+<8a0c><8806><4a29>Cuando fui a su casa por la mañana, ya estaba frío.· Muerto en la cama, como si durmiera.↓
+¿Qué pasaría?
+--
+<4c060a>El piso lo siguen alquilando. Pero la gente no dura.↓
+Casi todos se van al tercer o al cuarto día. Hacen bien.↓
+Porque, si llega la séptima noche, ya no ven la mañana.
+--
+Moraleja: cuidado con lo que es demasiado barato.↓
+Pues ya está.· Perdón por lo corto.· ¿Quién va ahora?
+--
+
+@b2d65
+¿Que cuidar niños cansa?↓
+
+Pero ¿qué dices?· En cualquier país es lo primero en lo que trabaja una.↓
+Vale que es una paliza.
+--
+Pero tú también querrás tener hijos cuando seas mayor y te cases, ¿no, {N}?·{OPC}Sí
+No
+@b2dc0
+Pues entonces no puedes quejarte de eso.↓
+Ser canguro es duro, pero si eres madre ya no los cuidas: los crías.↓
+Sin energía, cariño y responsabilidad, no hay quien críe a un niño.↓
+Yo, hablando claro, ni muerta.
+--
+¿Que por qué?··
+Porque odio a los niños.↓
+
+@b2e36
+Vaya, conque no quieres hijos.· Eso lo dices ahora.↓
+Ya querrás, ya.· ¿O es que no te gustan los niños, {N}?·{OPC}Me gustan
+No me gustan
+@b2e79
+No quieres tener, pero te gustan.· Normal, si les caes bien, {N}.· Hay uno por aquí que te tiene mucho cariño.↓
+Pero, bueno…·…·· en lo de no querer hijos propios somos iguales.
+--
+
+@b2ec2
+Ah, ¿no?· Mira, igual que yo.↓
+
+@b2ed3
+Lo que yo decía, no lo sabías.· Claro.· Si lo supieras, no dirías que es fácil.↓
+Para ti un niño es un muñeco que se mueve, ¿no?↓
+
+Así podrás cuidarlo un rato, pero no criarlo.
+--
+{N}, ¿a ti te gustan los niños?·
+
+@b2f2d
+¿Te gustan?··
+Me lo imaginaba.↓
+Tú no eres como yo. Seguro que les caes bien.· Hay uno por aquí que te tiene mucho cariño…·…··
+--
+
+@b2f5d
+Venga ya, {N}.· Quieres quedar de buena tú sola.↓
+¿O es que ya se te ha olvidado?··
+El día que jugamos las dos juntas.· Era a principios de primavera, como ahora.
+--
+<4a39>No sé en qué jardín era…·…·· Estábamos jugando y nos encontramos una serpiente que acababa de despertarse de hibernar.↓
+Todavía hacía fresco, y casi no se movía.
+--
+«Pobrecita, no se puede mover del frío».·· Eso dijiste. Y te fuiste a casa a por la tetera y le echaste agua hirviendo.↓
+Lo harías con buena intención. Pero, visto desde fuera, fue una crueldad tremenda.
+--
+La serpiente se retorcía de dolor en el agua hirviendo.↓
+Y tú, mirándola con una sonrisa:· «¡Qué bien! ¡Mira qué contenta está la serpiente!».·· …·…·Eso dijiste.↓
+No era como para reñirte. Pero me quedé con una cara…
+--
+<d8>¿Te ha impresionado?·{OPC}Muchísimo
+Qué va
+@b309b
+Perdona.· Pero me parecía que ya iba siendo hora de que supieras la verdad.↓
+
+@b30b7
+No te hagas la dura.· Si a ti se te nota todo en la cara, {N}.↓
+
+@b30ce
+Eso es.· Kacchan cogió el pájaro entre las manos y se fue al monte sin que lo vieran.↓
+<da><c0>Yo fui detrás, claro.↓
+Entre los árboles había un caminito.· Kacchan lo seguía sin dudar.
+--
+Y llegó a un claro pequeño.· <8837><4e7b>Estaba lleno de tablillas de madera, puestas en fila.↓
+Al principio no entendí qué eran…·…·· Me escondí detrás de un árbol, lo observé y al final lo supe.
+--
+Kacchan cavó un hoyo en un sitio libre y metió dentro el periquito.↓
+Le echó tierra con muchísimo cuidado…·…·· Y luego clavó una tablilla.· Eran tumbas.
+--
+Aquel claro era un cementerio que había hecho él.↓
+Era como estar viendo una película.· <4b6c>Es que Kacchan, a primera vista, era un niño monísimo, de lo más inocente.↓
+Me tenía fascinada, no sé.
+--
+Pensaba que un ángel caído tendría ese aire.↓
+Ahora que lo pienso, siempre estaba pegado a su madre. A su padre no se le acercaba ni en broma…·…·· …·…·En fin, que me montaba mis películas.
+--
+Es que a un niño así, tipo ángel caído, le va bien un poco de complejo de Edipo. Le da ambiente.↓
+Ni se os ocurra decir que era un niño de mamá.· Vale que es casi lo mismo, pero la imagen cuenta.
+--
+Desde entonces me dediqué a observar cada cosa que hacía y a soñar despierta.· ¡Estaba en la edad!↓
+
+Cuando se acabó el contrato, me despedí de Kacchan llorando.· Y le prometí que volvería al año siguiente…·…··
+--
+<8a0c><d9>Pero· estuve una temporada sin poder ir.· No había manera de cuadrar las fechas.↓
+Al final tardé cinco años en volver a verlo.
+--
+Me lo imaginaba convertido en un chico guapísimo…·…·· <be402020><7715><4d36><8801>—¡Aaaaaah! ··<8805>Quien salió a recibirme fue un niño de pueblo de lo más vulgar, moreno y rapado al cero. Y, a su lado, una señora de pueblo, gorda como un tonel.
+--
+Mi ángel caído, el que soñaba a los dieciséis años, se hizo añicos en ese momento.↓
+Di media vuelta allí mismo.· En esa casa ya no se me había perdido nada.↓
+<d8><c0><4c060c>Una auténtica pesadilla.
+--
+¿Cómo pudo una criatura tan delicada salir tan normal? Qué rabia me dio.· Eso tiene que ser una maldición.↓
+<d70a><5a>Desde entonces no me hago ilusiones con nadie.
+--
+La realidad es así.· En fin, ya he terminado.· ¿Quién va ahora?
+--
+
+@b34d9
+¿Lo dices en serio?··
+Pues mal.· En esos casos no hay que felicitarlos.↓
+¿O es que te burlas de mí porque no sé lo que siente una madre?
+--
+Mira que me enfado.↓
+¿Que no?··
+Bueno, entonces vale.↓
+En esos casos hay que reñir como es debido.· Ya hay bastantes niños maleducados.↓
+Los niños crecen a base de regañinas.
+--
+
+@b3568
+Despedazado no está mal dicho.· Pero, a ver cómo te lo explico…· Es que se lo habían comido.↓
+Solo quedaban un poco de piel y unos huesos.· Y los huesos estaban hechos astillas. Se veía clarísimo que había sido una fiera grande.
+--
+¡Y, si andaba por allí una fiera así, las personas tampoco estábamos a salvo!↓
+
+<da>Pero, por mucho que yo insistiera, los mayores se reían y no me hacían ni caso.· Pasé unos cuantos días con la mosca detrás de la oreja.
+--
+Hasta que por fin supe por qué.↓
+Hacía un bochorno rarísimo aquella noche.· <8a1e><8811><4a1f>No había quien durmiera. No paraba de dar vueltas.↓
+Por la tarde habíamos tirado petardos, y el pelo y el pijama me olían a pólvora. También era por eso.
+--
+—¿…·…·? ··—De repente oí un gruñido, grrr, justo al otro lado de la ventana. Creí que eran imaginaciones mías. Presté atención, y ahí seguía, un gruñido bajo, ahogado.↓
+(¿Será el que atacó al gato…·…·?)
+--
+¡¿Algo así de peligroso, ahí al lado?!··
+Y la ventana no tenía ni cristal. En las casas antiguas son de papel.· Y yo, con el bochorno, había dejado abiertas las contraventanas.↓
+Hasta un perro manso habría podido entrar.
+--
+<d8><d418><b009><4e39><5a>(¿Qué hago…·…·?)··
+Entonces volví a oír al animal.↓
+Y a lo lejos, muy flojito, aullidos.· Eran varios.· (¡Por lo menos tengo que espantarlos!)
+--
+<8a0c><8802>En un rincón ardía una espiral contra los mosquitos. La cogí y encendí con ella un petardo que me había guardado.↓
+Abrí la ventana de golpe y lo tiré.· Y cerré enseguida, claro.· —¡AUUUUU! ¡GRAU!
+--
+Se oían los alaridos por todas partes.· Y, entre medias, el silbido del petardo.↓
+Era un buscapiés.· De los que echan fuego y dan vueltas. Al rato hizo ¡pum! y se calló.
+--
+Eso se notaba aunque hubiera papel por medio.↓
+Después, ni gruñidos ni nada. Silencio total.· Pero yo no me fiaba. Me quedé quieta en un rincón hasta que amaneció.
+--
+…·…·Por fin se hizo de día.· Abrí la ventana con mucho cuidado y miré.↓
+<8a0c><5709><d9><5a><d5><4d11>Solo estaban los restos del petardo y unos pelos chamuscados.· De cadáveres, nada.
+--
+Bueno, tampoco esperaba matar a nadie con eso.· Por lo menos había espantado a la fiera, y me quedé más tranquila.· Por fin me dormí.↓
+<d8>—Yukari, Yukari ··—Alguien me sacudía para despertarme.
+--
+(Qué pesados… Con lo a gusto que estoy durmiendo)↓
+
+—Yukari, levántate.··
+(¡Que ya voy, jo!)↓
+
+Me incorporé, frotándome los ojos.· <883e><b013><5175><7300003003><7809><e3><7300003000><5a><7a>Tenía delante a la madre de Kacchan.
+--
+(¿Eh…·…·? ¿Cuándo se ha hecho eso?)··
+Llevaba la cara vendada.↓
+—Yukari, lo siento, pero hoy se acaba tu contrato. Es que anoche hubo un amago de incendio…·…·
+--
+Y me dio un sobre con mi sueldo.↓
+—Ah…·…· ··—Fue todo tan de repente que solo pude asentir.↓
+<4c060a>El caso es que recogí mis cosas y me fui de allí. Vamos, que me echaron.
+--
+Los demás también se habrían quemado en el dichoso incendio. Iban llenos de vendas y me miraban como si fuera su enemiga.↓
+Y Kacchan, nada más verme, se echó a llorar. ¡Menudo cuadro!
+--
+¿Qué les había hecho yo…·…·?·↓
+¿Eh?··
+<d70d>Qué casa más rara.· Eran todos muy peludos.· Cuando la madre me dio el sobre, le vi la mano. No parecía de mujer.
+--
+Y por la noche les brillaban los ojos.· Ah, y no aguantaban nada caliente.· El té, la sopa… todo se lo tomaban frío.↓
+Igual las fieras eran ellos…·…·· Es broma.
+--
+Eso no puede ser, ¿no?·{OPC}Yo creo que sí
+Yo creo que no
+@b3bbf
+<d60b><5a>Ya.· Puede que sí.↓
+En otros países hay muchas leyendas de hombres lobo.· Bueno, pues ya está.· ¿Quién va ahora?
+--
+
+@b3bfe
+<d60a><5a>Ya.· Es demasiado fantástico.↓
+Los hombres lobo solo existen en los cuentos…·…·· Pues ya he terminado.· Que siga otro.
+--
+
+@b3c54
+Puaj, qué respuesta más asquerosa.· Igual aciertas, pero ni yo soy capaz de comer tripas crudas.↓
+Y encima sin saber de qué bicho eran.· Con esa carita de buena, y mira qué cosas piensas, {N}.· Igual te llevarías bien con esos dos.
+--
+
+@b3cb4
+Vale.· Pues Acchan.↓
+<d9>Oye, {N}.· Antes he dicho que era una paliza, pero, como trabajo, igual no era de los peores.↓
+Con tener al niño jugando, bastaba.
+--
+A los tres años tampoco van muy lejos.· ¿Dónde juegan los niños?↓
+Tú, de pequeña, ¿dónde jugabas, {N}?·{OPC}En casa
+En el parque de al lado
+No me acuerdo
+@b3d59
+¿En casa?··
+Jugarías a las casitas y a las muñecas en tu cuarto.↓
+Como buena niña.· Además, hasta que no van a la guardería, los críos no salen mucho.↓
+El mundo de Acchan también se acababa en la puerta.
+--
+<8a0c>
+@b3dbd
+<8803><4a3f>Por suerte, la casa era enorme.↓
+Con la finca había de sobra para jugar. Y, aunque lo perdieras de vista, del jardín no salía.↓
+Tampoco había que preocuparse por los coches, como en la ciudad.
+--
+…·…·Claro que eso sería si la casa hubiera sido normal.↓
+Pero era una casa de monstruos, de verdad.↓
+Me pasaba casi todo el día en el cuarto del niño.· Era un caprichoso de cuidado.
+--
+En cuanto algo no le gustaba, a llorar.· Y qué manera de llorar.↓
+A mí el llanto de los críos me pone de los nervios.· Se oía en toda la casa.
+--
+Y siempre me reñían a mí. Un asco.↓
+<4c0075>Encima, la madre iba de señorona y era una tacaña de campeonato.· Cada dos por tres me recortaba el sueldo.↓
+Eso no era lo que decía el contrato.
+--
+Me tenía explotada casi gratis.· ¿Por qué aceptaría yo ese trabajo?↓
+No tenía ni un minuto libre.↓
+Ni cuando Acchan dormía me dejaban apartarme de su lado.
+--
+<4c3f6c>Dormía la siesta todos los días, de tres a cinco más o menos.↓
+Le costaba dormirse y encima tenía el sueño ligero.↓
+Yo iba al baño y ya se estaba despertando y berreando.
+--
+Dicen que, cuanto mayor eres, menos duermes, ¿no?↓
+Un niño de la edad de Acchan tendría que pasarse más de medio día durmiendo.↓
+<da>Tú, de pequeña, {N}, caías y ya no te despertabas hasta la mañana siguiente.
+--
+Ni a tortas ni a patadas había manera.· ¿A que sí?·{OPC}No me digas…
+Puede ser…
+@b402f
+Venga, {N},· no pongas esa cara de pena.· Que durmiendo se crece, mujer.↓
+
+@b4051
+Eso sí, cuidado con los incendios y los terremotos,· no te quedes dentro.↓
+El caso es que Acchan era así.
+--
+Por eso casi no conocí la casa.· <8a0c><4a3f>El comedor, el baño y poco más.··
+El resto del tiempo tenía que estar en el cuarto del niño.↓
+Aun así, qué familia más cariñosa, no sé cómo decirlo.
+--
+Yo estaba con Acchan en el cuarto. Primero llegaba la abuela con unos dulces.↓
+«Toma, come», me decía.↓
+Y luego se quedaba en un rincón, sin hacer nada, mirándome y sonriendo.
+--
+La siguiente solía ser la tía de Acchan.↓
+También traía algo: un zumo, un helado.↓
+Se sentaba al lado de la abuela y, lo mismo, a mirarme y a sonreír.
+--
+Y así iban llegando el tío, el padre, la madre de Acchan·… y hasta el perro. Se metían todos en el cuarto, a mirarme sin hacer nada.
+--
+¿Lo pilláis?··
+No nos miraban a los dos…·…· Solo a mí.↓
+<8834><4a2f>Y venga a sonreír.· Esas sonrisas…·…· tenían algo siniestro.
+--
+A primera vista era todo muy familiar. Pero había algo tenso en el ambiente.↓
+En una casa normal, el padre y la madre tienen cosas que hacer.↓
+Por muy ricos que fueran, no podían estar todos los días de brazos cruzados.
+--
+Al final los tenía alrededor día y noche.↓
+No es que me espiaran, pero iba al baño y venían todos en fila detrás de mí.· Y, cuando salía de bañarme, siempre había alguien en el pasillo…·…··
+--
+No podía estar sola en ningún sitio.· Y cada día iba a más.↓
+Se tomaban cada vez más confianzas.↓
+—Yukari, ¿nos bañamos juntas?
+--
+—Yukari, ¿duermes conmigo?↓
+—Yukari, abre la boca. Aaah.··
+Yukari…·…·, Yukari…·…··↓
+Ya estaba hasta el gorro.
+--
+<d8>Yo el sobeteo no lo soporto. Se me pone la piel de gallina.· Ya lo sabéis, ¿no?↓
+
+Y eso que, desde fuera, parecían una familia feliz y bien avenida.· Los vecinos decían:
+--
+«Los de la mansión son todos amabilísimos. No se dan aires aunque tengan dinero».··
+Eso decía todo el mundo.↓
+Me la habían colado bien.· El miedo que pasé allí, si no lo vives, no lo entiendes.
+--
+Empecé a decirles que no a todo.· Me cerré en banda.↓
+Si lo hubiera hecho con más tacto, igual no me habría pasado lo que me pasó…·…··↓
+<8a0c><4a3f>Un día, cosa rara, no se me acercó nadie de la familia.
+--
+Acchan seguía tan caprichoso como siempre.· Pero por fin tuve un poco de paz.↓
+Y pasó aquella noche.· <da>Oí que se abría la puerta, muy flojito, y me desperté.· Abrí un poco los ojos para ver qué era…·…··
+--
+La vista se me fue acostumbrando a la oscuridad.↓
+<8804><d418><b009><4e39><5a>Estaban todos en mi habitación.↓
+Todos, con la cara encima de la mía, mirándome fijamente.· Yo hice como que no me enteraba, claro.
+--
+Cerré los ojos y me quedé escuchando.· Entonces me cayó en la boca algo líquido, espeso.↓
+Olía agrio, te picaba en la nariz.· —Venga, abre la boca.
+--
+¡Era la abuela!↓
+
+—Eso es, así. Verás como se te cura la enfermedad, Yukari.··
+Esa sería la tía.↓
+
+Y uno de ellos, no sé cuál de aquella familia tan amable, me abrió la boca a la fuerza y me lo echó todo de golpe.
+--
+¡Qué cosa más mala!··
+No vuelvo a beber eso en la vida.↓
+Abrí los ojos sin querer. A mi alrededor solo había gente, gente y más gente.↓
+¿Tantos eran?··
+Había muchísimos.
+--
+<5709><d9><d5><5a><4d2f>Todos sonriendo.· Parecían amables, pero en el fondo de los ojos les brillaba una luz muy desagradable.↓
+Todavía tenía aquella cosa espesa en la boca. Qué asco.
+--
+—¿Yukari? ¿Qué te pasa?↓
+—Te encuentras mal porque la medicina está luchando con los microbios que tienes dentro.↓
+—Hum. Igual tendría que tomar un poco más.↓
+(¡Noooo!)
+--
+Me resistí con todas mis fuerzas.↓
+Pero eran demasiados.· No sirvió de nada. Volví a notar aquella cosa espesa en la boca…·…··↓
+Mientras me desmayaba, oía las risas de todos.
+--
+<8a0c><d33c><d8><d5>Esa noche me quedé inconsciente.· Al amanecer hice la maleta y me largué.↓
+Por suerte, dormían todos como troncos.· En la entrada del pueblo paré un camión e hice autostop hasta mi casa.
+--
+El camionero me dijo que había mucha gente que se escapaba de aquella casa, como yo.↓
+Él ya había llevado a unos cuantos.↓
+Entre los camioneros es un sitio bastante conocido.
+--
+Alguno tuvo la mala suerte de que lo pillaran al escapar,· y los de la casa echaron a correr detrás del camión…·…·· 
+@b4815
+Hasta un bebé que apenas andaba y una vieja con bastón, tambaleándose detrás de ti.
+--
+Ya sabes que no te van a coger, pero da escalofríos igual.↓
+El caso es que volví a casa.· Creía que ya volvería a mi vida de siempre.↓
+<d9>Pero empecé a encontrarme mal.
+--
+Me dolía una barbaridad la barriga.· No tuve más remedio que ir al médico.↓
+Me dijo que tenía algo atascado en el estómago.· Me operaron. Y lo que me sacaron…·…··
+--
+<8818><5155><d418><d318><cf4c><b009><e3><d0><de01><5155><53><5a><7909><7801><9301><e8><7a><9404><e9><d5><5a>¡eran sesos!↓
+
+De persona no.· No estaban seguros, pero creían que de perro o de gato.↓
+Había oído que hay un plato de sesos de mono, pero dicen que es como un sorbete, ¿no?
+--
+¡Los que me tragué yo estaban crudos!↓
+
+Vino a verme la amiga que me había buscado el trabajo.· Y me dijo, toda sonriente:↓
+—¿Qué, te gustaron los sesos?
+--
+Lo sabía.· ¡Sabía el secreto de aquella casa!↓
+
+<4b0d>Me contó que, para ellos, lo de «todos juntos» es más importante que la libertad de cada uno.· Y como toda la familia piensa así, a alguien que va a su aire, como yo, lo ven como a un enfermo.
+--
+Por eso decían aquella noche· que se me iba a curar la enfermedad.↓
+De dónde sacarían que los sesos son medicina.↓
+A mi amiga también se los hicieron tragar, claro.
+--
+Y a ella le había buscado el trabajo otra amiga. Es como las cartas en cadena, va dando la vuelta.· <e506><d70b><5a>Yo también pienso mandar a alguien.↓
+<7a>A una que sea bien poco sociable…·…·.
+--
+Tú todavía eres muy joven, {N}. Pero ya te llegará el turno.· …·…·Bueno, pues esa es mi historia.· ¿Quién va ahora?
+--
+
+@b4af0
+Al parque, ¿eh?· Es verdad, cerca de tu casa había uno pequeñito.· ¿O era una guardería?↓
+
+Da igual. Una vez, jugando conmigo, te caíste del columpio.· ¿Y de la barra también?
+--
+Y creo que te tirabas de cabeza por el tobogán.· Eras un trasto. Siempre ibas llena de heridas.↓
+Pero eso sería cuando ya ibas a la guardería o al colegio, ¿no?·
+Acchan tenía solo tres años.
+--
+Él no salía de casa.<8a0c> 
+@b4bb9
+¿No te acuerdas?· Bueno, normal.↓
+
+De cuando eres pequeña casi no te queda nada.· Yo tampoco me acuerdo.↓
+Pero ¿nunca te lo han dicho? Tus padres, alguna tía…
+--
+«Tú, de pequeña, decías tal cosa».↓
+Y casi siempre es algo que no se le dice a una chica de tu edad. Sin ninguna delicadeza.· Y tú, ¿qué vas a contestar?
+--
+Si no te acuerdas.· ¿Qué era lo que decías tú, {N}?↓
+Que te ibas a casar con no sé quién.· Hum, no me acuerdo.· En fin, da igual.↓
+El Acchan de la historia tenía solo tres años. No salía de casa. Como mucho, al jardín.
+--
+<8a0c>
+@b4cb6
+Por la cara que pones, te suena.· Si ya lo sabes, no pasa nada.· Durmiendo se crece, ¿no?↓
+
+@b4ce4
+Vale. Pues Yocchan.· Y su casa, «la mansión de Yocchan».↓
+<4c3c00>Por lo visto, era una familia ilustre, de las de siempre.
+--
+Eso se notaba solo con ver la casa.· Pero era cosa del pasado.↓
+Ahora van cuesta abajo.· No durarán mucho.··
+Dos o tres años, como mucho.
+--
+¿Por qué acabaron así…·…·?· Poca gente lo sabe.↓
+Habían dejado entrar en la casa una desgracia terrible.· <8a0c><d8>Mucho antes de que llegara yo. Y venía en forma de mujer.
+--
+{N}, ¿conoces la leyenda de la piedra asesina de Nasu?·{OPC}Sí
+No
+@b4dea
+<8832>¿No?··
+Va de una mujer guapísima que apareció en Kioto hace casi mil años.↓
+<9f37><be402020><7715><e2>Se llamaba Tamamo-no-Mae. El que mandaba entonces se volvió loco por ella y dejó de lado el gobierno.↓
+A esas mujeres las llaman «bellezas que hunden reinos».
+--
+Como Cleopatra en Egipto o Yang Guifei en China.↓
+En este caso, los vasallos se preocuparon por el país y se adelantaron. Por eso Japón no se hundió.↓
+Resulta que Tamamo-no-Mae era una zorra demonio que había venido de China.
+--
+La zorra de nueve colas, ¿os suena?··
+Había hecho mil maldades. Al final la mataron en los campos de Nasu y se convirtió en una piedra enorme.
+--
+De la piedra no paraba de salir veneno, y a su alrededor no crecía ni la hierba.↓
+Mataba a los bichos, a los pájaros y a las personas que se acercaban. Por eso la llaman la piedra asesina.
+--
+
+@b4f54
+Bueno, esto no es para tanto.· Pero la mujer que llegó a la mansión de Yocchan también era una bruja.↓
+<8a0c><9f3c><c0><e2>Solo quería una cosa: zamparse la fortuna de la familia.· Otra explicación no le veo.↓
+Entonces mandaba en la casa la abuela, una mujer con mucho carácter.
+--
+Se había quedado viuda muy pronto. Había criado sola a sus hijos y había sacado adelante la casa. Una señora de los pies a la cabeza.
+--
+<d8>{N}, ¿cómo crees que se cuelan en una casa los espectros y las brujas?·{OPC}Suplantando a alguien
+Haciéndose pasar por viajeros
+No sé
+@b5040
+Conque no.↓
+Pues te lo cuento.· Se convierten en una mujer guapa y entran así.↓
+<8806><4a2b>«Voy de viaje. ¿Me darían posada por una noche…·…·?».·· Y al final se casan con alguien de la familia y se quedan.
+--
+En Oriente…·…·, sobre todo en China y en Japón, hay muchas historias de esas.↓
+Esta bruja también se cameló al heredero para entrar.↓
+Y le salió bien. Se casó con el hijo mayor y se metió en la casa sin ningún problema.
+--
+
+@b510a
+Luego fue ganando poder poco a poco. Cuando yo llegué, la única que no estaba de su parte era la abuela.↓
+Y la abuela andaba mal de salud, más en la cama que levantada.
+--
+La bruja hacía como que se desvivía por cuidarla. Pero lo que esperaba era ocupar su puesto.↓
+Y menudos cuidados: con suerte, pasaba a verla una vez al día.↓
+A mí me llamarían porque, según ella, no daba abasto con la enferma. Pero la verdad es que yo no tenía casi nada que hacer.
+--
+Era todo para aparentar.↓
+<4c006c>Yocchan se pasaba casi todo el día durmiendo como un muerto.↓
+Una vez que caía, no se despertaba en diez horas. Ni se daba la vuelta.↓
+Y despierto, jugaba solo, muy callado.
+--
+Claro, era hijo de la bruja.· Tenía un aire especial.↓
+Para él, yo ni existía.··
+Total, que yo estaba todo el día aburrida.
+--
+Pero tampoco podía ponerme a hacer el vago.· Que la bruja avariciosa no me quitaba ojo.↓
+<8a1e><d9><be402020><7715><4d34>Y su avaricia atraía todavía más cosas malas. La mansión de Yocchan se la estaba tragando un remolino de codicia.
+--
+<884c>Los fantasmas y espíritus que la protegían desde siempre habían desaparecido. En su lugar se veían cada vez más monstruos asquerosos, que daban un mal rollo tremendo.
+--
+Uno con ojos por todo el cuerpo. Una especie de ameba verde que goteaba de las vigas.· Una sombra negra que volaba por el pasillo chillando. Una diablesa despeinada que corría de cuarto en cuarto.↓
+…·…·Si os los cuento todos, no acabo.
+--
+Salían de día y de noche, y se paseaban por allí como si la casa fuera suya.· Con cara de «¡Tenemos todo el derecho del mundo!».··
+…·…·Así iban.
+--
+¿Pero quién se creían que eran?· ¡Aaah, me acuerdo y me enciendo!↓
+
+Entonces yo solo sabía huir.· ¡Ahora les daría una patada!
+--
+En aquella casa llena de monstruos, mi único refugio era la habitación de la abuela.↓
+<8a0c><8837><9f16><c0><e2>Allí no podían entrar. Y ni a la bruja le gustaba quedarse mucho rato.↓
+La abuela me veía muerta de miedo y me decía, muy tranquila:
+--
+«Aquí hay una barrera. Ellos no pueden entrar».↓
+También sabía lo que era la bruja.↓
+En el mes y pico que pasé allí, la abuela fue de mal en peor.
+--
+Ni cuando ya no podía incorporarse dejaba de repetir, como en sueños:· «Malditos están, la madre y el hijo».↓
+<d8>Se me acabó el contrato y volví a mi casa. Quise ponerme en contacto con ella un montón de veces.
+--
+Y siempre· me contestaba lo mismo, con toda la frialdad, aquella bruja odiosa:↓
+«No escribas más, que se pone peor».
+--
+La vida de la abuela parecía una velita a punto de apagarse. Pero siguió ardiendo, resistiéndose hasta el final. No se durmió hasta casi dos años después de irme yo.
+--
+Me avisaron, eso sí. Cuatro líneas, como de oficina.↓
+Y cuando ya habían pasado el velatorio y el funeral.· Pocas ganas tenían de verme.↓
+Algo ocultarían de aquella muerte.
+--
+Qué tontos.· De qué sirve esconderlo.· Si ya se sabía que ese día iba a llegar, tarde o temprano.↓
+En mayo de aquel año· <8a0c><be402020><7715><4c346c>dieron una fiesta por todo lo alto en la mansión.· Por el Día del Niño, que Yocchan cumplía cinco años.
+--
+Y hasta me mandaron invitación.↓
+Pues, ya que me invitaban,· aproveché para visitar la tumba de la abuela y volví a la mansión.↓
+<8805>Me lo esperaba, pero aquello ya no era sitio para personas.
+--
+Era un nido de demonios.· Unos bichos horrorosos y, en el centro, dándose importancia, la bruja y Yocchan.↓
+Nada más verlos lo tuve claro.· Aquella familia se iba a ir a pique.
+--
+La casa, las tierras, los libros, todos los tesoros de sus antepasados…·…·· Lo iban a perder todo.↓
+De hecho, el almacén ya estaba vacío.· Antes estaba hasta arriba de cajas y paquetes.
+--
+Lo vendió todo la bruja, seguro.· Las presumidas y avariciosas siempre son unas manirrotas.↓
+Así es como la bruja y su hijo se van a comer todo lo que juntaron generaciones y generaciones.
+--
+Aunque no creo que el dinero les dure hasta que Yocchan sea mayor.↓
+Su plan, con el nacimiento de ese niño maldito de su sangre, le ha salido bien por ahora.· El hijo de la bruja crece sano y fuerte.
+--
+<da><c0>…·…·¿Cómo los vería la abuela?↓
+Yo también los veía malditos.· Detrás de ellos se movía una sombra negra.↓
+Y en esa sombra estaba la pista de por qué.
+--
+…·…·Oye, {N}.· ¿Por qué crees que estaban malditos Yocchan y la bruja?·{OPC}Por sus antepasados
+Por sus vidas pasadas
+No estaban malditos
+@b5915
+¿Por sus vidas pasadas?··
+O sea que crees en eso, {N}.↓
+No me río, ¿eh?· Yo también creo.↓
+Y tienes razón.· Lo suyo viene de otra vida.
+--
+<d1><9f29><e8><e2><5a>La bruja, en una vida anterior, fue una mujer malvada de la Europa medieval que mató a muchísima gente.↓
+Era de una familia muy noble, y la criaron entre algodones.· Le salió un orgullo enorme y ni una pizca de bondad.
+--
+En aquella época era normal casarse por interés. Pero un matrimonio sin amor aburre, ¿no?↓
+
+Le dio por la alquimia, por el espiritismo… Y en sus salones empezó a entrar gente de lo más turbia.
+--
+Acabó metida en líos de religión. Mató a mucha gente inocente, uno detrás de otro, de maneras muy crueles.↓
+<be404040><7715><4a32>Pero la Inquisición le echó el ojo a su fortuna y la mandó a la hoguera.
+--
+Quien siembra vientos…· Con todo lo que había hecho, era lo que le tocaba.↓
+Murió entre las llamas, soltando maldiciones a diestro y siniestro.
+--
+Esa fue la vida anterior de la bruja.· <da><e9><c0>Yocchan, en la suya, no era nadie importante. Pero era un mentiroso de campeonato.↓
+Ya de niño era cruel. Vivía en unos barrios bajos sin ley, engañando, matando y robando a los mayores.
+--
+Lo peor de todo fue la estafa.↓
+Iba diciendo:· «¡Yo soy la reencarnación de Dios!».·· Y les sacaba el dinero a los que se lo creían.↓
+También tienen culpa ellos, por picar.
+--
+Este tampoco murió muy bien, que digamos.↓
+Dinero mal ganado, pronto gastado.· 
+@b5bb6
+Perdió en una noche todo lo que tenía, jugando. Y luego un ratero, un crío, lo apuñaló. Así, sin más.· Su cadáver acabó en una esquina mugrienta, entre la basura.
+--
+Se darían un banquete los cuervos y los perros.↓
+
+<8a1e><880e><4c060d>Vamos, que los dos fueron unos malnacidos en su otra vida.· Y la sombra negra que se mueve detrás de ellos es el rencor de todos los que los odiaron entonces.
+--
+Esta vida era para pagar por lo que hicieron.· Pero siguen los dos igual.↓
+No lo sabrán, pero están echando a perder su alma cada vez más.· Yo creo que ya no tiene arreglo.
+--
+<d70a><5a>En fin.· Por mí, como si desaparecen todas las familias así.↓
+A mí ni me va ni me viene.· Bueno, pues ya está.· ¿Quién va ahora?
+--
+
+@b5d0c
+¿Sí?··
+Pues acabamos antes.↓
+<8832><9f37><be402020><7715><e2>Es la piedra que no para de echar veneno, por el rencor de la zorra demonio a la que mataron.↓
+Todo lo que se acerca se muere: bichos, pájaros y hasta personas.· Y dicen que sigue echándolo todavía hoy.
+--
+
+@b5d79
+Pues eso es. Qué miedo.↓
+En los cuentos, el tanuki que se hace pasar por la vieja o el demonio que se hace pasar por la princesa las matan primero y luego ocupan su sitio.↓
+La bruja esperó a que llegara una novia a la mansión y la suplantó.
+--
+<8806><4a29>Lo que no sé es si la novia de verdad acabó en su sopa.· ¿No lo conocéis?↓
+
+El tanuki del cuento cuece a la vieja y se la come, en vez del estofado de tanuki.
+--
+Esto no era un cuento. Y como las brujas saben disfrazarse, nadie se dio cuenta.↓
+Así, tan fácil, entró en la casa por la puerta grande, como mujer del hijo mayor.
+--
+
+@b5e7d
+Anda, si lo sabes.· Pero no siempre se hacen pasar por viajeros.↓
+Antes sería:· 
+<8806>«Voy de viaje. ¿Me darían posada por una noche…·…·?».·· Y se quedaban en la casa. Pero hoy en día eso no cuela.
+--
+Los de ahora se hacen pasar por un pariente lejano o por el conocido de un conocido. Alguien a quien no conoces, pero te suena, y así entran.↓
+En Oriente…·…·, sobre todo en China y en Japón, hay muchas historias de esas.
+--
+Esta bruja se cameló al heredero para entrar.· Un tipo sospechoso, que decía que le debía un favor al antiguo señor de la casa…·…·, les organizó una cita para casarlos.
+--
+No sé qué magia usaría, pero la cita salió bien. La bruja se casó con el hijo mayor y se metió en la casa sin ningún problema.
+--
+
+@b5fd1
+Conque crees que había algo con sus antepasados, {N}.· Qué ojo tienes.↓
+Es que no puede ser otra cosa.· Hasta entonces, en la casa habría cosas raras, pero vivían en paz.
+--
+La familia de la bruja estaba maldita, seguro.· Yo lo vi.↓
+<be402020><7715><4a29>Detrás de la madre y del hijo flotaba el rencor de un montón de muertos.· Un guerrero vencido con la melena suelta, dos hermanitos con harapos, una especie de princesa despeinada… Todos con cara de odio, detrás de ellos.
+--
+Ahora que lo pienso, la bruja· presumía mucho:· «Por mis venas corre la sangre del señor de un castillo. En otros tiempos, yo sería una princesa, y tú no podrías ni dirigirme la palabra».↓
+Pues qué princesa más basta y más entradita en años…·…· Yo no me creía nada.
+--
+<d8><c0><8a1e><880e><4c060a>Igual era verdad.· Para que los odiaran así, menudos antepasados tendría.↓
+Tendrían que pedir perdón los dos por lo que hicieron y rezar por esas almas.· Pero me da que no.
+--
+No se enteran de nada.· <d70b><5a>En fin.↓
+Por mí, como si esa familia desaparece.· Ni me va ni me viene.· Bueno, pues ya está.· ¿Quién va ahora?
+--
+
+@b61c1
+¡Qué ingenua!· Si ya he dicho que veía muy clara la sombra que los maneja por detrás.↓
+<be402020><7715><4a29>Una sombra negra y peluda, con los ojos rojos, que mira desde detrás de los dos.
+--
+Y alrededor huele a algo…·…· tibio y podrido.· Eso es estar poseído, ¿no?↓
+
+Un espíritu de esos que se te pegan.· De animal, o de los que vagan por ahí. Muy de poca monta.
+--
+<d8><c0><4c060b>Yo los dejaría en paz.· Son asuntos de otros.· No hay que meter las narices en la vida de los demás.↓
+Y qué más da que desaparezcan una o dos familias así.
+--
+A mí ni me va ni me viene.· Bueno, pues ya está.· ¿Quién va ahora?
+--
+

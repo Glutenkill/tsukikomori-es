@@ -1,0 +1,624 @@
+@9d659
+¿Empiezo yo?<d703> Pues os voy a contar una de muchísimo miedo. Igual acabáis todos llorando.↓
+
+@9d67e
+…·…·Ahora que nos hemos juntado después de tanto tiempo, seguro que lo habéis notado. Vivimos en el quinto pino. Una casa con techo de paja, hoy en día, es una rareza, en serio.
+--
+Que si casa antigua, que si patrimonio histórico… A mí eso me suena a chino. Pero por aquí hay unas cuantas igual de viejas.↓
+Mi amigo Tachikawa vive en una de esas. Y el verano pasado empezó a decir cosas raras.
+--
+Decía que en su casa vivía un «Warashi», un espíritu niño… Yo, claro, no me lo creí.↓
+Pero mi grupo no sabía qué tema elegir para el trabajo de verano. Así que nos vino de perlas.
+--
+Sacábamos unas fotos de la casa, buscábamos lo del Warashi en la biblioteca…↓
+<d705>Y, si salía bien, en un día lo teníamos hecho.<d602> Total, que decidimos investigar al Warashi.↓
+Lo primero, las fotos.
+--
+
+@9d7b6
+Fuimos a casa de Tachikawa. Por lo visto, el Warashi siempre sale en la sala del altar, al fondo.↓
+Nos pusimos en la de al lado, cámara en mano, y a esperar.↓
+Pasó medio día y allí no apareció nada.
+--
+Qué chasco. Yo ya pasaba de todo: solté la cámara y me tumbé.↓
+Y de repente Tachikawa gritó: —¡El Warashi! ¡Ha salido el Warashi!↓
+Había agarrado la cámara y disparaba sin parar por la rendija de la puerta corredera.
+--
+—¡Déjame verlo! —Me levanté de un salto y abrí. Me vino un olor como a incienso.↓
+Pero en la habitación no había nadie.↓
+Pensé que Tachikawa se lo había inventado.
+--
+De todas formas, llevamos el carrete a revelar.↓
+Y… salía. En la foto salía el Warashi. 
+@9d8c8
+¿Queréis saber… cómo era el Warashi de la foto?{OPC}Quiero saberlo
+No quiero saberlo
+@9d8ea
+Claro, claro. Cómo no vas a querer.<d702> Pues entonces, a partir de ahora, a mí me tratas con respeto.↓
+Me tienes que llamar «don Yoshio».↓
+Si no, no lo cuento.{OPC}Llamarlo don Yoshio
+Ni en broma
+@9d935
+Vale, así me gusta.↓
+
+@9d942
+En la foto salía una mujer con el pelo largo y un kimono blanco.↓
+Y allí no había ninguna mujer. Eso lo sé yo mejor que nadie.↓
+O sea, que aquello tenía que ser el «Warashi».
+--
+Fue una pasada conseguir una foto así, pero mucho miedo no daba.↓
+No era un monstruo de tebeo ni un fantasma de esos con las tripas fuera.↓
+Pero, bueno, la primera fase había salido bien.↓
+<4c0300>Así que, todos emocionados, pasamos a la segunda.
+--
+La segunda fase era dormir en casa de Tachikawa.↓
+Porque decía que, de madrugada, los Warashi salían a montones.↓
+Con una foto de eso, ya no sería solo un trabajo del cole.↓
+Igual hasta salíamos en el periódico.
+--
+Éramos tres chicos: yo, Tachikawa y otro que se llama Kosaka. Y dos chicas. Cinco en total.↓
+Las chicas solo estorban, pero era un trabajo en grupo.↓
+Nosotros pedimos que nos pusieran los futones en la sala del altar y nos acostamos allí.
+--
+A las chicas las pusimos en la de al lado, claro, con la puerta de por medio. 
+@9daa2
+No pensaba dormirme, pero di una cabezada.↓
+Cuando me di cuenta, ya era plena noche.↓
+Alguien había apagado la luz. Solo quedaba una bombillita naranja.
+--
+¿Y por qué me desperté a esas horas? Pues… 
+@9dafe
+porque tenía ganas de ir al baño.↓
+Pero en casa de Tachikawa el baño está al final de un pasillo oscuro.↓
+Es un poco siniestro, da como miedo…·…· Ya me entendéis.
+--
+A ti también te da miedo ir al baño de noche, ¿a que sí, {N}?{OPC}Sí
+Un poco
+Para nada
+@9db5a
+Anda ya, no te hagas la valiente. Si eres una miedica.↓
+<d602>…·…·Bueno, a mí tampoco me daba miedo. Así que fui solo.↓
+Ni loco iba a despertar a uno de mis amigos. Luego se habrían reído de mí toda la vida.
+--
+
+@9dba8
+Salí sin hacer ruido a un pasillo negro como la boca del lobo.↓
+La familia ya debía de estar durmiendo. No se oía ni una mosca.↓
+<b144b4>Si prestaba atención, detrás de los postigos se oían un poco los grillos. Cada vez me daba más miedo.
+--
+¿Y si el Warashi ya estaba dentro de la casa? Si me pillaba despierto, a saber lo que me haría…·…·↓
+Solo de pensarlo me latía el corazón a mil.↓
+Tenía que volver a la habitación cuanto antes.
+--
+Fui hacia el baño de puntillas y aguantando la respiración.↓
+Cuando vi la puerta al final del pasillo, respiré.↓
+Alargué la mano para abrir. …·…·…·…·Y entonces<8807> algo sonó dentro.
+--
+Fue un ruidito, pero lo oí seguro.↓
+¿Había algo ahí dentro?·
+Ahora que lo pensaba, notaba como si algo se estuviera moviendo.↓
+Se me encogió el estómago.
+--
+Pero entonces me acordé: en casa de Tachikawa tenían un gato.↓
+Uno callejero, atigrado y muy cariñoso. ¿Te gustan los gatos, {N}?{OPC}Sí
+No
+@9dd18
+Ah, ¿no? Pues a mí sí.↓
+Los gatitos son tan monos que me los metería en la boca. Bueno, media cabeza, lo justo para que les quepa la cara.↓
+No les gusta nada, y te empujan con las patitas. Y esas almohadillas…· Me chiflan.
+--
+Lo malo es que se te queda la boca llena de pelos. Total, que abrí la puerta.↓
+Si estaba el gato, me lo llevaría al futón.↓
+<881b><d9>La puerta se abrió despacio, chirriando un poco. Y dentro no había nada.
+--
+<883b>Entonces, ¿qué había sido ese ruido? Se me puso la piel de gallina.<9328> Hice lo que tenía que hacer y salí.↓
+<8827><cd02>Y justo al cerrar la puerta…<ce><9314><8807> …·…·Otra vez el mismo ruido.<890f><9332> ¿Qué era aquello?
+--
+<8834>Allí dentro no había nada que pudiera sonar así.↓
+Y, sin embargo…·…· Me quedé clavado, y entonces algo arañó la puerta desde dentro.↓
+¡Ahí había algo, seguro!
+--
+
+@9de6a
+Me di la vuelta para echar a correr.· Pero choqué con alguien que se me había puesto detrás.· Del miedo se me quedó la boca seca como un desierto.↓
+Iba a gritar cuando vi quién era.
+--
+<4e23>Era Tachikawa.↓
+—Jo, ¿tú también vas al baño? —le dije, sonriendo.· Pero él, ni pestañeó.↓
+—Eh, tío,· ¿estás sonámbulo?·
+Me apartó, se puso delante de la puerta<9025> y la abrió<91> de golpe.
+--
+<4b30><8824>Dentro había una mujer con el pelo largo.· Era igual que la de la foto, pero daba mucho más miedo.↓
+<8818>Tenía la cara azul, los pelos revueltos y los ojos en blanco.· El kimono, que había sido blanco, estaba lleno de sangre y barro.↓
+Casi se me para la respiración.
+--
+Pero Tachikawa seguía allí, tan tranquilo.↓
+Igual no la veía. O estaba medio dormido.↓
+Una mano huesuda se le apoyó en el hombro.·<8909> Y, sin darle tiempo a nada, ¡la mujer le mordió el cuello!
+--
+Le arrancó un trozo de carne y sonrió con la boca llena de sangre.· Se lo tragó sin masticar y siguió devorándolo a bocados.↓
+Y Tachikawa, ni un grito.· A mí me entró pánico y salí corriendo.
+--
+<dd04><4c1400><5a>Tenía que volver a la habitación.· ¡Despertar a los demás y avisar a su familia!↓
+
+Me flojeaban las piernas y no podía correr bien.· El pasillo parecía medir cientos de metros.
+--
+Por fin llegué a la puerta, que estaba entreabierta.<4a1f> Me metí dentro y sacudí a Kosaka.↓
+—¡Kosaka, despierta! ¡Ha pasado algo horrible!·
+Pero ni con gritos ni con golpes se movía.↓
+Y entonces la puerta hizo un ruidito.
+--
+<4c0030>Me volví, ¡y la mujer estaba asomada a la habitación!
+Tenía los labios rojísimos. Sería de beberse la sangre de Tachikawa.↓
+¡¿Se lo había comido y ahora venía a por mí?!↓
+
+<da>Me metí corriendo debajo de la colcha.· Como si así no me fuera a encontrar.
+--
+Me tapé hasta la cabeza.↓
+Hacía un calor asfixiante allí debajo.· Pero yo seguía helado.↓
+Que no me coma, por favor.↓
+Que se vaya, por favor.↓
+Rezaba con todas mis fuerzas.
+--
+…·…·…·…·De pronto, un aire frío me rozó la mejilla.· ¿Y eso?↓
+
+Me moví un poco para ver de dónde venía·…·…·.<5025><a2><8824><931e> ¡Por la rendija que quedaba entre la sábana y la colcha me estaba mirando su cara!
+--
+<68a0><d3a0><7901><5608><d8><6830><5a><d5>…·…·…·…·De lo que pasó después no me acuerdo.↓
+Queda fatal decirlo, pero creo que me desmayé.↓
+<4d1f><8828>Cuando abrí los ojos, ya era de día.· Y, alucina, a mi lado dormía Tachikawa.
+--
+Respiraba tan normal. Pero por el cuello del pijama se le veía una marca roja.<8910><9332> Tenía forma de mordisco.↓
+Mientras la miraba, se fue borrando hasta desaparecer.↓
+<4c1623>—Mmm… —gruñó Tachikawa, y se despertó.· No se acordaba de nada.
+--
+Luego se levantaron los demás.· Nadie se había enterado de lo que pasó por la noche.↓
+—Pues el Warashi no ha salido.·
+—Seguro que os lo imaginasteis.·
+…·…·Decían cosas así.
+--
+Al final, lo de investigar al Warashi quedó en nada.· Pero yo no podía olvidarme de aquella mujer.↓
+<8802><4c0602>Así que fui a la biblioteca a buscar.↓
+Y resulta que el Warashi no era lo que nosotros creíamos.
+--
+Era algo mucho más…·…· inesperado.↓
+¿Queréis saber lo que era de verdad?
+<d703>Aviso, es muy desagradable. ¿Os atrevéis a oírlo?{OPC}Oírlo
+No oírlo
+@9e37a
+<d602>…·…·Vale. Eres una miedica, {N}, pero qué curiosa.↓
+Pues lo cuento.<4a28> Hace muchísimo, esto estaba en lo más hondo de las montañas.↓
+En invierno nevaba tanto que no se podía ni bajar a los pueblos del valle.
+--
+Durante meses, hasta que llegaba la primavera y se derretía la nieve, la gente no salía de casa. Iban tirando con lo que tenían guardado.↓
+Cuando se acababa la verdura, se comían la corteza de los árboles o hervían paja. Pero eso no alimenta nada.
+--
+Carne, pescado…,· las proteínas esas, ¿no?
+De eso no tenían.↓
+Cambiando de tema: aquí cerca hay unas aguas termales.↓
+¿Sabíais que existen desde hace cientos de años?
+--
+Eran famosas ya entonces, y venían enfermos y heridos.↓
+Y muchos se perdían por el camino. Sobre todo si los pillaba una ventisca.↓
+Algunos morirían congelados. Pero, por lo visto, unos cuantos llegaban al pueblo.
+--
+Llegaban medio muertos, sin fuerzas…↓
+¿Y qué creéis que hacía la gente del pueblo? ¿Los cuidaban y compartían con ellos la poca comida que tenían?
+--
+Pues no.<8811><d703><5a> Los tomaban por un regalo de los dioses y se los repartían con mucho respeto.↓
+Para ellos, un viajero perdido era una fuente de proteínas muy valiosa.<4c1c00> Y los que sobrevivían así llamaban «Warashi» a las víctimas y les rezaban para darles las gracias.
+--
+…·…·Cuando lo leí, entendí muchas cosas.↓
+<4c0030>La mujer que vi era el Warashi de la casa de Tachikawa. Les tiene rencor, y por eso se aparece.↓
+Todas las noches le hace a él lo mismo que le hicieron a ella.
+--
+Esa casa estaba maldita.↓
+Desde entonces no volví. Me daba miedo. Le veía la cara a Tachikawa y me acordaba de la mujer, riéndose con la boca llena de sangre.
+--
+<4c0602>Todavía somos amigos.↓
+<d703>Pero…·…· yo creo que se va a morir antes de hacerse mayor. Me da esa sensación·…··…·.<d602> Y ya está. El siguiente, que cuente una de más miedo todavía.
+--
+
+@9e662
+¡Qué borde!
+Así se acaba la historia. Bueno, venga, la cuento igual.↓
+Ay, si es que soy un buenazo.
+--
+<4c0033><880e>En la foto salía un niño con pantalón corto. Tendría seis o siete años.↓
+Si hubiera estado allí, nos habríamos dado cuenta. Y Tachikawa no tiene hermanos pequeños.↓
+Así que tenía que ser el Warashi.
+--
+Sabiendo eso, pasamos a la segunda fase: hablar con él.↓
+<4c1602>Volvimos todos a casa de Tachikawa. Esperamos en la sala de al lado, como la otra vez.
+--
+Unas horas después, Tachikawa levantó la cabeza de golpe.↓
+—¡Ahí está! —Yo abrí la puerta al instante.↓
+Esta vez no se nos iba a escapar.
+--
+<4c1233>… En medio de la sala del altar estaba el niño de la foto.↓
+¡El Warashi!·
+Nos quedamos sin aliento. Él nos miró y sonrió.↓
+—¿Jugamos?·
+—¿Eeeh?·· —se me escapó.
+--
+—¿Jugamos? —repitió, tan sonriente.↓
+—¿Al pillapilla, al Kagome Kagome…? ¿A qué jugamos?·
+Y a mí qué me cuentas. Aquello no me lo esperaba para nada.
+--
+Además, jugar con un crío así es un rollo, ¿no?{OPC}Puede que sí
+Qué va
+Pero si tú también eres un crío
+@9e828
+¿Qué vas a hacer con uno que no te dura ni un asalto? Yo iba a decir que no.↓
+Pero una de las chicas se metió. —… ¿Y el pillapilla?↓
+El niño dio un salto de alegría. —¡Bieeen! ¡Pillapilla, pillapilla!
+--
+Miré a los otros, y todos parecían dispuestos. No me lo podía creer.↓
+En fin, que decidí seguirles la corriente.↓
+—¿Quién la liga? ¿La ligo yo? —me preguntó el niño, dando brincos.
+--
+O sea, que quién tenía que pillar a los demás.↓
+¿Vosotros cómo lo decidís?{OPC}Hablándolo
+A piedra, papel o tijera
+@9e903
+Ah, vale. Nosotros normalmente también. Pero ese día no me apetecía.↓
+Estaba sin ganas y pensé en fastidiarlo un poco.
+--
+
+@9e943
+Lo señalé con el dedo. —Has sido tú el que quería jugar, así que la ligas tú.↓
+Creía que protestaría. Es que éramos mucho más grandes que él. Un enano así no nos iba a pillar en la vida.
+--
+Pero dijo que sí con la cabeza. —Vale.· La ligo yo.↓
+Se agachó y se puso a contar, tan formalito.↓
+—Uuuno, dooos, treees…·…·
+Nos miramos unos a otros y echamos a correr.
+--
+<4a16>La casa de Tachikawa es como la nuestra, o más grande. Hay sitio de sobra para perseguirse por dentro.↓
+—Seeeis, sieeete…·
+La voz se oía cada vez más lejos. Si le sacábamos mucha ventaja, igual se echaba a llorar.↓
+Y menudo lío. Así que me paré.
+--
+—Nueeeve… —Se oía aún más bajito.<d8> Y, justo cuando agucé el oído…↓
+<8824><cd00><a50c>«¡¡Diez!!»
+<a508><ce>
+@9ea7a
+Una voz aguda y clara retumbó en toda la casa.↓
+Y todas las puertas correderas se abrieron de golpe, ¡pam! Una detrás de otra, desde donde yo estaba hasta el fondo.
+--
+<9407><4f1633>Al abrirse la última, allí estaba el niño.<8800> —¡Que os pillooo! —dijo, sonriéndome.↓
+Pero ya no era la sonrisa inocente de antes. Me miraba con los ojos brillantes y una cara asquerosa.
+--
+¡Ese crío era peligroso!·
+Algo dentro de mí me lo gritaba.↓
+Eché a correr. Detrás de mí venía una risa chillona.
+--
+Corría tanto que parecía volar.↓
+¡No, me va a pillar!·
+<da>No tenía escapatoria. Se me doblaron las piernas y caí sentado. Entonces vi los pies de alguien.↓
+<4e23>Levanté la vista y era Tachikawa. Miraba venir al niño con los ojos como platos.
+--
+—¡¿Q-qué es eso?! No es humano… —No acabó la frase.↓
+<890a><5706><d9><5a>El niño se le echó encima a toda velocidad y lo tiró al suelo.↓
+Se oyó un crujido sordo.
+--
+Montado encima de Tachikawa, el niño se volvió hacia mí.<4e33> —Pillado.· ¡Ahora me toca escapar a mí!↓
+Sonreía con la cara salpicada de sangre.↓
+Se levantó con una cosa redonda en brazos, que parecía pesar mucho.· —Persígueme.· Si me pillas, te devuelvo esto.
+--
+Y le dio unas palmaditas. 
+@9ec64
+Al moverla, chorreaba sangre.↓
+Lo que llevaba era la cabeza de Tachikawa.<8824><9338><8840> El cuerpo seguía tirado en el suelo, con el cuello retorcido y arrancado.↓
+El niño se fue corriendo por donde había venido, muerto de risa.
+--
+<4e33>—¡Ahora la ligas tú! —gritó tan contento,<d9> y desapareció en la sala del altar.↓
+…·…·Yo no podía moverme. Me quedé allí sentado hasta que volvió la familia de Tachikawa.
+--
+<4c0602><882f>Vino la policía y se armó una buena. Pero la cabeza no apareció.↓
+Claro, como que se la llevó el niño.↓
+<d703>Y a mí me da miedo. Miedo de encontrarme algún día con él y con la cabeza de Tachikawa.
+--
+Seguro que sonreirá, tan inocente.· Y dirá: «Vale, ahora la ligo yo».· Y a quien perseguirá entonces…·…·…·…· será a mí, seguramente.
+--
+·…·…·Se acabó. ¿Quién va ahora?
+--
+
+@9eda0
+Pero ¿qué dices? Qué rara eres, {N}.· Aunque ya lo sabía.↓
+<d602><5a>Nosotros lo echamos a piedra, papel o tijera, claro. Y me tocó ligarla a mí.
+--
+—Pues nada, la ligo yo. —El niño puso cara de sorpresa y luego sonrió, contentísimo.<4b33> —¡Vale!↓
+Me agaché y empecé a contar.<da> Oía a Tachikawa y a los otros alejarse, riéndose por lo bajo.
+--
+Conté hasta diez, levanté la cabeza, y el niño seguía allí.<4c1233> Mirándome, tan sonriente.↓
+—¿Qué haces?· Como no te escapes, te pillo. —¡Vale!↓
+<4a16>Echó a correr, muy obediente, pero se paró enseguida. Se volvió y se rio.
+--
+Qué remedio, corrí despacio a propósito.· Él huía chillando de risa.· <d9>Tachikawa y los demás lo animaban, muertos de risa también.↓
+Hacer de canguro no es lo mío. Pero, bueno, un día es un día.↓
+
+Le di dos vueltas a la casa, que es enorme. Pensé que ya estaría cansado y fui a cogerlo por el hombro.
+--
+<4e33>—Hala, pillado.·
+Tenía el hombro helado.↓
+Y eso que era una tarde de verano.↓
+Me quedé tieso, y él se volvió. Me sonrió de una manera que hasta me dio vergüenza haberme asustado.
+--
+—Me has pillado. Gracias por jugar conmigo.·
+<8a78><d470><5709><cf4e><d9><cf47><d5><8840>Y desapareció.↓
+Como si se hubiera deshecho en la oscuridad que venía del jardín. Pero si estaba ahí hacía un segundo…·…·
+--
+—…·…·¿Se habrá esfumado porque era el Warashi?·
+—¡Claro! ¡Ese niño era el Warashi!·
+Todos hablábamos a la vez, emocionados.↓
+Entonces volvió alguien de la familia de Tachikawa. Se lo contamos y se quedó blanco.
+--
+—¿Que habéis jugado con el Warashi? ¿Y al pillapilla…·…·?·
+Y se calló, temblando.↓
+<e70602><b12fa0>Se lo sacamos casi a la fuerza. Resulta que nunca hay que jugar al pillapilla con el Warashi.<d703> Si la liga él, mata a los que pilla.
+--
+Nos libramos de pura chiripa, porque me tocó ligarla a mí.↓
+<d602>Al oír eso nos quedamos hechos polvo. Y se nos quitaron las ganas de seguir investigando.↓
+El trabajo nos quedó hecho una birria.
+--
+Pero mejor sacar mala nota y estar vivo, ¿no?↓
+<d703>Eso sí, yo creo que el Warashi sigue en casa de Tachikawa.· Si os interesa, podéis ir.↓
+
+Y ya está.· ¿A quién le toca?
+--
+
+@9f13c
+Ah, ¿sí? Pues claro, a los que tienen mentalidad de crío les pega jugar con críos.↓
+Yo no pensaba jugar ni en broma. Pero va Tachikawa y dice:
+--
+<4b23>—¡Venga, al Kagome Kagome!·
+—¡¿En serio, Tachikawa?!·
+—¡Chist! ¡Que es el Warashi, idiota!·
+Bien pensado, tenía razón.↓
+Si se enfadaba, adiós al trabajo. Porque ya nos olíamos que aquel niño era el Warashi.
+--
+<4b33>—¡Sí, sí, al Kagome Kagome! —El niño saltaba de alegría.↓
+Echamos a suertes quién se ponía en medio. Le tocó a una de las chicas del grupo, Sakino.↓
+<4c1600>El Warashi y nosotros la rodeamos, cogidos de la mano. Qué vergüenza.
+--
+«¿Quién está justo detrás de ti?».··
+Cuando nos paramos, detrás de Sakino, que estaba agachada, había quedado el Warashi.↓
+<4e33>Se lo pasaba pipa, aguantándose la risa.
+--
+Le hice señas para que no se riera.· Pero se le escapaba.↓
+Menudo tonto, así lo iba a adivinar.· Sakino debió de pensar lo mismo, porque se rio un poco.↓
+—Jiji…·…· Eres el Warashi, ¿a que sí?·
+Y todos nos echamos a reír.
+--
+Pero, cuando miramos al Warashi, se nos cortó la risa.↓
+<5b1f0000f08cf01040><7701><8818>Tenía los párpados medio cerrados, y los ojos le brillaban con frialdad. Sonreía con una boca roja, como un tajo de lado a lado.↓
+Seguía pareciendo un niño, pero era como si de pronto fuera más grande…·…·
+--
+—… ¿Tú creías que yo era eso?·
+La voz parecía salir de debajo de la tierra.↓
+El Warashi…, o lo que fuera, miraba fijamente a Sakino. Ella no se volvió. Igual no podía.
+--
+—Has fallado.· Yo no soy ningún Warashi.· Y a quien falla hay que castigarlo. 
+@9f3c9
+Y le clavó los dedos en la espalda.↓
+Aquella manita entró en el cuerpo de Sakino hasta la muñeca, como si nada.
+--
+Cuando la sacó, tenía en la palma un corazón rojo. Todavía latía.↓
+—Desde ahora solo eres una cáscara vacía.· A la de verdad me la llevo yo.·
+Y se reía, tan contento.
+--
+<9f16><c0><4d00>Luego corrió hacia la pared. Cuando parecía que iba a chocar, se volvió. —¡Ya jugaremos otro día! —gritó,· y se fundió con ella.↓
+<8a78><d470><5709><cf4e><d9><cf47><d5>Yo no podía moverme.↓
+Estaba como paralizado.
+--
+<b12fc8>Al poco tiempo, la familia de Tachikawa se mudó.<4c0302> Decían que habían trasladado al padre a una ciudad del sur. Vendieron la casa de toda la vida.↓
+Supongo que Tachikawa les contó lo del niño. O igual, después de aquello, también les pasó algo a ellos.
+--
+Desde que se fue no me ha escrito ni una carta. Con eso os hacéis una idea del susto que llevaban.↓
+<e506><d703>…·…·Sakino sigue viniendo al cole. Antes se reía mucho, pero, desde aquel día, no ha vuelto a sonreír. Está siempre como ida.
+--
+Si aquello que parecía un corazón era la Sakino de verdad…·…·, entonces la de ahora, ¿qué es?↓
+
+<d602>…·…·Y ya está, se acabó. ¿Quién va ahora?
+--
+
+@9f5bb
+¡Oye, que tú también eres una cría!
+Solo porque seas un poco mayor, no te lo creas tanto.↓
+Yo le dije que no, claro. —¿Y tú de qué vas? Yo no juego contigo.·
+No iba a ponerme a jugar con uno que no sabía ni quién era.
+--
+<4b33>—… Jo. —El niño me miró con carita de pena y alargó la mano. En cuanto me tocó el brazo, noté algo raro.↓
+<4b02>Como si me entraran ganas de portarme mejor con él…·…·
+--
+Mirándolo bien, era mono. Y yo siempre había querido un hermano pequeño.↓
+—¿Al pillapilla, al Kagome Kagome…? ¿A qué jugamos?·
+Cuando lo repitió, ya sí que me apetecía jugar.↓
+Me pareció ver por un segundo una sonrisa rara…·…·· Pero, en fin, decidimos jugar al pillapilla.
+--
+
+@9f6c1
+Lo sabía. Eres una cagueta, {N}. Vale, pues no lo cuento.↓
+Eso sí, queda una cosita más.<4c1800><8837> Hace una semana, Tachikawa se desmayó. Lo llevaron al hospital y dijeron que estaba muy débil.
+--
+<4c2002>Lo ingresaron, así que fui a verlo.↓
+Estaba dormido por las medicinas…·…·· Y entonces lo vi.<a10030><a3><8801><9332> Por la rendija de las cortinas de la habitación flotaba una melena negra, muy larga.↓
+No me acerqué a mirar, por si era aquella mujer.
+--
+<4b03>¿Lo habrá seguido hasta el hospital?↓
+Me gustaría ayudarlo, pero a esa no quiero volver a verla en la vida…·…·↓
+<4a06>Y ya está. ¿Quién va ahora?
+--
+
+@9f7d1
+Ah, ¿sí? Es que son monísimos.· Aunque a mí me gustan todos los animales.↓
+Por eso iba a abrir la puerta.· Pero me paré justo a tiempo.↓
+<880e>Un momento…·…· ¿La madre de Tachikawa no se había llevado al gato antes de dormir?
+--
+Entonces, ¿lo que había ahí dentro no era el gato?
+Me dio mala espina. Decidí volver a la habitación. Hasta la mañana creía que aguantaba.↓
+<4a1f>Me senté encima del futón a esperar a que amaneciera. El sueño se me había quitado del todo.
+--
+Qué largo se me hizo. Nunca unas pocas horas me habían parecido tantas.↓
+Ya sabía que en esa casa había algo. Así que estaba alerta, para que no notara que tenía miedo.
+--
+La noche parecía eterna, pero por fin empezó a clarear.↓
+<4a16>Por las rendijas de los postigos se colaba un poco de luz.↓
+Respiré y me relajé. Y entonces oí una voz en el techo.
+--
+«… Mecachis».·
+Había algo encima de mí, y estaba chasqueando la lengua. Como si le diera rabia que se le escapara la presa.↓
+Se me erizaron todos los pelos.↓
+—¡T… Tachikawa! ¡Kosaka! —Intenté despertarlos.
+--
+Los sacudí por los hombros, y rodaron boca arriba como dos muñecos. 
+@9f977
+Tenían los ojos vacíos y la garganta abierta de un tajo. ¡Estaban muertos los dos, y yo no me había enterado!↓
+
+Salí a trompicones al pasillo y grité con todas mis fuerzas.
+--
+<4c0603>…·…·Dicen que en los cuerpos no quedaba ni una gota de sangre. Y los futones estaban limpios. Seguro que fue la voz del techo. Y, como no tenía bastante, también iba a por mí.↓
+¿Qué demonios sería?
+--
+Yo solo sé que lo que había en aquella casa no era un espíritu niño de esos que traen suerte, ni mucho menos…·…·↓
+<d702>Y ya está. ¿Quién va ahora?
+--
+
+@9fa34
+Lo sabía. Eres una miedica, {N}.↓
+<d602>¿Yo?·
+Yo no tenía miedo. Pero decidí aguantarme.↓
+No es que me diera miedo…·…· Es que tampoco tenía tantas ganas.· Me dormía y ya sería de día.
+--
+Me tumbé y apreté los ojos.· …·…·Pero no me dormía.↓
+Siempre me quedo frito en cinco minutos, y justo ese día no había manera. Fue decidir aguantarme y entrarme más ganas todavía.↓
+Tengo que ir, tengo que ir… No podía pensar en otra cosa.
+--
+Además, ¿y si me dormía y me hacía pis encima…·…·?↓
+A mi edad y en casa ajena, tendría que irme del país. En cuanto lo pensé, me levanté de un salto.
+--
+
+@9fb1e
+Bueno, es lo normal.↓
+Yo creo que a todo el mundo le da miedo ir al baño de noche. Estamos hechos así.↓
+Así que decidí despertar a un amigo. —¡Kosaka, eh, Kosaka! Tienes ganas de ir al baño, ¿a que sí?
+--
+Kosaka, medio dormido, no se enteraba de nada.<dd04><4c1400><5a><882c> El caso es que fuimos los dos.↓
+El pasillo estaba oscuro, con una lucecita de nada. Menos mal que me había llevado a alguien.
+--
+Al fondo se veía ya la puerta del baño. Iba a respirar tranquilo cuando algo se movió en un rincón.↓
+Me paré y me quedé mirando. Y aquello empezó a venir hacia nosotros.↓
+Hasta que le dio un poco la luz.
+--
+·…·…·El corazón me dio un vuelco.↓
+
+@9fc3c
+¡Era un esqueleto!
+Estaba a cuatro patas, como un bebé, mirándome desde el suelo.↓
+—¡Uaaah! —Kosaka pegó un grito ridículo y salió corriendo. Yo fui detrás de él.
+--
+Noté que el esqueleto también arrancaba. Lo miré de reojo, ¡y nos perseguía a cuatro patas!↓
+
+No movía ni los brazos ni las piernas. Venía deslizándose por el pasillo a toda pastilla.
+--
+Corrimos como locos. A toda velocidad no nos pillaría tan fácilmente. Es que yo hago atletismo. Ya lo sabías, ¿no?{OPC}Lo sabía
+No lo sabía
+@9fd12
+Confío en mis piernas.· Así que corrí.· Pero de pronto el pasillo se dividía en dos.↓
+—¡Kosaka, a la derecha! —grité sin pensar. Es que por ahí se veía un poco más de luz.
+--
+<5401000401><4a11><5a>Doblamos la esquina y había un postigo abierto. Fuera se veía el jardín, a la luz de la luna.↓
+Salimos disparados. Descalzos sobre la tierra fría, corrimos hacia la puerta de la calle.↓
+Ya casi estábamos cuando oí una respiración silbante justo detrás.
+--
+
+@9fdd0
+Me volví.↓
+Vi que el esqueleto tomaba impulso para saltar sobre mí. —¡Ay! —Quise escapar y resbalé. ¡Ya está, se acabó!
+Rodé por el suelo.
+--
+El esqueleto me pasó rozando la cabeza.· Y se agarró a la espalda de Kosaka, que iba justo delante.↓
+Del golpe, Kosaka se fue de bruces y apoyó las manos en un pozo tapado con tablas.· <8827>Se oyó cómo crujía la madera podrida.
+--
+<8882><9305><8a50>Y Kosaka cayó al pozo con el esqueleto a la espalda.↓
+—¡K-Kosakaaaa!
+<5401000401><4a13><5a>Corrí al pozo y me asomé.· …·…·Estaba oscuro y no se veía bien. Forcé la vista, ¡y de aquella negrura salió el brazo del esqueleto!
+--
+
+@9fee8
+Me agarró del brazo y tiró hacia dentro. —¡So·…·…·corroo…·…!·
+Yo apretaba los dientes y hacía fuerza, pero me arrastraba poco a poco. Del dolor y del miedo, se me iba la cabeza.↓
+Me voy a morir igual. Para qué seguir…·…·
+--
+Y entonces alguien tiró de mí por detrás.<8a60> —¡¿Qué haces?!·
+En ese instante, el brazo del pozo desapareció.↓
+<5401000401><4a11><5a>Me caí de espaldas encima de quien me había agarrado.↓
+—¡Eso es peligroso! ¿Qué haces aquí a estas horas?·
+Levanté la vista y era un policía.
+--
+Estaba de ronda y había oído mis gritos.↓
+Eso me lo contaron más tarde, cuando me calmé. En ese momento yo solo repetía que Kosaka se había caído al pozo.
+--
+<5401000401><4a13><5a>Al amanecer, los mayores rebuscaron en el pozo.↓
+Pero Kosaka no estaba. En su lugar sacaron casi diez esqueletos, muy viejos.↓
+Dicen que tenían doscientos o trescientos años.
+--
+<4e02><b12fa0>Se montó un escándalo y hasta vino la tele. ¿No te acuerdas, {N}?↓
+
+Nadie se explicaba qué hacían allí esos esqueletos…·…· Yo tampoco lo sé.↓
+<d703>Pero aquel nos quiso meter en el pozo a Kosaka y a mí.
+--
+Quería que fuéramos uno más de ellos.· Igual uno de los esqueletos que sacaron era Kosaka. Por poco no fui yo también…·…·
+--
+Me parece que no voy a volver a acercarme a un pozo en mi vida.↓
+<e506><d602>…·…·Se acabó. ¿Quién va ahora?
+--
+
+@a0108
+Jo, qué borde. Pues he ido hasta al campeonato provincial.↓
+Bueno, que seguí corriendo. Pero de pronto el pasillo se dividía en dos.↓
+—¡Kosaka, a la izquierda! —grité sin pensar.
+--
+<dd04><4a14><5a>El pasillo de la izquierda me sonaba. ¡La salida tenía que estar por ahí!↓
+
+Nos metimos por él a toda prisa. Al fondo se veía la entrada de la casa.
+--
+¡Sí, la salida!
+Corrimos dándonos empujones. Llegamos a la puerta y tiré de ella. ¡No se abría!↓
+
+Estaba cerrada con llave. Con los nervios, me temblaban los dedos.
+--
+Le di vueltas al cerrojo como un loco. Entre el ruido del metal, oía la respiración acercarse por detrás.↓
+Diez metros y nos pillaba. Y entonces saltó el cerrojo.↓
+Abrí la puerta de un tirón. Entró un aire caliente y pegajoso. Solo faltaba salir.
+--
+Y en ese momento me dieron un empujón tremendo. Era Kosaka, con la cara desencajada.↓
+—¡Así nos pilla a los dos! ¡Yo no me quiero morir!·
+Y salió corriendo.· Para salvarse él, me había dejado de cebo.
+--
+Pero…<5401000401><4c1100><5a> nada más dar un paso fuera, Kosaka se quedó tieso.<8882>
+—¡Aaaaaah!<92><8804>
+Chilló como un animal.↓
+Y delante de mis narices desapareció, en un segundo. Como si se hubiera hecho polvo y se lo llevara el viento.
+--
+¿Qué había pasado?
+Yo estaba con la boca abierta, como un tonto.↓
+De pronto se oyó una risa aguda.<4a15> Me volví: era el esqueleto, que se reía.↓
+Cuando nos miramos, castañeteó los dientes y se fue borrando poco a poco.
+--
+<d378><a10602><d5><a4><b12fb4>·…·…·Con el tiempo fui entendiendo lo que pasó.↓
+Habíamos caído en una trampa. Igual que Kosaka me usó de cebo a mí, alguien usó de cebo al esqueleto para llevarnos hasta allí.↓
+Por poco no caigo yo también…·…·
+--
+Cuando se hizo de día, la familia de Tachikawa me encontró sentado en la entrada.↓
+A Kosaka no lo encontraron nunca. Y con Tachikawa ya no fue lo mismo.↓
+…·…·Bueno, más bien fui yo quien empezó a esquivarlo.
+--
+Es que todo pasó por lo que él nos contó.· No creo, pero ¿y si ya sabía que en su casa había algo y nos llevó a propósito?↓
+Ahora solo espero que el curso que viene nos pongan en clases distintas.↓
+…·…·Se acabó. ¿Quién va ahora?
+--
+
+@a0467
+Jo, vaya cara. Vas de mayor y eres una mandona. Bueno, venga, lo cuento.↓

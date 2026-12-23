@@ -1,0 +1,769 @@
+@b63ce
+Muy bien, pues ahora yo.↓
+Como todos sabéis, soy enfermera. Cuidar de los pacientes y luchar contra la enfermedad es una profesión de la que me siento muy orgullosa.↓
+Aunque, dicho así, parece que esté presumiendo… Jujuju.
+--
+Trabajo en un hospital general bastante grande. Tiene fama de contar con muy buenos médicos y enfermeras.↓
+En la zona solo hay consultas pequeñas, así que casi todas las urgencias nos llegan a nosotros.↓
+Y aquella persona…·…· también.
+--
+<8a1e><dd04><a11800><a2><8837><5a>Era una noche de nubes muy bajas. Habíamos terminado de repartir la medicación y nos estábamos tomando un respiro cuando entró una urgencia.↓
+Era una chica joven. Sangraba tanto por la cabeza y por las piernas que no se le distinguían las facciones.↓
+Gracias a que la atendimos bien, se evitó lo peor.
+--
+Estuvo a un paso de perder las dos piernas. Pero en mi hospital hay muy buenos médicos y enfermeras.↓
+…·…·Ay, que no es presunción. Nos lo dicen mucho.
+--
+Ya solo quedaba esperar a que se recuperara.↓
+<8a18><9f20><a2><900f>Pero al día siguiente, al despertarse y verse las piernas escayoladas, dio un grito.<91><933c><8837>↓
+
+Se puso fuera de sí. Nos chillaba y nos trataba como si fuéramos unos asesinos.
+--
+¡A nosotros, que le habíamos salvado la vida! No es que esperara que nos diera las gracias, claro está.↓
+Nosotras entregamos al paciente un amor sin nada a cambio. En ese sentido, ser enfermera es como ser madre…
+--
+Y ella no hacía más que chillar, histérica. Pensé que era una desagradecida.↓
+<4c005b>Pero resultó que la señorita Kawai era bailarina de ballet, y con un gran futuro por delante.↓
+Es verdad que, cuando la curamos y le limpiamos la sangre, vimos que era bastante mona.
+--
+Tenía las cejas gruesas, de persona con mucha voluntad. Le daban personalidad.↓
+Los brazos largos y finos, la figura muy femenina. El tutú y la corona le quedarían divinamente.↓
+Para una bailarina, una lesión en las piernas es algo muy grave.
+--
+Entonces comprendí cómo se sentía. Y decidí cuidarla lo mejor que supiera.↓
+Los pacientes necesitan amor. Pero, cuando por fin se calmó, dejó de comer.
+--
+Como si pensara que, si no podía bailar, más le valía morirse.↓
+La cosa llegó a ponerse muy seria. No sabíamos qué hacer.↓
+<d9>Si el paciente no pone de su parte, no hay tratamiento que valga.
+--
+La señorita Kawai parecía una paciente muy difícil. Tú también lo ves así, ¿verdad, {N}?·{OPC}Sí, muy difícil
+No tanto
+@b6799
+Un día vino alguien a verla. <4c205c>Un hombre alto, con aspecto de ser muy formal.↓
+En su estado no se le permitían visitas, pero se hizo una excepción.↓
+Se llamaba Makabe y, por lo visto, iban a casarse.
+--
+Estuvieron mucho rato hablando en la habitación. Desde aquel día, en la cara chupada de la señorita Kawai volvió a verse una sonrisa.↓
+Y poco a poco empezó a comer. A partir de ahí, solo era cuestión de tiempo.
+--
+El señor Makabe vino muchas veces. No hay nada como la fuerza del amor.↓
+Fue entonces cuando la vi sonreír por primera vez. Tenía una expresión serena, preciosa.↓
+Con un novio tan cariñoso como él, cualquiera sería feliz.
+--
+Sí, tendría que haber sido un final feliz. …·…·Pero no lo fue.↓
+<8a3c><a10000><8811>Por aquel entonces corría un rumor por el hospital. Que de madrugada, después de la última ronda, se oían pasos por los pasillos…·…·.
+--
+Había quien decía haber visto unos pies, unos pies solos, blancos y borrosos, andando por el pasillo. En fin, historias así las hay en todos los hospitales.↓
+Pues…·…· una noche, pasadas las once, la señorita Kawai fue al baño en la silla de ruedas.
+--
+Cuando volvía, oyó pasos detrás. Pensó que sería la enfermera de guardia y se volvió sin darle importancia.↓
+<883b><51a2><931e><a3><890e>Eran un par de pies, cortados por la pantorrilla. Venían andando hacia ella, con un ruido muy leve, como mojado.
+--
+—¡Ah! ·—Ella también conocía el rumor, claro.↓
+Pero ¿quién iba a decirle que lo vería con sus propios ojos? Intentó huir como pudo.↓
+Pero no estaba acostumbrada a la silla de ruedas y no lograba moverla como quería.
+--
+Chof, chof·…·…·. Los pasos se acercaban.↓
+Se le saltaban las lágrimas de miedo y de rabia. Los tenía cada vez más cerca, casi encima.
+--
+<9027><cd00>—¡Noooo! ·<d9><91><dd04><5020><a2><930a><ce><5a><7a>Por un pelo, logró girar el pomo y entrar rodando en la habitación.↓
+<8861><932d><882d><931e><890e>La silla volcó con gran estruendo. Ella cerró de un portazo, empujando con la espalda.
+--
+…·…·…·…·…·…·…·…·…·…·…·…·…·…·.· Fuera no se oía nada.↓
+<d8><883b>Se asomó con cuidado. El fantasma había desaparecido.
+--
+Dime, {N}. Si te pasara algo tan extraño, ¿tú qué harías?·{OPC}Investigarlo yo misma
+Contárselo al médico
+@b6b27
+Claro. Ella también se lo contó a su médico.↓
+Y él se rio, por supuesto.↓
+<4f4a5d>Era el doctor Yoshimura. Le explicó con mucha paciencia que los fantasmas no existen.
+--
+—Le habrá parecido.· Si tanto le preocupa, en mi próxima guardia iré a mirar ·—le dijo, dándose golpes en el pecho y riendo.↓
+Y llegó el día de la guardia. <d8>—No se preocupe usted.· Si hay algún fantasma, se lo traigo cazado…· ¡Ja,· ja,· ja!
+--
+Y se marchó a hacer la ronda. ¿Te imaginas cómo es un hospital de noche?↓
+
+<dd04><a12200><880e><a2><5a>Sin la gente que hay de día, las paredes blancas y los pasillos rectos se vuelven fríos, ajenos.
+--
+Incluso a mí, que estoy acostumbrada, a veces me da miedo. El doctor Yoshimura se hacía el valiente, pero también lo tendría.↓
+Hay que ir por el pasillo a oscuras, solo con una linterna. De noche se apagan todas las luces.
+--
+Pero ya no podía echarse atrás. Solo le quedaba una cosa que hacer.↓
+Acabar la ronda lo antes posible. Al doctor le bastaba con poder decir:· <a60686>«He mirado y no había nada».
+--
+Iba casi corriendo por el pasillo. <8a78><4c005d>Por eso tardaría un rato en darse cuenta.↓
+De pronto oyó unos pasos que no eran los suyos. Y no sonaban a zapatos.
+--
+Hacían chof·…·… chof…·…·, un ruido mojado.↓
+Como si anduviera por allí algo que acabara de salir del agua… <dd04><4c2200><5a>Se volvió de golpe, pero en el pasillo no había nadie.
+--
+Miró a su alrededor. No había manera de saber de dónde venían.↓
+Tan pronto se oían detrás como, al instante, delante.
+--
+¿Será posible algo así?·{OPC}Es posible
+No es posible
+@b6db5
+Es posible…·…·, dices.↓
+¿Tú crees?·
+A mí no me lo parece.↓
+Pero, si lo dices tú, {N}, a lo mejor sí. Contéstame a otra cosa, si eres tan amable.
+--
+Entonces, ¿por qué crees que se oían los pasos por delante y por detrás?·{OPC}Porque de noche retumba todo
+Porque no eran de un vivo
+@b6e20
+Conque eso crees… Sí. El doctor Yoshimura llegó a la misma conclusión.↓
+Aquellos pasos no eran de nadie vivo. Le entró miedo y buscó un sitio donde meterse.↓
+<d8><8804>Aunque en un hospital apenas hay dónde esconderse.
+--
+Pero había que elegir uno… Después de mucho dudar, abrió la puerta que tenía más cerca.↓
+
+@b6eb1
+Era una habitación vacía. Había dos camas, muy bien hechas, una al lado de la otra.
+--
+La cortina de la ventana era del mismo color que las paredes. A primera vista, parecía que no hubiera ventana.↓
+Haber entrado allí no significaba estar a salvo. Aunque, si una es pesimista, no acaba nunca.
+--
+¿Tú eres pesimista, {N}?·{OPC}Pesimista
+Optimista
+Depende del momento
+@b6f49
+Claro, como todo el mundo, supongo. El doctor Yoshimura no sería una excepción.↓
+<4e5d>Pero en ese momento estaba más bien pesimista. Pensaría que, si se abría la puerta, lo encontrarían.
+--
+Así que se metió debajo de la cama de la izquierda. Acababa de esconderse del todo cuando giró el pomo.↓
+Un clic…·…· muy leve resonó en sus oídos.↓
+Estuvo a punto de gritar. Se mordió el brazo a toda prisa para aguantarse.
+--
+Pero no apartaba los ojos de la puerta. Quería ver quién entraba.↓
+<8a78>Y la puerta no se abrió.↓
+—¿…? ·—El doctor quiso tragar saliva.
+--
+Entonces, justo al lado de la cama, se movió algo blanco. Volvió la cabeza. Allí…·…··↓
+<8835><9041><c801><641e><b005><4ba2><91><5a><933c><8818>estaban los dos pies, cortados por la pantorrilla.↓
+¿Suena raro decir que unos pies «estaban»?·
+Pero no hay otra forma de decirlo.
+--
+Porque estaban allí por su propia voluntad, sin ninguna duda. Se le secó la boca en un instante.↓
+Tenía el cuerpo agarrotado. Ya no podía ni gritar. Los pies venían derechos hacia él.
+--
+Lo curioso es que andaban con firmeza, como si cargaran con un peso. Se veían hasta los músculos al moverse.↓
+Mirando solo hacia abajo, parecían de una persona viva. Pero aquella piel lívida desmentía la ilusión.
+--
+Y el agua que goteaba… Tal vez habría sido mejor huir.↓
+<a1365d><be402020><7715><e4>Pero el doctor decidió seguir escondido. O a lo mejor quería huir y el cuerpo no le respondía.
+--
+Cerró los ojos, casi rezando. Los pasos se acercaban más y más.↓
+De haber sido alguien vivo, ya se le oiría la respiración. El doctor sudaba a chorros.
+--
+El corazón le latía tan fuerte que parecía a punto de estallarle. Chof, chof…↓
+Y entonces… <8a78><a100a2><c0><4e00><9403>Tras un instante angustioso, los pasos cruzaron por delante de la cama.↓
+Se les oía seguir hacia la pared.
+--
+Le extrañó, y miró con cuidado. Los pies llegaron hasta la ventana y continuaron andando sin vacilar.↓
+Y, ante sus ojos, se fundieron con la pared y desaparecieron. <8835><9019><6a00000078><5709><d9><91><6a00000030><5a><933c>El doctor salió de la habitación gritando.<8827>
+--
+
+@b72d2
+<a1060e><a4><880e>Cuando el doctor Yoshimura entró corriendo en el control de enfermería, no sabíamos qué pasaba.↓
+Pero…·…· es todo demasiado redondo, ¿no te parece? ¿Tú te lo crees, {N}?·{OPC}Sí
+No
+@b732b
+Ya. Es una historia extraña, pero tiene algo de verdad.↓
+Después de aquello, el rumor corrió más que nunca. <4c005b>La señorita Kawai estaba cada vez más asustada.↓
+Y ni siquiera su novio, el señor Makabe, podía hacer nada.
+--
+
+@b7378
+<8a1e><dd04><4d20><5a>Y una noche, mientras dormía, volvió a oír aquel ruido.↓
+Chof·…·… chof·…·…·. Un escalofrío le recorrió la espalda. Era un ruido lúgubre, como venido del fondo de la tierra.
+--
+Se quedó mirando la puerta, paralizada. <a100a2><6a00000078><b009><a3><8811><6a00000030><5a>Y un par de pies la atravesaron sin hacer ruido.↓
+Por la rendija de la cortina entraba un poco de luna. Los pies, blancos, se recortaban justo delante de ella.
+--
+—¡Ah…! ·—A la señorita Kawai se le cortó la respiración.↓
+Luego se incorporó, temblando.↓
+—¿P-por qué…·…· vienes aquí?· ¿Qué quieres de mí·…·…·? ·—Qué carácter, ¿verdad?
+--
+Los pies se habían parado. Parecía que la escucharan.↓
+—¡Di! Si quieres algo… ·—insistió. Y los pies volvieron a moverse.↓
+Ella esperó, conteniendo el aliento.
+--
+Se acercaban poco a poco. Alargó la mano sin querer. Ya casi los tocaba.↓
+Y…·…···. Los pies le atravesaron la mano.↓
+<8a1e><6a00000078><5709><d9><6a00000030><5a>Luego se superpusieron a la escayola y se desvanecieron.
+--
+Un instante después tuvo una sensación muy extraña. Como si la levantaran en el aire…↓
+
+<8800>Y echó a andar. No, mejor dicho: la hicieron andar. Porque todavía no tenía curadas las piernas.
+--
+<4d21>Pero no le dolían. Ni siquiera notaba su propio peso. Las piernas escayoladas se movían solas.↓
+La habría poseído el fantasma de los pies. La llevaban escaleras arriba contra su voluntad.
+--
+Se agarró a la barandilla, pero de cintura para abajo seguía avanzando.↓
+No pudo soportar el dolor de los brazos y de la espalda, y se soltó.↓
+La puerta de la azotea se abrió ante ella sin hacer ruido.
+--
+<dd03><4a27><5a>Cuando se dio cuenta, estaba en la azotea, completamente a oscuras.↓
+Los pies no se detenían. La llevaban derecha hacia el borde.↓
+Si seguía así, caería.
+--
+…·…·Y eso era justo lo que buscaban, claro. Hacerla caer para que fuera una de los suyos.↓
+—¡No…·…·! ¡Basta!· ¡¿Qué os he hecho yo?! ·—gritó.
+--
+Quizá esperaba que alguien la oyera y acudiera a ayudarla.↓
+Pero, en cuanto gritó, los pies fueron más deprisa. Querían saltar la valla.
+--
+Por más que intentaba sujetarlos, no le obedecían. Se aferró a la valla con todas sus fuerzas.↓
+<d8>—¡S-socorro…·…·!· ¡Que alguien me ayude! ↓
+<cd00><8827>—¡Kawai! ·<ce><931e><8800>Como si la hubieran oído, se abrió la puerta de la azotea.
+--
+<4e5c>Era el señor Makabe, su novio. Había visto que no estaba en su cuarto y había salido tras ella.↓
+No hay nada como la fuerza del amor. ¿Tú tienes novio, {N}?·{OPC}Sí
+No
+@b7799
+Vaya. Claro, estás en la edad. Entonces lo entenderás.↓
+Qué puro y qué hermoso es el deseo de hacer algo…·…· por la persona amada.↓
+El señor Makabe le lanzó un paquete que llevaba.
+--
+—¡Kawai, toma! ·—El paquete cayó con un ruido seco y rodó por el suelo.↓
+<8a1e><da><d418><b009><d0><4ea4><5a>Se deshizo el envoltorio y aparecieron unos zapatos de tacón preciosos.↓
+Eran de color burdeos, con un lazo negro. Muy elegantes.
+--
+Y en ese mismo instante, unos pies translúcidos salieron de la escayola sin hacer ruido. La señorita Kawai perdió las fuerzas y cayó al suelo.↓
+Pero lo vio. <51a3><a3><8837>Vio elevarse los zapatos y a los pies deslizarse dentro.
+--
+Un par de pies, cortados por la pantorrilla, con zapatos de tacón. Sería una imagen extraña, de ensueño.↓
+Los pies se pusieron a bailar, ligeros como plumas. Parecían una niña feliz con el primer par de zapatos que le regalan en su vida.
+--
+Dieron una vuelta, medio andando y medio bailando, y se detuvieron.↓
+Y desaparecieron sin hacer ruido, <d478><5709><d378><da><d5><5a>ante los ojos de la señorita Kawai. De quién eran, no se sabe.↓
+Pero el señor Makabe pensó que tenían que ser…·…· de una chica joven.
+--
+Por eso se encapricharían de las hermosas piernas de la señorita Kawai. Les darían envidia.↓
+O a lo mejor era rabia…·…·, porque ella también las había tenido así de bonitas.
+--
+«Me lo jugué todo a una carta», contaba después el señor Makabe, riendo.↓
+Pero eso es lo que llaman la fuerza del amor, ¿verdad? Cuando la ayudó a ponerse en pie, algo brilló en los zapatos.↓
+<8a1e><59880401><4e20><5a>Miraron, y dentro había una piedra de forma extraña.
+--
+No era de las que brillan. Y un momento antes, desde luego, no estaba allí…↓
+Pero ella debió de sentirla como un mensaje. Decidió llevársela y guardarla como un tesoro.
+--
+Desde el día siguiente no volvieron a verse aquellos pies en el hospital. <a1060e><a4><880d>Y aquí termina la historia.↓
+¿Te ha parecido interesante?·{OPC}Sí
+No
+@b7a97
+Ah, ¿no? Qué se le va a hacer.↓
+¿Os cuento lo que pasó después? Es lo mejor. ¿Os acordáis de la piedra que encontraron en los zapatos…?↓
+Pues resulta que la tengo aquí.
+--
+<59880401><4c0020><5a>La tía Masami extendió la mano. En la palma había una piedra de forma extraña.↓
+Parecía un trozo arrancado a la fuerza de algo más grande.↓
+Entonces me di cuenta de una cosa rara.
+--
+—Tía Masami,· esa piedra se la llevó la señorita Kawai.· ¿Por qué la tienes tú?· <4c0610>Ella sonrió levemente.↓
+Así es. Se la llevó la señorita Kawai.
+--
+Pero poco después falleció. <4c2000>Una mañana la encontraron fría en la cama.↓
+La trajeron a mi hospital, pero no se supo la causa. No tenía ninguna enfermedad ni ninguna herida.
+--
+Tampoco la medicina moderna es perfecta. <d8>Después del funeral, la piedra pasó a manos del señor Makabe.↓
+Y, al cabo de un mes, el que falleció fue él.
+--
+En la cama, igual que ella. Y también sin causa conocida.↓
+A él también lo trajeron a mi hospital. <59880401><4e20><5a>Cuando lo llevaban al quirófano, se le cayó la piedra de la mano.
+--
+Yo la vi y la recogí. Qué es en realidad, no lo sé.↓
+Tampoco sé si fue la causa de sus muertes. Solo sé que no soy capaz de desprenderme de ella…
+--
+Hasta el punto de que, si algún día me mata, no me importaría. …·…·Bueno, ahora sí, aquí termina la historia.↓
+<8a78><4c0610>La tía Masami sonrió. Y se llevó la piedra a la mejilla con mucho cuidado.
+--
+Tenía la mirada perdida. Se veía cuánto la quería.↓
+No, más que a una piedra, parecía que se la acercara a un novio·…·…··↓
+<59880401><a10020><5a><a3><8804>Entonces la piedra brilló. <691f1f1f0a000a5030><7709><8804><7a><691f1f1f002d2d5030><7709><7a><5a>No me lo podía creer.
+--
+No era de un material que pudiera brillar. Era una piedra gris, normal y corriente.↓
+Pero…·…· había brillado, seguro. A mí me pareció que le contestaba a la tía Masami.
+--
+¿Respondía la piedra a lo que ella sentía?↓
+¿O…·…· sería la piedra la que se había enamorado de la tía?↓
+
+<4c0610>Es joven y muy guapa. ¡¿No habría ido matando a sus dueños, uno tras otro, solo para estar con ella?!
+--
+Ya sé que es una tontería. Pero la tía Masami tenía una cara de felicidad…↓
+Parecía que algo la hubiera poseído…↓
+
+Entonces oí su voz.
+--
+—{N},
+·¿qué haces? ·—La tía Masami me sonreía.↓
+Tenía la cara de siempre, pero, no sé por qué, noté algo peligroso. No me atreví a decir lo que estaba pensando.
+--
+—N-nada·…·…·
+Me mordí el labio.↓
+Había que pasar a la siguiente historia. Eso. Hoy tocan historias de miedo.↓
+…·…·…·…·No es que esté huyendo·…·…··
+--
+<2e0220>
+@b7ebb
+Un día vino alguien a verla.↓
+Era una compañera del ballet. Una tal Uesugi, de su misma promoción y rival suya.↓
+—Qué lástima, Kawai.· Pero no te preocupes.· Yo me esforzaré también por ti y sacaré adelante la compañía.
+--
+Las palabras eran amables. Pero la señorita Kawai lo vio. Vio en sus ojos la alegría y la compasión…↓
+<4e5b>La invadió una tristeza inmensa. Y también la rabia.
+--
+Que le quitaran el papel principal era un golpe muy duro. Pero decidió que no se le notaría.↓
+No soportaba que su rival la compadeciera. Tenía que ser fuerte.
+--
+Tan fuerte que nadie…·…· pudiera· tenerle lástima. Eso pensaría.↓
+<8a1e><d9>Al día siguiente recibió una noticia inesperada. La señorita Uesugi había muerto.↓
+
+@b7ff1
+Al volver de verla, se cayó a la vía desde el andén…
+--
+Justo entonces entraba el tren. Murió en el acto. Y, cuando recogieron el cuerpo, vieron que tenía unas huellas en la espalda.↓
+Se armó un gran revuelo, porque parecía que alguien la había empujado de una patada. Pero había algo raro.
+--
+<9f34><be402020><7715><a2><8803>Las huellas eran de pies descalzos. ¿Quién va descalzo por un andén?↓
+Y, si lo hubiera, llamaría muchísimo la atención. Pero no hubo ni un solo testigo.
+--
+¿No os parece extraño? Por eso empezó a correr un rumor.↓
+<8a3c><a1060e><c0><a4><880d>Que quien la había empujado· era la señorita Kawai…·…·. Pero si ella estaba en el hospital, sin poder moverse.
+--
+¿Cómo iba a empujar a nadie? Tú también lo ves así, ¿verdad, {N}?·{OPC}No
+Sí
+@b813c
+¿Verdad? Claro que sí.↓
+Yo tampoco creí ese rumor. Ah, por cierto, después le dieron el alta.↓
+No puede bailar como antes, pero trabaja de coreógrafa en la compañía y le va muy bien.
+--
+Dicen que está muy alegre, como si se hubiera liberado de algo. Como si, al morir la señorita Uesugi, se hubiera quitado un peso de encima.↓
+<d710>…·…·Ay, qué cosas digo.↓
+Pues ya he terminado. ¿Quién va ahora?
+--
+
+@b81e9
+<d711>¿No?·…·… Ya, ya veo. Crees que la señorita Kawai se las ingenió para ir hasta la estación desde la cama del hospital.↓
+Qué tontería. Aunque en este mundo hay mucha gente a la que le gustan esas tonterías.
+--
+El caso es que empezó a correr un rumor muy raro por el hospital. <5a><b009><d0><51a2><a3><5a><d60e><7a>Que se aparecían unos pies descalzos.↓
+Y que, si te subías a una silla poco firme o a una escalera, algo te empujaba.
+--
+Te volvías y no había nadie. Pero en la espalda tenías la huella de un pie descalzo. Al principio creí que era una broma de mal gusto.↓
+Hasta que a un señor que limpiaba los cristales desde un andamio…·…· casi· lo tiran al vacío.
+--
+Eso ya no era ninguna broma. Porque, además, no bastaba con salir del hospital para estar a salvo.↓
+Al fin y al cabo, lo de la señorita Uesugi fue en una estación. Una escalera, la ventana de un piso…·…· Cualquier sitio es peligroso.
+--
+<9f06><a2><d710>No se sabe quién lo hace. Así que no hay forma de evitarlo.↓
+A lo mejor algún día me empujan a mí. Como no quiero morir, he pensado en buscar a alguien que ocupe mi lugar.
+--
+…·…·Ay, no pongáis esa cara. Que es broma, es broma.↓
+Jujuju… Pues ya he terminado.↓
+¿Quién va ahora?
+--
+
+@b83d8
+Qué casualidad. Ella también quiso averiguarlo por su cuenta.↓
+<515b><a3><880e>Le costaría muchísimo, claro. Apenas podía moverse.
+--
+Pero la señorita Kawai era una mujer con mucho carácter.↓
+El señor Makabe, su novio, intentó quitárselo de la cabeza. Ella no le hizo caso y decidió esperar sola.
+--
+
+@b8443
+Eso es, no es posible. Y, sin embargo, los pasos se acercaban.↓
+<8804>El doctor se echó a temblar. Y decidió seguir pasillo adelante.↓
+Porque parecía que venían por detrás.
+--
+Querría alejarse todo lo posible. Avanzó por el pasillo a oscuras, sin más ayuda que la linterna.↓
+Los pasos seguían oyéndose a su espalda.
+--
+<d8>¿Lo estarían persiguiendo?·{OPC}Creo que sí
+Sería casualidad
+@b84fc
+Qué tranquila eres. Me das envidia.↓
+Ay, que lo digo en serio. El doctor Yoshimura no lo vio como tú, {N}.↓
+Estaba convencido de que lo perseguían.
+--
+Así que apretó el paso. <4d6a>Pero el pasillo se acababa allí.↓
+Solo había una puerta de hierro, apenas iluminada por la luz de la salida de emergencia. El doctor la abrió de un empujón, por supuesto.
+--
+<8842><d8><933c><8804>Y al otro lado no había nada. Solo oscuridad y, justo debajo, las casas de la ciudad.↓
+—¡No puede ser! ·—gritó. ¿Dónde estaba la escalera de emergencia?↓
+
+¿Cómo podía haber una puerta que daba al vacío?
+--
+En aquel hospital jamás habrían hecho una chapuza así. Entonces, esa puerta…↓
+<8835><890a><931e>Iba por ahí cuando alguien lo empujó por la espalda. <8819><9305><8a60><8804>El doctor Yoshimura salió despedido hacia la oscuridad de la noche.↓
+<4ea2>Por un instante le pareció ver un par de pies en la salida de emergencia.
+--
+Pero no le dio tiempo a comprobarlo. Se estrelló contra el suelo y murió. 
+@b86a3
+Al día siguiente, el hospital estaba revolucionado.↓
+Un médico que se tira desde lo alto en plena guardia.
+--
+…·…·…·…·Sí. Dijeron que habría sido un arrebato y que se había tirado desde la azotea.↓
+Porque la puerta de emergencia que abrió no existe. Con los nervios, no se daría cuenta.
+--
+De que al final de aquel pasillo no había ninguna salida.↓
+Por qué apareció la puerta justo entonces, no se sabe. Ni se sabrá nunca, supongo.↓
+<a1060e><a4><880d>Eso sí, dicen que, desde que murió el doctor, los pasos que se oyen por los pasillos son de dos personas.
+--
+Si es él u otro espíritu que lo imita, no lo sé.↓
+Pues ya he terminado. El siguiente, por favor.
+--
+
+@b87ad
+Uy, qué miedo. ¿No tienes tú la costumbre de ponerte siempre en lo peor?↓
+
+Aunque a lo mejor es lo más prudente. Si el doctor Yoshimura hubiera pensado como tú, no le habría pasado aquello.
+--
+Se volvió de golpe. <dd04><4d22><5a>Los pasos habían dejado de oírse.↓
+El pasillo, a oscuras, seguía allí como si nada. A lo mejor no lo perseguían a él…
+--
+Pensó que era el momento de volver.↓
+Empezó a desandar el camino. Si se miraba con calma, era un pasillo normal y corriente, aunque estuviera oscuro.↓
+Perder los nervios como un niño era una vergüenza para un médico, que debe mantener la cabeza fría.
+--
+Aliviado de que nadie lo hubiera visto, llegó a la planta de hospitalización.↓
+Y entonces· sonó un chof·…·…· detrás de él.↓
+Chof·…·… chof·…·…·.· Era el mismo ruido de antes, y se acercaba.
+--
+El doctor se metió a toda prisa por la puerta que tenía más cerca.↓
+<d8>
+@b8905
+¿Verdad? El doctor Yoshimura pensó lo mismo.↓
+Así que decidió volver por donde había venido. Querría comprobar con sus propios ojos que no había nada.
+--
+Y, si por casualidad hubiera algo, lo más probable es que estuviera en la parte del pasillo que aún no había visto.↓
+Volvió atrás, alumbrándose los pies.↓
+<a100a2><a3><8841><933c><884d>Y, de repente, en el círculo de luz aparecieron unos pies lívidos.
+--
+Un par de pies, cortados por la pantorrilla.↓
+—¡Ah! ·—Se le encogió el corazón.↓
+Retrocedió sin querer y pisó algo.
+--
+Se volvió. Allí había otro par de pies.↓
+No. ¡De pronto, el pasillo entero estaba lleno de pies! ¡Eran incontables!↓
+
+<a0a5><be402020><c801><7715><e3>Y se acercaban al doctor Yoshimura, poquito a poco.
+--
+Se mecían con un ruido mojado. Parecían unas criaturas extrañas del fondo del mar.↓
+De tanto mirarlos, empezó a sentir que le estaban reprochando algo.↓
+Él no había hecho nada, por supuesto.
+--
+Pero el pasillo estaba cargado de reproche.↓
+Los pies, lívidos y mudos, se le venían encima. El doctor no pudo soportarlo más y dio un alarido.
+--
+<8819><d9><c0><5a>Se oyó hasta en el control de enfermería.· …·…·Cuando llegaron todos, el doctor estaba en el suelo.↓
+<4e5d>Y, al despertar, ya no era el mismo. Se le caía la baba y sonreía como un bobo…
+--
+Parece que no reconocía a sus compañeros ni recordaba su propio nombre. Tengo entendido que lo ingresaron en un hospital de otra ciudad.↓
+Y un tiempo después oí algo muy curioso.
+--
+<a1060e><a4><880d>Antes del hospital, en aquel terreno había una pequeña fábrica. Tenía unas máquinas anticuadas y pocos trabajadores.↓
+Pero al dueño solo le importaba el rendimiento. Los obligaba a deslomarse y, si alguien intentaba huir, le partía las rodillas y lo encerraba en los barracones.
+--
+Y los hacía trabajar de sol a sol. Los barracones eran unas chozas llenas de goteras, y todos fueron cayendo enfermos.↓
+Nadie los trataba como es debido. Al final murieron todos.
+--
+Tiempo después, la policía detuvo al dueño. <d711>Pero ¿acaso basta con eso para que los muertos descansen en paz?↓
+A lo mejor todavía hoy sigue allí su rencor.
+--
+…·…·Si aquellos pies eran ellos, no lo sé.· Ni por qué solo se veían los pies…·…·. Eso sigue siendo un misterio.↓
+Pero en ese hospital hay algo. La prueba es que, cuando cae la noche, está prohibido andar solo por los pasillos.
+--
+<d610>A mí no me da miedo, claro.↓
+¿Por qué·…·…·?· Porque ningún espíritu maligno me pone la mano encima.↓
+Yo estoy de su parte. Soy la que quiere escucharlos.↓
+Jujuju…·…· Pues ya he terminado. El siguiente, por favor.
+--
+
+@b8d65
+<8a78><4f060e>¿Tan joven y pesimista? Eso no está bien. Hay que tomarse la vida con alegría.↓
+¿Yo?·
+Yo vivo muy contenta, por supuesto. Todos mis días son plenos.
+--
+Un hospital blanco, luminoso y limpio, unos pacientes buenos y dóciles… Pedir más sería tentar a la suerte.↓
+Pero no estábamos hablando de mí. No me interrumpáis, si sois tan amables.
+--
+<da><8804>El doctor Yoshimura era pesimista, como tú. Por eso se escondió detrás de la cortina que tenía enfrente.↓
+Acababa de esconderse del todo cuando algo blanco se deslizó a través de la puerta. Los pesimistas también aciertan alguna vez.
+--
+Eran un par de pies, cortados por la pantorrilla. <4ea2>Y venían derechos hacia él.↓
+Flotando, como si pisaran el aire.
+--
+Iban dejando gotas de agua en el suelo, en lugar de huellas.↓
+Tal vez era mejor huir. <8a78><9f34><be402020><7715><a2><883c>Cada vez los tenía más cerca.
+--
+El miedo crecía y le cortaba la respiración. Los latidos le retumbaban en la cabeza como un zumbido.↓
+¿Tú aguantarías una tensión así?·{OPC}Sí
+No
+@b8f3f
+Qué paciencia tienes, {N}. Te admiro. Yo, seguro que no podría.↓
+El doctor Yoshimura también estaba al límite.
+--
+<883d>Estuvo a punto de salir corriendo. No lo hizo porque no se veía capaz de escapar.↓
+Los pies ya estaban a unos centímetros.↓
+Bastaba con alargar la mano para tocarlos.
+--
+¡Ya no podía más!·
+Los tenía delante. Iba a gritar cuando…↓
+<8a1e><da><c0><9403><9404>de pronto,· los pies· se desvanecieron. Tardó unos segundos en comprender que estaba a salvo. Y luego se puso a temblar sin poder parar.
+--
+
+@b9017
+Es natural. No es un miedo que sienta una persona corriente.↓
+Nadie lo aguantaría. Y encima oyendo los pasos todo el tiempo.
+--
+Chof, chof…· Cada vez más cerca.↓
+<8a1e>El doctor no pudo más y salió de detrás de la cortina. ¡Y los pies se lanzaron sobre él!↓
+
+Creyó que iban a chocar, pero se le metieron en el cuerpo como si nada.
+--
+<6a00000078><5709><cf4e><d9><6a00000030><5a><cf47>Perdió todas las fuerzas. <a1385d><a4><884d>No, más bien fue como si el cuerpo dejara de obedecerle.↓
+No sentía los brazos ni las piernas. No sabía ni si estaba de pie.
+--
+Y, sin embargo, las piernas se movieron solas. El doctor Yoshimura echó a correr hacia la ventana.↓
+—¡Nooooo! ·—Del miedo le salió un gallo.
+--
+Eran los pies. Eran ellos los que lo hacían correr. Lo pensó en un rincón de la cabeza, paralizada por el terror.↓
+Pero, aun sabiéndolo, no sabía cómo resistirse.
+--
+<da><c0><9403><9404><8819><931e>Atravesó el cristal gritando. <8821><931e>La habitación estaba en un cuarto piso.↓
+<8819><9305><8a60>Un alarido agudo y largo cayó hacia el suelo. 
+@b91ec
+Y luego, un golpe sordo.↓
+Cuando llegaron todos, el doctor ya había muerto.
+--
+Pero había algo muy extraño. En el suelo quedaban marcas, como si hubieran arrastrado el cuerpo.↓
+Tenía tierra pegada de las rodillas para abajo. Como si la mitad de abajo hubiera andado tirando de la de arriba…↓
+Las marcas empezaban junto al edificio y seguían durante unos veinte metros.
+--
+¿Querrían las piernas llevarse a rastras la otra mitad, ya muerta?↓
+…·…·No, qué va. Al final concluyeron que el doctor se había suicidado.
+--
+<a1060e><a4><880d>Desde entonces, nadie más quiso averiguar de quién eran los pasos.↓
+La señorita Kawai también debió de notar algo, porque no volvió a decir palabra.
+--
+Y los pies no volvieron a visitarla. Pero ¿qué serían en realidad…?↓
+
+Ah, una última cosa.↓
+Sobre el grito del doctor al caer por la ventana.
+--
+Dicen que era un grito de desesperación, de los que hielan la sangre.↓
+Pero lo extraño…· es que, junto con el grito, se oyó otra voz.↓
+Y esa voz…·…· se reía. Una voz misteriosa, que caía hacia el suelo a carcajadas…
+--
+Qué desagradable, ¿verdad?↓
+En fin, pues ya he terminado. El siguiente, por favor.
+--
+
+@b93af
+<8a78><4c060e>Ser optimista es bueno. Con tantas cosas malas como hay en el mundo, me das envidia.↓
+…·…·Ay, no lo digo con segundas. De verdad que me parece bien.
+--
+Pero no olvides que algún día…·…· podrías llevarte un disgusto.↓
+Volvamos con el doctor Yoshimura.↓
+<da><8804>Aguzó el oído. Los pasos seguían acercándose.
+--
+Muerto de miedo, se metió debajo de la cama de la derecha. Acababa de esconderse del todo cuando algo blanco se deslizó a través de la puerta.↓
+Se quedó rígido. Los pasos entraban en la habitación.
+--
+<be402020><7715><4f345d>Chof, chof…· Se acercaban.· Venían derechos hacia él.↓
+Pero no podía ser. Eran imaginaciones suyas, seguro…↓
+Casi rezando, esperó a que pasaran de largo.
+--
+Pero se detuvieron justo al lado de la cama. <8835>El doctor no podía moverse del miedo. Y, de repente, la cama se levantó.↓
+Allí de pie había una mujer despeinada, con la cara cubierta de vendas.
+--
+<a12b00><c0><9403><a2><8824><931e><884d>—Doctoor…·…· Lo encontréee ··—dijo, riendo, con los ojos hinchados convertidos en dos rendijas.↓
+Y se le abrazó sin darle tiempo a gritar.
+--
+—Doctor…·…· Me falta.· Me faltaa…··
+Aquello no era solo el fantasma de unos pies. ¡Era algo distinto, mucho más maligno y poderoso!↓
+
+El doctor lo comprendió y se resistió con todas sus fuerzas. Pero no sirvió de nada.
+--
+—Pelo· tengo…·…· Y manos,· y espalda.·· Y ya tengo· pies.· Pero todavía· me falta…↓
+Se quedaba sin fuerzas. Se le nublaba la vista. <d8>Sabía que era ella quien lo hacía…·…·, pero el cuerpo no se le movía.
+--
+—Me falta, doctor…·…· Deme· el…·…·…·…·, démelo·…·… ··—le susurró al oído.↓
+—Así…·…· seguro que yo·…·…·↓
+
+@b9688
+…·…·Al día siguiente lo encontraron muerto en la habitación vacía.
+--
+Tenía la cara serena, como si durmiera. Salvo por un detalle.↓
+En el pecho tenía un agujero enorme. Por dentro era un hueco de un rojo intenso.↓
+El corazón, que tendría que haber estado allí, había desaparecido.
+--
+Aquello había pasado dentro del hospital, y en la dirección se pusieron muy nerviosos. No sé cómo, pero consiguieron taparlo.↓
+Pero ¿adónde fue a parar el corazón…·…·?· <a1060e><a4><880d>Eso no supo decirlo nadie.
+--
+Se lo llevaría la mujer de las vendas. Lo que le faltaba era un corazón.↓
+Entonces…·…· ¿ya tenía todo lo demás? ¿Y de dónde lo habría sacado?↓
+
+…·…·…·…·A mí me parece que lo sé.
+--
+¿Os extraña…· que sepa tantas cosas?↓
+
+<d710>Jujuju…·…· Es que las sé. Puedo hablar con los muertos.↓
+Esto que os he contado me lo dijo el propio doctor Yoshimura.
+--
+No os asustéis. Ya habréis notado que no soy como los demás, ¿no?↓
+
+Soy la elegida de los muertos. La que habla en su nombre.↓
+Jujuju…· Ahora mismo los oigo. Son las voces de las almas que ha atraído el ambiente de esta habitación.
+--
+¿Queréis saber qué dicen…?·
+Jujuju.↓
+No, mejor que no lo sepáis. Es demasiado para una persona corriente.↓
+Pues vamos a escuchar al siguiente·…·…··
+--
+
+@b989b
+<d70f>…·…·O sea que no te lo crees.· Vaya sorpresa.↓
+Me estás llamando mentirosa. ¿Y en qué te basas, si puede saberse?↓
+
+Ya me ves: soy una persona honrada, incapaz de mentir.
+--
+Jamás pensé que alguien dudara de mí. Qué mala eres.↓
+Ni te imaginas el daño que me has hecho. Claro, vosotros sois así.↓
+Groseros, insensibles y malintencionados.· Es indignante.
+--
+Me repugna llevar la misma sangre que esta gente. Alguien tan sensible como yo no os aguanta.↓
+<d611>La tía Masami lo soltó todo de un tirón y se quedó callada. Nadie dijo ni una palabra.
+--
+Nunca la había visto así… Me quedé de piedra.↓
+—B-bueno, sigamos ··—dijo Yasuaki, para suavizar las cosas.↓
+Eso. Con este ambiente tan incómodo, lo mejor es continuar.
+--
+Estaba claro que la tía Masami no pensaba decir nada más.↓
+Así que me puse a elegir al siguiente.
+--
+
+@b99fd
+¿No?·
+Pues no hay ninguna prisa.↓
+Algún día llegará alguien que te comprenda y te quiera de verdad. O a lo mejor ya ha llegado.
+--
+Puede que no te hayas dado cuenta…· O que te dé vergüenza y me estés mintiendo. El amor no es nada de lo que avergonzarse.↓
+Por la persona amada se hace cualquier cosa. El señor Makabe había traído sal.
+--
+Dicen que la sal purifica el mal. Por eso se la echó a la señorita Kawai.↓
+<d418><a1295b><b009><c807><9719ff><9300><9d0d40><9d0d00><9d0fc0><9d0fff><c802><e4>—¡Aaaaagh! ·—Se oyó un alarido ronco.↓
+La señorita Kawai se retorcía en el suelo, agarrándose las piernas.
+--
+Los pies le harían sentir a ella su propio dolor. Al verla, el señor Makabe palideció.↓
+No pretendía hacer sufrir a su novia. Y, aprovechando ese descuido, la señorita Kawai se abalanzó sobre él.
+--
+O, para ser exactos, sus piernas…·…·.↓
+Embistió al señor Makabe. <8835><8909><931e><890a><931e>Él perdió el equilibrio y fue a dar contra la valla.↓
+<5709><b009><d0><4b5c><5a><884d><5709><7a>La base estaba medio podrida y cedió.
+--
+Los dos, enredados, salieron despedidos al otro lado. El señor Makabe consiguió agarrarse al borde, pero la señorita Kawai cayó al vacío.↓
+Pensaréis que se precipitó de cabeza contra el suelo…·…·.
+--
+Pues no. El señor Makabe alargó el brazo y la cogió al vuelo.↓
+Y se quedó así, sosteniendo todo su peso con un solo brazo. Parece mentira que alguien pueda hacer eso.
+--
+¿Será también la fuerza del amor?{OPC}Creo que sí
+Qué va
+@b9c84
+¿Verdad? Yo también lo creo.↓
+—¡Makabe! ·—La señorita Kawai lo miraba con los ojos llenos de lágrimas.↓
+—¡Vamos, sube…·…·! ·—contestó él, apretando los dientes.
+--
+<da><c807><9719ff><9300><9d0d00><9d0d00><9d0f00><9d0f00><c802><5a><d5>Los músculos del brazo se le hinchaban y le temblaban. Ella se le agarró y empezó a trepar.↓
+Él la cogió por el cinturón y tiró con fuerza. Por fin, la señorita Kawai volvió a pisar el cemento de la azotea.
+--
+<8a78>El señor Makabe iba a soltar un suspiro de alivio cuando… <890a>recibió un empujón tremendo.↓
+—¡Uaaah! ·—Se agarró como pudo a la esquina.↓
+Miró hacia arriba sin entender nada. La señorita Kawai estaba asomada.
+--
+<890e><4d2f>Se le torció la boca en una sonrisa.↓
+—Imbécil. Muérete ·—dijo. Y aquella no era su voz.↓
+Un instante después, le pisoteó la mano con todo el peso del cuerpo.
+--
+<882d><d8><931e><8819><9306><8a60>—¡Aaaaaah! ·—El señor Makabe no aguantó más y cayó.↓
+<dd03><4f275b><5a>Cuando acudió la gente al oír el grito, se encontraron a la señorita Kawai deshecha en llanto.
+--
+—¡Makabe…·…· se ha tirado! ¡De repente·…·…·! ··—Lloraba de una manera que partía el alma.↓
+Nadie sospechó de ella. Nadie, menos yo.
+--
+<a1060e><a4><880d>¿Quieres saber por qué sé yo la verdad?·{OPC}Sí
+Prefiero no saberlo
+@b9ec3
+<d710>Jujuju… Es muy sencillo. Yo estaba en la azotea, recogiendo la ropa de los pacientes.↓
+Lo vi todo, de principio a fin. Una vez que lo sabes, no tiene ningún misterio.
+--
+…·…·¿Que por qué me quedé mirando sin decir nada?↓
+
+Es que se veía a la legua que ella no era la de siempre. Si llego a salir, habría habido otra víctima y ya está.↓
+Yo no quiero morir.
+--
+Tú, en mi lugar, habrías hecho lo mismo, ¿no?·
+¿A que sí?·{OPC}Habría hecho lo mismo
+Yo no haría eso
+@b9f8c
+No sirve de nada que lo digas. Yo sé la verdad.↓
+Para todo el mundo, lo primero es uno mismo. No soy la única cobarde.↓
+Yo no soy una mala mujer.
+--
+Pero, si dices que tú eres distinta·…·…·,· muy bien. A ver si es verdad.↓
+Hoy va a pasar algo. Lo sé.↓
+Si seguimos, ocurrirá algo terrible…·…·.
+--
+Y entonces veremos qué haces tú.↓
+Jujuju, estoy deseando verlo. Venga, vamos con la siguiente historia.
+--
+
+@ba039
+¿Verdad? Para todo el mundo, lo primero es uno mismo.↓
+Me alegra saber que piensas igual que yo.· Jujuju·…·…··. Bueno, el siguiente, por favor.
+--
+
+@ba078
+<d710>Ya…·…· No quieres saberlo.· Hay muchas cosas en este mundo que es mejor no saber.↓
+Si no quieres, {N}, no pasa nada.· Jujuju…·…· Pues le paso el testigo al siguiente.
+--
+
+@ba0c2
+Qué fría eres, {N}. Yo creo que el amor del señor Makabe era auténtico.↓
+<da><c807><9719ff><9300><9d0d00><9d0d00><9d0f00><9d0f00><c802><5a><d5>Porque, aunque perdía el equilibrio, no le soltó la mano. Y no, no pudo salvarla.
+--
+<8a14><930c><885c><92><882d>
+@ba137
+De hecho, cayeron los dos. La gente acudió al oír los gritos y el golpe.↓
+Estaban tendidos en el patio del hospital, abrazados. Todos pensaron…·…· que habían muerto.
+--
+Pero no. A la señorita Kawai no se la pudo salvar, pero el señor Makabe todavía respiraba.↓
+Como estaban en un hospital, lo atendieron enseguida. <4c005c>Gracias a eso, salió de allí sin ninguna secuela.↓
+Pero…·…· hay algo que me inquieta.
+--
+<4d27>El día en que le dieron el alta, estaba solo, mirando hacia la azotea. Me acerqué sin más y le oí decir algo inesperado.↓
+—Adiós…·…· Gracias, Makabe ··—murmuró. Lo oí perfectamente.
+--
+<8a78>Y otra cosa. <a1060e><a4><880d>Después del alta, el señor Makabe entró en la compañía de ballet.↓
+Y eso que nunca le había interesado lo más mínimo.↓
+Además, destacó nada más llegar. Este verano hace el papel principal.
+--
+Por mucho talento que se tenga, ¿se puede aprender tan deprisa?·
+Si llevara dentro la personalidad y los recuerdos de otra persona, sería distinto.↓
+Los de la señorita Kawai, por ejemplo. O los del espíritu de los pies·…·…··
+--
+<d710>Ay, qué cosas digo.· Es broma…·…· Jujuju.↓
+Pues ya he terminado. Que nos cuente algo el siguiente.
+--
+
+@ba302
+<d710>Vaya, cuánto me alegro. Pues entonces lo dejo aquí.↓
+Que nos cuente algo el siguiente.
+--
+

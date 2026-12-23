@@ -1,0 +1,75 @@
+# Rollo de figurantes del final (los colores <a5..> son los del original)
+@7f362
+<a50a><a604>Miki Asagiri
+@7f36f
+<a50a><a603>Takanori Ito
+@7f37a
+<a509><a605>Kaori Ueno
+@7f385
+<a509><a602>Nobuko Oike
+@7f38f
+<a50a><a600>Kenichi Okayama
+@7f39b
+<a50a><a600>Tsuyoshi Ono
+@7f3a3
+<a50a><a604>Takanori Kasai
+@7f3ad
+<a509><a600>Reika Kazume
+@7f3ba
+<a50a><a604>Yoshi Kano
+@7f3c6
+<a50a><a600>Toshinori Kawakami
+@7f3d0
+<a50a><a602>Kaoru Kikugawa
+@7f3da
+<a50a><a604>Toshihiro Kubo
+@7f3e5
+<a50a><a600>Dai Kobayakawa
+@7f3ed
+<a50a><a602>Shigetaka Gotanda
+@7f3f8
+<a50a><a601>Kuniaki Sueyoshi
+@7f402
+<a50a><a603>Masanori Sugihara
+@7f40b
+<a50a><a602>Daisuke Tamura
+@7f414
+<a50a><a607>Akito Tsubokawa
+@7f41e
+<a509><a607>Mayumi Nakajima
+@7f42a
+<a509><a606>Yoshie Nanbu
+@7f434
+<a50a><a606>Ichiro Nemoto
+@7f440
+<a50a><a604>Hiroshi Hamamoto
+@7f44a
+<a509><a602>Natsuko Hayakawa
+@7f458
+<a50a><a607>Shinya Hirata
+@7f465
+<a50a><a606>Masaki Hirano
+@7f46e
+<a50a><a607>Masami Fujita
+@7f477
+<a50a><a607>Yasuo Futami
+@7f47f
+<a50a><a606>Takeshi Furukawa
+@7f487
+<a50a><a606>Takashi Horiguchi
+@7f491
+<a509><a604>Haruko Murata
+@7f49d
+<a509><a600>Fumiko Yano
+@7f4a6
+<a50a><a606>Ken Yuasa
+@7f4b2
+<a509><a607>Natsuko Yura
+@7f4bf
+<a500><a600>(En orden alfabético japonés)
+@7f4cc
+<a508><a606>Aparición especial
+@7f4d6
+<a500><a605>Kazama
+@7f4da
+<a50a><a606>Katsuji Koshigaya

@@ -1,0 +1,763 @@
+@8e4e5
+—¡Hombre, {N}! ¿Así que me toca abrir fuego a mí? —dijo el tío Tetsuo, tan campante.↓
+¿Sabrá contar historias de miedo este hombre?·
+Empiezo a tener mis dudas.
+--
+—{N},· como sabes, yo soy aventurero.· Me paso la vida dando vueltas por el mundo.<d619> ¡Tetsuo Yamazaki, aventurero…·…·…·…·!
+--
+¿A que suena bien?·
+Por cierto, ¿ahora estás de vacaciones de primavera, no?·
+¿Haces ejercicio?·
+¿Eh?·· Se me frunce el ceño sin querer.
+--
+<d718>—¿Qué sueles hacer
+cuando tienes fiesta, {N}?·{OPC}Vaguear en casa
+Actividades del club
+Ir de compras
+@8e5ce
+—¡Anda, el club!· ¡Muy bien!· ¡Esa es mi sobrina!· En los días libres hay que moverse.· Para estudiar ya está el resto del año. Qué menos que darle un poco al cuerpo.· ¡Sí, señor!·
+Yo no he dicho que sea un club deportivo. Se lo ha imaginado él solo.
+--
+Bah, lo dejo estar. Si le explicas una cosa, te contesta con diez, y es agotador.
+--
+<d719>—{N}, ¿y el montañismo? ¿Te interesa?· ¡No hay nada igual!· La montaña es el sueño de todo hombre.· Uy, perdona,· que tú eres una chica.· Pues yo voy mucho…·…·
+--
+Bueno, digo «voy», pero lo mío son las cumbres altas de verdad, no las que sube cualquiera.· <4a28>Y en la montaña pasan muchas cosas raras.↓
+La historia que os voy a contar ocurrió en una de ellas…·…·
+El tío Tetsuo cerró los ojos y empezó a hablar, con una seriedad que yo no le había visto nunca.
+--
+
+@8e716
+Esto le pasó a un grupo de universitarios. Entre nosotros es una historia bastante conocida.↓
+Eran del club de montañismo de su facultad y aprovechaban las vacaciones de verano para hacer una ascensión.↓
+Iban cinco: tres chicos y dos chicas.
+--
+Aquel día hacía un tiempo buenísimo, ideal para subir. Seguro que iban la mar de contentos.↓
+Cielo azul, aire limpio, cumbres blancas hasta donde alcanza la vista. Las nubes pasando, y uno con la mirada puesta en la cima…·…·
+--
+<4e17>¿Qué me dices, {N}? ¿A que la montaña es una maravilla?·{OPC}Sí que lo es
+A mí no me interesa
+@8e7f7
+¡Esa es mi {N}!·
+¿Y has subido alguna vez a una montaña?·{OPC}Sí
+No
+@8e81e
+¡Vaya, vaya, qué bien!↓
+
+@8e82d
+<d716>Oye, {N}, ¿por qué no te apuntas al club de montañismo del instituto?↓
+
+¿Eh?·
+¿Que vas a uno femenino?·
+Pues al club de montañismo del femenino…·…· ¿Cómo?·
+¿Que no hay?·
+¿Que no hay qué…·…·? ¿Club de montañismo?
+--
+¿No tenéis?·
+No hay club…·…· Vaya…·…· Pues qué le vamos a hacer.↓
+<d617>¡Ah, ya está! ¡Vente al instituto donde estudié yo!·
+¡Allí tienen un club de primera!·
+¡Eso es, asunto arreglado!
+--
+—…·…·Tío Tetsuo,· los exámenes de ingreso ya pasaron. Y, además, ¿el tuyo no era solo de chicos?·
+<d716><8840>Ah, es verdad…·…·· (Hay que ver con el tío Tetsuo…· ¿Tantas ganas tiene de que me meta en un club de montañismo?)·
+<d619>…·…·A ver, ¿por dónde iba?
+--
+
+@8e92e
+Ah, sí. Pues eso, que hacía un día buenísimo.↓
+
+@8e943
+Iban a buen paso, y la subida marchaba de perlas.↓
+Conforme ganaban altura, había menos hierba y menos árboles, y todo se volvía roca pelada…·…·
+--
+<4a44>A sus pies se extendía un mar de nubes, blanco y brillante. Les faltaba ya muy poco para la cima.↓
+Cuando sabes que falta poco, el cansancio se te olvida. Qué curiosos somos, ¿no?
+--
+Por muy agotado que estés, ves la meta y te quedas como nuevo. A mí también me ha pasado.↓
+Seguían subiendo sin problemas.<9301><e8><770f><b009><4e68><5a><8804> Pero, al cabo de un rato, empezó a levantarse niebla.↓
+Es que en la montaña el tiempo cambia de golpe.
+--
+Eso lo habrás oído decir alguna vez, {N}.·
+Que el tiempo allí cambia de golpe.↓
+Pero aquella niebla era tremenda. En serio, no se veía nada a unos metros.↓
+Aun así, los chicos siguieron subiendo.
+--
+Es que ya casi estaban en la cima. El refugio que había al otro lado quedaba más cerca que el refugio del que habían salido por la mañana.↓
+Subían con mucho cuidado. Un mal paso, y te vas de cabeza por un precipicio.
+--
+Yo, con una niebla así, me habría parado a descansar.↓
+Si el refugio está cerca, no hay prisa.↓
+Pero ellos eran jóvenes y tenían poca experiencia. Ni se les ocurriría.
+--
+Al cabo de un rato, 
+@8eb48
+alcanzaron a otro grupo que iba delante.↓
+También subía despacio.↓
+Al llegar a su altura, aquella gente se apartó en silencio para dejarlos pasar. Ellos dieron las gracias y los adelantaron.
+--
+
+@8eb97
+Enseguida se perdieron en la niebla que quedaba atrás. «Seguro que ellos tampoco se esperaban este tiempo», comentaban los chicos mientras subían.↓
+Y al cabo de un rato…·…· 
+@8ebd8
+se encontraron con otros que iban por delante.
+--
+Les extrañó cruzarse con tanta gente allí arriba. Y con aquel tiempo, además.↓
+
+Bueno, por la mañana hacía sol. Tampoco era tan raro que hubiera más gente subiendo.
+--
+El presidente del club era un chico llamado Yuji Tanimura…·…·. Tanimura sintió curiosidad y se fijó en ellos.
+--
+
+@8ec6b
+Antes has dicho que te gusta la montaña, {N}. ¿Hasta qué edad piensas seguir subiendo?↓
+
+¿Te ves escalando cuando seas una señora mayor?·{OPC}Seguiré subiendo
+No creo
+Ni idea
+@8ecbb
+¡Muy bien!·
+¡Así se habla, {N}!·
+¡Esa es mi sobrina!·
+Yo también me he jurado subir hasta que me muera. Qué sorpresa. No sabía que tú y yo nos pareciéramos tanto.
+--
+Pues en el grupo que se encontró Tanimura había alguien así, de unos cincuenta años.↓
+
+@8ed29
+Mejor dicho: todos tenían unos cincuenta años. Y había hasta mujeres.↓
+Tanimura se quedó de piedra. «Qué gente más dura», pensó.
+--
+Es normal, ¿no, {N}?↓
+Que suba alguien de cincuenta no es raro. Pero que todos fueran de esa edad… Se preguntó qué clase de grupo sería aquel.↓
+Y además…·…· había otra cosa que lo tenía mosca.
+--
+Le daba la impresión de que eran los mismos a los que habían adelantado la primera vez.<890f> Aunque a aquellos no les había visto la cara, así que no podía estar seguro.
+--
+Era solo una sensación.↓
+Pero a ellos no los había adelantado nadie, así que era imposible.↓
+<b20e50>Y no fue el único. Hubo otro al que también le pareció que se parecían a los de antes.
+--
+Y se lo preguntó a los demás: ¿no eran iguales que los otros?↓
+<8b64>Le contestaron que serían imaginaciones suyas. Como tampoco estaba seguro, se quedó conforme.
+--
+
+@8ee86
+Tanimura no lo veía tan claro, pero procuró no pensar en ello y siguió subiendo.↓
+…·…·…·…·. ¿Cuánto tiempo llevarían así?↓
+Aquella niebla, en vez de despejarse, parecía cada vez más espesa.
+--
+Los chicos subían con el ánimo por los suelos. Y entonces vieron que alguien iba por delante.↓
+(¡Venga ya! ¿Otra vez? ¡Con estos van cinco!)·
+Tanimura chasqueó la lengua.↓
+Porque así era.
+--
+
+@8ef28
+Desde entonces habían adelantado ya cuatro veces a un grupo como aquel.↓
+A Tanimura le daba grima. Quería salir de dudas, pero no se atrevía a mirarles la cara.↓
+Y sus compañeros también empezaban a inquietarse.
+--
+Al principio nadie decía nada, hasta que uno lo soltó: ¿no estamos adelantando todo el rato a los mismos?↓
+Como todos pensaban igual, se pusieron a hablar de ello.
+--
+—Son los mismos, seguro.·
+—Yo llevo un rato pensándolo…·…·
+—Calla, que da escalofríos.·
+<8b3c>Tanimura no abría la boca, así que le preguntaron a él.↓
+¿Tú también lo crees, no?·
+--
+
+@8f017
+—…·…·Imaginaciones vuestras.· ¿Con esta niebla?· Os habréis confundido —contestó Tanimura.↓
+Era el presidente. Si él se ponía nervioso, contagiaría a los demás.
+--
+Por eso dijo aquello.↓
+No es que los convenciera. Pero la verdad es que con esa niebla no veían ni la cara del que tenían al lado.↓
+Podía ser una confusión, sí. Así que se callaron y siguieron adelante.
+--
+Pero…·…· 
+@8f0be
+¡allí estaban otra vez, andando delante de ellos!↓
+
+¡¿Otra vez los mismos?!··
+Aunque intentaban no alcanzarlos, los alcanzaban. ¿Sería que iban demasiado deprisa?·
+¡No, qué va!
+--
+Iban al paso de siempre…·…·, o incluso más despacio.↓
+Y, aun así, los alcanzaban.· Por mucha niebla que hubiera, aquella gente andaba demasiado lenta.· ¡Era como si los estuvieran esperando!
+--
+Subían despacio, muy despacio.· ¡Y cada vez los tenían más cerca!··
+Los chicos se miraban sin atreverse a hablar.↓
+A medida que se acercaban, las figuras se veían mejor.
+--
+También era un grupo de hombres y mujeres. Por más que quisieran convencerse de que eran imaginaciones suyas, la ropa era la misma que la de los otros.↓
+Ya no cabía otra explicación: eran los mismos.
+--
+Se quedaron todos blancos.↓
+
+@8f21e
+Si tú hubieras estado en ese grupo, {N}, ¿qué habrías hecho?·{OPC}Pasar de largo
+Comprobar si eran los mismos
+Dar media vuelta
+@8f257
+Ya veo. Pues también uno de aquellos chicos pensó en comprobarlo.↓
+<4e2a>Se llamaba Eiji Minezaki. Tenía pinta de poca cosa, pero era muy echado para adelante.
+--
+Dijo que hablaría él con aquella gente para salir de dudas. A los demás les pareció bien.↓
+Todos querían saberlo, pero tenían un mal presentimiento y nadie se atrevía a decirles nada.
+--
+Que se ofreciera Minezaki les vino que ni pintado. 
+@8f318
+Se fueron acercando todos. Minezaki se dirigió al hombre que iba a la cabeza del grupo.
+--
+—Perdone. Le parecerá una pregunta rara, pero ¿los ha adelantado alguien antes que nosotros?
+--
+El hombre se volvió despacio.↓
+Tendría unos cincuenta años, como los de antes. Sonreía y parecía buena persona.
+--
+Negó con la cabeza y contestó con amabilidad.<8aa0> Que no.↓
+Los chicos se quedaron tranquilos. Eran imaginaciones suyas.↓
+Recobraron el ánimo y reanudaron la subida.
+--
+<cac0><7910><d330><5709><a13600><b6><be206030><7715><d5><a2><8811><5a><ca03>Pero Tanimura no las tenía todas consigo. Aquel hombre tenía la misma cara que el que había visto antes.↓
+(Es él, seguro. Y a nosotros no nos ha adelantado nadie.· ¿Cómo puede ir por delante?· Es imposible…·…·)
+--
+Aquello le daba escalofríos.↓
+Y pensó que, si seguían subiendo, volverían a encontrárselos delante.
+--
+
+@8f4b6
+Pero no se lo dijo a nadie y siguió subiendo. No quería asustarlos.↓
+Y, al cabo de un rato…·…· 
+@8f4e6
+lo que se temía. Volvieron a aparecer.
+--
+Aquel grupo…·…·↓
+Hasta los que decían que eran imaginaciones se pusieron tensos. Estaban todos a punto de salir corriendo.
+--
+Una de las chicas casi lloraba, y a otro le castañeteaban los dientes.↓
+Al propio Tanimura le temblaban las rodillas. Era un milagro que pudiera andar derecho.
+--
+Intentaron adelantarlos sin mirarlos.↓
+—Oiga…·…·
+A Tanimura se le heló la sangre. Creyó que le hablaban a él.
+--
+<d418><5709><6e18><cac0><7910><a1002a><b6><ca03><e9><c0><e3><5a><d5>Pero era Minezaki, que iba el último.↓
+Quería comprobarlo otra vez y se había dirigido al que encabezaba el grupo.↓
+El hombre levantó la cabeza.<8ac8> Y, al verle la cara, todos respiraron.
+--
+Tendría treinta y tantos años, casi cuarenta.↓
+Minezaki se tranquilizó, pidió disculpas por la confusión y volvió con los demás.↓
+<d9>A Tanimura y a los otros se les quitó un peso de encima. Se sentían tontos por haber temblado así.
+--
+(Si es que es imposible que alguien a quien has adelantado vaya por delante…·…·)·
+Tanimura suspiró de alivio.↓
+¡Pero entonces…!
+<973ce0><a13400><5a><be206030><7715><a2>Miró a Minezaki, que volvía, y se le cortó la respiración.
+--
+Y no solo a él. ¡Todos se quedaron sin habla!↓
+
+Lo miraban fijamente, con cara de espanto.↓
+El que no entendía nada era Minezaki. De repente lo miraban como a un bicho raro.
+--
+Les preguntó qué pasaba.↓
+En vez de contestar, Tanimura le preguntó a él: tu cara…·…·, ¿qué te ha pasado en la cara…·…·?
+--
+<8906>Minezaki no sabía de qué le hablaba.↓
+—¿Qué?· ¿Qué pasa?·
+Se acercó y les tendió la mano. Ellos dieron un respingo y se apartaron.↓
+—Pero ¿qué os pasa?· ¡Estáis muy raros!
+--
+Aquella actitud lo indignó. Y entonces se dio cuenta.↓
+Tenía la mano llena de arrugas.<8801><92><8805> —¡¿Qué… qué es esto?! ¡Mi mano!
+--
+Todos lo miraban sin moverse. Cayó en la cuenta y se tocó la cara.↓
+Se la palpó una y otra vez. Lo que notaba en los dedos no se parecía en nada a su cara de siempre.
+--
+—Eh, eh, ¿qué es esto…·…·?·
+Al reconocer aquel tacto, se hundió.↓
+Era una piel dura, arrugada,↓
+seca y áspera.
+--
+Minezaki se tocaba la cara como un loco, y los demás no podían hacer otra cosa que mirarlo.↓
+Era la cara de un hombre mayor, surcada de arrugas muy hondas.
+--
+Tenía veintidós años, y parecía pasar de los cincuenta.↓
+—Jaja…·…·, jajaja…·…·· ¿Cómo se me ha quedado la cara?· Está toda llena de arrugas…·…·· Jajaja…·…·, jaja…·…·
+Y echó a andar, tambaleándose.
+--
+Los demás lo miraban en silencio. Del miedo, no podían ni moverse.↓
+Y Minezaki seguía envejeciendo.<4a29> Tan deprisa que se veía a simple vista.↓
+La espalda se le iba doblando, y el pelo se le caía a puñados.
+--
+—A·ah…··…··, a·ah…··…··
+Quería decirles algo, pero no se le entendía.↓
+De la boca abierta se le caían los dientes, amarillos. Llorando a lágrima viva, acabó por desplomarse y no volvió a levantarse.
+--
+Tanimura reaccionó y corrió hacia él. Estaba boca abajo. Le dio la vuelta y no quedaba nada de Minezaki. Parecía una momia.↓
+<d8><c0>(¿Cómo ha podido pasar esto…·…·?)
+--
+Lo tendió con cuidado y rezó por él.· Curiosamente, no sentía pena.· Supongo que porque ya no se parecía en nada al Minezaki que conocía.↓
+Tanimura abrió los ojos y fue a ponerse de pie.<880f> Y entonces chillaron las chicas.
+--
+
+@8fac7
+Miró, y aquella gente venía andando hacia ellos. Despacio, muy despacio.↓
+Avanzaban con la mirada perdida, sin ninguna expresión en la cara.
+--
+Tenían ojos de pescado muerto, y no se sabía adónde miraban. Eso daba todavía más miedo.↓
+Tanimura vio al que iba primero y no podía creérselo.↓
+Se había convertido en un joven de veintitantos. Como si le hubiera chupado la vida a Minezaki…·…·
+--
+Era el único que tenía los ojos llenos de vida y andaba con paso firme. Tanimura y los otros pensaron que ahora les tocaba a ellos y quisieron huir.↓
+Pero las piernas no les respondían. No podían moverse ni un centímetro.
+--
+Las chicas temblaban, abrazadas. A Tanimura le chorreaba el sudor por todo el cuerpo. Tenía los labios secos y no le quedaba ni saliva que tragar. ¡Ya los tenían encima!
+--
+(Se acabó·…··…··)
+<973ce0><da><5a><c0><8a28>Tanimura cerró los ojos con fuerza.↓
+<8833>…·…·…·…·. Los pasos cruzaron junto a él y se alejaron. 
+@8fc54
+Abrió los ojos con cuidado y se volvió.
+--
+Seguían su camino hacia la cima, en silencio. Y desaparecieron en la niebla.↓
+<8a64>El último de la fila, seco como una momia, era Minezaki…·…·↓
+
+@8fcab
+Tanimura y los demás bajaron de la montaña como alma que lleva el diablo.
+--
+<d418><5709><a12816><e9><c0><a4><8844><5a><d5>Cuando llegaron al refugio de donde habían salido, era ya noche cerrada.↓
+Se lo contaron al encargado, pero dijo que nunca había oído nada parecido.↓
+Al final se quedaron sin saber qué era aquella gente.
+--
+De Minezaki, el que acabó como una momia, no se supo más. Nadie ha vuelto a verlo.↓
+…·…·…·…·.<9f06><a2><d718><8816> ¿Qué te ha parecido, {N}? ¿A que la montaña es misteriosa?
+--
+Allí tienes la sensación de que puede pasar cualquier cosa. Pero su encanto lo compensa todo.↓
+{N}, un día de estos te vienes con tu tío a la montaña. No te preocupes por nada, que el equipo lo pongo yo.
+--
+¿Qué pasa?·
+Te veo poco convencida…·…·↓
+Ah, ya: después de lo que he contado, te da miedo subir.·
+<d617>Tranquila, mujer. Si a tu tío algo se le da bien, es salir por piernas.↓
+¡Tú corre tanto como yo! ¡Juajajajá!
+--
+
+@8fe0d
+—¡¿Eh?!· ¿Qué has dicho?· A ver, sordo no estoy, pero no doy crédito.· Eso no puede ser, {N}.· ¡Todo el día tirada! Te vas a poner como una bola. …·…·Bueno, tú por ahora no tienes ese problema.
+--
+Pero no es sano.· Con lo joven que eres… ¿Por qué no pruebas el montañismo?· <4a28>¡No hay nada igual!· Es el sueño de todo hombre.· Uy, que tú eres una chica.· Perdona, perdona.· <d718><5a>Pero, ojo, la montaña es temible.· Y misteriosa.· Allí puede pasar cualquier cosa.
+--
+La historia que os voy a contar ocurrió precisamente en la montaña.↓
+El tío Tetsuo siempre igual. Quiere que todo el mundo piense como él.↓
+Y la palabra «delicadeza» no debe de sonarle. Así no hay quien se case con él.
+--
+Pero ahora tenía una cara muy seria. Nunca lo había visto así.↓
+Y empezó a contar su historia de miedo en la montaña.
+--
+
+@8ff50
+—Ya, de compras…·…·· ¿Y qué es lo que compras?· …·…·Bueno, a mí qué me importa.· Pero tendrías que moverte más,· que eres joven.· <d717>¡Ya sé! ¿Y si pruebas el montañismo?· No hace falta que sea una montaña alta. Tú sube.· ¡Es una gozada!
+--
+El aire es puro, y cuando llegas a la cima te sientes de maravilla.· Uf, solo de hablarlo me están entrando ganas de ir.· ¿Qué, {N}? ¿Mañana te va bien?· Aquí detrás hay un monte que nos viene al pelo…·…·
+--
+Ay, ya estamos. Es la mala costumbre del tío Tetsuo.↓
+Se le mete algo en la cabeza y organiza él solo los planes.↓
+Ni se le ocurre pensar si a los demás nos va bien.
+--
+<9f28><a2><d618><5a>—Por cierto, {N},· ¿sabías que en la montaña abundan las historias como estas?· La que os voy a contar pasó en una de ellas.··
+Y, muy serio, empezó a hablar.
+--
+
+@90092
+Ah…·…·, vaya. Entonces no lo puedes entender…·…· Con lo bonita que es la montaña…·…·↓
+<d617>¡Ya sé!·
+Como no has subido nunca, no le conoces el encanto, {N}. Pues lo que tienes que hacer es subir una vez.
+--
+Hazme caso. No te preocupes, que yo te llevo.↓
+¿Qué me dices?·
+Venga, anímate.<d719> En esta época es algo peligroso…·…· A ver, este verano. ¡En las vacaciones de verano subimos juntos!
+--
+Del equipo me encargo yo. Uy, qué ganas tengo.↓
+…·…·A ver, ¿por dónde iba?
+--
+
+@9013e
+Ah, ¿no? Pues eso hay que arreglarlo.
+--
+
+@90154
+Claro. A los cincuenta serías como mi hermana Kazuko. No te veo yo subiendo.↓
+Pues en el grupo que se encontró Tanimura había alguien así, de esa edad.
+--
+
+@90193
+{N}, ¿tú crees que alguien de cincuenta años sube montañas?·
+Montañas altas de verdad, claro.{OPC}Yo creo que sí
+No creo
+@901ca
+Hum…·…·· Bueno, depende de cada uno.↓
+Pero duro es, desde luego. Para el cuerpo y para la cabeza.↓
+Pues en el grupo que se encontró Tanimura había alguien así, de esa edad.
+--
+
+@9020e
+Bueno, depende. Es que para subir montañas hace falta mucho fondo.↓
+No habrá muchos.↓
+Pero alguno hay. En el grupo que se encontró Tanimura había alguien así, de esa edad.
+--
+
+@9025c
+Ya. Supongo que es lo que haría cualquiera.↓
+De hecho, es lo que hicieron ellos. 
+@90276
+No querían tener nada que ver con aquella gente tan siniestra.
+--
+Los adelantaron sin decir palabra, procurando no mirarlos.↓
+Estaban tensísimos. No sabían si les iban a hacer algo.↓
+Les temblaban las piernas de los nervios.
+--
+Al pasar junto a ellos, notaron el aire muy frío a su alrededor. Imaginaciones suyas, claro.↓
+
+@9030b
+Pero no pasó nada. Aquella gente se perdió en la niebla.<8aa0><da> Igual que las otras veces.
+--
+Los chicos respiraron.↓
+Pero todos pensaban lo mismo: que volverían a encontrárselos.<883b> Y que ahora se habían librado, pero la próxima vez igual no tenían tanta suerte.
+--
+Siguieron subiendo sin cruzar una palabra. Los nervios y la angustia los estaban aplastando.↓
+Y el presentimiento se cumplió…·…· 
+@903bd
+Aquella gente apareció otra vez delante de ellos.
+--
+Estaban todos a punto de echarse a llorar del miedo.↓
+Siempre los mismos, una y otra vez, por delante. Y, cuando los adelantaban, no reaccionaban. No les hacían nada. Solo aparecían.
+--
+Pero eso, para ellos, era lo más aterrador.↓
+Empezaron a tener la impresión de que el tiempo se había parado. De que aquello no se acabaría nunca.↓
+<cac0><973ce0><da><c0><5a><ca03>…·…·…·…·. ¿Cuántas veces los habría adelantado ya aquella gente?
+--
+Ya deberían haber llegado a la cima.<770f><4f4468> Pero delante solo había niebla blanca y la cuesta que se escondía en ella…·…·↓
+Subían arrastrando los pies.
+--
+(Estoy más cansado de lo normal. ¿Será por la niebla…·…·?· ¿O porque voy más tenso que otras veces…·…·?)·
+En eso iba pensando Tanimura.
+--
+<8aff><d330><5709><da><c0><5a><d5>…·…·…·…·. …·…·…·…·. …·…·…·…·.{OPC}¿Y qué pasó después?
+Hay algo raro en la historia
+@90553
+¡Vaya, qué lista eres, {N}! Antes he dicho que aquella gente los había adelantado a ELLOS, ¿no? Pues eso es. Sin que se dieran cuenta, ahora los adelantaban a ellos, una vez tras otra.↓
+<a13600><be306030><7715><a2>Y no se habían enterado.
+--
+Sería por el cansancio, o sería cosa de aquella gente…·…· El caso es que los habían adelantado muchas veces sin que lo supieran.↓
+Cada vez que pasaba, Tanimura sentía algo extraño. Pero no sabía qué era.
+--
+Por más vueltas que le daba…·…·↓
+Hasta que cayó en la cuenta. 
+@90621
+Llevaban un buen rato dejándose adelantar por aquella gente.↓
+Y eso que antes eran ellos quienes los adelantaban…·…· Tanimura quiso decírselo a los demás.
+--
+—¡Eh!· ¡Aquí pasa algo raro…·…·! ¡Uaaah!<cac0><973ce0><da><c0><ca03>
+Casi se cae del susto. A sus compañeros les había cambiado la cara.↓
+<890e>Tenían la misma cara que la gente a la que habían estado adelantando.
+--
+Todos eran señores y señoras de unos cincuenta años.↓
+Se miraban unos a otros y gritaban de espanto. Tanimura se tocó la suya. Y ¿qué creéis que encontró?
+--
+En lugar de su piel grasa de siempre, notó una piel seca, como si le hubieran puesto la cara de otro. Y estaba llena de arrugas profundas…·…·↓
+No solo habían envejecido los demás. Él también.
+--
+(¿Cómo hemos acabado así…·…·?)↓
+
+En eso pensaba, atontado, cuando…↓
+aquella gente volvió a alcanzarlos por detrás.
+--
+
+@907a4
+Iban callados, con miedo, procurando no mirarlos al adelantarlos.↓
+Tanimura y los suyos les vieron la cara. «¡!».· No les salía ni la voz.
+--
+Los que los estaban adelantando eran ellos mismos, todavía jóvenes…·…·<8adc><8bdc> …·…·…·…·.<8835><d330><5709><cac0><7910><a12816><b6><d5><5a><e9><c0><a4><8816> ¿A que la montaña es misteriosa, {N}?
+--
+¿Que qué fue de Tanimura y los demás?·
+Sí que lo sé.↓
+Bajaron sanos y salvos. Solo que un poco más tarde de lo previsto.↓
+Hoy siguen yendo a la universidad, tan normales, y por lo visto se lo pasan bien.
+--
+Lo que no se sabe es si el Tanimura que bajó era el de verdad. A lo mejor era otro.↓
+<4a06>Ninguno de ellos volvió a pisar la montaña. Y eso que les gustaba tanto que los tenían por locos.
+--
+<d718>…·…·¿Le cogieron miedo después de aquello, o es que les cambiaron los gustos…·…·?↓
+<d616>Eso no lo sabe nadie. Habría que preguntárselo a Tanimura…·…·
+--
+Bueno, pues ya he terminado.↓
+¿Quién va ahora?·
+{N}…·…·
+--
+
+@9091d
+Dar media vuelta…·…·· Ya veo. Así no volverían a alcanzarlos.↓
+A los chicos se les ocurrió lo mismo.↓
+<b009><e8><770f><4f4468><5a>—…·…·¿Y si nos volvemos?· Seguir subiendo así me da mala espina.
+--
+—Eso, eso.· Vámonos.· Tengo un mal presentimiento.· Si seguimos, va a pasar algo malo —dijeron las dos chicas.↓
+Los otros dos miraban a Tanimura sin decir nada.
+--
+Le dejaban decidir a él, que era el presidente.↓
+Tanimura lo pensó. Si daban la vuelta, llegarían al refugio de noche.↓
+Ya habían hecho más de la mitad del camino.
+--
+Andar de noche es muy peligroso. Podían perderse. Aquella gente no les había hecho nada, y tampoco había pruebas de que fueran los mismos. A Tanimura le pareció mejor seguir.
+--
+Se lo explicó a los demás, que aceptaron de mala gana. Así que decidieron continuar.↓
+<d330><5709><a1002a><e9><c0><e3><5a><d5>Entonces Minezaki, que estaba en cuarto como Tanimura, hizo una propuesta.
+--
+Que hablaran con los que iban delante.↓
+Así sabrían si eran los mismos de antes.↓
+A todos les pareció bien. Si no lo eran, no había por qué volver.
+--
+
+@90b18
+Tanimura se lo contó a los demás: aquel hombre era el mismo de antes.↓
+Y dijo que era mejor dar media vuelta.↓
+Volvieron a quedarse todos blancos.
+--
+<a1002a><c0><a3>—Venga ya…·…·· ¿No te habrás equivocado, Tanimura?· Con esta niebla es fácil confundirse —dijo Minezaki.↓
+Pero a Tanimura aquello le daba tanta grima que decidió volver al refugio de la mañana.
+--
+Además, los otros también estaban inquietos.↓
+Se volvieron para bajar. 
+@90bc3
+Y allí mismo, detrás de ellos, estaba aquella gente.↓
+Los miraban, muy sonrientes.
+--
+—Vaya, vaya, ¿a qué viene ese susto…·…·? —dijo el hombre con voz amable.↓
+Ellos no pudieron ni contestar, del miedo que tenían. El hombre les sonrió.
+--
+—Verán, nos gustaría que nos acompañaran a un sitio…·…·
+Ellos asintieron sin querer.↓
+—Por aquí —dijo.· Y el grupo empezó a bajar despacio por la ladera.
+--
+
+@90c65
+Los siguieron en silencio.· El terreno era cada vez más pedregoso y más empinado. Costaba hasta mantenerse de pie.↓
+Pero aquella gente avanzaba como si nada.
+--
+Y de pronto los perdieron de vista.↓
+Intentaron alcanzarlos a toda prisa.↓
+
+@90cdf
+Un poco más adelante los vieron. Se habían parado y los miraban. Señalaban al suelo.
+--
+Al acercarse vieron que había un precipicio. Señalaban hacia abajo.↓
+Tanimura se asomó…·…· 
+@90d3b
+Allí había algo.↓
+(¿Qué es eso?)
+--
+Se fijó bien y parecía una persona.<8824><932d> Tenía que haberse despeñado. Tanimura miró sobresaltado a aquella gente.↓
+«¡!»<9f44><a2><8840> No quedaba nadie. Habían desaparecido…·…·
+--
+Y la niebla se había despejado…·…·↓
+Bajaron a toda prisa para avisar a la policía.↓
+<4a28><8a28>Esta vez llegaron al refugio sin problemas.↓
+<b12fa0>Resulta que los que habían caído por aquel barranco llevaban meses muertos.
+--
+Más tarde se supo que eran cinco cadáveres, todos de unos cincuenta años.↓
+Los chicos pensaron que aquella gente debían de ser sus espíritus.
+--
+Que se les habían aparecido para que alguien los encontrara.↓
+Yo también lo creo.<4c0619> La montaña es misteriosa. Allí pasan esas cosas. Y para mí eso también forma parte de su encanto.
+--
+<d716>¿Tú no lo ves así, {N}?↓
+
+Bueno, pues ya he terminado. ¿Quién va ahora?
+--
+
+@90ebf
+¡¿Eeeh?! ¿Y eso por qué?·
+¡{N}!·
+Si te gusta la montaña, puedes subir siempre. Has dicho que te gustaba, ¿no?↓
+
+<d619>Uf, no me lo puedo creer. Yo quiero seguir subiendo hasta el fin de mis días.
+--
+Será que cada uno es como es…·…· O que tú eres rara, {N}…·…·<d716><5a> Ahora os digo por qué lo pregunto.↓
+<8a20><4c2800><8833>Porque toda la gente a la que habían adelantado Tanimura y los suyos era mayor.
+--
+Todos tendrían unos cincuenta años. Tanimura pensó que ojalá él pudiera seguir subiendo montañas a esa edad.↓
+Porque a él también lo volvían loco.
+--
+
+@90fb4
+Iban a pasar de largo cuando el primero de la fila se dirigió a ellos.↓
+<8a3c>—Dígame —contestó Tanimura, sonriendo.↓
+Era un hombre con gafas y cara de muy buena persona.
+--
+—Perdonen que los entretenga…·…·· Es que me ha sorprendido ver a un grupo tan joven.· Se me ha escapado.·
+—…·…·Ya.·
+Pues no sé qué tendrá de raro un grupo de universitarios.
+--
+Pero eso dijo él. Y los de detrás asentían.↓
+A Tanimura y los demás tampoco les parecía nada del otro mundo. Más raro era un grupo en el que todos tenían aquella edad.
+--
+—Mírenos a nosotros:· todos viejos.· Y a estos años las cuestas se notan, vaya si se notan.·
+—Jaja…·…·
+Tanimura se rio por compromiso.↓
+No sabía qué contestar.
+--
+
+@91107
+—Bueno, pues nosotros seguimos…·…·<8833>
+Y continuaron la subida.↓
+<d418><5709><da><5a><d5>—¿Y ese señor…·…·?·
+—Qué raro, ¿no?· Los que nos encontramos antes también eran bastante mayores.
+--
+¿Será que hoy hay alguna excursión de jubilados? —dijo una de las chicas.↓
+No sé yo quién iba a organizar una excursión en un sitio así.· Pero Tanimura estaba de acuerdo.
+--
+Ahora que lo pensaba, los anteriores también le habían parecido gente mayor…·…·↓
+Y raro es, desde luego. Encontrarse solo con gente de esa edad allí arriba… Que no era un monte cualquiera.
+--
+<b009><4f4468><5a>Siguieron andando sin decir nada.↓
+Al cabo de un rato, volvieron a verse siluetas en la niebla.↓
+
+@91243
+—Eh, hay alguien más subiendo…·…· —dijo uno de los chicos.
+--
+Todos contuvieron la respiración. Cada vez los tenían más cerca.↓
+Les daba grima. De espaldas, se notaba que era gente mayor.
+--
+Intentaron adelantarlos sin hacer caso.<8a10> Y entonces…↓
+uno de ellos les habló.
+--
+Casi se les para el corazón.↓
+Conocían esa voz.↓
+Se volvieron despacio. Y era lo que se temían.
+--
+Allí estaban los mismos que les habían hablado antes.↓
+<8804>(¿Qué hace aquí esta gente…·…·?)
+Tanimura sintió que se le iba la sangre de la cara.↓
+—Vaya, cómo se nota que son jóvenes. ¡Qué ritmo!
+--
+Era el señor amable de antes, que les hablaba con una gran sonrisa. Nadie pudo contestar.↓
+—¿Qué les pasa?· Parece que hayan visto un fantasma…·…· —dijo al verlos allí parados.
+--
+Tanimura se armó de valor y le preguntó cuándo los habían adelantado.↓
+Y el hombre respondió: —Nosotros no los hemos adelantado.· Son ustedes quienes nos han alcanzado…·…·
+--
+Los chicos no entendían nada.↓
+—Se ve que llevan poco tiempo aquí.· Pues se lo explicaré.· Esto es una «grieta entre dimensiones».·
+—¿Una grieta entre dimensiones?
+--
+
+@9143c
+—Eso es.· Bueno, la llamamos así nosotros.· En la montaña por la que subían se abre de vez en cuando una entrada.· Ustedes la han cruzado por casualidad.· Y han venido a parar aquí.
+--
+—No nos tome el pelo —dijo Tanimura, molesto.↓
+Es que nadie se cree una cosa así de buenas a primeras. El hombre contestó:
+--
+—No les tomo el pelo.· Quizá todavía no puedan entenderlo.· Pero es la verdad.· Ya nos han alcanzado dos veces…·…·· Y eso no puede ser, ¿no?· A menos que nosotros los hubiéramos adelantado…·…·
+--
+—…·…·Ya.·
+—Y no los hemos adelantado.· ¿Verdad?·
+—…·…·No.·
+—Aquí, cuando se sube hasta cierto punto, se vuelve al principio.· Por eso nos han alcanzado otra vez.· ¿Entienden lo que les digo?
+--
+Eso les preguntó.<8adc><d8><c0> ¿Tú lo has entendido, {N}?·{OPC}Sí
+No
+@915a1
+Ah, vale. Pues mejor así…·…·↓
+Porque Tanimura no se enteró muy bien.↓
+Él y los demás pensaron que aquel hombre estaba mal de la cabeza.
+--
+Así que no le hicieron caso y siguieron subiendo.↓
+—¿De qué iba ese tío tan raro…·…·?·
+—No decía más que tonterías.·
+—¿Una grieta entre dimensiones…·…·, era?·
+En eso iban hablando por el camino.
+--
+
+@91626
+Al cabo de un rato, volvieron a alcanzar a unos señores mayores. 
+@9163d
+Era el grupo de aquel hombre.↓
+Se quedaron de piedra. Él, sonriendo, le dijo a Tanimura:
+--
+—¿Lo ven? Ahora ya lo entienden.· Esto es un espacio cerrado.· No hay forma de salir.·
+Tanimura empezó a comprender lo que les había dicho.
+--
+(Estamos encerrados a media montaña. Si llegamos arriba, volvemos a salir por abajo…·…·)
+—¿Y no se puede salir de ninguna manera…·…·? —le preguntó.
+--
+—Si lo supiéramos, no estaríamos aquí.·
+Razón no le faltaba.↓
+—¿Cuánto tiempo llevan?·
+—Pues…· Aquí nunca se pone el sol,· así que no lo sé con exactitud…·…·
+--
+Cuando llegamos teníamos más o menos su edad.<cac3><7901><7902><b14100><7a><5029><af00><a2><b6><9404><5a><ca03><932d>
+A Tanimura se le cayó el mundo encima.↓
+Aquello era como decirles que no saldrían nunca.↓
+—Pero no se apuren.· Aquí ni se pasa hambre ni entra el sueño.
+--
+Solo hay que subir y subir cuanto uno quiera.· ¿Qué más se puede pedir?·
+(¡Ni hablar!· ¿Qué gracia tiene subir si nunca llegas a la cima…·…·?)
+Eso pensó Tanimura.
+--
+Al oírlo, las chicas rompieron a llorar a voz en grito.↓
+Entonces, aquel hombre de cara tan amable dijo:<4a2b> —Jejeje…·…··<b20eb4> Con chicas siempre es más divertido. Hacía mucho que no lo pasábamos bien.
+--
+Tanimura lo miró. Ya no tenía cara de buena persona, sino de demonio.↓
+Supo por instinto que era peligroso.
+--
+El hombre se llevó despacio la mano a la cintura. Y sacó un cuchillo de monte.<9024><8900><91><933c> —La verdad,· encerrado aquí, uno se queda con muy pocas distracciones.<9034>· Como hacer pedazos a quien llora y grita…·…·<91>
+--
+Y le lanzó una cuchillada. —¡Uah!·
+Tanimura la esquivó por los pelos.↓
+—¡Corred!·
+<b009><a14468><e8><770f><a4><5a>Y echaron todos a correr montaña abajo.
+--
+Miraron atrás. Aquellos hombres los perseguían con una cara espantosa, blandiendo los cuchillos. Corrían con toda el alma.↓
+Pero era un camino de monte, lleno de piedras. Allí no se corre como uno quiere.
+--
+Al menor descuido te ibas al suelo. Las correas de la mochila se les clavaban en los hombros y a cada zancada les apretaban más.↓
+Aun así, siguieron huyendo como podían. Miraron atrás y ya no se veía a nadie.
+--
+Pero no dejaron de correr. Tenían miedo de que los alcanzaran en cualquier momento.↓
+Y ese fue su error. 
+@91a36
+¡De pronto, vieron a aquellos hombres venir corriendo de frente!
+--
+Claro, estaban en un espacio cerrado. Habían bajado tanto que salieron por arriba.↓
+Quisieron frenar, pero las piernas ya no les respondían. Resbalaron y cayeron al suelo.
+--
+¡Los tenían encima!··
+¡{N}!·
+¡¿Qué crees que hicieron?!{OPC}Escaparon a toda prisa
+Los atacaron
+Se resignaron
+@91ac8
+Exacto, eso es. Tanimura y los demás se jugaron el todo por el todo y se les echaron encima. 
+@91adf
+Fue visto y no visto. Ellos eran mucho más fuertes y tenían todas las de ganar.↓
+<8840>A sus pies quedaron los cadáveres. Los habían matado a todos a cuchilladas.
+--
+Tanimura tenía en la mano un cuchillo teñido de rojo.↓
+—¿Y ahora qué hacemos? —le preguntó uno de los chicos.↓
+También él tenía la ropa salpicada de sangre.
+--
+—¿Qué vamos a hacer…·…·? Buscar la manera de salir de aquí —contestó Tanimura,<b009><4c4468><5a> y echó a andar cuesta abajo.↓
+Al cabo de un rato, parecía que la niebla se iba despejando. Pensaron que a lo mejor… Y bajaron a paso ligero.
+--
+<d418><5709><4c2800><5a>Consiguieron volver sanos y salvos. No se sabe por qué. Yo creo que fue porque habían matado a aquella gente.↓
+<a10616><e9><c0><a4><8816>…·…·Dicen que Tanimura lo contaba así:· que todavía hoy no puede olvidar lo que se siente al apuñalar a alguien.
+--
+Y sigue subiendo montañas. Después de lo que le pasó, figúrate.↓
+<d718>Pero me da a mí que ya no lo hace por amor a la montaña. Porque, según cuentan, cada día que sube él, desaparece alguien.
+--
+Y los cuerpos nunca se han encontrado. ¿No será que Tanimura…·…·?↓
+<d616>Bueno, a lo mejor le estoy dando demasiadas vueltas.↓
+En fin, {N}, ya he terminado. ¿A quién quieres oír ahora?
+--
+

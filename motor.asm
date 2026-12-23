@@ -68,6 +68,13 @@ org $C069D3
 org $C06B00
   jmp imprH
 
+org $C0419D          ; rollo de creditos: de horizontal a vertical
+  inc
+org $C041AB
+  sta.w $2112
+org $C041AF
+  sta.w $2112
+
 ; ------------------------------------------------ codigo nuevo (hueco de los dibujos verticales)
 org $C04432
 decod:
@@ -771,7 +778,9 @@ imprH:
   bne +
   lda.b #15
   bra .tab
-+ cmp.b #$0a          ; modo celdas de 8 px
++ cmp.b #$0d
+  beq .color
+  cmp.b #$0a          ; modo celdas de 8 px
   bne +
   sta.w !mono
   jmp .lp
@@ -821,6 +830,27 @@ imprH:
   ply
   sep #$20
   jmp .lp
+.color:               ; 0d a5 nn : color/estilo ; 0d a6 nn : ir a nn px
+  lda.b [$b5],y
+  iny
+  cmp.b #$a6
+  bne .col2
+  lda.b [$b5],y
+  iny
+  jsr hasta
+  jmp .lp
+.col2:
+  lda.b [$b5],y
+  iny
+  pha
+  and.b #$03
+  asl : asl
+  ora.b #$20
+  sta.b $82
+  pla
+  lsr : lsr
+  sta.b $83
+  jmp .lp
 .fin:
   sep #$20
   lda.b $89
@@ -851,6 +881,8 @@ imprH:
 .map:
   lda.w !w
   beq .hecho
+  cpx.w #$07c0        ; ultima fila: la mitad inferior va a la fila 0
+  bcs .vuelta
   lda.w !ni
   sta.w $0d5a,x
   sta.w $0d9a,x
@@ -858,6 +890,7 @@ imprH:
   sta.w $0d5b,x
   inc
   sta.w $0d9b,x
+.mm:
   inx
   inx
   inc.w !ni
@@ -866,6 +899,17 @@ imprH:
 .hecho:
   lda.w !ni
   sta.b $8c
+  bra .sale
+.vuelta:
+  lda.w !ni
+  sta.w $0d5a,x
+  sta.w $0d9a-$800,x
+  lda.b $82
+  sta.w $0d5b,x
+  inc
+  sta.w $0d9b-$800,x
+  bra .mm
+.sale:
   plb
   ldx.w #$2b2f
   stx.b $00
@@ -1242,6 +1286,108 @@ limpmap:
 nada:
   tdc
   rts
+; ---------------------------------- rollo de creditos (vertical)
+!RC = $1BC0
+!RT = $1BC1
+!RL = $1BC2
+rollin:
+  stz.w !RC
+  stz.w !RT
+  lda.b #28
+  sta.w !RL
+  jmp $77b6
+rolltg:               ; objetivo += columnas que pedia el original
+  lda.w !RC
+  sec
+  sbc.b $c9
+  and.b #$3f
+  clc
+  adc.w !RT
+  sta.w !RT
+  lda.b $c9
+  sta.w !RC
+  rts
+rollcl:               ; borra filas hasta A (sin incluir)
+  sta.b $e2
+.l:
+  lda.w !RL
+  cmp.b $e2
+  bcs .f
+  inc.w !RL
+  and.b #$1f
+  rep #$20
+  and.w #$00ff
+  xba
+  lsr : lsr
+  tax
+  sep #$20
+  lda.b #32
+  sta.b $e3
+- stz.w $0d5a,x
+  stz.w $0d5b,x
+  inx
+  inx
+  dec.b $e3
+  bne -
+  bra .l
+.f:
+  tdc
+  rts
+rollpr:
+  jsr rolltg
+  lda.w !RT
+  clc
+  adc.b #28
+  jsr rollcl
+  lda.w !RT
+  clc
+  adc.b #26
+  and.b #$1f
+  asl : asl : asl
+  sta.b $8e
+  iny
+  tdc
+  lda.w $03f9
+  tax
+  lda.l ROLLX,x
+  sta.b $8d
+  tdc
+  lda.w $03f9
+  rep #$20
+  asl
+  adc.b [$b1],y
+  phy
+  tay
+  lda.b [$b1],y
+  jsr $6ac5
+  jsr $6c8c
+  jsr $6c8c
+  ply
+  iny
+  iny
+  rts
+rollwt:
+  jsr rolltg
+.l:
+  rep #$20
+  lda.w $0111
+  lsr : lsr : lsr : lsr : lsr : lsr
+  sep #$20
+  pha
+  clc
+  adc.b #32
+  cmp.w !RL
+  beq +
+  bcc +
+  jsr rollcl
+  ldx.w #$2b2f
+  stx.b $00
++ jsr $6c8c
+  pla
+  cmp.w !RT
+  bcc .l
+  tdc
+  rts
 finmotor:
 print "fin motor: ",hex(finmotor)
 print "JP=",hex(glifojp)
@@ -1254,6 +1400,7 @@ org $C029BE
   lda.b #$08
 org $C02B4E
   lda.b #$08
+org $C02258 : dw rollpr, rollwt, rollin
 org $C0221C : dw tecla
 org $C0222A : dw borra8, borra9
 org $C02236 : dw nada, nada
@@ -1267,6 +1414,7 @@ NOMBRES: incbin build/nombres.bin
 TXCAP: incbin build/txcap.bin
 TXFIN: incbin build/txfin.bin
 TXVUE: incbin build/txvue.bin
+ROLLX: incbin build/rollx.bin
 ; ---------------------------------- cabecera
 org $C0FFD5
   db $35
