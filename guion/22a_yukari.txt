@@ -1,0 +1,808 @@
+@e4937
+¿Soy la cuarta?·
+El cuatro…·…·…·…·. En Japón, desde siempre se considera un número de mal agüero.↓
+Lo sabéis, ¿no?·
+Hoy en día igual ya no se le hace tanto caso.↓
+Pero hay bastantes edificios sin piso número cuatro.
+--
+El cuatro se dice «shi», como la muerte, y por eso se evita.↓
+Dicen que en una carretera con muchos accidentes, había gente que protestaba porque sus números eran todos cuatros y por eso había accidentes…·…·↓
+<d70b>Y me toca a mí con un número así…·…·
+--
+¿No os da la sensación de que va a pasar algo?·
+Bueno, yo tengo un amuleto muy potente, así que estaré bien…·…·↓
+Mira, justo. Os cuento algo de adivinación y amuletos.
+--
+<d60a>Esto me pasó cuando trabajaba a tiempo parcial en una tienda de adivinación.↓
+Era justo en pleno bum de la adivinación, sobre todo en la tele y las revistas; la vidente de la tienda donde trabajaba salía en reportajes de la tele, tenía sección en revistas… estaba en todas partes.
+--
+Mother Ange. Os sonará, ¿no?·
+{OPC}Me suena
+No me suena
+Algo me dice ese nombre
+@e4af1
+<d70c>¿No te suena…·…·? Pues creía que salió bastante en los medios.↓
+<d60a>¿Es que no veis la tele ni leéis revistas?
+--
+¿O no os interesa la adivinación?·
+{OPC}Me interesa
+Nada de nada
+Apenas veo la tele
+@e4b5b
+Ya. No conoces a Mother Ange, pero te interesa la adivinación.↓
+A ver…·…·. En aquella época salían sin parar adivinaciones rarísimas de moda, y te fijarías en esas.
+--
+
+@e4bb1
+Adivinación hay de muchos tipos. Aunque pasara el bum, la calle sigue llena de adivinos.↓
+Desde los que leen la fortuna en la calle hasta los horóscopos por ordenador de los recreativos o los rincones de adivinación de las tiendas esotéricas, se ven bastante.
+--
+Y luego hay adivinos que firman con empresas y políticos y cobran millones al mes por consulta; este mundillo es más profundo de lo que parece.
+--
+
+@e4c66
+<5a><4c00ec>Yo trabajaba en una tienda esotérica con ambiente alegre, llena de chicas de instituto.↓
+Una tienda esotérica alegre… suena un poco fuera de lugar.
+--
+Si el noventa por ciento de las clientas eran chicas de tu edad, {N}; gritos y risitas, como en cualquier tienda de chucherías y regalos.↓
+Para ellas sería poco más que moda, ¿no?
+--
+Es verdad que el «trébol de cuatro hojas», símbolo de la suerte, se produce en masa con cultivos seleccionados,↓
+y los llaveros de «pata trasera de conejo» que se venden contra el mal de ojo en realidad usan la pata delantera, solo porque queda más bonita…·…·
+--
+Que no se note ni pizca de misterio, bueno, qué se le va a hacer.↓
+Pero hay cosas peligrosas de comprar por moda por todas partes.↓
+Además, la gente sabe poquísimo de adivinación y brujería.
+--
+Hay quien lleva amuletos o talismanes sin saberlo, y quien pide deseos a símbolos de magia o maldiciones creyendo que dan suerte.↓
+Si es algo como el «trébol de cuatro hojas» o la
+«pata de conejo», no hace daño a nadie, pero bueno.
+--
+En la tienda de Mother Ange también había cosas bastante peligrosas.↓
+<8a28>Por ejemplo…·…·<d9> ¿qué crees que había?·
+{OPC}Piedras de poder
+Muñecos de hechizo
+Ajos y crucifijos
+No sé
+@e4e99
+¿Muñecos de hechizo?·
+Anda, también se puede ver así.↓
+Un hechizo puede ser para bien o para maldecir.↓
+<8874><4eeb>En aquella tienda se vendían muñecos de maldición de papel.
+--
+Como te decía, la dueña, Mother Ange, era vidente de profesión.↓
+Claro, en la tienda tenía su sala de consulta y todos los días venía gente con sus problemas.
+--
+Si la tirada salía bien, no había problema, pero si salía mal… o fatal, menudo drama.↓
+Lloraban, chillaban, montaban escenas, se enfadaban… hasta hubo una que se desmayó del disgusto.
+--
+Mother Ange empezó a vender los muñecos de maldición para que esa gente se desahogara. A quien se agobiaba por la tirada,
+--
+<4bec>“No se desanime.· La tirada es solo una parte de lo posible.· Si se cree desgraciada, la realidad será como dice la tirada.· Lo primero es curarse el corazón”·· le decía, y le recomendaba un muñeco.
+--
+“Escriba en este muñeco el nombre de quien odia y clávele un clavo”·· …·…·Vamos, la maldición de toda la vida.↓
+Pero también se podía quemar o hacer trizas, por lo visto.
+--
+Mother Ange calculaba que, al dañar el muñeco, el cliente se desahogaba.↓
+¿Sabiduría de vidente?·
+<4beb>Los muñecos de Mother Ange, al ser hechos a mano por la vidente, enseguida se convirtieron en lo más vendido de la tienda.
+--
+Creo que las chicas de instituto que se enteraron de boca en boca los pusieron aún más de moda.↓
+Durante un tiempo se veían mucho por la calle grupitos de chicas con muñecos colgados de la mochila.↓
+Eso sí, nunca oí que una maldición funcionara.
+--
+No sé si alegrarse…·…· o entristecerse…·…·. Los muñecos se vendían tanto que Mother Ange sola no daba abasto con los pedidos…·…·↓
+Y me tocó ayudar a hacer muñecos.
+--
+No había más dependientas, así que Mother Ange y yo nos pusimos a hacer muñecos sin parar.↓
+Pensando hasta cuándo duraría la moda de los muñecos, ¿eh?↓
+<4be7><880e>Y un día llegó a la tienda una carta a mi nombre.
+--
+No tenía remitente. Que te llegue una carta así de repente da un vuelco, ¿no?↓
+
+Igual lleva una cuchilla dentro… así que la abrí con miedo.↓
+Por suerte, no había cuchilla, pero…·…·
+--
+¿Qué crees que era la carta?·
+{OPC}Una queja
+Un agradecimiento
+Una carta maldita
+Una carta de amor
+Una carta de fan
+@e525e
+Eso es.
+--
+
+@e5263
+Lo increíble es que la carta estaba llena de agradecimientos.↓
+Por cómo escribía, sería de una chica de instituto. Decía que gracias a un muñeco que hice yo le había funcionado la maldición.
+--
+«Hasta ahora probé muñecos hechos por mí o comprados por correo, y no funcionaban nada.· Pero gracias al muñeco que hizo Yukari, por fin funcionó mi maldición.· Muchísimas gracias…·…·»
+--
+Tres folios así, enrollándose.↓
+<4bec>“¿Qué pasa, Yukari?”·· Mother Ange me miraba preocupada.↓
+Pensaría que era una carta de acoso, ¿no?
+--
+Así que, para tranquilizarla,↓
+
+“No se preocupe.· Es una broma”·· le enseñé la carta.↓
+Lo pensaba de verdad y, aún hoy, creo que aquella primera carta era una broma.
+--
+Porque no concretaba nada.<4beb> Además, todos los muñecos de la tienda se vendían como muñecos de Mother Ange.↓
+Que me llegara a mí una carta de agradecimiento ya era raro. Lo normal era pensar que era una broma de algún conocido.
+--
+Pero no fue la única carta de agradecimiento. Casi todas las cartas que me llegaban a la tienda eran de clientas que habían comprado muñecos, dándome las gracias.
+--
+No como la primera, que parecía broma: cada vez había más que explicaban a quién habían maldecido y qué había pasado, o que ponían su nombre y dirección bien claros.↓
+Sobre todo chicas jóvenes.
+--
+Los motivos eran variados, pero lo más común creo que eran temas de amores.
+--
+Y el resultado de las maldiciones eran problemillas de los que pasan a diario: que el maldecido se resfriaba, se torcía un tobillo o le reñían sus padres; nada de matar a nadie.
+--
+Tampoco creo que las chicas de ahora conozcan bien los rituales de maldición antiguos.↓
+Lo raro es que de quien compró muñecos de Mother Ange no llegaba nada.↓
+Todas las cartas iban a nombre de «Yukari Suzuki».
+--
+¿Cómo distinguían si el muñeco lo había hecho yo o Mother Ange?↓
+
+A simple vista no parecía que hubiera tanta diferencia.
+--
+<4bec><8804>Mientras crecía la fama de mis muñecos, qué pasaría por la cabeza de Mother Ange…·…·↓
+Poco a poco dejó de sonreír.
+--
+Justo había pasado el bum de la adivinación y los medios se iban alejando; eso también la agobiaba.↓
+La mirada se le volvió dura y la fama de sus consultas fue bajando poco a poco.
+--
+Antes notaba hasta cómo me encontraba de salud y de ánimo, y me daba amuletos y consejos sin darle importancia…·…·↓
+Así que entre Mother Ange y yo había una tensión rara.↓
+Pinchazos…·…·, pinchazos…·…·. Su mirada se me clavaba.
+--
+Pinchazos…·…·, pinchazos…·…·. Esto, como dice el refrán de toda la vida…·…·↓
+<d9>¿Cómo era?·
+{OPC}Más vale tarde que nunca
+Estar sobre ascuas
+Cuando el gato no está…
+¿Cómo era…·…·?
+@e56f9
+Eso, «estar sobre ascuas». Qué crack. Mira que lo sabes, {N}.
+--
+
+@e5717
+<4eec>Justo así. Cada vez que llegaba una carta a la tienda, yo estaba sobre ascuas.↓
+¿Debería dejar de hacer muñecos?… lo pensaba cada vez que la mirada envidiosa de la jefa se endurecía.↓
+Y un día…·…·. A nombre de Mother Ange,
+--
+«El otro día compré un muñeco suyo…·…·»·
+llegó una postal que empezaba así.↓
+Haciéndose la tranquila, Mother Ange se metió deprisa con la postal en su cuarto privado del fondo.
+--
+<d9>Uf, a ver si así se calma un poco la cosa…·…·↓
+Lo deseé de verdad. Pero la realidad no es tan bonita.↓
+Desde ese día, Mother Ange casi no se dejó ver.
+--
+La tienda abría, pero ella se pasaba el día encerrada en su cuarto.↓
+<4eec>De vez en cuando se abría la puerta y desde el fondo asomaban unos ojos brillantes.↓
+Y vigilaban cada uno de mis movimientos.
+--
+Cuando me daba cuenta, se escondía y volvía a cerrar la puerta.↓
+<d9>No sé cuántas veces se repitió. Por muy dura que sea yo, me cansé un poco.↓
+Desde que llegué al límite del cansancio…·…·
+--
+<4d2b>me obsesioné con que «¡¡me miran!!», por lo visto.↓
+Sola o en medio de la gente,
+«¡Alguien me mira!»↓
+
+…·…·me parecía, y no estaba tranquila nunca. Veía sombras moverse por el rabillo del ojo…·…·
+--
+En espejos o ventanas, detrás de mí flotaba una silueta oscura…·…·. Notaba una mirada, me volvía y por encima del hombro izquierdo había una cara como una sombra…·…·↓
+Antes, en estos casos, se lo habría consultado a Mother Ange.↓
+Pero no estaba para eso.
+--
+<d8>Empezaba a pensar que ya era hora de dejar el trabajo.↓
+…·…·Aquel día también llegó la hora de cerrar sin problemas. Mother Ange seguía encerrada en su cuarto.
+--
+<8a2e><4d1b>Cerré la tienda como siempre y salí.↓
+Justo al bajar la persiana, sonó algo por la puerta de atrás.↓
+Como una puerta que se abre despacito y se cierra despacito…·…·
+--
+<d8>La puerta de atrás daba a un callejón estrecho. Nada que ver con la calle principal, alegre y con luz: un callejón húmedo que se queda negro en cuanto anochece.↓
+En aquella oscuridad vi de repente algo blanco.<8811> Al principio pensé que era una polilla grande.
+--
+<be502018><7715><4d37>Pero, mirando bien, no era una polilla: era una mujer vestida de blanco.↓
+La mujer de blanco corría como el viento por el callejón oscuro, con un taconeo seco de madera.↓
+La ropa blanca se balanceaba borrosa, como si brillara.
+--
+Parecía de verdad una gran polilla blanca. Seguí a escondidas a la mujer de blanco.↓
+Pero cada vez me sacaba más distancia…·…·<d330><d8><c0><d5> y desapareció, como fundiéndose en la oscuridad.
+--
+Al perderla me di cuenta de que me había metido en un sitio que no conocía.↓
+<dd03><4d3b><5a>Iba por los callejones del centro y ahora estaba en un bosque lleno de árboles enmarañados.↓
+Un bosque tan espeso tan cerca de la ciudad…·…·
+--
+No había ni una farola; no sabía ni dónde estaba.↓
+No me podía mover. Me quedé un rato allí sin saber qué hacer.↓
+Y entonces…·…·<b129f0><9f36><be502020><7715><e2> desde el fondo del bosque se oyó un sonido seco y agudo: toc…·…· toc…·…·
+--
+Salía de la oscuridad, fuerte, flojo. ¿Qué será…·…·?↓
+
+…·…·Te pica, ¿no? Me metí en el bosque oscuro guiándome solo por aquel sonido.↓
+Y en la oscuridad empecé a ver una luz tenue.
+--
+No era luz eléctrica, sino un fuego como de antorcha, temblando.↓
+Paso a paso, al acercarme, se veía qué era.<dd03><a13bcb><c0><e4><5a> A la luz débil y temblorosa, en la oscuridad apareció la mujer vestida de blanco…·…·!·
+Ropa blanca y el pelo revuelto.
+--
+En la cabeza, una corona de hierro con tres velas. A ratos se veía un espejo en el pecho y un peine en la boca.↓
+¡¡Con unas sandalias altas de madera, llevaba sin duda el atuendo del ritual de maldición de medianoche!!·
+<8a1e><da>{OPC}“…·…·…·…·!!”
+“…·…·…·…·?”
+@e5dbf
+¿{N}?·
+¿Qué pasa, te has quedado callada? Ah, ya.↓
+Te has quedado sin palabras. Yo también me quedé allí clavada, como congelada.↓
+Por la sorpresa, sí, pero sobre todo por el miedo.
+--
+<b129a0><dd03><4f3bcb><5a>
+@e5e15
+El rencor terrible de aquella mujer maldiciendo ponía el aire tenso.↓
+Con cada golpe de clavo, algo como un odio me llegaba hasta mí.↓
+Sin darme cuenta, me toqué el bolsillo del pecho.
+--
+Ahí llevaba un amuleto.<4c00ec> …·…·Uno que me había regalado Mother Ange.
+--
+“Yukari…·…·.· Veo la sombra de una desgracia en tu futuro cercano.· Hay indicios de que la envidia, el rencor, el odio y demás sentimientos negativos de la gente irán hacia ti.· Así que lleva este amuleto.· Seguro que te protege…·…·”
+--
+…·…·Eso me dijo entonces. Yo me fiaba muchísimo de sus tiradas.↓
+Lo llevaba siempre encima.<d9> La mujer clavando, y yo mirándola conteniendo la respiración…·…·…·…·↓
+No sé cuánto rato estuve así…·…·
+--
+De repente noté que el amuleto que tenía en la mano estaba caliente. No quemaba, era como… calorcito.↓
+Me extrañó y abrí la mano despacio…·…·<890f><be503020><7715><4f37db> y por la bolsita de tela del amuleto salía una luz, flojita.
+--
+Sentí que me protegía. Y a la vez entendí, aunque de forma vaga, que esa era la desgracia de la que hablaba Mother Ange.↓
+Y entonces cambió el viento.<d9> Sin darme cuenta, a mi espalda soplaba un viento agradable.
+--
+Creo que gracias a ese viento y al amuleto…·…·, aquel rencor que antes casi me ahogaba desapareció de mi alrededor.↓
+<8868><691f1f1f2000200001><5b1f1f1f2000201070><7701><7709><7a><931e><8a1e>Y una luz cálida lo iluminó todo un instante.
+--
+…·…·Claro, la luz salía de mi amuleto.<930a><9001><9403><c0><af00><4d2b><691f1f1f0020200001><5b1f1f1f0020201070><7701><7709><7a><91><6a00000030><5c00000018><5a> Con esa luz, la mujer que maldecía se volvió hacia mí, sobresaltada.↓
+La mujer que se volvió…·…·. Era una cara que no conocía de nada. Bueno.↓
+Si acaso, los ojos me sonaban.
+--
+Aunque los tuviera abiertos de miedo, esos ojos no podía confundirlos.↓
+Los ojos brillantes que siempre me vigilaban.<9041> Eran sin duda los ojos de Mother Ange.·<91>↓
+
+<a136ec><be403020><7715><e4>…·…·Me sorprende a mí misma.
+--
+Hasta entonces nunca le había visto la cara de verdad a Mother Ange.↓
+Siempre iba muy maquillada y con un velo fino tapándole la cara.↓
+Siempre le miraba solo los ojos, vaya…·…·
+--
+<a12b00><c0><e2>Al volverse y verme, creo que lo entendió todo.↓
+En sus ojos muy abiertos se le notó de golpe que se rendía. Y cayó de rodillas y se quedó quieta.↓
+¿Me acerco…·…·?·
+…·…·Cuando lo pensé.
+--
+<9f35><be503030><7715><a2><883b>El cuerpo de Mother Ange se deshizo en una niebla fina y saltó por los aires.↓
+Una niebla verde oscura…·…·. Como esporas de moho volando.↓
+Nada agradable, vamos. Bueno, solo fue un instante.
+--
+El viento despejó la niebla enseguida…·…·<d8><c0><4eeb> y solo quedaron el muñeco al que dedicaba su odio y unos cuantos clavos largos…·…·↓
+En el muñeco estaba escrito mi nombre. Era de los de la tienda, claro.
+--
+Yo no sé distinguirlos…·…·. ¿Quién haría el muñeco de aquel día?↓
+Yo…·…·. O la propia Mother Ange…·…·↓
+<b12fa0><4c060a>Ahora ya lo puedo decir…·…·
+--
+Creo que Mother Ange, como vidente, tenía muchísimo poder espiritual.↓
+Muchísimo más que yo. Entonces, ¿por qué sus muñecos no funcionaban…·…·?·
+Pues…·…·
+--
+Creo que porque su poder y el mío eran de tipos distintos. Para que lo entiendas:↓
+Yo soy de las que sacan hacia fuera, aunque sea un poquito, su voluntad o su fuerza. Ella, con su enorme poder, era de las que captan: el corazón de los demás, lo que dicen las cartas, los cambios sutiles en el ambiente.
+--
+Ella no se dio ni cuenta, por lo visto…·…·↓
+Eso de que lo que menos ves es a ti misma, justo es esto.↓
+Pero el destino es irónico, ¿eh? El amuleto de Mother Ange me protegió, como dijo ella…·…·
+--
+¿Y si no me hubiera dado el amuleto…·…·?·
+¿Y si no me hubiera leído el futuro…·…·?↓
+
+O mejor, ¿y si hubiera sabido que la desgracia de mi futuro era ella…·…·?↓
+
+Igual yo ahora no estaría aquí.
+--
+“Tengo que darle las gracias a este amuleto…·…·”·· Y Yukari saca una bolsita de tela del bolsillo del pantalón.↓
+<4c00db>Está muy descosida, pero seguro que dentro está el amuleto que le dio Mother Ange.
+--
+“¿Qué? {N}, qué manera de mirar.·
+¿Lo quieres?”··{OPC}Lo quiero
+No lo quiero
+@e658d
+<4c060a>“¡¿Qué dices…·…·?!”·· Qué mala Yukari. No soy tan cría como para querer lo de los demás.↓
+“Si no lo quieres, mejor.· Además, no te lo puedo enseñar”·· “¿Por qué…·…·?”
+--
+“¿No lo sabes? Si miras dentro de un amuleto, deja de funcionar”·· Anda…·…·, no lo sabía.↓
+“Bueno, pues aquí acaba mi historia…·…·”·· Y cuando Yukari iba a guardar la bolsita en el bolsillo…·…·!!
+--
+<8a1e><59980401><4c0020><5a><8811>¡Por un descosido de la bolsita se cayó algo como un trocito de piedra!↓
+
+“¡Ah…·…·!”··<d9> Yukari lo recogió corriendo y lo volvió a meter en la bolsa.↓
+Y encima la envolvió en un pañuelo…·…·
+--
+<4c060c>“No pasa nada, ¿verdad?· Ha sido un momento, no pasa nada…·…·”·· Murmurando, como para convencerse a sí misma, Yukari se lo guarda en el bolsillo.
+--
+Y respira hondo y, con voz tranquila, dice:↓
+<d70a>“Aquí acaba mi historia.· ¿Pasamos a la siguiente?”··
+@e6705
+Ah, pues mejor, así es más rápido.
+--
+
+@e6711
+Vaya respuesta. ¿Te suena?·
+¿O no?↓
+
+¿Cuál?·
+{OPC}Me suena
+No me suena
+No sé, pero algo me dice ese nombre
+@e674e
+<d70d>¡Que…·…·!·
+¡Que te aclares, te digo!↓
+
+<d60a>…·…·Bah, da igual. Sigo con la historia.
+--
+
+@e677c
+Pues dilo desde el principio. Bueno, vale.↓
+Si te suena, mejor, así es más rápido…·…·
+--
+
+@e67a0
+Haberlo dicho desde el principio…·…·. Pensarías que te iba a reñir. Pero ya…·…·
+--
+
+@e67c5
+¡¿Queeé?! Mentira. Seguro que a ti te interesa la adivinación, {N}.↓
+Si lo pienso yo, no falla.{OPC}Bueno, sí me interesa
+De verdad que no
+@e67fd
+<d70b>Anda. Si te interesa. Ya veo…·…·↓
+Te da corte haber dicho que no conoces a Mother Ange aunque te interese la adivinación, ¿a que sí?↓
+
+Tonta, eso da igual.
+--
+En aquella época lo que estaba de moda eran los adivinos rarísimos.↓
+Es normal que te fijaras en esos y no en las tiradas clásicas de Mother Ange.
+--
+
+@e688d
+<5a>Ah, vale. Pues no tiene sentido contarla.↓
+¿Pasamos a la siguiente?·
+Mi historia, otro día.
+--
+
+@e68b3
+¿Ah, sí?·
+Qué rara eres. Bueno, da igual. Escucha la historia.
+--
+
+@e68d0
+<4f060a>¡Eso…·…·!·
+Las piedras de poder, lo típico de los amuletos, si te equivocas pueden ser peligrosísimas.↓
+{N}, buen olfato.
+--
+Pero si lo sabes, ¿tú también tienes piedras de poder?·
+@e692c
+{OPC}Tengo
+No tengo
+@e6936
+Lo sabía. Todas las chicas tienen una o dos.
+--
+
+@e694e
+<8874>Se suele pensar que las piedras de poder son una moda reciente, pero su historia es antiquísima.↓
+Desde la Antigüedad, las piedras preciosas se apreciaban como amuletos. Los diamantes o los rubíes son piedras de poder de lujo de toda la vida.
+--
+Casi siempre se usaban contra el veneno o para calmar el ánimo…·…·↓
+<da>Suena precioso, ¿no? Pero mi tienda no era una joyería.↓
+Así que joyas caras no teníamos.
+--
+Pero en piedras de poder, no nos ganaba ninguna tienda.↓
+El rincón de piedras ocupaba media tienda y siempre había piedras de todos los colores.
+--
+<4ef5><8865>En el centro de ese rincón, bien a la vista, había una piedra azul del tamaño de un huevo de avestruz.↓
+“Esta piedra aleja el mal y atrae la suerte; es como el dios protector de la tienda”·· …·…·Eso decía Mother Ange.
+--
+Creo que fue mi primer día de trabajo. Entonces…·…·↓
+noté algo como un miedo difuso hacia aquella piedra.↓
+Era todavía algo confuso, no sabía explicarlo con palabras…·…·
+--
+<4bec>Como te decía, la dueña, Mother Ange, era vidente de profesión.↓
+Claro, en la tienda tenía su sala de consulta y todos los días venía gente con sus problemas.
+--
+…·…·Bueno, la gente sin problemas, contenta con su vida, no suele recurrir a adivinos ni hechizos.↓
+<a13800><be502020><7715><e2>Y dicen que donde se junta gente con pensamientos negativos, se acumula sola la energía negativa.
+--
+Hay que tener cuidado con esos sitios. Si estás donde se ha acumulado energía negativa, se te pega aunque no tengas nada que ver.↓
+…·…·A ver.<9f11><c0><e2> Por ejemplo, el váter de esta casa.
+--
+Está lejos de la casa principal y encima la luz es floja y triste.↓
+No tiene ninguna historia, pero si una noche {N} se levanta al baño y↓
+
+«Qué oscuro, qué mal rollo…·…·»·
+piensa, por ejemplo.
+--
+Pues ese «mal rollo» se queda en el váter como energía negativa.↓
+Poquita todavía. Pero cada vez que entra alguien,↓
+
+«Da como cosa»·
+…·…·o
+«Hay algo raro»
+--
+<9f36><be402018><7715><e2>…·…·piensa eso, y en nada se forma en el váter un remolino enorme de energía negativa.↓
+Como «Dios los cría y ellos se juntan». La energía negativa atrae malos pensamientos y espíritus malos.
+--
+Que el váter se convierta en un sitio de fantasmas es cuestión de tiempo. Pero si buscas la causa, llegas al «mal rollo» que pensó {N} de pasada…·…·↓
+Para que lo entiendas, más o menos así.<d8><c0> Vuelvo a lo de la tienda…·…·
+--
+Cuando se acercaba la hora de cerrar, por toda la tienda flotaban como trocitos de energía.↓
+Como cosas que se olvidaban los clientes. Pero lo raro es que a la mañana siguiente ya no se veían.
+--
+<4ef5>Mother Ange seguramente pensaba al verlo que la piedra los purificaba, ¿no?↓
+
+Yo también sabía que no era una piedra normal. Y que no era una piedra dañina…·…·↓
+Aun así, el miedo que sentí al principio no se me quitaba.
+--
+Aquella sensación confusa, que no tenía ni palabras ni forma…·…·↓
+Por fin llegó el día en que se hizo realidad.<d9> Aquel día…·…·↓
+desde por la mañana tenía un dolor de cabeza muy fuerte. Me daba mala espina… lo pensaba todo el rato.
+--
+<4ef5>Y la piedra no se me iba de la cabeza. Como si se estuviera oscureciendo…·…·…·…·↓
+Eso me parecía. Entre tarea y tarea, intentaba vigilarla.↓
+<d9>Pero no pasaba nada y el tiempo iba pasando.
+--
+Y cuando ya casi era hora de cerrar…·…·. ¡Crac…·…·!↓
+
+<5036><be403030><7715><a2><8a14><4bf6><5a><7a>sonó, y la piedra se partió en dos. Se volvió negra y por el corte echaba algo como humo negruzco.↓
+Ese humo negro fue llenando toda la tienda…·…·
+--
+No se veía nada y encima olía fatal…·…·↓
+No podía más y salí corriendo de allí.↓
+A esa tienda ya no vuelvo…·…·. …·…·Pensando eso.<b12fa0><a1060a><c0><e4> Aquella piedra…·…·
+--
+Creo que era lapislázuli…·…·. Aquello no era↓
+
+«una piedra que aleja el mal y atrae la suerte»·
+…·…·sino
+«una piedra que absorbe lo malo»·
+--
+Absorbió todo lo malo que podía de la tienda…·…·…·…·↓
+Y al final llegó al límite y se partió. Sería muchísimo…·…·↓
+Y entre todo lo malo, claro, estaría el miedo que yo sentía.
+--
+Aunque yo creo que fue una tontería de sentimiento…·…·. ¿Qué tal, {N}?↓
+
+¿Has visto que las piedras de poder no son amuletos para todo?↓
+
+Si hasta una profesional como Mother Ange se equivocó así.
+--
+Hay que llevar la piedra que te va, según para qué la quieres. Yo dejé aquel trabajo.↓
+La tienda sigue abierta, pero no parece que vaya muy bien.↓
+Yo no me acercaría. Que se te puede pegar algo raro.
+--
+Aquella tienda ahora es un nido de espíritus malos y malos pensamientos. Seguro que pronto pasa algo…·…·↓
+…·…·Bueno, aquí acaba mi historia. Vamos con la siguiente.
+--
+
+@e7191
+¿Eh?·
+¿No tienes?·
+{N}, eso es rarito entre las chicas de ahora, ¿no?↓
+
+¿Ni siquiera quieres una?·
+{OPC}Sí que quiero
+Ni siquiera eso
+@e71ca
+O sea, que sí quieres. Ya. No sabías cuál elegir, ¿no?↓
+Claro, hay muchos tipos de piedras…·…·. Pero hay que elegirlas con cuidado.↓
+<d70d>¡Siempre cógela en la mano antes de comprarla!
+--
+¡Si en la mano te da mala sensación, no la compres!·
+¿Entendido?↓
+
+<d60a><5a>…·…·Aunque, bueno. Con esta historia igual te dan un poco de miedo las piedras…·…·
+--
+
+@e7265
+Ya. Pues puedo contarla tranquila.
+--
+
+@e7278
+<4f060a>El crucifijo, vale, pero…·…·. ¿Ajos?·
+{N}…·…·↓
+¿Contestas en serio?·
+Si quieres ajos, ve a la frutería o al súper. Además…·…·
+--
+Si te dan miedo los vampiros, ¿no deberías llevar también una estaca?↓
+
+Me refería a las piedras de poder. ¡Lo típico de cualquier tienda esotérica! ¿Qué?
+--
+{N}, ¿tú tienes piedras de poder?·
+@e732d
+<4f060a>¿No sabes…·…·?·
+Pues te doy una pista. Brillan, hay de muchos colores…·…·↓
+Por decir algunos nombres…·…·. Cuarzo rosa…·…·. Ojo de tigre…·…·↓
+Cristal de roca…·…·. Y… lapislázuli…·…·…·…·
+--
+¿Ya?·
+{OPC}Ya lo sé
+No lo sé
+@e73a4
+Ya lo sabes. Pues dilo.{OPC}Piedras de poder
+Cartas del tarot
+Sigo sin saberlo
+@e73ca
+<d70b>¡Exacto!·
+Piedras de poder. Por fin.↓
+¿Y bien?·
+<d60a><5a>{N}, ¿tú tienes piedras de poder?·
+@e73fc
+¿Sigues sin saberlo?·
+Qué remedio. Te lo digo.↓
+Son…·…·. Piedras de poder. Si con esas pistas no lo sabes, es que no tienes ninguna, {N}. ¿El qué?
+--
+¡Las piedras de poder, claro!·
+¿Qué?·
+¿Tienes?·
+
+@e7458
+¿Cartas del tarot…·…·?·
+Ay, {N}. ¡¿Qué dices?!↓
+
+Tarot también vendíamos, pero…·…·. Cristal de roca o lapislázuli, eso son piedras de poder.
+--
+Si con esas pistas no lo sabes, no tendrás piedras de poder.↓
+¿Qué, {N}?·
+¿Tienes?·
+@e74d3
+¡¿Que sigues sin saberlo?!·
+¡¿Me estás tomando el pelo?!↓
+
+Porque es así. Que si lo sé, que si no lo sé…·…·↓
+Mira, se acabó. Mi historia termina aquí.
+--
+Si quieres saber cómo sigue, estudia un poco de adivinación y amuletos.↓
+Sin lo básico, no te enteras. Hala, vamos con la siguiente.
+--
+
+@e7548
+¿Una queja?·
+Entonces no me habría agobiado.↓
+A las quejas contestas cualquier cosa y listo. Lo que me llegó fue una carta de amor apasionada.
+--
+
+@e758c
+<4c060a>Una carta maldita…·…·. Se pusieron de moda cuando iba a primaria.↓
+La de «si recibes esta carta, en una semana escribe la misma a cinco personas…·…·».↓
+Y si la cortas tú, te pasan desgracias, decían.
+--
+También había cadenas de cartas o cartas de la suerte…·…·↓
+Si tú las conoces, {N}, es que siguen de moda.
+--
+<8a32>…·…·¿Y tú escribiste?·
+¿El qué…·…·?·
+La carta maldita.{OPC}Escribí
+No escribí
+Nunca me llegó
+@e7652
+¿Nunca te llegó?·
+Pues qué suerte, ¿no?↓
+
+A mí… me llegaron un montón, creo. Eso sí, todas las corté yo. Atenta, {N}.
+--
+Si te llega una carta maldita, no la escribas.↓
+…·…·Huy, que me voy. Hablaba de la carta que me llegó.↓
+Es que oír «carta maldita», qué nostalgia, y se me fue…·…·
+--
+<4c00e7>Lo que me llegó, por desgracia, no era una carta maldita.
+--
+<b17478>
+@e76fc
+Anda, ¿escribiste? ¿No pensarías que te iban a pasar desgracias de verdad?↓
+
+Esas cosas no se creen…·…·. Es perder el tiempo.↓
+Creerte eso y escribir las cartas ya es una desgracia.
+--
+Tener valor para no escribirlas es mucho mejor. Yo creo…·…·↓
+<d70b><5a>…·…·…·…·Bueno, me ha quedado muy bonito. En realidad me daba pereza, y ya.↓
+Soy muy vaga para escribir. Cómo iba a escribir eso.
+--
+…·…·Huy, que me voy. Hablaba de la carta que me llegó.↓
+Es que oír «carta maldita», qué nostalgia, y se me fue…·…·↓
+<4c00e7>Lo que me llegó, por desgracia, no era una carta maldita.
+--
+<b17478>
+@e77f4
+¿No escribiste?·
+{N}…·…·…·…·. Eso es gravísimo.↓
+A quien corta la cadena le pasan desgracias…·…·{OPC}¿Y qué hago…·…·?
+Eso es mentira
+@e782a
+“Eso es mentira”·· Lo dije aguantándome la risa como pude.↓
+Yukari se cree lo de las cartas malditas. Con lo que parecía de las que se ríen de eso…·…·. Pues es mona y todo.
+--
+<d70b><5a>“Mentira…·…·.· Ojalá”·· Yukari lo dijo con un brillo raro en los ojos.↓
+<884c>“¡¿Y-Yukari…·…·?!”··<4b12> “No, {N}…·…·.· Las tradiciones de siempre hay que respetarlas…·…·”·· Ese es Yasuaki.
+--
+¿Qué pasa aquí?·
+<4c0900>Todos me miran con los ojos brillantes…·…·↓
+“{N}…·…·.· Has cortado la cadena, ¿no?”
+--
+“Que {N} haga algo así…·…·.· Qué cosa más terrible”·· Las miradas de todos se me echan encima y, como un ratón ante el gato, no puedo ni apartar la vista.↓
+¡¿Tan malo es cortar una carta maldita?!
+--
+<4c0618>Y el tío Tetsuo levanta un cuchillo enorme…·…·↓
+“¡¡Desgracia para quien corta la cadena…·…·!!”·· Lo último que vi fue…·…·↓
+mi cara desencajada de miedo, reflejada en el cuchillo pulido como un espejo…·…·…·…·
+--
+
+@e79c7
+“¿Y qué hago…·…·?”·· Pensé que era una broma y no la escribí, pero…·…·↓
+¡¿Era grave de verdad…·…·?!↓
+
+<d70b><5a>“Ay, {N}, no te asustes tanto.· Que es broma”·· …·…·¡¿Qué?!
+--
+<4c0900>“¡Juajajá! {N}.· Esas cosas no hay que creérselas”↓
+“Eso, no hace falta escribirlas.· Jaja”·· ¿Os estabais riendo de mí?
+--
+“Venga, no pongas morros.· Es que oír «carta maldita», qué nostalgia, y me ha dado por gastarte una broma”·· Ay, qué malos…·…·↓
+“…·…·Pero mejor que sea broma, ¿no?· Así no te pasan desgracias”·· E-eso…·…·
+--
+también es verdad…·…·…·…·<4c060a> “¡Bien, {N} ya está de mejor humor, así que sigo con la historia.· Lo que me llegó, por desgracia, no era una carta maldita…·…·”
+--
+<b17478><4c00e7>
+@e7b0e
+Eso. La carta era una carta de amor apasionada.
+--
+
+@e7b24
+<d9>«Déjeme llamarla hermana mayor Yukari…·…·»·
+Empezaba así, creo.↓
+La remitente era una chica más o menos de tu edad, {N}. Me vio en la tienda y se enamoró a primera vista.
+--
+No sé por qué, siempre he tenido éxito con las chicas.↓
+…·…·Bueno, eso da igual.<4eeb> Por lo visto aquella chica le había puesto mi nombre a un muñeco de maldición que compró en la tienda y lo mimaba.
+--
+Lo usaría como muñeca para vestir, ¿no?·
+Pero, jugando con la muñeca, por lo visto fue perdiendo la frontera entre su imaginación y la realidad.↓
+<4be7>«Siempre sueño con mi hermana Yukari…·…·.· Siempre la miro…·…·»
+--
+Me llegaban fajos de cartas así. ¡Y todos los días…·…·!↓
+
+Si yo fuera famosa, como una ídolo, vale.↓
+…·…·Pero bueno. Si me quiere y me admira, tampoco sienta mal.
+--
+Además, estas cosas suelen ser un capricho pasajero…·…·. Pensé que se le pasaría y no le hice caso.↓
+Y entonces…·…·<d9><8800> no sé desde cuándo, a mi alrededor empezaron a pasar accidentes raros… o gamberradas.↓
+Chinchetas en los zapatos de Mother Ange…·…·
+--
+Le robaban los libros a una clienta habitual…·…· …·…·Como…·…·↓
+gamberradas de crío, ¿no?·
+Pero cada vez iban a más.↓
+Y al final alguien salió herido.
+--
+<be502020><7715><4d38>Fue otra clienta habitual: volviendo de la tienda, la empujaron escaleras abajo.↓
+Lo increíble vino después. La carta del día siguiente contaba el accidente con todo detalle. Y encima,
+--
+<d8><c0><4ee7>«La empujé yo.· Es que estuvo hablando con mi hermana Yukari cinco minutos y treinta y dos segundos…·…·»↓
+
+ponía, tal cual. Ahí ya me asusté de verdad…·…·↓
+Le escribí mi primera y última carta.
+--
+«No puedo aceptar sus sentimientos.·
+Ya tengo a alguien en mi corazón»↓
+
+…·…·Eso le puse. Y las cartas, con lo pesadas que eran, se cortaron de golpe.
+--
+<8a3c><d9>¿Se habrá rendido…·…·?·
+{OPC}Creo que se rindió
+Creo que no se rindió
+@e7e69
+<4f060a>“Seguro que se rindió”·· Lo dije animada. Es que Yukari parecía muy cansada…·…·↓
+<d70b>“…·…·Ojalá…·…·…·…·”·· Yukari sonrió sin fuerzas.
+--
+
+@e7eb6
+<d60a><5a>Igual son imaginaciones, pero tiene mala cara…·…·↓
+“¿Yukari…·…·?”·· Y justo al hablarle…·…·!!·
+<8906>«¡¡Es mi hermana Yukari…·…·!!»↓
+
+La voz furiosa de una chica me retumbó en la cabeza. ¡¿Qué ha sido eso…·…·?!↓
+
+…·…·…·…·¿Será la chica de la historia de Yukari?
+--
+“Bueno, aquí acaba mi historia”··<9f36><be503018><7715><e2> Yukari se calla, y detrás de ella me parece ver la sombra de una chica; me da un poco de miedo…·…·↓
+Serán imaginaciones mías…·…·
+--
+“¿Qué pasa? {N}, vamos con la siguiente”·· …·…·Sí.↓
+Seguro que así cambia el ambiente. Bueno, ahora…·…·…·…·
+--
+
+@e7fa7
+<4f060c>“¿No será que no se ha rendido…·…·?”··<d70c> “¿Tú también lo crees,
+{N}?”·· Y Yukari se queda pensando sola.
+--
+
+@e7fdf
+Una carta de fan, se podría decir…·…·
+--
+
+@e7ff1
+<4f060a>¡¿Eh?!·
+¿Era así?·
+Me parece que no, ¿no?
+--
+
+@e800b
+<d70c>Venga…·…·, ese. Estar sobre… ¿cáscaras…·…·? No, ¿sobre ascos…·…·?↓
+
+Tampoco…·…·.{OPC}¿Sobre ascuas?
+¿Cuál será?
+@e804a
+<d60a>¡¿Eh?!·
+¿Sobre ascuas…·…·?·
+…·…·¡¡Ese!!↓
+
+¡Qué crack, {N}!·
+Mira que lo sabes.
+--
+<5a><da>
+@e8079
+<4f060a>Eso, cuando el gato no está…·…·…·…·. …·…·Oye, {N}.↓
+¿Qué dices? ¡Nada que ver!·
+Que no…·…·
+--
+
+@e80ad
+<d60a>¿Tú tampoco lo sabes, {N}?·
+¿Cómo era…·…·? ¿Cómo se decía…·…·?↓
+<d70c><5a>¡Ay! ¡No me lo saco de la cabeza!·
+Hasta que no me acuerde, no puedo seguir.↓
+Lo siento, pero ¿pasamos a la siguiente?
+--
+
+@e8102
+¿Qué pasa, esa cara de pasmo? ¡Ah, ya sé!↓
+{N}, no conoces el ritual de maldición de medianoche. Creo que es la forma de maldecir más famosa…·…·↓
+A la hora en que hasta las plantas duermen…·…·. Ante un árbol sagrado viejo, se clavan clavos en un muñeco con la forma de quien odias.
+--
+Lo típico es de paja, pero puede ser de papel o de madera.↓
+Y se hace siete noches sin que te vea nadie…·…·. …·…·Más o menos así es el ritual, a grandes rasgos.↓
+<4ecb>El atuendo de aquella mujer era de los de verdad, completito.
+--
+Alguien tan en serio no se ve fácilmente. Yo era la primera vez que lo veía.↓
+Daba un poco de miedo. …·…·No.↓
+Mejor dicho, daba muchísimo miedo…·…·
+--
+Me quedé allí clavada, como congelada.
+--
+<b129a0><dd03><4d3b><5a>
+@e8235
+Lo quiero…·…·. Lo quiero muchísimo.↓
+<4c060c>“A ver…·…·.· Si me lo pide mi querida {N}…·…·”·· ¿Si se lo pido…·…·?↓
+
+¿Me lo dará…·…·?
+--
+“Yukari.· Yo…·…·…·…·”··<d70a> “Mejor no.· Esto no te lo doy.· Es mi amuleto querido”·· Y Yukari se guarda la bolsita en el bolsillo.↓
+Y sonríe…·…·
+--
+<d60b><5a>“Venga, ¿pasamos a la siguiente?”·· …·…·¡Hala!↓
+
+¡Yukari no pensaba dármelo desde el principio y me ha hecho ilusionarme!↓
+
+¡Paso!·
+Vamos rápido a la siguiente.
+--
+

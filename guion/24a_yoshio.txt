@@ -1,0 +1,1072 @@
+@eaf8f
+Vaya historias, ¿eh? Escuchando me he acordado de una cosa rara.↓
+Jo, con lo que no quería acordarme. ¿Que por qué?
+--
+Mmm…·…·. {N}, ¿a ti te gusta el colegio?·
+{OPC}Me gusta
+No me gusta
+Ni fu ni fa
+@eafe3
+Ah, ¿sí? A mí también.↓
+
+@eaff2
+<d704>…·…·¡¿Qué es esa cara?!·
+¡Que no te miento, en serio!↓
+Estudiar es un rollo, pero están los amigos. Así que ir al cole no me molesta tanto.
+--
+<d602><5a>Bueno, no me molestaba, se supone…·…·↓
+A mi clase llegó una nueva. Una chica con el pelo largo y liso, muy blanquita, con unos ojazos.↓
+Y con vestido… bueno, sí, fea no era.
+--
+Cuando la trajo el profe, toda la clase se puso a cuchichear.↓
+<8a78><a13ab4><a4><8838>“Soy Akane Sonobe”· Hasta la voz al presentarse era como de dibujos animados.↓
+Tengo un amigo, Eto. Ese me daba palmadas en el hombro.
+--
+“Toma ya.· Es guapísima”·· y cosas así. Yo me reí de él a lo bestia.↓
+Las chicas de pelo largo no me molan. Parecen blandengues, de las que lloran por nada.↓
+Ella enseguida se hizo amiga de todos.
+--
+Su padre era científico y, para seguir sus pasos, iba a un cole privado.↓
+Y claro, era empollona. Además, en las carreras ganaba de calle, y cantaba bien.↓
+Y era maja, encima.
+--
+Siempre sonriendo. Cuando el de turno pasaba de cuidar los peces de colores de la clase, los cuidaba ella.↓
+“No pasa nada.· Me gusta hacerlo”·· y tal.↓
+Y no parecía que se hiciera la chula ni la buenecita.
+--
+Por cierto, como no le llegaban las zapatillas del cole, llevaba las de su cole de antes.↓
+En el nuestro, los chicos las llevan azules y las chicas rojas. Y ella, la única, blancas, que se notaban un montón.↓
+Normalmente, a alguien así le harían bullying.
+--
+A Sonobe no le pasó. Nunca había visto a nadie así.↓
+<8a78><4c0602>¿Sabes qué pensaba yo de Akane Sonobe?·
+{OPC}Que escondía algo
+Que en el fondo te gustaba
+@eb28d
+<2e800c><d704>¡No digas tonterías!·
+¿Cómo me va a gustar una tía así?↓
+Las chicas de mi edad no me molan. Son unas crías.↓
+Chillan por idols tontos y siempre van en grupito a buscar pelea con los chicos.
+--
+Si salimos al patio en el recreo con las zapatillas del cole, no hay que montar tanto pollo.↓
+Lo sueltan en la asamblea del final del día. ¿A ellas qué les importa?↓
+<d602><5a>Ah… bueno, eso tú también, {N}.
+--
+Tú tienes la cabeza de primero de primaria. Bueno, lo de Sonobe.↓
+
+@eb367
+<a13a00><a2><8837>Le gustaron los peces de la clase y dijo que los cuidaba ella. Rara, ¿eh?
+--
+Pero para nosotros, chollo. Pensé que le encantaban los peces.↓
+Pero una mañana llegué al cole y la pecera estaba rota. Los peces, todos tirados por el suelo.
+--
+…·…·Todos rajados por la tripa. Eso no es ningún accidente.↓
+Sonobe se echó a llorar nada más verlo.↓
+<4eb4>“Qué crueldad…·…·.·Cuánto os habrá dolido.· Pobrecitos…·…·”↓
+Con unos lagrimones saliéndole de esos ojazos.
+--
+Sacó un pañuelo blanquísimo y envolvió los peces.↓
+Tocando los peces muertos con las manos, flipé. Qué asco, ¿no?↓
+El profe dijo que se habría colado un gato callejero. A lo mejor.
+--
+Pero ¿los gatos rajan a los peces por la tripa?
+<4c00e4>Y otra cosa rara: con los cristales de la pecera había también un espejito roto.↓
+De los que llevan las chicas, pequeñito, que solo cabe la cara. ¿Qué haría ahí?
+--
+…·…·…·…·Bah, da igual.<8a1e><a15c00><a2><8811> La cosa no se quedó ahí.↓
+En mi cole tenemos animales en el patio. En una jaula de tela metálica enorme, como una pajarera.↓
+Conejos, codornices, patos, y pajaritos.<d8> Qué cutre.
+--
+Si fueran caballos o elefantes, los cuidaba yo. Porque molan.↓
+Aquel día me quedé hasta tarde jugando al fútbol con Eto y los demás en el patio.↓
+Cuando me iba, al otro lado del patio, medio a oscuras, se oyó un aleteo.
+--
+Fui a ver qué era.↓
+Y allí había alguien. Una figura pequeñísima, delante de la jaula.↓
+<4d5c>“¡Tú, no te muevas
+de ahí!”·· Grité y salí corriendo a toda leche.
+--
+Se volvió de golpe… y era…·…·…·…· Akane Sonobe.<8a1e><4eb4><883e> Con los ojos llorosos.↓
+“Los pajaritos… los pajaritos…·…·”·· decía.↓
+Miré y en la jaula no estaban los pájaros, que siempre están piando.
+--
+…·…·…·…·Bueno, parecía que no estaban.·Porque estaban en el suelo…·…·↓
+Los pajaritos estaban todos tirados, sin moverse. Muertos.↓
+Sonobe se puso a llorar a moco tendido.
+--
+Eto, que venía detrás de mí, no sabía qué hacer. Si dejarla o consolarla, supongo.↓
+Pero yo… vi una cosa rara.<a13600><be402020><7715><4d00> La que lloraba tenía plumón metido en las uñas.
+--
+Esas plumitas suaves que llevan los plumíferos.↓
+{N}, ¿sabes de qué parte del pájaro son?·
+{OPC}Del pecho
+De las patas
+De la coronilla
+@eb74e
+Mira qué lista.↓
+
+@eb758
+Pero ¿qué hacían en las uñas de Sonobe?·
+Me pareció raro, pero a una chica llorando no le vas a preguntar eso.↓
+Y ahí se quedó.
+--
+<8a1e><a15ca9><c0><4f0000>Al día siguiente, el lío padre. Pusieron un plástico en la jaula, con un profe delante.↓
+En la formación, el director dijo que no le diéramos importancia, pero cómo no. Las chicas, en grupito, lloriqueando.
+--
+<4c00b4>Pensé que Sonobe lloraría. Pero estaba con cara de aguantarse algo, mirando al suelo.↓
+<d9>Al final ese día nos mandaron a casa después de las clases de la mañana. Ya habíamos comido y sin estudiar, chollazo.
+--
+Nos dijeron que nos quedáramos en casa, pero bah. Dejé la mochila y me fui a jugar.↓
+Que era tiempo libre. Si no juegas, lo pierdes.{OPC}Te entiendo, pero…·…·
+No digas tonterías
+@eb89c
+¿A que sí?·
+
+@eb8a1
+Y volviendo por la tarde, vi a Akane Sonobe.↓
+<8802><4eb4>Que vayamos por ahí Eto y yo, vale, pero ¿la formalita de Sonobe?·
+Llevaba un perro marrón, enorme.
+--
+Pensé que lo paseaba, pero iba derecha al cole. Y tenía una cara que daba miedo.↓
+No me atreví a llamarla y la seguí. Sonobe, sin volverse, entró derecha por la puerta del cole.
+--
+Sí, con el perro.↓
+La seguí y se puso delante de la jaula, todavía con el plástico.↓
+Dentro tenían que quedar los conejos vivos. Y Sonobe levantó el plástico y abrió la puerta.
+--
+<4c5ca9>Casi a la vez, el perro se metió de un salto. Se oyeron unos gruñidos tremendos y algo revolviéndose.↓
+El plástico se sacudía. Desde donde estaba yo no veía qué pasaba.
+--
+¡Pero la cara de Sonobe, levantando el plástico y mirando dentro…·…·!↓
+
+<4c2f00>Con el perro ladrando y revolviéndose dentro, ella miraba ¡y se reía!↓
+De repente le saltó sangre a la cara. Y ella sin limpiarse, quieta, mirando.
+--
+Parecía… contentísima.↓
+<4c00c7>Al rato, cuando la jaula quedó en silencio, salió el perro. El pelo del pecho a la tripa había cambiado a negro.↓
+Sería sangre, digo yo. Del susto, al echarme atrás, la pifié y le di una patada a una lata del suelo.
+--
+<a12b00><a2><884d>“¡¿Quién?!”· La cara que se volvió, con los ojos inyectados en sangre, parecía de otra persona.↓
+Al verme, se quedó quieta.↓
+“……·Lo has visto…·…·…·…·”·· Los ojos brillantes se le cerraron como una raya.
+--
+Y entonces Sonobe levantó una mano, recta. Hacia mí, recta.↓
+<4c00c7>¡Guau!·
+El perro que tenía al lado salió corriendo.↓
+Con babas con sangre, venía a por mí.
+--
+¡¡Chungo!!·
+Me di la vuelta y corrí.↓
+Detrás venían los ladridos. Corro bien, pero a un perro no le gana nadie.↓
+Cuando casi llegaba a la puerta del cole, me dieron un tirón fuerte del faldón de la camiseta.
+--
+<a13400><be406040><7715><4d00>“¡Aaah!”· Perdí el equilibrio y me caí.↓
+Del golpe me di en la cabeza contra el suelo. Chungo, me mata… pensé, y me desmayé.↓
+
+@ebc08
+…·…·…·…·Cuando me desperté, un poli me estaba mirando.
+--
+“¿Pero cómo te duermes aquí?· Vete a casa”·· “¿¡Qué!?”·· Me levanté de un salto.↓
+Ya era de noche y en el patio a oscuras solo estábamos los dos. Dijo que estaba durmiendo solo.
+--
+El poli se rio de mí y en casa mi madre me echó la bronca. Menudo día.↓
+Pero… no lo soñé.<a13400><be402020><7715><a2><883e> La prueba: tenía la camiseta rota por la espalda.↓
+Pero ¿por qué no me hice daño?
+--
+Unos colmillos enormes, tremendos. A mí me habría comido sin problema…·…·↓
+Al día siguiente no quería ir al cole. No quería ver a Sonobe, y seguro que habría otro lío…·…·
+--
+Pues me equivoqué del todo.<a15ca9><c0><4f0000> Delante de la jaula con el plástico no había nadie.↓
+“{A}, entra en clase ya”·· Cuando me di cuenta, el profe me miraba con cara de mala leche.
+--
+Seguro que los profes sabían que habían matado a los conejos.↓
+Por eso no nos dejaban acercarnos a la jaula. Con el plástico, de lejos no se veía qué había dentro.↓
+Qué guarros.
+--
+<4c00da>Y, al acabar las clases, Sonobe se me acercó. Me dio un paquetito y sonrió.↓
+“Lo he hecho en clase de cocina.· Cómetelo…·…·”·· Se me heló la espalda.↓
+No sé por qué, pero si esta me daba algo, seguro que era algo malo.
+--
+Igual era veneno. O un objeto maldito.↓
+<8a1e><d9>{N}, {N}, ¿tú qué harías?·
+{OPC}Cogerlo y comerlo
+Cogerlo y dárselo a otro
+No cogerlo
+@ebe69
+…·…·…·…·Ya.·Menos mal, no soy el único.↓
+Yo hice eso. Me llevé a Eto a la salida de emergencia.↓
+<890e><4eda>Le dije que lo había hecho Sonobe y lo cogió encantado.
+--
+“¡Chollazo! Que aproveche”·· Abrió el paquete y era un bizcocho en un molde de papel.↓
+Eto le pegó un bocado.·“¡Qué bueno! Está buenísimo, en serio…·…·”·· Y se calló de golpe.
+--
+“Ugh…·…·”·· Con la boca llena de bizcocho, me miraba con los ojos que se le salían.↓
+“¡Gfff!”· Al principio pensé que se había atragantado.↓
+
+@ebf4c
+¡Pero Eto escupió trozos de bizcocho con sangre, rojísima!
+--
+“¡Aaaah!”· La sangre caía a chorros al suelo.↓
+Pegué un salto atrás. Entre los dedos con los que se tapaba la boca seguía goteando sangre.↓
+Parecía que se le iba a salir toda la sangre del cuerpo.
+--
+“Ugh…·…· ugh…·…·”·· Eto cayó de rodillas, tambaleándose.↓
+Entonces, detrás de mí, alguien ahogó un grito. Me volví y era Akane Sonobe.↓
+<4c00b4>Con los ojazos todavía más abiertos.
+--
+Lo pillé. ¡Sonobe quería que me comiera yo el bizcocho envenenado!↓
+
+¡Porque sabía su secreto! ¡Porque sabía que Sonobe era una bruja!↓
+
+Al pensarlo, me subió desde la tripa una rabia tremenda.
+--
+“¡Sonobe, serás…·…·!”·· “¡N-no es eso!”·· Sonobe gritó y echó a correr.↓
+¿Cómo que «no es eso»?·¡¡Qué cara más dura!!↓
+
+<4c2100>Sonobe subía escaleras y más escaleras. Y corría que se las pelaba.
+--
+La seguí a tope, pero me dejó atrás enseguida. Cuando llegué al cuarto piso, ya no la veía.↓
+Pero hoy la pillaba. ¡Tenía que acabar con esa bruja!
+--
+Adónde había ido, más o menos lo sabía.<d8> O el pasillo largo, o la escalera a la azotea; no había más.↓
+¿Adónde crees que fue la bruja?·
+{OPC}La escalera
+El pasillo
+@ec14b
+Eso pensé yo. Así que subí la escalera.↓
+
+@ec15d
+<8a78>La puerta de la azotea estaba abierta.<5027><a2><8843> En la otra punta vi una zapatilla tirada, solo una.↓
+{N}, ¿te acuerdas de qué color eran las zapatillas de Sonobe?·
+{OPC}Rojas
+Azules
+Blancas
+@ec1b1
+Eso. La zapatilla tirada también era blanca.↓
+
+@ec1c6
+<4c00e5>Fui corriendo. La zapatilla estaba justo en el borde de la azotea. No será que Sonobe, huyendo de mí, se cayó…·…·?
+--
+Me agaché e intenté mirar al suelo desde el borde.↓
+Poco a poco… poco a poco… avanzando.↓
+El viento que subía me daba en toda la cara. Me parecía que iba a ver a Sonobe tirada abajo.
+--
+<d9>Pero… ¿y si no estaba?·¿Y si había desaparecido en el aire, sin dejar rastro?↓
+
+¡¿O si estaba de pie abajo mirándome con una sonrisita?!·
+Pensándolo, me dio mal rollo.
+--
+Aun así, me armé de valor y miré.<8a1e><5037><be402020><7715><4d00> Abajo… …·…·…·…·no había nadie.↓
+<890a><931e><8805>¡Y en ese momento alguien me empujó por la espalda!↓
+
+“¡Aaaaah!”· Casi me caigo.
+--
+Me agarré como pude al borde de cemento y aguanté.↓
+El suelo de abajo se veía moverse. Me mareé un poco.↓
+Cuando me di cuenta, Sonobe estaba detrás.
+--
+<9f2f><c0><4d00>Con una sonrisita de mala.↓
+“Qué pena, no te has caído”·· Una voz pegajosa, asquerosa.↓
+“El bizcocho también creía que te lo comerías tú.· Qué duro de pelar eres”
+--
+“¿Qué?”· Le pregunté.↓
+Ya pensaba que podía ser una bruja, pero que Sonobe dijera eso no me lo creía.↓
+“Jijiji… ¿quieres que te salve?··Pídeme que no te mate”·· Sonobe me miraba con cara de burla.
+--
+<d8>{N}, ¿tú qué harías?·
+{OPC}Pedirle que me salve
+Ni loca se lo pido
+@ec41b
+{N}, qué tonta. ¿Para qué te pones chula ahí?↓
+Si te salvas ahora, luego te vengas. Jo, qué cría eres.↓
+Yo se lo pedí, tal cual: “Sálvame, por favor”.
+--
+<4c27b4>Sonobe se rio contenta, enseñando las encías. Nada mona.↓
+“Pídelo mejor.· Sálveme, por favor,·señorita Sonobe… así”·· ……Qué rabia me dio.
+--
+Pero decidí que no me moría sin pegarle a esta tía.↓
+“Sálveme, por favor… señorita… Sonobe”↓
+Sonobe me miró de cerca con los ojos como platos. Unos ojos brillantes como aceite, que se le entrecerraron.
+--
+Se pasó la lengua roja por los labios.<8a1e><4c2f00> Y entonces sonrió de oreja a oreja y dijo:↓
+“¡Ni,·de,·co-ña!”<890a><931e> Con el pie de la zapatilla me dio una patada en la espalda.
+--
+Me quedé sin aire y lo vi todo rojo.<9f34><be406040><7715><a2><8818> ¡Me quería tirar a patadas!↓
+
+Sonobe me dio patadas una y otra vez. Dolía a lo bestia. Creí que me había roto la columna.
+--
+Las manos sudadas se me escurrían poco a poco del cemento.↓
+Si me soltaba, me tiraba en un segundo. ¡Que me mataba de verdad!↓
+
+Así que aproveché cuando echó el pie atrás y me solté yo.
+--
+Y cerré el puño y lo lancé por encima del hombro.↓
+<a127b4><c0><a4><890a>“¡Aaah!”· Sonó un golpe sordo y se me durmió el brazo.↓
+Le di en toda la tripa. Se agarraba la tripa, tambaleándose.
+--
+¡Ahora!<931e>
+Me aparté rodando del borde.↓
+Y al hacerlo, saqué el pie. Sonobe tropezó con mi pie.
+--
+<d8><cd00><880f><9308><8a60>“¡¡Aaaaaah!!”·<9330><8906><ce> Sonobe perdió el equilibrio y salió por el borde.↓
+Y cayó de cabeza.<c801><5706><4c2b00><5a> Al darse la vuelta, me miró a los ojos.↓
+Parecía que decía algo.
+--
+Dejé de verla y, al momento…·…·↓
+
+@ec6fc
+se oyó un crujido abajo.↓
+“¡Aaah!”· “¡Se ha caído alguien!”· Todo el mundo gritando.↓
+Pero yo estaba atontado, sin poder moverme.
+--
+<a10602><a4><883e>…·…·Al final, ¿qué me diría Sonobe?·
+Eso no me lo saco de la cabeza.↓
+Creo que Sonobe sí era una bruja. Y como iba a morir, me echó una maldición, digo yo.
+--
+Que me mataría seguro, o algo así.↓
+¿Que por qué me preocupa?↓
+
+<d703>…·…·Es que a Sonobe se la llevó la ambulancia y nunca más se supo. El profe dice que su familia se mudó.
+--
+Así que igual está viva y me tiene fichado desde lejos.↓
+<d602><5a>Por eso lo he contado. Si no soy el único que sabe quién es, no irá solo a por mí.
+--
+Lo siento por vosotros, pero yo también quiero vivir. Me quedan un montón de cosas guays por hacer.↓
+Se acabó la historia. Perdonad, no me lo tengáis en cuenta.
+--
+<8a1e>
+@ec85a
+La historia de Yoshio terminó.↓
+…·…·Qué tontería. ¿Quién se va a creer lo de una bruja?↓
+
+Por eso digo que Yoshio es un crío. Querer asustarnos con esto.
+--
+Se me ha cortado el rollo, vamos con la siguiente.<4c0800> …·…·En ese momento, me fijé en que el fusuma estaba abierto.↓
+Ay, ¿cuándo?·
+Al ir a cerrarlo, vi que al otro lado había algo.↓
+<5502b80000><a13839><be402020><7715><a2><8835><8906>Algo que brilla… ¿eso son…·…·…·…· ojos?
+--
+Me pareció que unos ojos llenos de odio miraban la habitación. ¿No será la chica, la tal Sonobe?↓
+
+…·…·No, qué va.<930f> Eso es un cuento de Yoshio.↓
+Además, ¿cómo iba a entrar en la casa sin que nadie se diera cuenta?
+--
+Quiero creerlo, pero se me pone la piel de gallina.<d378><d478><5709><da><c0><d5><5a> Tranquila, no pasa nada.↓
+Si vuelvo a mirar, veré que han sido imaginaciones. Pero ya no podía mirar hacia allí.
+--
+Sigamos. Son imaginaciones, no pasa nada.↓
+<4f0603>…·…·…·…·Yoshio me miró de reojo, desde abajo, y sonrió.
+--
+<2e0121>
+@ec9f1
+{N}, ¿no tienes orgullo?·
+Yo no pienso arrastrarme delante de quien me quiere matar.↓
+Así que le dije:·“No me da la gana”<a60460>.·Sonobe me miró de cerca con los ojos como platos.
+--
+Unos ojos brillantes como aceite, que se le entrecerraron. Se pasó la lengua roja por los labios.↓
+<8a1e><4d2f>Y entonces sonrió de oreja a oreja y dijo:↓
+“¡Pues muérete!”··<890a> Con el pie de la zapatilla me dio una patada en la espalda.
+--
+Me quedé sin aire y lo vi todo rojo.<9f34><be406040><7715><a2><8818> ¡Me quería tirar a patadas!↓
+
+Sonobe me dio patadas una y otra vez. Dolía a lo bestia. Creí que me había roto la columna.
+--
+Las manos sudadas se me escurrían poco a poco del cemento.↓
+Si me soltaba, me tiraba en un segundo. ¡Que me mataba de verdad!↓
+
+Así que aproveché cuando echó el pie atrás y me solté yo.
+--
+Y cerré el puño y lo lancé por encima del hombro.↓
+<a127b4><c0><4f0000>“¡Aaah!”· Sonó un golpe sordo y se me durmió el brazo.↓
+Le di en toda la tripa. Se agarraba la tripa, tambaleándose.
+--
+¡Ahora!<931e>
+Me aparté rodando del borde.↓
+Sin quitarle ojo. Los pies de Sonobe, tambaleándose, tropezaron con un saliente del cemento.
+--
+<d8>“¡Ah!”·<cd00><880f><9305><8a60>“¡¡Aaaaaah!!”·<ce><9330> Sonobe perdió el equilibrio y salió por el borde.↓
+<c801><5706><d9><5a>Dejé de verla y, al momento,<882d> se oyó un crujido abajo.
+--
+
+@ecc4a
+“¡Aaah!”· “¡Se ha caído alguien!”· Todo el mundo gritando.↓
+Pero yo estaba atontado, sin poder moverme.↓
+<4c0603>…·…·¿Yo?··
+No, los profes no me pillaron y nadie me dijo nada.
+--
+Pero creo que Sonobe sí era una bruja.↓
+¿Que por qué?··
+…·…·Porque desde entonces me persigue su maldición.↓
+Y se calló, mirando al suelo. ¿Qué querrá decir con que le persigue?
+--
+<a10900><4d00>Iba a preguntarle cuando se oyó un grito desgarrador.<880f><933c><882d><931e> …·…·Y luego, como algo pesado estampándose contra el suelo.↓
+Tras un instante de silencio helado, nos levantamos.<8804> El tío Tetsuo ya tiene la mano en el fusuma.
+--
+<4c0603>“¡No hace falta que vayáis!”· Retumbó la voz aguda de Yoshio.↓
+Sentado, mordiéndose el labio, mirando al suelo. A lo mejor está a punto de llorar.↓
+“…·…·No vayáis”··<4c0900> “No podemos quedarnos así.· Puede ser un accidente”
+--
+Lo dijo Yasuaki, como riñéndole. Y salió detrás del tío Tetsuo.↓
+Un poco después, Yukari y los demás. Yo también, claro.↓
+Con Yasuaki no me da miedo.
+--
+<d8>El jardín enorme estaba a oscuras, adonde no llega la luz de la casa. Pero no hay nadie.↓
+Ni nadie tirado, ni la mujer que gritó, ni rastro.↓
+No era un sueño. Oímos el grito y algo caer, seguro…·…·
+--
+…·…·…·…·Un momento.·¿Caer desde dónde?↓
+
+La casa es de las de antes, con el tejado alto, pero no sonaría así al caer.↓
+Y, además, ¿cómo se sube…·…·?
+--
+<4e00>“Ya os lo dije”·· Murmuró Yoshio, que estaba detrás sin que me diera cuenta.↓
+“Me persigue la maldición de Sonobe.· Desde entonces oigo esto todas las noches.· Una y otra vez”·· “Y-Yoshio……”
+--
+Yoshio tenía una cara triste que no le había visto nunca.↓
+“Solo lo oía yo.· Mamá tampoco lo oía.· Y hoy, justo hoy, lo oís todos… ¿Estará enfadada Sonobe porque lo he contado?”↓
+<d9>Lo dijo como hablando solo y entró en la casa, cabizbajo.
+--
+Fuimos detrás, sin pensar.↓
+Al entrar en casa,<5034><be402020><7715><4d00> sonó otra vez el grito desgarrador a nuestra espalda.<880f><933c><882d><931e><8804> Y otra vez algo pesado estampándose contra el suelo.
+--
+Me paré y Yoshio me soltó, con una voz cortante que me sobresaltó:↓
+<4e00>“No mires.· Si te vuelves y ves algo,
+a ti también te puede perseguir, {N}”·· Eso no me lo creo.
+--
+Pero…·…·…·…·.·“Vamos.· Volvamos a la habitación a oír la siguiente historia”·· Sobre la voz de Yoshio, otro grito.<880f><933c><882d><931e><8804> Le sigue un golpe sordo, pesado.··…·…·…·…·Mejor hacer lo que dice Yoshio.
+--
+<da>Volvimos a la habitación sin decir nada. Si nos metemos en las historias, igual dejamos de oírlo……
+--
+
+@ed06d
+¡¿Eh?!·
+{N}, ¿lo dices en serio?↓
+
+Que las zapatillas de Sonobe eran blancas, te lo he dicho. Eran blancas.↓
+<de02><4c00e5><5a>……Y aun así, la zapatilla tirada era azul. No era de Sonobe.
+--
+Me pareció raro e iba a acercarme, y de repente detrás sonó un portazo tremendo.·<8827>↓
+
+<a127b4><a4><8800>Miré y Sonobe estaba delante de la puerta cerrada. Con una sonrisa siniestra.
+--
+“Por fin solos… {A}”·· Se me heló todo.↓
+Creía que la había acorralado y la acorralada era yo. Sonobe tenía en la mano otro bizcocho igual.
+--
+<a136da><be406040><7715><4f0000>“Cómete esto, {A}.· Lo he hecho con todo mi cariño para ti”·· “¡Que no lo quiero!”·· Le grité.↓
+Con lo que le acababa de pasar a Eto, ¿cómo me lo iba a comer?
+--
+Pero Sonobe se acercaba con el bizcocho.↓
+<a12b00><c0><4d00>“No digas eso… venga”·· La voz era empalagosa, pero los ojos me fulminaban.↓
+¿Me iba a hacer comer el bizcocho envenenado a la fuerza?
+--
+Sonobe se acercaba y acercaba. Yo iba retrocediendo y me acorraló en el borde.↓
+Si me echaba más atrás, me caía. ¿Me la juego y la empujo para escapar?
+--
+Justo al pensarlo, alguien me agarró del pie.↓
+<9f34><be406040><7715><a2><884d>“Có·me·te·el·biz·co·cho… {A}…·…·”·· Asomado por el borde, agarrándome la pierna… estaba Eto.↓
+Con la cara azulada y la boca chorreando sangre todavía.
+--
+Por la pared del colegio, desde una ventana del primer piso, subía un rastro de sangre pegajosa.↓
+“¡Aaaaah!”· Grité y le di una patada a Eto.↓
+De los dedos de Eto, al soltarme, salió volando un líquido como agua.
+--
+Creí que se caía. Pero la parte de abajo de su cuerpo estaba pegada a la pared y no se movía ni un pelo.↓
+El líquido también lo tenía en la pierna. Al tocarlo, viscoso, pegajoso, hacía hilos.
+--
+Por esta cosa pegajosa no se cae. Con esto habrá trepado por la pared.↓
+Los ojos, como tapados por un plástico blanco, miraban a todos lados. Tiene la misma cara, ¡pero este no es el Eto que yo conozco!
+--
+Al pensarlo, me puse a temblar. Y en ese segundo, Eto se me echó encima.↓
+Unos brazos blandurrios, como caramelo derretido, me rodearon.↓
+<a12b00><c0><9404><4d00>“Venga, ríndete……”·· Delante tenía los ojos brillantes de Sonobe.
+--
+Me intentaba meter el bizcocho a la fuerza entre los dientes, que apretaba a muerte.↓
+Y entonces…·…·…·…·<8a78><933c><a10613><a4><8813> “Pfff”·· De repente, Yasuaki se echó a reír.↓
+“Yoshio, cuánta tele ves.· Eso salió en «Historias de miedo del colegio», el mes pasado.· Lo viste, ¿no?”
+--
+Yoshio, cortado a mitad, mira a Yasuaki sin entender nada.↓
+“No, no, que yo soy del oficio.· Colarme algo de la tele no funciona”· Yasuaki sonríe.↓
+……Ah, claro.<4b02> El tonto de Yoshio contaba una historia de miedo de la tele como si le hubiera pasado a él.
+--
+Pero, si lo pillan, no sirve de nada. Mira que es corto.↓
+Yoshio pone morros.↓
+<d704><5a>“Qué rollo.· Si lo sabías, haberte callado hasta el final”
+--
+Lo paga con Yasuaki. Pero qué crío.↓
+<4c0900>“Venga, perdona.· Anímate y escuchamos la siguiente”· Qué bueno es Yasuaki, hasta con el tonto de Yoshio.
+--
+“……Jo”·<8a78> Yoshio se vuelve a sentar estirando las piernas.↓
+Y al hacerlo, me roza el brazo con la mano. Algo viscoso.
+--
+<9f38><be402020><7715><a2><8804>Y lo vi claramente. De la mano de Yoshio salía un líquido viscoso y transparente.↓
+Me miro el brazo y sí, tengo algo como líquido. ¿Qué será esto?↓
+
+Siendo Yoshio, seguro que ha merendado y no se ha lavado las manos.
+--
+Pero un líquido viscoso y transparente…·…·?↓
+
+<a10612><c0><4f0000>“{N},
+¿qué pasa?”· Yasuaki me mira.↓
+“N-nada.· No pasa naaada”·<d378><d478><5709><da> Eso, sigamos rápido.↓
+Seguro que me estoy rayando…·…·…·…· creo.
+--
+
+@ed68e
+¿Azules?·
+{N}, ya está bien, ¿eh?↓
+
+¿Me estás escuchando?·
+Las zapatillas de Sonobe eran {T}blan·{T}cas,·{T}te·{T}digo.↓
+Y la que estaba tirada también era blanca.↓
+
+@ed6d5
+Sí, eso pensé yo. Así que fui por el pasillo.↓
+<4d58>Los del cuarto piso ya se habían ido. Había un montón de aulas vacías.↓
+Seguro que la bruja estaba escondida en alguna.
+--
+No hay otro sitio donde esconderse. ¿A que no, {N}?·
+{OPC}Es verdad
+No tiene por qué
+@ed744
+¿A que sí, a que sí?·
+Así que fui a entrar en el aula más cercana.↓
+<8821>Al tocar la puerta, sonó un estruendo.↓
+¡El cristal de la mitad de arriba de la puerta se rompió y me cayó encima!
+--
+<d8>“¡Aaah!”· Pegué un salto atrás.↓
+Una fracción de segundo después, el cristal cayó al suelo delante de mí y se hizo añicos. Un poco más y me pilla.
+--
+Pero, sin el cristal, se veía dentro sin abrir.↓
+<8803><4d3a>Sonobe no estaba. ¿En otra aula?↓
+
+<8821><933c><8803><d8>…·…·Lo estaba pensando cuando en un aula lejos sonó un cristal rompiéndose.
+--
+“¡Allí!”· Me metí en el aula del final del pasillo.↓
+<4f3ab4>Allí estaba Sonobe. Todos los cristales de las ventanas estaban rotos menos uno.↓
+Sonobe miraba ese único cristal que quedaba.
+--
+<5502b80000><a137b4><be406040><7715><4f0000>En el cristal se reflejaba la propia Sonobe. …·…·¡Y de repente la Sonobe del cristal se movió!↓
+
+¡¿Y la Sonobe que miraba no se movía nada, eh?!·
+La del cristal sonreía.
+--
+“¡Es… es culpa tuya, ¿verdad?!”·· Gritó la Sonobe de este lado.↓
+¡En ese momento el cristal donde se reflejaba se hizo añicos!↓
+
+<8821><da><c0><933c><cd00><880f>“¡Aaaaaah!”<933c><ce><8803> Los trozos saltaron hacia Sonobe.
+--
+“¡Eh, Sonobe!”· Fui corriendo hacia Sonobe, que se había caído.↓
+Aunque fuera una bruja, no se echaría cristales encima porque sí.↓
+Le quité los cristales de la cara; tenía los ojos cerrados, pero no parecía herida.
+--
+“Sonobe… oye, ¿estás bien?”·· Al oírme, Sonobe abrió los ojos.↓
+<8a3c><502b><8804><4d00>“{A}…·…·”·· Sus ojazos me miraron y, al instante, Sonobe dio un bote, tumbada.↓
+Los cristales resbalaron haciendo ruido.
+--
+“¡¿Sonobe?!”·· “¡A… aaah!”↓
+<9f34><be406040><7715><4d00>De repente, a Sonobe se le hinchó la mejilla. Se hinchaba más y más y la piel se rajó.↓
+Por la raja, como empujado, salió un trozo de unos tres centímetros.
+--
+Era un trozo de cristal, brillante. Y no tenía ni un rasguño.↓
+Como si dentro del cuerpo se le hiciera cristal y le saliera fuera. Mientras miraba, la cara de Sonobe se deformaba a bultos.
+--
+Y, rompiendo la piel, le salían trozos de cristal uno tras otro.↓
+<8821>“¡Ah!”·<91> No pude más y salí corriendo.↓
+<91><9f58><c0><4d00>Sonaban cristales rompiéndose, una y otra vez.
+--
+<91>Como si me persiguieran.<91> Corrí a tope.↓
+<91>Nunca había corrido tanto en mi vida.↓
+<91><931e><d8><8804>…·…·Cuando me di cuenta, estaba en el patio.·Miré arriba y en el cuarto piso, la esquina tenía todos los cristales rotos.
+--
+Ahí dentro estaba Sonobe tirada…·…·.·Al pensarlo, me dio repelús.↓
+Ni fui a por la mochila; decidí irme a casa. Fui deprisa hacia la puerta del cole.
+--
+<9f34><be406040><7715><4d00>“¡Jajajajajá!”· Desde el edificio se oyó una risa chillona.↓
+Me volví sin querer y, delante de mí, por la ventana rota del cuarto piso, salió el cuerpo de Sonobe.↓
+De cabeza, con los brazos y las piernas colgando…·…·…·…·.·Como una muñeca tirada.
+--
+Se estampó contra el suelo y rebotó.↓
+“¡Jajajajajá! ¡Ajajajajá!”·· Otra vez la carcajada.↓
+Salí corriendo. No me paré ni una vez hasta llegar a casa.
+--
+<d378><d478><8a78><5709><d8><c0><d5><5a><5006><5103><a4><880e>…·…·Dijeron que Sonobe murió en un accidente.·Lo dijo el profe.↓
+En el bolsillo de Sonobe solo había el marco de un espejo roto. Por cierto, cuando rompieron la pecera también había un espejo, ¿no?↓
+…·…·Si tiene algo que ver, no lo sé.
+--
+<d702>Ah, por cierto. Eto está bien.↓
+Por lo visto el bizcocho tenía trocitos de cristal y se cortó la boca.↓
+Flipé.·Pero… lo de Akane Sonobe, de principio a fin, tenía que ver con cristales, ¿no?
+--
+¿No te lo parece?↓
+
+Se acabó mi historia. ¿A quién le toca?
+--
+
+@edd74
+¿Tú crees? Yo creo que no.↓
+Así que iba a mirar las aulas. Pero justo entonces…·…·↓
+Sonó un clic por la escalera.<d8> ¡Mecachis, era la escalera!
+--
+Subí la escalera corriendo.↓
+
+@eddbd
+<2e400c>¡Qué valor!·
+¿O es que eres tonta?↓
+
+¿Te lo comerías, con lo que puede llevar veneno?·
+Yo paso. Ni de broma.↓
+
+@eddf2
+Así que le dije que no: “No quiero esa porquería”.
+--
+<880e><4eda>Sonobe puso un segundo cara triste. Si no supieras las burradas que hacía, te daría pena. “Pobrecita.· No te metas con Sonobe”
+--
+Entonces se metió Eto. Le quitó el paquete a Sonobe y sacó el bizcocho.↓
+“Que aproveche”·· Y se lo metió en la boca.
+--
+No me dio tiempo a pararle.<4c3a00> Ese día no pasó nada más.↓
+Pero, como una semana después, Eto faltó al cole.↓
+Es de los que nunca se ponen malos, y su madre da miedo.
+--
+Si por cualquier cosa dice «no voy», le da una colleja que lo manda a la luna.↓
+Así que que Eto faltara era rarísimo. Me dio no sé qué y fui a su casa al salir.↓
+<4a80>Parecía que no había nadie, así que fui a rodear por detrás al jardín.
+--
+Y en el jardín sonaba algo. Eto, en pijama, estaba agachado en el jardín haciendo algo.↓
+“Anda, si estás bien”·· Al oírme, Eto se volvió de golpe.↓
+
+@edf77
+Tenía la boca toda manchada de rojo.
+--
+Y en brazos, contra el pijama también manchado de rojo… tenía al gato atigrado de su casa.↓
+Con el cuello abierto en canal. Casi me caigo de culo.
+--
+Seguro que también grité. Eto, con los ojos medio cerrados, soltó el gato muerto y se levantó.↓
+Venía hacia mí.↓
+“¡E-Eto! ¡Para, es broma, ¿no?!”
+--
+<a137fd><be406040><7715><d418><b009><4f0000>Por la boca roja, entreabierta, asomaban como hilos finos. Moviéndolos, Eto me agarró del hombro.↓
+Con una fuerza tremenda, como si me fuera a arrancar el hombro. Eto me atrajo hacia sí y abrió la boca.
+--
+Se le veían unos dientes afilados como colmillos.↓
+“¡Paraaa!”· Grité, pero sabía que Eto no me oía.↓
+Y aun así, Eto se paró.↓
+“Tranquilo, está paralizado con el sonido de esta flauta”
+--
+Justo al lado sonó la voz de Akane Sonobe.↓
+<5709><a180b4><5a><d5><c0><4f0000>Estaba a nuestro lado, sin que me diera cuenta, con una flauta rara en la mano.↓
+“¡¿P-pero qué has hecho?!”↓
+“En el bizcocho puse semillas de cierta planta.· En la tripa de Eto han germinado”
+--
+Sonobe contestó como si nada. Como quien te dice qué entra en los deberes.↓
+“Es una planta muy especial: entra por la boca o por las heridas de los seres vivos y los parasita.· Al parasitado lo que más le gusta es la sangre caliente.· Divertido, ¿verdad?”
+--
+Y se reía por lo bajo.↓
+“Entonces el perro que llevabas también…·…·?”↓
+“Sí.· Tenía que alimentarlo, así que fui a por los conejos del cole.· Las semillas que saqué de ese perro las puse en el bizcocho.· Qué pena que no te lo comieras tú, {A}”
+--
+No podía parar de temblar.<8a3c><9f34><be402020><7715><a2><8906> Sonobe era una bruja de verdad… no, un demonio.↓
+“Lo suyo sería matar a quien conoce el secreto.· Pero, {A}, si me ayudas con mi investigación, te perdono”
+--
+Y Sonobe sonrió.↓
+
+@ee29f
+Pero ¿quién se fía de eso? Empujé a Sonobe y le quité la flauta.↓
+<8b1e><da><8834><c0>Y soplé con todas mis fuerzas.·…·…·…·…·…·…·…·…·
+--
+Pero no sonó nada. ¡¿Me ha engañado?!↓
+
+Me hirvió la sangre. ¡Ahora, amigo o chica, me escapo aunque sea a hostias!↓
+
+<4f80b4>…·…·Pero Eto y Sonobe se quedaron allí plantados, sin moverse.
+--
+¿Ellos oyen la flauta que yo no oigo?·
+Pues si soplo más, igual se quedan paralizados más rato.↓
+¡Y mientras, me escapo!·
+Soplé la flauta sin sonido hasta quedarme sin aire.
+--
+“¡Paraaa!”· Gritó Sonobe, como chillando.↓
+<a137fd><be406040><7715><d418><b009><4f0000>En su boca se veían hilos moviéndose.↓
+“¡Esa flauta da un sonido de alta frecuencia que el oído no oye!·
+¡Si sigues, la vibración… la vibracióóón!”
+--
+Sonó algo raro, como «bof».<4a32><8822> Y en la boca de Sonobe y de Eto se vio algo rojo parpadeando.↓
+Lo rojo se hizo grande y empezó a arder. ¡Se estaban quemando por dentro!
+--
+<6e30><5710><a0b4><cf4e><4e00><5a><d5>“¡¡Aaaaagh!!”· De sus bocas abiertas salían gritos y llamas.↓
+Los ojos se les salieron y chorrearon. Entre los párpados también salían llamas rugiendo.
+--
+“Oh… ooh…·…·”· Venían hacia mí tambaleándose.↓
+Las llamas de los ojos y la boca prendieron el pelo y la ropa; parecían muñecos de fuego.↓
+Olía a algo asqueroso que picaba en la nariz. Si me quedaba ahí, igual me pillaban.
+--
+Salí corriendo.<8a3c><a10602><c0><cf47><a4><883e> La casa de Eto se quemó en un incendio, por lo visto.↓
+La planta rara también se quemaría, supongo. Así que tranquilos… creo.↓
+Lo que no entiendo es por qué ardió la planta que tenían dentro.
+--
+Sonobe dijo algo de la «alta frecuencia» y de la «vibración»…·…·<930f> ¿Qué será eso?↓
+
+Bah, da igual. Se acabó mi historia. ¿Os ha dado miedo?
+--
+
+@ee5b9
+Por un segundo pensé en fiarme. Pero entonces Sonobe sonrió.↓
+En su boca vi hilos moviéndose. ¡Lo mismo que Eto!
+--
+“¡Aaah!”· Empujé a Sonobe y le quité la flauta.↓
+<8b1e><da><8834><c0>Y soplé con todas mis fuerzas.·…·…·…·…·…·…·…·…·↓
+Pero no sonó nada.
+--
+¡¿Me ha engañado?!·
+Me hirvió la sangre.↓
+¡Ahora, amigo o chica, me escapo aunque sea a hostias!↓
+
+<4f80b4>…·…·Pero Eto y Sonobe se quedaron allí plantados, sin moverse.
+--
+¿Ellos oyen la flauta que yo no oigo?·
+Pues si soplo más, igual se quedan paralizados más rato.↓
+¡Y mientras, me escapo!·
+Soplé la flauta sin sonido hasta quedarme sin aire.
+--
+“¡Paraaa!”· Gritó Sonobe, como chillando.↓
+<a137fd><be406040><7715><d418><b009><4f0000>En su boca se veían hilos moviéndose.↓
+“¡Esa flauta da un sonido de alta frecuencia que el oído no oye!·
+¡Si sigues, la vibración… la vibracióóón!”
+--
+Sonobe y Eto, gritando, se hincharon de golpe.↓
+<5709><da><5a><d5><c0><8835><890a>¡Y con un ¡bum! tremendo, los dos reventaron!↓
+
+Como globos.<5037><be402020><7715><a2><8812> Solo quedaron trocitos de ropa y unas bolitas brillantes.
+--
+Unas bolitas transparentes, duras como terrones de azúcar o caramelos. A lo mejor, solo a lo mejor…·…·…·…·↓
+Eran las semillas de la planta que decía Sonobe. Eran preciosas; entendí por qué le obsesionaban.
+--
+Te dan ganas de cultivarlas y coleccionarlas. Un poquito, ¿eh?↓
+<d378><d478><8a78><5709><d8><c0><d5><5a><4e05>Y Yoshio sonrió con malicia.↓
+“Por cierto, {N}, ¿no notas nada raro?”
+--
+¿Eh?·
+¿Qué dice este?↓
+“Nada…·…·”·· No me salió la voz para decir que no notaba nada.↓
+<8804>Un hormigueo desde dentro del cuerpo, que se extendía hasta las puntas de los dedos.
+--
+Ay, ¡¿qué es esto?!·
+Yoshio se reía cada vez más.↓
+<5036><be406040><7715><4d00>“Eché esas bolitas en la cena.· Si de verdad son semillas, a lo mejor yo también puedo hacer como Sonobe”↓
+No… ¡no puede ser!
+--
+Yasuaki cayó redondo. Detrás, el tío Tetsuo y la tía Masami temblaban de bruces.↓
+Lo que se movía en sus bocas… ¡¿eran los hilos que decía Yoshio?!↓
+
+“Pero qué rápido hace efecto; habré echado demasiadas semillas.· Qué ganas de la cosecha, jeje”
+--
+La voz de Yoshio hablando solo se iba alejando.↓
+No… así no…·…·…·…·!↓
+
+“Tranquila.· Cuando os entren ganas de beber sangre, os traigo perros o gallinas…·…·”↓
+Con la voz alegre de Yoshio como lo último, me tragó una oscuridad negrísima.
+--
+
+@ee9e5
+Eso, normal. Da miedo, cómo vas a cogerlo.↓
+
+@ee9f8
+¿Qué dices? ¡¿O sea que tú nunca te has saltado una norma?!↓
+
+¿Te juegas la vida?·
+{OPC}Me la juego
+No me la juego
+@eea28
+¡Qué rara!·
+…·…·Bueno, el caso es que me fui a jugar.↓
+<883e><4eb4>Y por el camino vi a Akane Sonobe. ¿La formalita de Sonobe saltándose las normas por ahí?↓
+
+Iba con un paquete abrazado, a paso ligero.
+--
+La seguí, no sé por qué. Y fue al cementerio.↓
+El de las afueras, ¿sabes? Pensé que iba a visitar una tumba, pero lo cruzó.
+--
+<4c2c00>Y se metió en el monte de detrás. Por ahí casi no hay camino.↓
+Como mucho, un trozo sin hierba que parece un sendero. Y ella subía sin dudar.↓
+Andaríamos unos cinco minutos.
+--
+<4a39>Salimos a una especie de explanada. Nunca la había visto.↓
+Tenía buen tamaño para hacer una guarida con los colegas, pero… no daba esa sensación.↓
+Daba mal rollo, no sé, no estabas a gusto.
+--
+Había unas cuantas piedras grandes y viejas.<4eb4> Sonobe se agachó y se puso a cavar.↓
+Cuando el agujero era del tamaño de un pupitre, metió el paquete. Al hacerlo se deshizo y se vio lo que había dentro.
+--
+Pajaritos muertos, con los dedos de las patas encogidos. Creo que eran los del cole.↓
+Sonobe los tapó con mucho cuidado.↓
+Y luego juntó las manos como rezando un poco y se volvió por donde había venido.
+--
+<8a1e><d9><8811>Cuando se fue, salí a la explanada. Mirando las piedras de cerca, parecía que tenían letras grabadas.↓
+Como… lápidas. Me piré a casa a toda leche.
+--
+<8a1e><d8>Porque daba mal rollo, ¿no te parece?·
+{OPC}La verdad es que sí
+¿Por qué?
+@eec74
+Y unos días después, a la salida del cole, vi a Sonobe.↓
+<4eb4>Estaba con otras chicas, mirando algo en la acera. ¿Sabes qué era?↓
+
+Un gato atropellado.
+--
+Con la tripa aplastada; parecía muerto ya.↓
+“Ay, pobrecito”· “Qué horror”· Las chicas decían cosas así.↓
+Pero Sonobe miraba el gato con una cara muy seria.
+--
+Me dio un pálpito.<4c3900> Fui a la explanada del monte, detrás del cementerio, la de la otra vez.↓
+Esperé un rato y, efectivamente, vino Sonobe.<8800><4eb4> Con un paquete más grande que la otra vez.↓
+Seguro que era el gato.
+--
+Pero ¿por qué tenía que enterrarlo allí a escondidas?↓
+
+Vigilando un tiempo, vi que Sonobe recogía animales muertos y los enterraba en la explanada.↓
+Yo la seguía siempre, mirando. Es que era muy raro.
+--
+Enterraría más de diez. Una vez, después de enterrar, como siempre, miró hacia las piedras.↓
+“¿Todavía no?”· La oí murmurar.↓
+“Si todavía faltan…·…·”
+--
+Sonobe se dio la vuelta de golpe.↓
+<4c2b00>“Estás ahí, ¿verdad, {A}?· No te escondas,
+·mira sin cortarte”·· Flipé.↓
+No sabía que se había dado cuenta. Pensé en escaparme, pero quedaba fatal.
+--
+Así que salí a la explanada.↓
+“Siempre me seguías.· Quieres saber qué hacía, ¿no?”↓
+Sonobe me miró con esos ojazos. No sé por qué, no podía mentirle, y asentí.
+--
+“Ya… pues entonces”·· Los ojos entrecerrados le brillaron.↓
+“¡Te lo enseño!”<9f29><a2><884d> ¡Sonobe sacó una navaja de fruta que escondía, la levantó y se me echó encima!↓
+
+“¡¿Qué?!”· Lo esquivé de milagro.
+--
+La navaja pasó rozándome.↓
+“¡¿Qué haces, tía?! ¡No te pases!”↓
+<4eb4>“¡Es que faltan! ¡¡Todavía hacen falta más!!”·· Gritando, Sonobe agitaba la navaja.
+--
+¡Chungo, va en serio!·
+<da>Sabía que era peligroso, pero me di la vuelta para salir corriendo de verdad.↓
+Pero antes sonó un zas.↓
+Me ardió la espalda. ¡Me había cortado!
+--
+Del susto tropecé y me caí al lado de una piedra.↓
+<5034><be406040><7715><4f0000>“Perdona, {A}”· Con cara triste, Sonobe levantó la navaja.↓
+Entonces el suelo, al lado de mi cara, se abultó de golpe.
+--
+<a10029><c0><4e00>¡Empujando la tierra, de debajo del suelo salió una mano como una rama seca!↓
+
+<cd00><8882>“¡Aaaah!”<933c><ce> Me levanté de un salto, sin acordarme ni del dolor de la espalda.↓
+<8818>Tras la mano de rama seca salió un brazo con un kimono hecho jirones.
+--
+Luego el otro brazo, y después la cara de un abuelo flaco y viejo que no conocía……↓
+<4c39b4>“¡Abuelo!”· Gritó Sonobe, y fue corriendo hacia el abuelo que salía del suelo.↓
+Le quitaba la tierra del pecho y le ayudaba a levantarse.
+--
+“Abuelo, menos mal.· Por fin te veo otra vez”·· Trabajando sin parar, con lágrimas en los ojos.↓
+Cuando el abuelo salió del todo, Sonobe me miró.↓
+“Gracias, {A}.· Gracias a la sangre que has derramado, por fin ha vuelto el abuelo”
+--
+Y sonrió. Yo no sabía qué decir.↓
+Vi a Sonobe y al abuelo perderse por el monte, atontado.<8a78><4c0602> Y desde entonces, Sonobe desapareció.
+--
+Luego me enteré de que Sonobe era adoptada.<8837> Sus padres murieron y la acogieron unos parientes de por aquí.↓
+Se sentiría sola e intentaría resucitar al abuelo, que murió hace años.↓
+Aquella explanada era el cementerio de la familia de Sonobe, por lo visto.
+--
+Enterrar animales muertos allí sería como hacerle ofrendas al abuelo.↓
+Ahora estarán los dos en algún sitio, viviendo felices. …·…·…·…·Pero hay algo que me ronda.↓
+Cuando me atacó con la navaja, iba en serio, seguro.
+--
+O sea, que si el abuelo no hubiera resucitado con mi sangre, ¿me habría matado?↓
+Cuando no conseguía animales muertos, ¿siempre lo hacía así……?
+--
+…·…·…·…·…·…·…·…·.…·…·…·…·…·…·…·…·.…·…·…·…·…·…·…·…·.…·…·…·…·…·…·…·…·. No, qué va.↓
+Se acabó mi historia. ¿Quién cuenta ahora?
+--
+
+@ef26c
+Mal, {N}. Los de tu tipo no se enteran del peligro y son los primeros en morir.↓
+Unos días después, a la salida del cole, vi a Sonobe.<4eb4> Estaba con otras chicas, mirando algo en la acera.
+--
+¿Sabes qué era?·
+Una caja con un gatito.↓
+Seguro que lo habían abandonado.↓
+“Ay, pobrecito”·· “Qué crueldad, con lo mono que es”·· Las chicas decían cosas así.
+--
+Pero Sonobe miraba el gatito con una cara muy seria. Me dio un pálpito.↓
+<4c3900>Fui a la explanada del monte, detrás del cementerio, la de la otra vez. Esperé un rato y, efectivamente, vino Sonobe.↓
+<a3><8800>Abrazando la caja con el gatito.
+--
+Mirando escondido, se puso a cavar otra vez. Y luego intentaba meter el gatito en el agujero, con caja y todo.↓
+“¡Tonta, ¿qué haces?!”·· Grité sin querer.↓
+Sonobe se volvió de golpe y me miró.
+--
+Me había pillado siguiéndola, pero ya no podía echarme atrás.↓
+“¡¿Vas a matar al gatito?!”·· Se lo dije, y Sonobe…·…·…·…· se rio.↓
+<4c2b00>“No te metas”· De repente no podía mover el cuerpo.
+--
+“Tengo que quitarle la vida a otro ser una vez por semana.· Es el pacto de cuando nací, por lo visto”↓
+Sonobe venía hacia mí riéndose.↓
+“Si no quieres que muera el gatito, ¿te dejas matar tú,
+{A}?”·· Con los ojos muy abiertos, me amenazaba.
+--
+Como diciéndome: si no quieres morir, colabora.↓
+¡Esta era una bruja de verdad!·
+Así que… así que le dije que sí.↓
+Qué remedio……↓
+<8a78><4c0602>Yoshio parecía asustado de verdad. Pero no puede ser.
+--
+¿No nos estará engañando?↓
+<a00e><a3><8806>“Entonces, Yoshio, ¿tú la ayudas a quitar vidas
+a otros?”· Preguntó la tía Masami con voz tranquila.↓
+Seguro que piensa lo mismo que yo.
+--
+<4b02>“Sí… por suerte, la vida podía ser de lo que fuera.· Así que bichos, peces… los pequeños hacen falta más, por lo visto”↓
+Yoshio lo cuenta con calma, sin rastro de su cachondeo de siempre.
+--
+“En invierno, cuando no pillaba bichos, me agobié.· El gatito que salvé ya lo había gastado.· Así que no tuve más remedio que usar a la cría de hámster”↓
+<4c0900>“¡¿Qué dices, Yoshio?!”·· La tía Kazuko levanta la voz, alarmada.
+--
+Ahora que lo pienso, la otra vez que vine me pareció ver una jaula de hámster. ¿Yoshio ha matado hasta a su mascota?↓
+
+Se da cuenta de cómo le miro. Yoshio agita la mano.↓
+<4c0605>“Tranquila, que ya hace bueno.· Un tiempo usaré bichos otra vez”
+--
+Yoshio lo dice tan tranquilo; no parece que crea que hace nada malo.↓
+¿No será Yoshio el brujo… no, el demonio?↓
+
+“Venga, vamos con la siguiente”·· Yoshio sonríe como siempre.
+--
+
+@ef681
+Bah, ¿lo ves? No te hagas la chula.↓
+
+@ef693
+{N}, seguro que vas fatal en ciencias. Sin saber eso, no sé cómo entraste en el instituto.↓
+Las del pecho,<930f> {T}del·{T}pe·¡cho!
+--
+
+@ef6cb
+…·…·…·…·{N}, ¿es un chiste?·
+¿A los pájaros les salen plumas en las patas?↓
+Las del pecho, del pecho.<930f> Pero ¿qué hacían en las uñas de Sonobe?↓
+
+Me pareció raro, pero a una chica llorando no le vas a preguntar eso.
+--
+Y ahí se quedó.<8a1e><9f3a><c0><4d00> Al día siguiente, el lío padre.↓
+En la formación, el director dijo que no le diéramos importancia, pero cómo no.↓
+Ese día nadie atendía en clase.
+--
+Al acabar, todos se fueron pitando. Yo también me iba, pero vi a Sonobe en el patio.↓
+<4c00b4>Agachada a la sombra de la jaula, esa a la que nos dijeron que no nos acercáramos.↓
+¿Se habrá mareado?
+--
+Fui a ver. Al acercarme, oí la voz de Sonobe.↓
+“Ya está… ya no pasa nada…·…·”·· Parecía que le hablaba a algo que tenía a los pies.↓
+Así que miré qué había.
+--
+<a13400><be406040><7715><a2><8800>…·…·Lo primero que vi fueron plumas por el suelo.<930f> Luego, la sangre roja de las plumas y la navaja de fruta que Sonobe tenía en la mano.↓
+Sonobe, sin darse cuenta de que había llegado, miraba al suelo.↓
+¡A sus pies había pajaritos rajados, con las tripas fuera!
+--
+<4eb4>“{A}… lo has visto”·· Sonobe se volvió y se levantó.↓
+“Estos me picotean, con lo que los cuido.· Seguro que tienen algo malo dentro”·· Hablando con una voz rara de tranquila, se me acercaba.
+--
+“Así que les hago un exorcismo.· Si lo purifico con sal, listo”·· Sonrió y me enseñó unas tripas rojísimas.↓
+“¡No te acerques!”· Grité sin querer.
+--
+La cara de Sonobe se puso de miedo.↓
+“¿De qué tienes miedo? Es un ritual importante.· No es momento de tener miedo.· ¿O es que…·…·?”·· De la navaja le goteaba sangre.
+--
+<a12b00><c0><4d00>“¿Te dan miedo los exorcismos porque tú también eres un demonio?· ¡¿Es eso?!”·· ¡Gritando, Sonobe se me echó encima!↓
+
+La navaja que agitaba me pasó a diez centímetros.
+--
+“¡A ti también te exorcizo! ¡¡Te purifico con sal!!”· Decía eso y se acercaba.↓
+¡Ni de broma!·
+Yo no quiero morirme. Me defendí como loco.↓
+<4c00b4>Y… cuando me di cuenta,·estaba encima de Sonobe, sujetándola.
+--
+Sonobe me fulminó con la mirada.↓
+“Otra vez he perdido.· ¡Qué rabia!”·· Dijo, y levantó la navaja.↓
+¡¡Chungo!!·
+Pero al instante, Sonobe se clavó la navaja en el cuello.
+--
+
+@efa83
+Salió un chorro·de sangre. Y la sangre desapareció antes de salpicarme, y eso que estaba al lado.↓
+…·…·Pensarás que digo cosas raras. Pero es verdad.↓
+<d378><d478><7909><7901><d5><5a>A la vez, Sonobe, que tenía debajo, también desapareció.
+--
+¡Y no solo eso, los pajaritos muertos tampoco estaban!·
+¡¿Qué había pasado?!↓
+
+<7a><4f0602>Era tan raro que investigué un poco. Y hace unos ocho años hubo un caso en mi cole.
+--
+<8808>Una alumna que jugaba a «exorcismos» murió de un infarto.↓
+Por lo visto, le restregaron por la cara a la fuerza las tripas de una rana aplastada.<930f> Era acoso escolar, con el nombre de «exorcismo».
+--
+La chica que murió tenía mal el corazón desde siempre. Pero morir así da rabia, no descansas en paz.↓
+…·…·¿Sonobe?<930f>
+Ah, desde el día siguiente ya no vino al cole.↓
+Me lo olía, pero nadie de clase ni los profes se acordaban de ella.
+--
+
+@efc10
+¿Akane Sonobe sería un fantasma?<930f> A lo mejor sigue así, sola, haciendo «exorcismos».↓
+Qué pena da, ¿no?<931e>…·…·…·…·…·…·…·…·…·↓
+Se acabó la historia. Vamos con la siguiente.
+--
+
+@efc6b
+…·…·Dicen que las iniciales de la que murió eran A.·S.·↓
+A.·S.… Akane·Sonobe…·…·↓
+La verdad no se sabe. Eso da igual.
+--
+Porque…·…·<930f> antes he dicho que Sonobe no me gustaba.↓
+Pero cuando se clavó la navaja delante de mí… cómo decirlo.<930f> Estaba guapísima.↓
+Quiero volver a verla.
+--
+Si la vuelvo a ver, podremos hablar de más cosas.↓
+Sonobe no va a matar a alguien que la entiende como yo.↓
+Tranqui, tranqui. Se acabó la historia. Vamos con la siguiente.
+--
+
+@efd46
+Bueno, sí. Es que era rarísima.↓
+¿Quieres saber cómo de rara?·
+{OPC}Sí
+No
+@efd6e
+O sea, que era maja hasta pasarse de rosca.↓
+
+@efd87
+{N}, qué llevada de la contraria eres. Así no vas a ligar.↓
+Pero te lo cuento igual. Si no, la historia no avanza.↓
+A ver, lo raro de Akane Sonobe.
+--
+Por ejemplo, pasó esto.↓
+
+@efdda
+<2e200c>Ah, ¿sí? A mí sí me gusta.↓
+
+@efdec
+<2e100c>Ah, ¿sí? Ya me lo imaginaba.↓
+Mal, {N}. Así no entras en la universidad.↓
+¿Eh, yo?·
+A mí me gusta el cole.
+--
+
+@efe2a
+La historia de Yoshio terminó.↓
+…·…·Qué tontería.<930f><882f> ¿Quién se va a creer lo de una bruja?↓
+
+Por eso digo que Yoshio es un crío. Querer asustarnos con esto.
+--
+Se me ha cortado el rollo, vamos con la siguiente.
+--
+

@@ -1,0 +1,614 @@
+@c59d9
+Ay, ¿me toca a mí?··
+Qué escalofrío me da.↓
+Oye, esta habitación tiene algo, de verdad.· Desde hace rato cruje por algún sitio, ¿no lo oís?↓
+
+Y huele como a humedad…·…·
+·· Serán imaginaciones mías.
+--
+Si yo la limpio bien.↓
+Ay, perdón.· Ya empiezo.↓
+…·…·Oíd, ¿vosotros soñáis mucho?·
+{OPC}Mucho
+Poco
+Ni me fijo
+@c5a56
+Ya.· Cada uno es un mundo.↓
+
+@c5a62
+Pues mirad, esto me pasó a mí.· …·…·A ver, hará unos cinco años.↓
+<8a0c><8837><4c1800>Un invierno se me complicó un resfriado.
+--
+Fui a un hospital grande que hay cerca de la estación y,<4e70> junto a unos arbustos, me encontré una pelotita.↓
+De goma blandita, muy lisa.↓
+Tenía como marcas de dientes y estaba hecha polvo.↓
+Estaba escondida entre la hierba y no la vi, y le di una patada sin querer.
+--
+La volví a dejar entre la hierba.↓
+…·…·Y esa noche tuve este sueño.↓
+<be502020><a137ae><7715><e4>Salía una niña pequeña.· Como de primero de primaria.↓
+Con coleta.· Pestañas largas, ojos redondos, y no paraba quieta.↓
+Qué monada, pensaba yo. Pues mira lo que me hizo.
+--
+Me alargó las manos, sucias como si hubiera estado jugando con barro.↓
+Y, de repente, me tiró del pelo.{OPC}Protestar
+Huir
+@c5bb9
+“¡Guau!”·· Quise gritar «¡ay!», y lo que me salió fue eso.
+--
+
+@c5bd5
+Me miré bien y estaba a cuatro patas, con pelo de perro en las piernas y almohadillas en las manos.
+--
+<4b77>Eso es: en el sueño era un perro.↓
+Y encima ya no entendía lo que decían las personas.↓
+La niña decía algo, pero no me enteraba.
+@c5c35
+{OPC}Ladrar sin parar
+Revolverme
+Pensar que es un sueño
+@c5c4d
+“¡¡Guau, guau!!”·· No me quedaba otra que ladrar.↓
+Al verme, la niña se dio media vuelta y quiso irse a algún sitio.↓
+Menos mal, pensaréis, ¿no?
+--
+Pues no se acabó ahí.·<4b70> Porque la niña llevaba en la mano una pelota lisita.↓
+Y era del mismo color que la que encontré al salir del hospital.
+--
+Eso da que pensar, ¿no?{OPC}Sí, la verdad
+A mí no me intriga nada
+A mí solo me intriga Yasuaki
+@c5ceb
+¿A que sí?· Así que la seguí.↓
+
+@c5cfa
+<4b77>Me miré y yo también iba hecha un asco.↓
+No llevaba collar, así que sería un perro callejero o algo así.↓
+Llegamos a casa de la niña.
+--
+Pero no me dejaron entrar.↓
+Salió su madre o quien fuera y le echó una bronca a la niña, me pareció.↓
+Al final no me quedé en aquella casa.↓
+…·…·Hasta ahí llegó el sueño de ese día.·<a10606><c0><e4><8a0c><8814> Al despertarme me quedé un buen rato atontada.
+--
+Era una sensación muy rara.· ¿Cómo os diría? Como si algo se me hubiera metido dentro.↓
+¿Y qué crees que hice al día siguiente?·
+{OPC}Ir a la biblioteca
+Que me hicieran una limpia
+@c5dd6
+Eso, eso.· Fui a la biblioteca a mirar libros sobre los sueños.· Me pareció muy interesante.↓
+Por ejemplo…·…· a ver.
+--
+Oye, {N}, ¿sabes qué hacen los ojos mientras soñamos?{OPC}También descansan
+Se mueven
+Ni idea
+@c5e37
+<d707><5a>Jiji, ¿eso crees?··
+Pues no.↓
+Cuando no soñamos, descansan, eso sí.↓
+Pero cuando soñamos, por debajo del párpado los ojos se mueven sin parar.↓
+Yo lo comprobé mirando a Yoshio dormido.
+--
+Es increíble.· Con los ojos cerrados se le notaba cómo se le movían.↓
+Pensé que este niño estaba despierto y me tomaba el pelo.↓
+Da bastante risa.
+--
+{N}, tú también mira a alguien dormir. ¿Qué tal esta noche…·…·?·
+
+@c5edf
+{OPC}Imaginar a Yasuaki dormido
+Imaginar a Yoshio dormido
+Imaginar a Tetsuo dormido
+@c5f05
+<4c0900>“¿Eh? ¿Qué pasa, {N}? ¿Quieres verme dormir? Jaja”·· De repente, Yasuaki me mira a la cara.· ¡P-pero qué dice!↓
+“{N},
+¿por qué agachas la cabeza? ¡Qué guarra!”·· “Yoshio, por ver a alguien dormir no se es guarra.· Jaja, todavía eres un crío”
+--
+“¡¿Qué?!”·· “Venga, venga, Yoshio.· ¡Ya sé, {N}! ¿Por qué no nos vamos todos de acampada?·· Así puedes ver dormir a quien quieras, ¿eh?↓
+ Hoy vamos a estar toda la noche contando historias.· Así que lo de dormir lo dejamos para otro día.· ¡Juajajá…·…·!”·· El tío Tetsuo se troncha.
+--
+“¡Ya sé! ¿Y si vamos a la montaña? La montaña es el sueño de todo hombre”·· “¡A ver, a ver! Vosotros.· No me desmontéis la historia.· Ay, qué cruz”↓
+La tía Kazuko los hizo callar a todos y siguió.
+--
+…·…·Pues eso, el día que fui a la biblioteca volví a soñar que era un perro.<8a0c>
+@c6032
+<8838><4c39ae>En el sueño anterior no me quedé en casa de la niña, ¿os acordáis?
+--
+Así que empezamos a vernos fuera para jugar.↓
+Era un descampado muy grande.· “¡Guau, guau!”·· La niña tiraba la pelota y yo iba a por ella.
+--
+Me lo pasaba en grande.· Cuando le traía la pelota, ponía una cara de felicidad…↓
+Y no se cansaba nunca de reírse.· Qué ricura.↓
+La pelota de goma tenía marcas de mis dientes por todas partes.
+--
+Si se acercaba algún gato o perro callejero, le ladraba con todas mis fuerzas.↓
+Que esa pelota era mía.· Aunque en realidad era de la niña.↓
+…·…·Y después de jugar muchas veces…·…·
+--
+<8a0c><4b33>Vuelvo con la pelota y al lado de la niña había un niño.↓
+Un trasto, con pinta de gamberro.·<883e> ¿Quién será?, pensé.↓
+Le di la pelota a la niña mirándolo mal.↓
+Y no veas.· El niño le quitó la pelota de golpe, diciendo algo.↓
+Agarrándola del brazo, y ella sin querer.
+--
+“¡Guau…·…·!”·· Le planté cara.↓
+No iba a consentir que se metiera con la niña.· Y él me miró con muy mala cara.↓
+Te da una rabia…
+--
+“¡Grrr…·…·!”·· Le gruñí, claro.· Pensando en darle un buen mordisco.↓
+Se ve que lo pilló, porque se echó para atrás un segundo y, de repente, tiró la pelota lejos.↓
+<da>La pelota fue rodando más lejos que cuando la tiraba la niña.
+--
+Fui corriendo a por ella.· Y la niña vino detrás.↓
+El niño también.· Por suerte, más despacio que la niña.↓
+El descampado resbalaba, y él iba con cuidado de no caerse.
+--
+Corrí con todas mis fuerzas.↓
+Tenía que coger la pelota·, y quería dejar atrás al niño.↓
+Pero tendría que haberme preguntado por qué la niña corría tanto.↓
+<8a0c><8849><9319><8820><931c><890a><5b1f1f1f1000100001><7701><7a><92>“¡¡…·…·…·…·!!”
+--
+De pronto oí gritar a la niña.· Y al niño también.↓
+Y un frenazo.· Unos brazos que me abrazaban.↓
+Un golpe en la cabeza.· Y luego, la sensación de flotar.↓
+Mientras volaba, pensaba: ay, Dios, ay, Dios.
+--
+Caí dando vueltas sobre el asfalto.↓
+Me retumbaba la cabeza, estaba a punto de desmayarme.↓
+Pero si me quedaba tirada, pasaría otro coche…·…·↓
+Levántate, levántate, me repetía.
+--
+<5b1f1f1f0060600001><7701><7a><5c00000018><5a>Pero poco a poco lo vi todo negro.↓
+<890e>…·…·Cuando volví en mí, estaba tirada en la calzada.· Tenía un sabor agrio en la boca.↓
+Notaba que algo me corría por la frente.
+--
+
+@c63cc
+En la calzada había sangre.· Y la pelota estaba a mi lado…·…·↓
+“Grñññ…·…·”·· Me salió un gemido que daba pena.↓
+Pero tenía que averiguar qué había pasado.
+--
+Se oía un ruido como de motores zumbando.↓
+Había venido una ambulancia y estaban subiendo a alguien.· …·…·Era la niña.↓
+Seguramente corrió detrás de mí cuando me tiré a la calzada…·…·↓
+Seguí a la ambulancia.
+--
+<8b0c><4c0606>…·…·Y ahí me desperté.· {N}.· ¿Alguna vez has tenido el mismo sueño muchas veces?·
+{OPC}Sí
+Creo que no
+No sé
+@c6494
+Ya.· A mí, hasta entonces, nunca me había pasado.↓
+
+@c64a6
+Después de ese sueño, empecé a soñar lo mismo una y otra vez.· …·…·Con el hospital.↓
+<880e><4c1877>En el sueño, era un perro e intentaba entrar en el hospital una y otra vez.
+--
+Y siempre me echaban.· Solo podía mirar el hospital desde fuera.↓
+Y desde entonces, siempre soñaba con el hospital.
+--
+Mirando aquel hospital tan grande…·…·↓
+¿Estaría bien la niña? Cada día soñaba que lo miraba desde fuera, preguntándomelo.↓
+…·…·{N}, ya lo habrás adivinado, ¿no?
+--
+El hospital era donde encontré la pelota.↓
+<d9>En la vida real fui unas cuantas veces.· Busqué a la niña del sueño, pero nada.↓
+Normal.· El hospital es enorme.
+--
+Hay muchísimos pacientes.· Y yo ni sabía cómo se llamaba.↓
+<8a0c><d8>Así que fui a los arbustos donde estaba la pelota.↓
+Y entonces…·…· me pareció que algo peludo me rozaba los pies.
+--
+<883e><e8><4e77><5a>Miré bien…·…· y había un perro.↓
+Tumbado, con los ojos cerrados.· Y como brillando un poco.↓
+Se dio cuenta de que estaba allí y me miró.
+--
+Tenía los ojos como de pescado muerto.↓
+Me llevé un susto…·…·.· Salí corriendo.↓
+<d9><e9>Pensé que me seguiría, pero no.↓
+Me paré.
+--
+¿Me daba la vuelta o seguía corriendo? Me lo pensé.↓
+Pero no podía quedarme dudando mucho rato.· Era como si el aire se hubiera congelado.
+--
+Me daba la sensación de que, si me entretenía, podía pasar cualquier cosa.↓
+{N}, ¿tú qué harías?·
+
+@c66bd
+{OPC}Darme la vuelta
+Huir
+@c66c9
+Claro, te darías la vuelta.· Yo también.↓
+Y el perro…·…·↓
+<a11877><e8><e4><5a>solo miraba el hospital, muy tranquilo.· No podía dejar de mirarlo.↓
+De verdad, ahí estaba, mirando el hospital sin moverse…·…·
+--
+Lo que soñé tuvo que pasar de verdad.· La niña y el perro tuvieron un accidente.↓
+A la niña la llevaron al hospital.· Y al perro, qué pena, lo dejaron tirado en la calle.↓
+Bueno, se ve que llegó al hospital él solito.
+--
+Pero seguro que no lo dejaron entrar…·…·↓
+<8a1e><8814><a10606><e9><e4>Oye, ¿no creéis que el alma de aquel perro sigue desde entonces junto al hospital?↓
+Despierto, mira el hospital,· y dormido…·…· a ver, sueña que juega a la pelota con la niña, digo yo.
+--
+¿Sabéis?··
+Los animales también sueñan.↓
+Sobre todo los perros y gatos de casa, que duermen mucho, sueñan bastante.↓
+Yo todavía sueño a veces con el hospital.· Y cada vez pienso:
+--
+¿Seguirá el perro en el hospital…·…·?↓
+¿Esperará siempre a la niña que no volvió?↓
+¿Y qué haría si pasara por casualidad una niña parecida a la que busca?↓
+Me pongo a darle vueltas.
+--
+Me da medio miedo…·…·, medio pena.· ¿Vosotros qué pensáis?↓
+
+Bueno, le paso el turno al siguiente.· ¿Quién va ahora…·…·?
+--
+
+@c6885
+Anda, {N}, así que tú sueñas mucho.↓
+Oye, ¿no os parece que los sueños son muy raros?··
+En sueños, aunque te mueras, no pasa nada, ¿no?↓
+
+Parece que en sueños puedes hacer cualquier cosa, ¿verdad?
+--
+Pero lo que quieres soñar nunca lo sueñas. Y encima tienes pesadillas.↓
+{N}, ¿tú nunca has pensado en eso?
+--
+
+@c68f5
+Vaya.· {N}, tú sueñas poco.↓
+Pero ¿sabes?··
+A veces sueñas y al despertar se te olvida.↓
+Oye, {N}.· A lo mejor en algún sueño olvidado te pasó algo rarísimo.
+--
+
+@c6944
+Pues quise huir.· Pero la niña no me soltaba y me tiraba del pelo con fuerza.↓
+“¡¡Guau, guau!!”·· …·…·Casi me da algo.↓
+Quise gritar «¡ay!» y me salió eso.
+--
+
+@c6993
+Me revolví.↓
+“¡¡…·…·!!”·· La niña decía algo, toda sonriente.↓
+Algo como «¡Qué mono!», supongo.
+--
+Pero así me agarraba todavía más fuerte·…·…· No había quien lo aguantara.
+@c69da
+Por mucho que me revolviera, no servía de nada.· Así que lo dejé.
+@c69f4
+Ahí está lo raro de los sueños.↓
+Cuando sueñas, no hay manera de pensar «esto es un sueño».↓
+Así que quise huir.
+--
+Y la niña no me soltaba y me tiraba del pelo con fuerza.
+@c6a47
+Ya te he dicho que no pude.
+@c6a53
+Vaya.· Pues a mí sí me intrigó.↓
+Así que la seguí.↓
+
+@c6a69
+<a10606><c0><e4>“¡Huy! ¿Pero qué dices, {N}?··
+Con lo que me estaba esmerando con la historia de miedo…·…·.↓
+Vaya, así que te intriga Yasuaki.·· Pues nada, os dejo solos”
+--
+La tía Kazuko se lo dijo y empujó un poco a Yasuaki.↓
+<8a0c><4b14>“¿Eh…·…·? Espera un momento, {N}”·· Yasuaki se ha puesto un poco colorado.↓
+¿Serán imaginaciones mías?· Jiji, ¿y si hay algo?↓
+
+Bueno, es broma. ¡Huy!
+--
+“Oye, Yasuaki…·…·”··<8903>
+@c6b0b
+<d713><5a>“Ay, perdona, el móvil…·…·.· Un momento, {N}.↓
+
+<8b02><8904>…·…·¿Diga?<880c> Ah, sí.· Estoy en casa de unos parientes.·· ¿Eh? Que no.· Que estoy con mi familia, de verdad.·· Mujer, Sayuri.· Si yo solo te quiero a ti…·…·”↓
+…·…·…·…·¿Eh?
+--
+¿Con quién está hablando Yasuaki?↓
+
+“Jaja, te quiero, Sayuri.· ¿Eh? ¿Que ya lo sabes? Vale, jaja”·· ¿Q-queeé?↓
+
+<4c0900>“Vaya, Yasuaki, ¿tenías novia?”·· La tía Kazuko sonríe con apuro.
+--
+“Jo, deja de hacer manitas por teléfono.· Qué tontería”·· Yukari pone cara de hartazgo.↓
+“Esto…·…·, pues eso, {N}…·…·. Te agradezco mucho lo que sientes, pero…·…·”↓
+Y-Yasuaki…·…·.· ¡No puede ser!
+--
+Ay, ojalá no hubiera dicho nada.· ¡Me ha dado calabazas!↓
+
+“{N}, no te desanimes.·· El tío te llevará un día a la montaña.↓
+La montaña es el sueño de todo hombre…·…· ¡Eh, espera! ¿Adónde vas?”
+--
+No estoy para hacerle caso al tío Tetsuo.· Me voy de allí cabizbaja.↓
+<8a1e><d330><d8><d5>Las historias de miedo me dan igual.
+--
+Qué pena…·…·.· …·…·Esa noche, antes de dormir, lloré un poco.↓
+Me tapé con el futón y sollocé en silencio.↓
+<882c><930e><8a02><9305><882c><930e><8a02><4d1f>…·…·Y entonces alguien dio unos golpecitos en la puerta corredera.· “{N}, {N}…·…·”
+--
+¿Eh? ¿Yoshio?··
+No, no, ahora no quiero ver a ese.↓
+“Oye, ¿puedo dormir contigo?”·· …·…·¿Pero qué dices?· Qué crío.↓
+Ni hablar.· Vete.
+--
+Pero no podía contestarle eso.· Si hablaba, se notaría que estaba llorando.↓
+<8825>Yoshio entró sin esperar a que contestara.↓
+“Me quedo aquí”·· Y se tumbó, me pareció.· En el tatami, a mi lado…·…·
+--
+“{N}, la mano, la mano”·· ¿Eh? ¿Quiere dormir de la mano?··
+Ni que esto fuera un cómic de chicas.↓
+“Déjame la mano”·· Yoshio metió la mano debajo de mi futón.
+--
+…·…·Estaba calentita.↓
+<8906>Calen… ¿eh?··
+La mano de Yoshio está pegajosa.↓
+“Yo…·…·”· “Chis”·· Yoshio me corta enseguida.↓
+“No hay quien lo aguante a ese, ¿verdad?·, {N}.↓
+Me he vengado.· Mientras dormía, zas”
+--
+<8824>
+@c6e25
+¿Y-Yoshio…·…·?↓
+
+¿Quién es «ese»?··
+¿Cómo que se ha vengado?··
+¿No será… Yasuaki…·…·?↓
+
+N-no, qué va.· Será broma.
+--
+“Traaanquila.· Solo le he hecho un arañazo en la cara.↓
+Iba de ligón, todo chulito, ¿no?· Pues venganza.·· Ah, qué a gusto.· Buenas noches, {N}”·· Yoshio se quedó dormido enseguida.
+--
+…·…·Seguro que es broma.· Ni siquiera Yoshio sería capaz de algo así.↓
+Pero, si fuera verdad…·…·↓
+Si le hubiera clavado algo en la cara…·…·
+--
+No tuve valor para comprobarlo enseguida.· Agarrada a la mano pegajosa de Yoshio, me quedé esperando a que se hiciera de día…·…·
+--
+
+@c6f01
+<d708><5a>¡Huy! No soy tan desalmada.↓
+Si se me había metido algo, era el perro.· Bueno, no parecía nada malo, así que decidí esperar a ver.
+--
+…·…·Y volví a soñar que era un perro.↓
+<8a0c>
+@c6f5a
+<d707><5a>¡Anda!··
+Lo has acertado.↓
+Eso es.· Cuando soñamos, por debajo del párpado los ojos se mueven sin parar.↓
+Si no te lo crees, mira a alguien dormir.
+--
+¿Qué tal esta noche…·…·?·
+
+@c6fb6
+Pues cuando soñamos, por debajo del párpado los ojos se mueven sin parar.↓
+Parece mentira, ¿verdad?· Pues es verdad.↓
+Un día mira a alguien dormir.··
+<d707><5a>Igual te hace gracia.
+--
+¿Qué tal esta noche…·…·?·
+
+@c7014
+<4c0900>“¿Qué miras tanto, {N}?·· ¿Quieres verme dormir? ¿Te vas a colar en mi cuarto?”·· “¡Yoshio! ¡No digas esas cosas!”↓
+“¡Que se cuela, que se cuela, {N} se quiere colar en mi cuarto!”·· “¡Yoshio!”
+--
+La tía Kazuko y Yoshio montan un alboroto…·…·↓
+“Juajajá, qué energía tiene Yoshio”·· “Tetsuo, no te rías.·· Venga, Yoshio.· ¿No querías oír historias de miedo? ¿Verdad, {N}?”
+--
+“…·…·Ah, sí, Yasuaki.· Historias de miedo.·· Venga, Yoshio, tú calladito.· Se acabaron las tonterías”·· “No me da la gana.· ¡Uuuh, {N} se quiere colar en mi cuarto!”↓
+“…·…·…·…·Yoshio”·· La tía Kazuko suspira.↓
+Y bosteza sin disimulo.
+--
+“Ay, qué cansada estoy.· ¿No tenéis sueño?”·· …·…·¿Eh?··
+Con lo que había escuchado ya.↓
+“Mamá, vamos a dormir”·· Yoshio también bosteza.↓
+Y se le contagia al tío Tetsuo.
+--
+“Uaaah…·…·, por cierto, ¿qué hora es? Uy, mira qué tarde.·· Los niños a la cama.· ¿Verdad, Yoshio, {N}?”↓
+¡Ag!· ¡¿Por qué me mete en el mismo saco que a Yoshio?!··
+No se lo perdono, tío Tetsuo.
+--
+“Es verdad, {N}, vamos a dormir”·· Hasta Yasuaki.↓
+Con ese bostezo tan grande.· ¡Ay, no, que se me cae el mito!
+--
+“Yo también me retiraré ya, si no os importa.·· Es que hace un rato que tengo frío…·…·”·· ¿Eh? ¿La tía Masami también quiere dormir?↓
+
+“¡Y yo! Qué frío, esta habitación tiene algo, de verdad.·· Vamos a dormir antes de que nos maldiga”
+--
+Yukari se levanta y todos van saliendo uno tras otro.↓
+“Tía Kazuko, ¿y el final de la historia…·…·?”·· “Ah, mañana”·· La tía Kazuko contesta en dos palabras y se va.
+--
+<8a1e><d8>Jo, con lo que me apetecía seguir escuchando.↓
+Yo también bostezo y salgo del salón arrastrando los pies.↓
+Esa noche tuve un sueño.↓
+“{N}…·…·”·· En el sueño, alguien me llama.
+--
+<884c><9305>“…·…·¿Quién?”·· “{N}…·…· {N}…·…·”·· La voz se hace cada vez más fuerte.↓
+“¡¿Quién?!”·· Grito, y algo me sale de golpe delante.↓
+<8a02><8841><884c><4e95>“Me cuuuelo en tu cuaaarto”
+--
+…·…·Era Yoshio, con la cara llena de sangre.↓
+“¡¡Aaaaaah!!”·· Yoshio se aprieta las mejillas con las manos y se retuerce la cara a lo bestia.↓
+Me daba más miedo eso que la sangre.
+--
+P-pero ¿qué le pasa a este?· ¿También en sueños me va a tomar el pelo?··
+Me pasé la noche entera con pesadillas…·…·
+--
+
+@c7356
+<4c0900>“¿Eh? {N}.· ¿Tengo algo en la cara?”·· El tío Tetsuo me mira, todo sonriente.↓
+“¿Eh? {N}, ¿te gustan como Tetsuo? Jaja”·· “Yasuaki, ¿qué es eso de
+«jaja»? ¿Eh? ¿«Jaja»?”
+--
+“…·…·Nada, nada.· Jaja”·· “…·…·…·…·”↓
+“Hombre, no me mires así, jaja”·· “…·…·Es verdad que no trato mucho con mujeres…·…·”·· El tío Tetsuo se ha enfurruñado.
+--
+“Venga, venga, vosotros.· Dejad de decir tonterías.· Se acabó irse por las ramas”·· La tía Kazuko, que no podía más, agita la mano y sigue.↓
+…·…·Pues eso, el día que fui a la biblioteca volví a soñar que era un perro.
+--
+
+@c7443
+Lo normal, ¿no?· A mí, hasta entonces, nunca me había pasado.↓
+
+@c745c
+Ya…·…·.· Bueno, a mí, hasta entonces, nunca me había pasado.↓
+
+@c7473
+{N}, qué lenta eres para contestar.· Bueno, a mí me pasó lo mismo.↓
+No sabía qué hacer.· Cuanto más nerviosa me ponía, menos me movía.
+--
+Me quedé un rato quieta.↓
+…·…·El perro no me hizo nada.· Pero una sombra me pasó por al lado.↓
+Fui a ver qué era…·…· y volví a mirar hacia el perro.
+--
+<a11877><e8><e4><5a>El perro miraba el hospital.· Ni me miraba a mí.↓
+Se le transparentaba el cuerpo, así que era un espíritu.· Lo que soñé había pasado de verdad.↓
+Lo leí en la biblioteca.
+--
+Que en los sueños hay muchos casos de cosas raras.↓
+Por ejemplo…·…·, que un espíritu te hace soñar para decirte algo.↓
+Oye, la niña y el perro tuvieron un accidente.· Y el perro murió buscando a la niña que se llevaron al hospital.
+--
+Y, mientras pensaba eso, otra sombra se movió.·<8a0c><a100d0><e9><e3> Me fijé y era una chica como de secundaria.↓
+Iba de uniforme.· Puso cara de sorpresa y cogió la pelota.↓
+“Esa pelota no la toques”
+--
+Se lo dije y frunció un poco el ceño.· Y me salió con esto:↓
+“No, es que… se parece a una que tenía yo”·· Ojos redondos.↓
+Pestañas largas…·…·
+--
+…·…·Qué casualidades hay.· Lo vi claro.↓
+Era la niña que estaba con el perro.↓
+La niña del sueño ya iba a secundaria.↓
+<880e><a11877><e8><e4><5a>Pero miré corriendo al perro y…·…· ni se inmutó.
+--
+El perro miraba el hospital.· Sin hacer caso a la chica que tenía delante.↓
+Seguro que no se dio cuenta.· De que ella era precisamente la niña que buscaba.↓
+“¡Ah, espera un momento!”··<a100d0><e9><9d0d28><9d0d00><e3> Mientras yo miraba al perro, la chica se iba.
+--
+Se ve que ella tampoco veía al perro.· Parecía que iba con prisa.↓
+Así que solo le dije: «Te acordarás del perro, ¿no?».↓
+Y abrió mucho los ojos y me preguntó qué perro.
+--
+“Qué perro va a ser…·…·, el que estaba contigo cuando tuviste el accidente”·· “¿Eh? ¿Cómo sabe eso?”↓
+“Estaba allí”·· “…·…·Ah, ¿sí?· ¿Qué fue de Coro después?·· Lo busqué y no estaba”
+--
+Y yo le dije: «Después del accidente, el perro andaba solo».↓
+Lo había buscado muchísimo.· Pero no lo encontró, y temía que se lo hubiera llevado la perrera·…·…·
+--
+Dijo que su novio también lo había buscado.· Resulta que también entonces estaba con su novio.↓
+<9d0fd8><9d0f00><ca30><d0><4ecf><5a><ca03>Como ella se había parado por la pelota, el novio, que iba delante, volvió a ver qué tardaba tanto.
+--
+Al verlo, me dio la sensación de que lo había visto antes.↓
+Así que, por si acaso, le pregunté.· Si era el niño que estaba allí cuando la chica y el perro tuvieron el accidente.↓
+“¿Eh…·…·? ¿El accidente…·…·?”
+--
+El chico se quedó mudo, sin saber qué decir.↓
+Y yo le solté:· “Sí, cuando ella y el perro tuvieron el accidente.· Lo sé todo.· ¿Por qué lo hiciste? A las niñas no se las molesta.· Si no le hubieras tirado la pelota a la carretera, no habría pasado nada”
+--
+“…·…·…·…·”·· “Basta, por favor”·· La que habló fue ella.↓
+“Esa pelota me la regaló él.· Como la destrocé jugando con el perro, se enfadó un poco…·…·. Ya está.· Lo de aquella vez ya está”
+--
+La chica lo agarró del brazo y echó a correr.↓
+<da><9d0f00><9d0f00><9d0d00><9d0d00>“¡Eh! ¡¿No quieres saber dónde está el perro?!”·· Y se fueron sin más.↓
+Pensé que me había pasado un poco.
+--
+Avergonzada, miré al perro.·<8a0c><a11877><e8><e4><5a> Y seguía mirando el hospital…·…·↓
+No pude más y me fui corriendo de allí.↓
+¿Seguirá allí aquel perro?
+--
+¿Seguirá queriendo ver a la niña para siempre?↓
+Oye, {N}, ¿te parece bien dejarlo así?·
+{OPC}Sí
+No
+@c7a28
+Ya…·…·.· Tienes razón.↓
+<8814><a10606><e9><e4>No hice nada más.· Podía haber averiguado su instituto por el uniforme y haberla llevado allí.↓
+Pero no me vi con ánimo.
+--
+A mí lo que siente ese perro me suena un poco.↓
+A veces me acuerdo de cuando Yoshio era más pequeño.↓
+Qué mono era, qué bien lo pasábamos. Esas cosas no las puede cambiar nadie.
+--
+Una misma las recuerda y las olvida una y otra vez, digo yo.↓
+{N}, tú lo puedes pensar con la persona que te gusta.↓
+Aunque no sé si ahora te gusta alguien.
+--
+…·…·Bueno, vamos con la siguiente.· ¿A quién le toca…·…·?
+--
+
+@c7b2a
+Claro, saldrías corriendo.↓
+No pude más y eché a correr.· No me siguió.↓
+Y desde entonces dejé de soñar con el hospital…·…·.·<8a1e><8814><4c0606> ¿Qué habría pasado si me hubiera dado la vuelta?
+--
+Oye, lo que soñé seguro que pasó de verdad.↓
+La niña y el perro tuvieron un accidente.· A la niña la llevaron al hospital.· Y al perro, qué pena, lo dejaron tirado en la calle.↓
+Bueno, se ve que llegó al hospital él solito.
+--
+Seguro que no lo dejaron entrar y se quedó allí siempre…·…·.· Ojalá siga vivo.↓
+Lo de que brillaba un poco junto al hospital serían imaginaciones mías.↓
+Como salí corriendo sin mirar bien…
+--
+Ojalá se le curaran las heridas y volviera a ver a la niña al salir del hospital…·…·↓
+Bueno, no pienso ir a comprobarlo. Si no es así, me llevo un disgusto.↓
+…·…·Perdona, no ha dado mucho miedo, ¿verdad?
+--
+Pero dicen que en sueños pasan cosas muy raras.· Así que, {N}, igual un día te pasa algo en sueños.↓
+Bueno, que siga otro. ¿A quién le toca…·…·?
+--
+
+@c7caa
+<8814><a10606><e9><e4>Ya…·…·.· No está bien, ¿verdad?↓
+Vale, volveré a aquel hospital.↓
+Ya se lo diré al perro como sea.· Que la que espera no va a volver.↓
+{N}, tú me acompañas, ¿no?
+--
+“¿Eh…·…·?”·· No esperaba que la cosa acabara así.↓
+<4c0900>“Vaya, {N}, qué buena eres, vas a ayudar al perro a descansar en paz.·· Muy bien, muy bien, como premio te llevaré a la montaña”·· El tío Tetsuo lo dice con los ojos llorosos.
+--
+“{N}, luego me cuentas qué tal.· Bueno, ¿quién va ahora?”·· Yukari nos empuja a seguir y volvemos a las historias de miedo.↓
+Cuántas cosas les han pasado a todos.· A mí nunca me ha pasado nada de miedo…·…·
+--
+…·…·Al día siguiente.·<8a0c><d8> La tía Kazuko y yo fuimos juntas al hospital.↓
+Directas al sitio de la pelota.· Y allí…·…·…·…·↓
+<880f>
+@c7dc0
+“¡¡Aaaaaah!!”··<92><8804> Había dos chicos de secundaria muertos, con la garganta destrozada a mordiscos.
+--
+“…·…·¿Por qué…·…·? ¿Cómo ha pasado esto…·…·?”·· Me tambaleo y la tía Kazuko me sujeta.↓
+“{N}…·…·, ¿qué te
+pasa?”·· “Mu, muer…·…·”·· Quiero decir «muertos», pero no me sale.
+--
+“¿Por qué gritas? Si no hay nada”·· ¿La tía Kazuko no los ve?··
+¿O sea que estos dos son espíritus?↓
+
+“El perro ya no está.· …·…·Claro, han pasado cinco años”
+--
+“Tía Kazuko…·…·, no me gusta este sitio…·…·”·· Quería irme de allí cuanto antes.↓
+Seguro que son los chicos de secundaria que vio la tía Kazuko.· Y el que los mató…·…·
+--
+“El perro se dio cuenta”·· “¿Eh? {N}, ¿qué dices de repente?”↓
+“Ah…·…·, perdona, nada, nada.· Vámonos”·· “¿{N}?”··<d8> Echo a andar delante.
+--
+Mejor no se lo cuento a la tía Kazuko.↓
+El perro se dio cuenta.·<ca33><cf44><9d0fd8><9d0f00><9d0d28><9d0d00><d0><51cf><53><5a><51d0><53><7802><9301><e9><7a><ca03> De que la niña estaba viva.↓
+De que había crecido y se le había puesto delante.↓
+De que iba con el niño que tiró la pelota, tan amigos…·…·
+--
+La tía Kazuko lo dijo, ¿no? Que la chica se fue diciendo esto:↓
+“Ya está.· Lo de aquella vez ya está”·· Aunque no entendiera las palabras, lo que sentía le llegaría.
+--
+El perro hacía como que no se daba cuenta.· Mirando el hospital fijamente, como queriendo atravesarlo…·…·↓
+…·…·Me pareció oír una respiración.↓
+<a11877><9d0f00><9d0f00><9d0d00><9d0d00><e8><e4><5a>Me vuelvo y en el sitio de antes hay un perro.
+--
+Un perro con la boca llena de sangre me mira fijamente.·(¿No irá a atacarme a mí también?)↓
+
+Me paro, y el perro suelta un gruñido grave…·…·
+--
+

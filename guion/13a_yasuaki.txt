@@ -1,0 +1,1453 @@
+@be207
+Anda, yo también conozco una piedra parecida. Aunque la forma es distinta.↓
+Pues resulta que de la mía también hay historia.<59a00401><4c0020><5a> Mirad, es esta…·…·↓
+<4c0612><8903>Uy, el teléfono. Esperad un momento.
+--
+<8904>“¿Diga? Sanada al habla.· Ah, eres tú.· ¿Cómo? ¿Una exclusiva? Vale, vale, entendido.· Mañana vuelvo, sí…·…·.· ¿Qué? Hombre, eso decídelo tú solito.· Sí, así está bien.· Sí…·…·, sí…·…·, venga, adiós”.·
+<8904><d713>Perdonad, cosas del trabajo.
+--
+Los productores no tenemos ni un minuto para nosotros. Nos han puesto este cascabel llamado móvil.↓
+<d612>Ah, sigo con lo mío. Ya sabéis que llevo un informativo, ¿no?↓
+Lo acabáis de oír por teléfono: el plato fuerte de las noticias son las exclusivas.
+--
+Pues esta piedra es un amuleto que atrae las exclusivas. Da muy buena suerte.↓
+Gracias a ella he conseguido unas cuantas. Casi diría que si estoy donde estoy, es por ella.
+--
+Lo que os voy a contar es una de esas exclusivas.
+--
+
+@be379
+El tercero soy yo, ¿no?<8903> Uy, el teléfono. Esperad un momento.
+--
+<8904>“¿Diga? Sanada al habla.· Ah, eres tú.· ¿Cómo? Una exclusiva.· Vale, vale, entendido.· Mañana vuelvo, sí…·…·.· ¿Qué? ¿Que ni eso sabes decidir tú solo?· Sí, así está bien.· Sí…·…·, sí…·…·, venga, adiós”.·
+<8904><d713>Perdonad, cosas del trabajo.
+--
+Los productores no tenemos ni un minuto para nosotros. Nos han puesto este cascabel llamado móvil.↓
+<d612>Ah, sigo con lo mío. Ya sabéis que llevo un informativo, ¿no?↓
+El plato fuerte de las noticias son las exclusivas. Y yo tengo un amuleto que las atrae. Da muy buena suerte.
+--
+Es una piedra un poco rara. Casi diría que si estoy donde estoy, es por ella.↓
+Lo que os voy a contar es una de esas exclusivas.
+--
+
+@be492
+<8a1e><5a><a100dc><a3><883e>Fue hará unos dos años. La audiencia de mi programa iba cuesta abajo.↓
+Un productor sin audiencia da pena, os lo aseguro. Lo pasé fatal.↓
+La calidad del programa estaba muy bien valorada, ¿eh? Pero lo primero es la audiencia.
+--
+Así que convoqué una reunión para buscar ideas. Y uno de los redactores soltó esto:↓
+“Sobre Yoko Kitazaki corre un rumorcillo…·…·”··…·…· Eso dijo. Y yo me quedé dándole vueltas.
+--
+Lo que yo quería era un informativo de calidad. Lo suyo era una exclusiva, eso seguro, pero de las escandalosas.↓
+Calidad o audiencia…·…·. Es el dilema eterno de los que nos dedicamos a esto.
+--
+{N}, ¿tú qué opinas? Aunque es un poco complicado, igual.{OPC}La audiencia es importante, la verdad
+Yasuaki, tú apuesta por la calidad
+@be5ca
+Vaya, si me lo dices así, me quedo más tranquilo. Le di el visto bueno al proyecto sin pensármelo.
+--
+
+@be5ee
+<8a78><da><cf44><971800><9719ff><9301><9d0fc0><9d0fff><d0><59a00c01><5120><53><5a><5112><53><d418><7801><7809><9301><cf47><7a>Normalmente lo habríamos discutido mucho, pero me pareció que la piedra brillaba.↓
+Siempre que he dudado, esta piedra me ha marcado el camino.↓
+El equipo se fía de mi olfato cuando decido algo a las bravas, así que nadie protestó.
+--
+Encargué el reportaje a Degawa, el novato que lo había propuesto, para que empezara a investigar.↓
+Yo olía la exclusiva. A los pocos días, Degawa vino con el informe preliminar.↓
+Cuando terminó de contármelo, decidimos emitirlo al cabo de tres meses.
+--
+Degawa seguiría investigando.↓
+“Ánimo.· Y toma esto: un amuleto para las exclusivas…·…·”·· Y le di esta piedra.
+--
+“¡Muchas gracias!· Le juro que consigo la exclusiva, jajaja…·…·”··<5709><da><9d0f00><9d0f00><5a><d5> Al cabo de un tiempo, entró corriendo en mi despacho.↓
+“¡Sanada, tenemos exclusiva!”·· Yo sonreí por dentro. Todo según lo previsto.
+--
+<4ed6>{N}, ¿sabes quién es Yoko Kitazaki?·
+Era una actriz bastante famosa…·…·
+--
+¿Te imaginas qué exclusiva podía haber sobre ella?·
+{OPC}Un hijo secreto
+Cirugía estética
+Un secreto de su nacimiento
+Algo que pasó en su pasado
+@be7e1
+¡Bingo!·
+¿O ya lo sabías? Eso es: decían que Yoko Kitazaki tenía un hijo secreto.↓
+Lo que contaba Degawa era esto.<d9><8837> Antes de debutar en serio, cuando era alumna de una compañía de teatro,↓
+había dado a luz en secreto al hijo de un hombre.
+--
+De momento le dejé seguir investigando. Pero yo tenía mis dudas.↓
+Era un tema delicado. Y no pegaba nada con el estilo del programa…·…·
+--
+Pero pensé en un compañero que lleva un magacín de sobremesa. Si la cosa no pintaba para nosotros, podía hacerles un favor a los del magacín y que me debieran una…·…·↓
+Así que decidí llevarlo en secreto hasta ver por dónde iba. Me pasaba un informe más o menos cada semana.
+--
+Resumiendo, la cosa era así.<e3> Primero, que Yoko Kitazaki había tenido un hijo era casi seguro.↓
+Que justo después había debutado. Y que al niño no lo había inscrito a su nombre.↓
+Con todo eso, Degawa se había montado esta historia:
+--
+“¿Y si Yoko Kitazaki usó los contactos del padre del niño para debutar?”.↓
+
+…·…· Algo así. Siguió investigando.↓
+Pero después la cosa se atascó. No encontraba ninguna prueba concreta.
+--
+Yo no sabía qué pensar. La verdad es que ella me caía bien.↓
+Pero tampoco me hacía gracia que el reportaje se quedara en nada.↓
+Lo que estaba claro es que había llegado arriba por talento, o por suerte.
+--
+No era una estrella fabricada por nadie.↓
+Y pasaron dos meses desde que empezamos.<8a1e><d9> Para entonces, los informes de Degawa ya no traían nada nuevo.↓
+Degawa decidió centrarse en encontrar al niño.
+--
+Y ni así daba con él. Empecé a preocuparme.↓
+Cuando no sacas nada y te pones nervioso, empiezas a investigar de maneras muy feas.
+--
+A esas alturas, si todo se quedaba en «¡Madre soltera! ¿Un hijo secreto de Yoko Kitazaki?», yo ya estaba pensando en tirar el reportaje a la basura.
+--
+
+@bead5
+{N}, ¿qué te parece esto de investigar los cotilleos de los famosos?·
+{OPC}Me dan un poco de pena
+Son famosos, qué le vamos a hacer
+@beafd
+Ya. Yo pensé lo mismo y le dije a Degawa que lo dejara. Y él me contestó:↓
+“Deme una semana más.· Por favor.· Si no saco nada, lo dejo…·…·”·· Le dije que sí.↓
+Pensé que era cosa de la piedra.
+--
+Además, entendía que no quisiera tirar a la basura dos meses de trabajo.
+--
+
+@beb83
+<be402020><7715><8803><4d38>Pero no había pasado ni una semana cuando me arrepentí. Degawa desapareció de repente.↓
+Salió a investigar y no volvió. Dejó de llamar, y eso que daba señales con regularidad.
+--
+El equipo lo buscó todo lo que pudo, pero no hubo manera.↓
+Y yo empecé a sospechar, sin saber muy bien por qué, que su desaparición tenía algo que ver con Yoko Kitazaki…·…·
+--
+Por muy secreto que fuera el reportaje, aquello era pasarse. Así lo único que conseguía era llamar la atención.
+--
+No sabía qué hacer. Ni cómo manejar el asunto.↓
+No podía ir a la policía así como así. Habría tenido que hablarles de Yoko Kitazaki.↓
+Y si ella no tenía nada que ver, menudo lío.
+--
+Había que llevarlo con cuidado…·…· Y entonces,↓
+<02400d10><59a00401><4c0020><5a><0007><e0><4ece><e0>¿qué habrá sido de la piedra…·…·?·
+Me acordé de golpe.↓
+Con lo inesperado de todo, se me había olvidado.
+--
+Si no le hubiera dado la piedra a Degawa, a lo mejor esto no habría pasado…·…·↓
+…·…· Se me pasó por la cabeza.<da><c0> Decidí registrar su mesa.↓
+Igual encontraba alguna pista de por qué había desaparecido.<4d6c> Esta es una foto de su mesa.
+--
+<8a78>{N}, ¿tú qué mirarías primero?·
+
+@bed62
+{OPC}<02200c30>Arriba izquierda<03400c20><03800c1b><03010d16><03020d11><03040d0c><03080d07><02100d60><e0>
+<e0><02400c2b>Abajo izquierda<03800c1b><03010d16><03020d11><03040d0c><03080d07><02100d30><e0>
+<e0><02800c2a>Arriba derecha<03010d1a><03020d15><03040d10><03080d0b><02100d05><0003><e0>
+@bee82
+Ya. Yo también miré ese cajón. Estaban las notas de esos dos meses, todas revueltas.↓
+(Aquí tiene que haber algo…·…·)·
+Registré la mesa de arriba abajo. Y encontré su agenda.
+--
+<d8>La abrí y, en el día que desapareció, había una dirección y un plano sencillo.↓
+¿Habría ido allí aquel día a investigar…·…·?·
+Eso pensé.
+--
+
+@bef28
+<4d6c>¿Y qué más?·
+
+@bef30
+Ah, ahí guardaba material de reportajes antiguos. Pero nada que sirviera para saber qué andaba haciendo.
+--
+
+@bef5a
+¿Y qué más?·
+
+@bef5f
+<02400d10><59a00401><4c0020><5a><0008><e0><4c00ce><e0>Ah, ahí estaba la piedra que le di. Por lo visto, no la llevaba encima.↓
+Sabía que era mi amuleto y que le tenía mucho cariño, así que igual la guardó ahí por miedo a perderla.↓
+La piedra había vuelto a mis manos.
+--
+Siempre pasa lo mismo. Aunque crea que la he perdido, siempre vuelve conmigo.↓
+En ese momento la miré con otros ojos.
+--
+
+@beffa
+<4c6c00>¿Y qué más?·
+
+@bf003
+Ahí había revistas y libros, material de reportajes antiguos.
+--
+
+@bf021
+¿Y qué más?·
+
+@bf026
+La verdad es que el libro que estaba leyendo parece que tiene que ver con algo, ¿no?↓
+Iba de cultos satánicos. No me imaginaba que pudiera tener relación con Yoko Kitazaki.↓
+Así que en ese momento no le di importancia.
+--
+
+@bf077
+¿Dónde más mirarías?
+@bf084
+Era un libro de moda en aquel momento. Nada importante.
+--
+
+@bf09d
+¿Dónde más mirarías?
+@bf0aa
+Ah, eran recortes de revistas y periódicos. Artículos sobre Yoko Kitazaki.↓
+Pero todo muy superficial, nada que sirviera de pista.↓
+Eso sí, había algo raro. Todos los artículos hablaban bien de ella.
+--
+En el mundillo corrían bastantes rumores feos sobre ella. Pero, viendo aquello, ninguno había salido nunca publicado.↓
+Me empezó a picar la curiosidad. ¿Habría algún motivo?
+--
+
+@bf148
+¿Y qué más?·
+
+@bf14d
+Ah, yo también miré el ordenador. Tenía datos de clínicas de cirugía estética de todo Japón.↓
+Y, lo increíble, hasta listas de clientes. ¿De dónde habría sacado este chico algo así?
+--
+
+@bf1a6
+¿Y qué más?·
+
+@bf1ab
+Ese ordenador lo usaba como máquina de escribir. Para nada más.
+--
+
+@bf1d2
+¿Y qué más?·
+
+@bf1d7
+Es la grabadora para las entrevistas. La escuché, pero no había nada que pareciera una pista.
+--
+
+@bf208
+¿Y qué más?·
+
+@bf20d
+<da>Bueno, con la agenda sabía por dónde había ido Degawa, y la piedra había vuelto conmigo.↓
+Busqué por todas partes, pero no había nada más. Así que decidí ir yo mismo al sitio de la agenda.↓
+Era un pueblo de montaña, tierra adentro.
+--
+<883e><4d84>Al llegar, resultó ser una especie de ciudad dormitorio de una ciudad cercana. No tan de campo.↓
+Una urbanización nueva, muy tranquila, que no pegaba nada con un suceso.↓
+Me rehíce y fui a la dirección de la agenda.
+--
+Estaba dentro de una urbanización de chalés.<4a39> Era un solar, todavía sin edificar.↓
+¿Qué haría Degawa aquí…·…·?·
+Me puse a dar vueltas por allí sin rumbo.↓
+Sería por ser un día laborable a mediodía, pero no se veía a nadie.
+--
+Hacía sol y una temperatura muy agradable. Costaba creer que allí pasara nada raro.↓
+Al poco rato volví al solar. Y entonces…·…·↓
+<4a87>me quedé clavado mirando la casa de al lado.
+--
+En la puerta ponía «Kitazaki»…·…· ¿Sería la casa de Yoko Kitazaki?↓
+
+Degawa la estaba investigando. Que su dirección saliera en la agenda no tenía nada de raro.↓
+O sea, que no había ningún misterio…·…·
+--
+Supongo que esperaba un caso lleno de enigmas, porque me quedé chafado.↓
+Pero podía ser casualidad, ¿no?·
+Y algo dentro de mí me decía que allí había algo…·…·. …·…· O no.
+--
+A lo mejor solo quería seguir creyendo en un gran misterio.↓
+El caso es que me armé de valor y llamé al timbre.
+--
+
+@bf450
+<8848>No contestaba nadie. ¿No habría nadie…·…·?↓
+
+@bf468
+{N}, ¿tú qué crees? ¿Se haría la ausente?{OPC}Yo creo que sí
+¿No sería que no había nadie?
+@bf48e
+Yo también lo sospeché. Hacerme el ausente es un truco que uso mucho.↓
+Jaja, eso no debería haberlo dicho aquí, ¿verdad?·
+Crucé la verja y giré el pomo de la puerta.↓
+Estaba cerrada con llave. No había nadie. Y yo dudé.
+--
+¿Viviría allí de verdad Yoko Kitazaki? ¿Tendría algo que ver con la desaparición de Degawa…·…·?↓
+¿Iba a saltarme la ley por una corazonada sin mucho fundamento?
+--
+¿Tú qué harías, {N}?·
+{OPC}Yo investigaría
+Mejor no
+@bf546
+Vaya, yo llegué a la misma conclusión. Volví a coger el pomo.↓
+Pero la puerta no se abría. Al lado había un caminito que llevaba al jardín.
+--
+Pensé en entrar por ahí. ¿Qué te parece, {N}?{OPC}Mejor mira otra vez la puerta
+Eso ya es pasarse
+@bf5b4
+Ya. Yo no sabía qué hacer. Y volví a coger el pomo.↓
+Y la puerta se abrió.<883b><d8> Antes estaba cerrada con llave, seguro…·…·↓
+Dentro había un silencio absoluto. No parecía haber nadie.
+--
+No era que la cerradura se hubiera roto…·…·. Era como si alguien la hubiera abierto.↓
+En la casa no se oía nada, no se notaba a nadie. Allanamiento de morada…·…·
+--
+<882c>Lo pensé así, con toda la frialdad, pero no lo sentía de verdad.↓
+No me parecía nada malo lo que estaba haciendo. Y seguí adelante.↓
+En aquella casa tan callada, a ratos hasta sentía frío.
+--
+No sabía si aquel ambiente tan raro eran imaginaciones mías o si de verdad había algo.↓
+<8a1e><dd04><4d5f><5a>Seguí, y el pasillo terminaba en una puerta.
+--
+
+@bf6e5
+No sabía si abrirla. Y de repente…·…·↓
+
+“¡¿Quién anda ahí?!”·· Una voz de mujer a mi espalda.↓
+Me volví y…·…·<a100d6><a3><8801> allí estaba la mismísima Yoko Kitazaki.
+--
+“¡Anda! Creía que era un ladrón y resulta que eres tú, Sanada”·· Y sonrió de oreja a oreja.↓
+“¿Qué haces aquí?· ¿Habíamos quedado hoy?”·· Te digo la verdad: yo no sabía dónde meterme.
+--
+Es que Kitazaki, que siempre ha cuidado mucho de los demás, me había echado una mano muchas veces.↓
+Me sentía fatal. Por la audiencia, había estado a punto de pagarle mal todo lo que había hecho por mí.
+--
+“¿Qué te trae por aquí?· Me has dado un susto, creía de verdad que era un ladrón”↓
+“Lo siento”·· Le conté todo tal cual.↓
+<880e>Y le pedí perdón de corazón por haber querido usarla para subir la audiencia.
+--
+Kitazaki me perdonó con una mirada de madre. Y hasta se preocupó por Degawa…·…·↓
+Tiene muy buen olfato. Por muy en secreto que la investiguen, casi siempre se da cuenta.
+--
+Y ni ella había notado que la estuvieran investigando esta vez…·…·↓
+¿Qué narices andaba haciendo Degawa?·
+Kitazaki se disculpaba por no poder ayudar…·…·, pero el que se sentía mal era yo.
+--
+Y entonces me dijo que, si quería seguir con el reportaje, ella colaboraría…·…·↓
+Como me había quedado callado, quería animarme.↓
+Era una oferta muy generosa. Pero no podía seguir aprovechándome de ella. Así que le dije,
+--
+“No. Voy a intentar volver al periodismo de verdad”·· Mirándola a los ojos, con firmeza.↓
+Ella lo entendió. Seguía sonriendo con aquella dulzura de madre.
+--
+“Pero, ya que estás, mira la casa.· Es la primera vez que vienes, ¿no?”··<8a1e><a14c00><a2><8838> Y me la enseñó entera.↓
+La otra vez que fui a verla vivía en una casa junto al mar.
+--
+Es famoso lo poco que le gusta la gente. Nunca para mucho tiempo en el mismo sitio.↓
+Pero era la primera vez que vivía en una urbanización. ¿Qué le habría hecho cambiar?↓
+¿Echaría de menos la compañía?
+--
+“Kitazaki, ¿cómo es que vive en una urbanización?”·· “Hoy en día todo es igual.· En estas urbanizaciones nuevas hasta hay menos gente.· A mediodía no hay ni un alma.· Viniendo, no has visto a nadie, ¿a que no?”·· Me enseñó un montón de habitaciones.
+--
+Empezando por el salón, el dormitorio de invitados, el vestidor, la cocina…·…·↓
+Todas muy hogareñas, muy de niña, muy de ella. Me las enseñaba saltando como una cría.↓
+Con ella siempre pasa: acabas yendo a su ritmo.
+--
+Y no me molestaba. Y al final…·…·<8a78><4a5e> me llevó a una habitación muy desnuda.↓
+“¿Qué te parece? La sala de ensayo.· Está insonorizada”·· Paredes negras y ni una ventana.↓
+En una pared negra colgaba una máscara blanca, sin expresión.
+--
+“Kitazaki, ¿y eso?”·· Le pregunté, señalando la máscara.↓
+<4c00f3>“Ah, eso.· Es para ensayar.· En el teatro la cara no se ve bien, ¿sabes?· Así practico expresarlo todo con el cuerpo, sin depender de la cara”·· Me lo dijo muy seria.
+--
+Lo que es ser actriz…·…·, pensé, admirado. Y en ese momento, ¿eh?↓
+<d9><8811>Me pareció que la piedra que llevaba en el bolsillo temblaba.↓
+{N}, ¿qué te parece esta piedra?{OPC}Me da un poco de miedo
+Para mí es un amuleto de la suerte
+@bfc28
+Ya. Pero en ese momento yo todavía la veía como un simple amuleto.↓
+Volvimos al salón a descansar un rato.↓
+<8a1e><4f4cd6>“¿Qué, te animas con el especial?”·· Me miró a la cara con una sonrisa dulce.
+--
+“Lo siento.· ¿Me ha enseñado la casa por eso?”·· Me emocioné.
+--
+“Qué va.· Últimamente solo hago teatro y la gente se olvida de mí.· Así que quiero aprovechar el especial para que me recuerden. Tengo mis motivos ocultos, jijí”·· Por mucho que la entrevistara, solo saldría una historia de éxito emocionante.↓
+Empecé a darle vueltas a un reportaje nuevo.
+--
+Lo de Degawa ya se me había olvidado del todo.(Por esta vez, la piedra ha fallado…·…·)↓
+
+Pensé para mí. Le dije que le pediría la entrevista oficialmente y me fui.↓
+<da><883e>Al día siguiente reuní al equipo.
+--
+Presenté el proyecto nuevo sobre Yoko Kitazaki, nombré un redactor y nos fuimos.↓
+Degawa seguía sin aparecer. La piedra volvía a brillar de forma extraña, pero por esta vez no me creía sus avisos.
+--
+Pedí la entrevista a su agencia y me dijeron que fuera a su casa el domingo siguiente.↓
+Que fuera tranquilo, como de visita. Me alegré, era como quitarme un peso de encima. Pero aquel día,
+--
+<8a78><4d1b>yo había salido por otro asunto y llegué tarde a la cadena. Así que le pedí a Hoshino, el realizador que tenía que venir conmigo, que se adelantara.↓
+Volví a la cadena con una hora de retraso y fui directo a la estación. Por el camino llamé a casa de Kitazaki.
+--
+<8903><d8>Pero sonaba y sonaba y nadie lo cogía.<8900> Qué raro, si Hoshino ya tenía que estar allí…·…·↓
+De camino la llamé un montón de veces. Y nada, el teléfono sonaba y no contestaba nadie. Me dio mala espina.
+--
+En las ventanas de las casas había luz. No era un pueblo fantasma…·…·↓
+No como cuando fui a mediodía: se notaba que allí vivía gente. Y llegué a casa de Kitazaki, al final de la urbanización.
+--
+<dd03><4d87><5a>La casa estaba a oscuras, sin ninguna luz. ¿Qué habría pasado…·…·?↓
+
+Me extrañó, pero me armé de valor y llamé al timbre.↓
+<8848>Nada. ¿No habría nadie de verdad…·…·?·
+Volví a llamar.
+--
+Ni caso. No me iba a ir sin más, así que crucé la verja y me puse a esperar.↓
+Por si acaso, llamé también a la cadena. Me dijeron que Hoshino tenía que estar todavía en casa de Kitazaki.
+--
+Eso sí, Kitazaki había dejado un recado: “Si estás ocupado, lo dejamos para otro día”.↓
+Ya que había venido, por lo menos la saludaría…·…·. Y en ese preciso instante…·…·↓
+
+<d8><8819><933c><8802>un grito de hombre rompió el silencio de la urbanización.
+--
+“¡¿Qué ha sido eso?!”·· Venía de dentro de la casa.↓
+Fui a la puerta y la aporreé. Pero después del grito no se oía nada.↓
+Y aun así seguí dando puñetazos.
+--
+Ah, había un camino al jardín…·…·, y di la vuelta por ahí.↓
+<8a78><4ef3>Allí estaba alguien con la máscara blanca puesta. ¿Kitazaki…·…·?↓
+
+Llevaba una capa negra y no había forma de estar seguro. Pero yo no tenía ninguna duda de que era ella.
+--
+<be402020><7715><8800><4d34>A sus pies había el cadáver de un hombre, blanquísimo, como si le hubieran sacado toda la sangre.↓
+Por la ropa, era Hoshino, no había duda.↓
+La máscara no tenía expresión, pero no sé por qué parecía que sonreía.
+--
+¿Sería esto lo que conseguía ensayando…·…·? Se me pasó por la cabeza esa tontería.
+--
+“Esta vez sí que lo conseguiré…·…·.· He fallado muchas veces, pero esta vez llevaré en mi vientre al hijo del diablo…·…·.· Y para eso hace falta la sangre de muchos sacrificios”·· Y sacó de debajo de la capa una guadaña enorme, la levantó por encima de la cabeza y vino hacia mí.
+--
+¡¡Se acabó!!·
+…·…· Pensé. ¡Y en ese momento!·
+<8a1e><da><c0><890f>La piedra de mi bolsillo empezó a pitar, como un zumbido en los oídos.↓
+Como si respondiera a ese sonido, se oyó un rugido bajo la tierra y todo el terreno empezó a temblar.↓
+Ella bajó la guadaña despacio y miró al suelo.
+--
+Al contrario que la «sonrisa» de antes,
+ahora se notaba su «miedo».↓
+¡Y en ese momento!·
+La tierra empezó a abombarse. Plof, plof…·…·
+--
+Pasaba en un montón de sitios, y de cada bulto salía arrastrándose algo vivo.↓
+<8b1e><4e40><8805>Parecían bebés. Lloraban y gateaban hacia ella.↓
+(Ma…·…·…·…·, ma…·…·, mamá…·…·, ma…·…·)
+--
+Si escuchabas bien, parecía que decían «mamá».↓
+“¡No, n-no os acerquéis!”·· Ella chillaba y se sacudía a los bebés que se le agarraban.↓
+Pero los bebés se colaban entre sus manos y se le metían debajo de la capa.
+--
+<d9><cd00><880f>“¡¡Aaaaaaaah!!”<ce><933c><8805> Se desplomó gritando.↓
+Yo me quedé allí plantado, sin poder hacer nada. Cuando volví en mí, la piedra ya no pitaba.↓
+Corrí hacia ella.
+--
+“¡¿Kitazaki…·…·?!”·· No contestaba. Levanté la capa y…·…·↓
+
+<4ef3>solo quedaba la máscara…·…·. Después leí su diario. Por lo visto, estaba metida en un culto satánico y quería dar a luz al hijo del diablo.
+--
+Cuando el hijo del diablo fuera adulto, ella reinaría como su santa madre en el imperio que él iba a levantar.↓
+<8a78><4c0612>No sé si eso es posible. Pero ella se lo creía de verdad…·…·. Y aquí acaba mi historia.
+--
+Pero ¿qué será esta piedra? Yo creía que era un simple amuleto…·…·
+--
+
+@c04d7
+<6ef0><5710><d9><5a><d5>La historia de Yasuaki parece sacada de una serie o de una película, será por su trabajo…·…·↓
+¿O es que en las teles pasan cosas así a menudo?
+--
+<4e12>“¿Qué te pasa, {N}? Te has quedado muy callada”·· “Ah, no, nada.· Es que, con el diablo y todo eso, menuda historia…·…·”↓
+“Ah…·…·”·· Yasuaki se calló un segundo. Y luego,
+--
+<880a><d713><5a>“¡Huy, perdona, perdona!· Lo que acabo de contar es el argumento de un especial que vamos a hacer.· Como era de historias de miedo, me he venido arriba…·…·”·· ¿O sea que todo era inventado?
+--
+“Lo siento.· No pensé que te lo fueras a creer”↓
+“…·…· No, si me quedo más tranquila”·· Pues claro, cómo va a tener esta piedra un poder así…·…·↓
+<59a00401><4c0020><5a>Miro otra vez con calma la piedra que me ha dado Yasuaki. Y entonces…·…·
+--
+Me pareció que la piedra temblaba en mi mano. Aunque nadie más se ha dado cuenta.↓
+Ni siquiera Yasuaki, que era su dueño, creo que lo sabe.
+--
+<4c0612>
+@c063c
+“Bueno, con esta ya son tres piedras.·
+¿Qué pasará esta noche…·…·?”
+--
+
+@c0667
+Ya…·…·. Me duele un poco que me lo digas.↓
+Después de mucho dudar, le di el visto bueno al proyecto.
+--
+
+@c068c
+Ya. Pero en ese momento no lo veía así.↓
+Para mí, la piedra no era más que algo para quedarme tranquilo.↓
+Volvimos al salón a descansar un rato.
+--
+<8a1e><4d4c>Desde el salón se veía el jardín, con un césped precioso y una tapia un poco más alta de lo normal.↓
+¿Eh? ¿Y eso…·…·?·
+<d8>En la terraza que salía del salón había juguetes de niño.↓
+Me extrañó. Pero si acababa de
+--
+decir que iba a «volver al periodismo de verdad».↓
+Esa decisión me frenó y no quise darle más vueltas. Y entonces…·…·
+--
+<4f4cd6>“¿Exclusiva a la vista?”·· Me dijo ella.↓
+Se había dado cuenta de que miraba los juguetes.↓
+Me sentí como si me leyera la mente. No supe qué decir.
+--
+“Pues no, son de mi sobrino, el hijo de mi hermana.· Mala suerte, jijí”··<8837> Luego hablamos un poco de tonterías…·…·↓
+No quería quedarme demasiado, así que me despedí.<da> Fuera ya empezaba a oscurecer.
+--
+Y seguía sin verse a nadie. Miré otra vez su casa nueva y me puse a repasar todo lo que había pasado.↓
+Degawa había desaparecido investigando a Kitazaki…·…·. Pero ella no parecía tener nada que ver. Y entonces…·…·
+--
+“¡Jijijí!”·· Mientras estaba allí parado, oí la risa de un niño.↓
+(¿Eh…·…·? ¿Viene de casa de Kitazaki…·…·?)·
+No me lo podía creer.↓
+“¡Jijijí, jijí!”·· Venía de su casa, sin duda. No sabía qué hacer.
+--
+Tenía remordimientos con ella, y no sabía por dónde tirar.<8a1e><be402020><7715><4d38> No sabía qué pensar ni qué hacer. Tenía la mente en blanco.↓
+Y me vino a la cabeza Degawa. Era de los novatos más trabajadores. Me tenía mucho aprecio.
+--
+Él…·…·…·…·. Ahí se me paró el pensamiento. Tenía que averiguar la verdad.↓
+Lo siento por Kitazaki, pero lo decidí y volví a cruzar la verja.↓
+<d8><c0>Despacio, con cuidado de no hacer ruido…·…·
+--
+Había una puerta que daba al jardín…·…·. Di la vuelta para ver qué pasaba dentro.↓
+<8a78><dd04><4f5ff4><5a>Como pensaba, allí estaba la puerta.↓
+“¡Jijijí, jijijí…·…·!”·· Y en ese momento la risa del niño se cortó en seco.
+--
+Me extrañó, y de repente la puerta se abrió.<4c00d6> Allí estaba la cara de Yoko Kitazaki.↓
+“Anda, Sanada, ¿no te habías ido…·…·?”·· Me miraba desde arriba con una sonrisa siniestra.↓
+Y detrás de ella, dos ojitos me observaban.
+--
+Había un niño escondido.↓
+<cf4e><4bd2>“Pasa.· Te lo presento.· Es el niño del que te hablaba”·· Su tono no admitía un no.↓
+Entré como si me estuvieran apuntando con una pistola.
+--
+<8834><4d4c>Me llevaron otra vez al salón. El que iba delante de todo era el niño que estaba detrás de ella.↓
+Se sentó en el sofá con toda la dignidad, como un príncipe.↓
+Kitazaki se sentó a su lado, como una sirvienta, y a mí me señaló el sofá de enfrente.
+--
+¿Quién era este niño…·…·?·
+Nadie trata así a su sobrino, ¿no?↓
+Para ser el hijo de su hermana, era rarísimo. Me quedé sin palabras y,↓
+
+“¿Estás dispuesto a recibir mi bautismo?”·· me preguntó el niño.
+--
+Aparentaba unos tres años. Pero hablaba como un adulto, cosa que no era normal.↓
+Yo seguía sin saber qué decir, y entonces me habló Kitazaki.
+--
+<a0d6><cf47><e3>“Sanada, deberías bautizarte”·· Lo decía como quien da un consejo cariñoso a un amigo.
+--
+“Te ha elegido.· Si te bautizas, cuando él crezca tendrás el tercer puesto en el nuevo imperio que empezará”·· Sonreía, encantada. Yo no sabía qué pensar.
+--
+No había manera de entender qué estaba pasando.↓
+Y el niño volvió a hablar.
+--
+“Noto en ti un poder muy fuerte que ahora mismo no alcanzo a entender.· Pero no me subestimes.· Todavía estoy creciendo.· Mi poder pronto superará al tuyo y acabará envolviendo todo el mundo de los hombres”·· Eso dijo.
+--
+<8a78><da>Ellos decían eso, pero yo no tenía ningún poder…·…·. ¿De qué estaban hablando…·…·?·
+Tú también lo pensarías, ¿no?
+--
+¿O es que no te lo crees, {N}?·
+{OPC}Contado por ti, parece verdad
+Así de pronto, no me lo creo
+@c0d1e
+Me crees. Que me lo digas tú, {N}, es lo que más me alegra.↓
+Estaba tan tenso que ya no podía aguantarlo.↓
+<e2>“Basta, basta ya, se acabó esta farsa”·· Y quise irme de allí.
+--
+Entonces él también se levantó y me miró.↓
+<8806><cf4e><4ed2>“Tenerte de enemigo es peligroso”·· Lo dijo con una voz plana, sin entonación.↓
+Al oírlo, hasta Kitazaki se levantó y me fulminó con la mirada.↓
+Noté en la piel que estaba en peligro.
+--
+“No puedes usar ese poder a tu antojo.· A no ser que yo te ayude”·· Y por primera vez puso cara de algo.↓
+Me miró con una sonrisa burlona.<9f38><7715><e2> Al verla, retrocedí.
+--
+Fui reculando poco a poco hasta salir al jardín. Noté el césped bajo los pies.↓
+Y por los pies me llegaba un temblor, como si hasta la tierra tuviera miedo.↓
+Por fin me di cuenta de que estaba pasando algo que no tenía explicación.
+--
+¿En qué lío me había metido…·…·?·
+<8a1e><da><890f>En ese momento, la piedra de mi bolsillo empezó a temblar.↓
+Era como si soltara ultrasonidos.↓
+Parecía que su poder hacía vibrar el mundo entero. ¿Qué era esta piedra…·…·?
+--
+Este tenía que ser el poder del que hablaba el niño…·…·. Pero a él también lo pilló por sorpresa.↓
+<e4>Tenía los ojos como platos y se había quedado rígido. Pensé que a lo mejor podía ganar.↓
+Pero ganar a qué, para salir de aquella…·…·
+--
+Estaba claro que él era el enemigo. Pero en ese momento me costaba aceptar que mi enemigo fuera un crío.↓
+Qué cosa, ¿verdad?<8b1e><da> En una situación así, y el sentido común y la razón seguían funcionando.↓
+Pero entendí que en un momento así, la única forma de sobrevivir era dejar la razón a un lado.
+--
+Me olvidé de la razón y decidí aplastarlo. Y de repente el temblor se paró.↓
+Era como si la energía que soltaba sin rumbo se hubiera puesto a apuntar al combate.↓
+<e4>Pero él creyó que el poder de la piedra se había agotado y soltó una risa siniestra.
+--
+Pisó el suelo con fuerza, eso me pareció.<8805> Kitazaki me miraba desde arriba, burlona.↓
+Él volvió a tentarme. Como diciendo: todavía estás a tiempo.
+--
+Pero yo, sin darme cuenta, ya sabía cómo controlar la piedra, y le dije que no, sin dudarlo.↓
+Creo que en ese momento me estaba riendo.
+--
+“Entonces, morirás.· Ya no noto ningún poder en ti.· Es el fin”·· Levantó la mano como un rey.↓
+<4a36>Detrás de él apareció una especie de remolino de humo negro. Pero en ese instante supe que iba a ganar.
+--
+El aire a mi alrededor empezó a brillar. Él pareció sorprenderse un poco, pero me apuntó con la mano.↓
+Y la oscuridad que giraba detrás de él vino hacia mí como un mar embravecido.<a13700><c0><be406040><7715><e2> Yo estaba todavía más seguro de ganar.
+--
+La luz a mi alrededor era cada vez más fuerte. Y apartó a los lados las olas negras.↓
+La luz seguía creciendo, y al final los alcanzó.↓
+<8a78><d8><c0><5b1818187800780001><7701><7a><cd00><880f>“¡¡Aaaaaaaah!!”<ce><933c><8812> Retumbó el grito de Yoko Kitazaki.
+--
+Su cuerpo desapareció, como si se fundiera con la luz. A él también se le notó el dolor en la cara, y la oscuridad que soltaba se esfumó del todo.↓
+“¿Por qué…·…·, yo…·…·…·…·?”·· Su voz parecía la de un viejo.↓
+Y él también desapareció, igual que Yoko Kitazaki.
+--
+<8a78><5b1818180078780001><7701><7a><5c00000018>Volvió la calma. La luz se había apagado sin que me diera cuenta. Aquello tan raro había terminado.↓
+<cf47><4f0612>Después supe que Kitazaki adoraba al diablo. Había hecho un pacto: ayudarle a volver a este mundo a cambio de la fama.
+--
+Cuesta creerlo, pero la piedra está aquí, de verdad.↓
+Pero ¿qué será esta piedra? Aunque no hubiera vuelto del todo, ganarle al diablo…·…·
+--
+
+@c130f
+<4f0612>Ya. Contado así, no hay quien se lo crea.↓
+Pero allí no estaba para esas cosas. Notaba su poder cada vez más.↓
+Lo miré a los ojos.<890e> Eran de un negro tan profundo que parecía que te tragaban.
+--
+Y le contesté:↓
+“De acuerdo…·…·”·· Y detrás de él apareció una oscuridad negra…·…·. Y nos envolvió.
+--
+<8a78><6ef0><5710><d9>Yasuaki se calló.↓
+“Yasuaki…·…·”·· Me entró una inquietud.(¿Qué quiere decir que Yasuaki se haya unido a ese niño…·…·?)↓
+
+Yasuaki levanta la cara despacio.
+--
+<9024><6e78><b010><4e13><91>Tiene una sonrisa siniestra…·…·. “¿Por qué no os venís todos conmigo…·…·?”
+--
+
+@c1410
+Ya. Se discute si es invasión de la intimidad o derecho a la información, pero al final los famosos saben que eso va en el sueldo.↓
+Decidimos investigar un poquito más.↓
+“Tienes una semana.· Si no hay avances, lo dejamos”·· Le dije.
+--
+Pero yo, no sé por qué, estaba seguro de que en esa semana saldría algo.↓
+Con la piedra, todo iría bien. Eso pensaba. Además, entendía que no quisiera tirar dos meses de trabajo a la basura.
+--
+
+@c14d3
+¡Bingo!·
+¿O ya lo sabías? Eso es: decían que Yoko Kitazaki se había operado.↓
+Lo que contaba Degawa era esto.<d9><8837> Si lo de antes de su debut era un misterio, ¿no sería porque nadie conocía su cara antes de operarse…·…·?
+--
+De momento le dejé seguir. Un tema delicado…·…·↓
+Yo tenía mis dudas. Que una actriz se opere no es ninguna novedad.↓
+Y no pegaba nada con el estilo del programa…·…·
+--
+Pero pensé en un compañero que lleva un magacín de sobremesa. Si la cosa no pintaba para nosotros, podía hacerles un favor a los del magacín y que me debieran una…·…·↓
+Así que decidí llevarlo en secreto hasta ver por dónde iba. Degawa me pasaba un informe más o menos cada semana.
+--
+Resumiendo, la cosa era así.<4e00> Primero, que antes de debutar era una principiante total.↓
+Que había llegado arriba con una suerte extraña: accidentes y muertes de sus rivales. Y que no había ni rastro de que ella tuviera nada que ver.
+--
+Con todo eso, Degawa estaba volviendo a investigar si aquellos accidentes habían sido provocados.↓
+Siguió investigando. Pero después la cosa se atascó.↓
+No encontraba ninguna prueba concreta.
+--
+Yo no sabía qué pensar. La verdad es que ella me caía bien.↓
+Pero tampoco me hacía gracia que el reportaje se quedara en nada.↓
+Lo que estaba claro es que había llegado arriba por talento, o por suerte.
+--
+No era una estrella fabricada por nadie.↓
+Y pasaron dos meses desde que empezamos.<8a1e><d9> Para entonces, los informes de Degawa ya no traían nada nuevo.↓
+Empecé a preocuparme.
+--
+Cuando no sacas nada y te pones nervioso, empiezas a investigar de maneras muy feas.
+--
+
+@c1769
+¡Bingo!·
+¿O ya lo sabías? Por lo visto, su nacimiento escondía un secreto.↓
+<d9><8837>Hasta los tres años no estuvo ni inscrita en el registro. Y no solo eso.↓
+Su madre murió en circunstancias extrañas cuando ella tenía dieciséis. Un tema delicado…·…·
+--
+Yo tenía mis dudas. Lo del registro no era culpa suya.↓
+En todo caso, lo de la muerte de la madre. De momento le dejé seguir investigando.↓
+Me pasaba un informe más o menos cada semana. Pero después la cosa se atascó.
+--
+No encontraba ninguna prueba concreta. Yo no sabía qué pensar.↓
+<4e00>La verdad es que ella me caía bien. Pero tampoco me hacía gracia que el reportaje se quedara en nada.
+--
+Lo que estaba claro es que había llegado arriba por talento, o por suerte.↓
+No era una estrella fabricada por nadie.↓
+Ganar audiencia con sus desgracias no me iba a dejar muy buen cuerpo, ¿no?
+--
+No acababa de decidirme. Si ella no tenía nada que ver con la muerte de su madre, no pensaba emitirlo.↓
+Y pasaron dos meses desde que empezamos.<8a1e><d9> Para entonces, los informes de Degawa ya no traían nada nuevo.
+--
+Empecé a preocuparme. Cuando no sacas nada y te pones nervioso, empiezas a investigar de maneras muy feas.
+--
+
+@c196d
+Abrí la puerta.<4a4c> Era el salón. Muebles y decoración de lujo, nada de chalé de urbanización: se veía a la legua que allí vivía alguien especial.↓
+Miré la pared y… ¿eh…·…·? Había colgada una foto enorme que me sonaba.
+--
+<d8><883f>Era una foto fija de una película que rodé en la universidad. ¿Qué hacía aquí…·…·?↓
+
+No es que no me lo preguntara, pero me quedé un buen rato mirándola, sin darme cuenta del tiempo.↓
+Cuando volví en mí y miré alrededor, encima de los muebles de estilo europeo también había fotos que me sonaban.
+--
+En la universidad montamos un grupo de unos ocho para hacer películas.↓
+Wada, Suzuki, Higuchi, Sato, Dozono, Shimotani…·…·: allí estaban los del grupo de cuando empezamos.↓
+Qué recuerdos. Entonces todavía éramos puros.
+--
+Hacíamos lo que nos salía del alma, sin audiencias ni patrocinadores.↓
+¿Qué habrá sido de todos?·
+…·…· Estaba pensando eso cuando se abrió la puerta de atrás.↓
+Me volví y…·…·<8a78><4f00d6> allí estaba Yoko Kitazaki.
+--
+“Me has pillado, ¿eh?”·· Lo dijo con cara triste.↓
+“Kitazaki, ¿qué significa
+esto?”·· Yo no entendía nada.↓
+“Jijí, sigues igual.· ¿No me reconoces?”··…·…· No la reconocía.
+--
+Si una conocida tuya se convierte en una actriz famosa, te enteras, ¿no?…·…·↓
+Yoko Kitazaki…·…·. Kitazaki, Kitazaki…·…·. ¡¿Eh?!↓
+
+Hasta entonces no se me había ocurrido, pero «Yoko Kitazaki» era el nombre de un personaje de una película mía.
+--
+<da>Volví a mirar la foto de la pared. Era la película que más quería.↓
+“Kitazaki, ¿vio usted aquella película…·…·?”·· Pensé que la había visto en su día…·…·↓
+Pero lo que me contestó fue:
+--
+“La hicimos juntos…·…·”··…·…· No me lo esperaba. Imposible, entre los del grupo no había nadie como ella.↓
+<880e><4f0000>“¿No caes? Claro, como me operé…·…·”·· Es verdad, eso decían…·…·
+--
+¿Y quién era antes de operarse…·…·?↓
+
+“Me habría encantado hacer de Yoko Kitazaki”·· Aquel papel lo hizo una chica de un curso menos, Mie Hoshino.↓
+Ahora que lo pienso…·…·. Hubo una chica que se moría por ese papel.
+--
+Estaba en el grupo desde el principio. Se llamaba…·…·↓
+“¿Takei…·…·?”·· “¡Ja, por fin te acuerdas!”·· Por fin puso cara de alegría.
+--
+“Quería ese papel.· Y al final me hice actriz.· Jijí, ahora hago de Yoko Kitazaki todo el día.· Qué bonito, ¿no?”·· En la universidad, ella llevaba el control de tiempos y me hacía mil recados.
+--
+“Sanada, ¿sabes por qué quería hacer de Yoko Kitazaki?”·· Nunca dijo que quisiera ser actriz.↓
+En las casi diez películas que hicimos, no salió ni una vez.
+--
+“No…·…·”·· “¿No te acuerdas? Dijiste que esa Yoko Kitazaki era tu mujer ideal…·…·”··<a13700><be402020><7715><4d00> Al oírla, me acordé de todo.↓
+La Yoko Kitazaki de la película era pura, y por ser tan pura acababa cometiendo un crimen tras otro…·…·
+--
+Por el hombre al que amaba, cometía crimen tras crimen, y al final lo mataba también a él.↓
+…·…· Ese era el argumento. Entonces a mí me fascinaba esa belleza del mal escondida en la pureza.
+--
+<a14cd6><c0><4f0000>“Tú también te has convertido en un gran productor joven”·· Me miró con cara de madre.↓
+“Yo también me esforcé.· Para que fueras un gran productor…·…·”·· Por un momento no entendí lo que decía.(Ah…·…·)
+--
+Era la frase de la escena final.(No me digas que ella, por mí…·…·)↓
+
+Me dio un mal presentimiento.<8a78><a13800><7715><4d00> La verdad es que estos diez años había tenido mucha suerte.↓
+Rivales que desaparecían, exclusivas… Siempre que estaba en apuros, pasaba algo.
+--
+La primera vez que me reconocieron el talento fue con un especial de actrices, con ella en el centro.↓
+¿Qué te pasa, {N}?{OPC}Me da un poco de celos
+Me da un poco de miedo
+@c1f6e
+Ya. Yo también sentía un miedo que no sabía explicar.↓
+<a14cd6><c0><4f0000>“Jijí, se parece mucho a la película, ¿verdad?…·…·.· Hago de Yoko Kitazaki de maravilla, ¿no?”·· Me vinieron a la cabeza, una tras otra, todas las cosas de estos diez años.
+--
+Pero no podía creer que una actriz sola pudiera hacer todo eso.↓
+“Tú, que eras tan formal y tan callada, ¿cómo…·…·?”·· “Jijí, me ayudó una cosa”·· Sonrió con picardía.
+--
+<5502b80000><a100ce><a3><883e><5a>Y abrió la mano despacio. En la palma tenía un trocito de piedra.↓
+Me sonaba de algo…·…·↓
+
+“¿Te acuerdas? Es la piedra que me diste.· La encontramos juntos al acabar la carrera y quedamos en tener un trozo cada uno”·· La piedra era…·…·, el amuleto de la suerte del que os he hablado.
+--
+“Un día brilló.· Delante de una clínica de cirugía estética.· Entré enseguida y me operé.· Para parecerme a Yoko Kitazaki.· Y desde entonces hice todo lo que me decía la piedra…·…·”·· Algo así no te lo crees de buenas a primeras, ¿no?
+--
+Yo también tenía piedra. Entonces a mí también tenía que ayudarme, pensaréis.↓
+¿Iría según lo fuerte que lo desees…·…·?·
+Yo solo me he acordado de la piedra cuando dudaba.↓
+Para mí era un amuleto y nada más.
+--
+<d9>Pero ella decía que hacía todo lo que la piedra le mandaba…·…·. Igual parece absurdo,↓
+pero que estuviera donde estaba gracias a ella me hirió el orgullo.↓
+Sin su ayuda yo lo habría conseguido igual…·…·
+--
+Estaba tan ocupado repitiéndome eso que me hice un lío y no sabía qué era lo importante ni en qué tenía que pensar.↓
+Por eso tardé en darme cuenta de que algo le pasaba.
+--
+<8a78><4ed6>“Pero el final no será como en la película, ¿verdad?· Sanada, tú no me vas a rechazar, ¿a que no?”·· Venía hacia mí con una sonrisa de loca. Retrocedí.
+--
+<8800>“¿Qué pasa? ¿Por qué tienes tanto miedo?”·· Venía con los brazos extendidos hacia mí.↓
+Salí de la terraza al jardín. Fuera estaba oscuro y unas nubes negrísimas tapaban el cielo.↓
+Ella también salió a la terraza detrás de mí.
+--
+“¡Sanada!”·· Me llamó y sonrió de forma siniestra.↓
+“¡Basta!· ¡Para ya!”·· No podía más. Las nubes negras empezaron a soltar lluvia y a mojarnos a los dos.
+--
+Ella ni la notaba. Seguía andando despacio…·…·. “¡¡Basta!!”
+--
+
+@c2313
+<8a1e><a100ce><a3><890e>En ese instante, la piedra de mi bolsillo empezó a temblar. Parecía reaccionar a mi miedo.↓
+<5b1f1f0f0000060001><7901><7a><d318><7801><7a><881a><5c00000018><890e>Cayó un rayo y la tierra empezó a temblar. Era como si chocaran el poder de mi piedra y el de la suya.
+--
+Y ella seguía acercándose paso a paso.↓
+<8b1e><a0d6><a3><8801>“Sanada, esta historia tiene final feliz, ¿verdad?”·· Lo susurró con una sonrisa triste.↓
+Pero a mí esas palabras solo me daban más miedo.
+--
+<881a><931e><8801>“¡¡Basta yaaaaaaa!!”·· Grité con toda el alma.<d9><d0><5509b80001><4ece><5a> Y en ese momento se le cayó la piedra de la mano.↓
+Rodó por el suelo y se paró a mis pies. La piedra que le daba poder…·…·
+--
+<4ece>La recogí y, de repente, mi piedra, que estaba en el bolsillo, apareció en esa misma mano.↓
+<d8>Y en mi mano las dos piedras se hicieron una. La tierra dejó de temblar, pero los rayos eran cada vez más fuertes.↓
+<d9><5b1818181e001e0001><7701><7a><881a>Entre los truenos, un rayo le cayó encima.
+--
+<5b1818180078780001><7701><7a><5c00000018>En un segundo se quedó carbonizada, y cuando se apagó el resplandor desapareció, como si se deshiciera en polvo.↓
+Fue un instante. Cuando me di cuenta, había dejado de llover y el cielo se había llenado de estrellas.
+--
+<4f0612>Esta es mi experiencia de miedo con la piedra. Lo que eran dos piedras ahora es una.↓
+A lo mejor las piedras de la misma clase se atraen.
+--
+
+@c256b
+Con la mía, mira, ya van tres. Ojalá no pase nada malo.
+--
+“Y aquí acaba mi historia”·· Yasuaki ha terminado.↓
+“Yasuaki, ¿y Yoko…·…·?”·· Takei lo quiso durante diez años y ha muerto, pero Yasuaki no parece afectado en absoluto.
+--
+<880a><d713>“¿Eh? ¿Yoko Kitazaki?· Quedó como una desaparición misteriosa.· Lo sabéis todos, ¿no?· Salió hasta en la tele.· Bueno, Tetsuo igual no se enteró, jaja”·· Está muy animado.↓
+Pensaba que estaría más hundido…·…·. ¿O es que se hace el animado?
+--
+¿Eh? Por cierto, ¿y Degawa…·…·?·
+…·…·…·…·↓
+Dejé de pensar en ello. Seguro que solo se hace el animado…·…·↓
+Yasuaki está bromeando con el tío Tetsuo. ¿Seguirán las historias de piedras?
+--
+Me entró un poco de inquietud y entonces…·…·. Yasuaki se volvió hacia mí y dijo:↓
+“Venga, ¿a quién le toca? Jaja”
+--
+
+@c26a5
+Jaja, gracias. A mí en ese momento se me encogió el corazón.↓
+<a14cd6><c0><4f0000>“Takei, gracias…·…·.· Pero ya basta.· A partir de ahora, vive para ti.· Olvídate de mí…·…·”·· Ahora me tocaba a mí hacer algo por ella.↓
+Pero puso cara de pena.
+--
+“Pero ya no puedo…·…·”·· Y bajó la cabeza. Luego se levantó sin hacer ruido y salió al jardín.↓
+<d8><8812>Yo fui detrás.↓
+“Le pedí a la piedra…·…·, que me pasara lo que fuera…·…·, pero que a ti…·…·”·· Al terminar, la piedra soltó un zumbido.
+--
+“Adiós, Sanada…·…·”··<d4f0><5709><d9><5a><d5> Y desapareció como deshecha en polvo, llevada por el viento.↓
+Fui al sitio donde había estado, me arrodillé y lloré…·…·.<8a78> Y aquí acaba mi historia.
+--
+
+@c27c6
+<880a><4f0612>Esta es mi historia con la piedra. Después, mi piedra y la suya se hicieron una.↓
+Mira, es esta.<59a00401><4c0020> Encajan tan bien que no parece que fueran dos.↓
+¿Qué será esta piedra?
+--
+La guardo como recuerdo suyo. Ojalá no vuelva a pasar nada triste.
+--
+
+@c2845
+Ella seguía acercándose paso a paso.↓
+“Sanada, esta historia tiene final feliz, ¿verdad?”·· Lo susurró con una sonrisa triste.↓
+Pero a mí esas palabras solo me daban más miedo.↓
+“¡¡Basta yaaaaaaa!!”·· Grité con toda el alma.
+--
+“¡¿Por qué, por qué?!”·· Y se paró delante de mí.↓
+“¿Por qué, por qué?· Con todo lo que he hecho por ti”·· Le caían lágrimas. Me empezaron los remordimientos.
+--
+“Takei…·…·”·· ¡Y en ese instante!·
+<a13400><be406040><7715><4d00>Se me abrazó.↓
+Yo todavía estaba lleno de remordimientos con ella.↓
+Pero empezó a apretar con una fuerza que no era humana.
+--
+“Te quiero…·…·”·· Lo decía con pena. Pero yo ya no estaba para escucharla.↓
+Su fuerza pasaba de todo límite.<d8><c0><8819> No pude aguantar el dolor y solté un gemido. Me ahogaba.
+--
+Las costillas se me rompían, no podía respirar…·…·
+--
+<d478><d378><b009><4f0612>Yasuaki deja de hablar. Tiene la cabeza gacha y está pálido.↓
+“Yasuaki…·…·”·· No contesta. Se hace el silencio.↓
+“Chicos…·…·”·· Yasuaki habla. Levanta la cara y nos mira a todos.
+--
+<8811>“Adiós…·…·, quería veros por última vez…·…·”··<d4f0><5709><cf4e><d9> Y Yasuaki se desvanece en el aire.
+--
+
+@c2a4a
+Muy bien. ¿Te has acordado porque el programa con el que me reconocieron iba de Yoko Kitazaki?↓
+Fue cuando todo el mundo hablaba de su pelea con Akemi Sawano por un papel protagonista.
+--
+
+@c2a9f
+<d9><883e>Precisamente porque todo eran escándalos, hice un especial que trataba a las actrices en serio.↓
+Le gustó al público y también a la gente del mundillo.
+--
+
+@c2af8
+Por eso esta vez también aposté por una exclusiva de Yoko Kitazaki. Puse a varios redactores a investigar.↓
+Y uno de ellos consiguió una información muy jugosa.↓
+Se creía que Akemi Sawano se había retirado sin hacer ruido.
+--
+Pero en realidad había desaparecido.<9d0f40><9d0f00><d0><4ed5><5a><9d0dc0><9d0dff><d418><b009><4ed6> En aquella época, Yoko Kitazaki y Akemi Sawano se peleaban por el papel protagonista de una serie.↓
+Me quedé de piedra. El documental que me hizo famoso tenía un fallo.
+--
+El redactor, claro, no lo hacía con mala idea. Yo dudé.↓
+Si me metía donde no debía, podía hacer tambalear mi confianza en mi trabajo.↓
+Pero decidí rehacer el documental y reforzar todavía más esa confianza.
+--
+O sea, hacer la versión completa de aquel documental.↓
+Me puse a fondo con el reportaje. Con lo que habían reunido los redactores, empecé a entrevistar a la gente.
+--
+Mucha gente valoraba aquel programa, y todos colaboraron.↓
+Volví a convencerme de que no me había equivocado.↓
+El reportaje abarcó lo que pasó después con Yoko Kitazaki, el mundillo y también lo de antes de su debut, que entonces no tocamos.
+--
+Se juntaba un montón de material, pero a mi olfato solo le llamaron la atención un par de cosas.↓
+Que Yoko Kitazaki y Akemi Sawano empezaron a destacar a la vez.↓
+Y que antes las dos eran actrices del montón. Nada más.
+--
+Con eso no había ni para un artículo. Buscaba desesperado por dónde entrarle.↓
+Y un día descubrí que, cuando Akemi Sawano empezó a destacar, llevaba como amuleto una piedra muy rara.
+--
+<8a1e><d418><5709><a100ce><9d0f00><9d0f00><9d0d00><9d0d00><5a><d5><4e00>Me acordé de la piedra que yo llevo de amuleto. La encontré de niño, cerca de esta casa.↓
+Desde entonces la llevaba encima, sin más.↓
+Hasta ese momento creía que era solo para quedarme tranquilo.
+--
+<8837>Pero si Akemi Sawano había destacado gracias a una piedra, a lo mejor tenía algún poder especial, ¿no?↓
+Aunque enseguida pensé que su piedra no tenía por qué ser como la mía… Ya sabéis, las piedras de energía.
+--
+<d9>Todavía no estaban de moda, pero pensé que la suya sería de esas.↓
+Seguí investigando. Y por casualidad me enteré de que Yoko Kitazaki también tenía una piedra así.↓
+Akemi Sawano, Yoko Kitazaki y yo…·…·
+--
+¿Qué relación había entre los tres?↓
+Dándole vueltas yo solo no iba a encontrar la respuesta. Decidí preguntarle directamente a Yoko Kitazaki.↓
+<8a1e><4ed6>El día de la entrevista, le saqué lo de la piedra sin rodeos.
+--
+Ella también la veía como un amuleto de la suerte, igual que yo.↓
+“Ya veo.· Si no le importa, ¿podría enseñármela?”↓
+“Claro”·· Y la piedra que sacó del bolso era…·…·<5502b80000><a0ce><a3><883b><5a> igual que la mía…·…·
+--
+Estaba seguro. La forma era un poco distinta, pero era del mismo material, sin duda.↓
+Solo me dijo que se la había regalado un fan.↓
+Más no sabía ni ella.
+--
+La entrevista terminó muy a gusto. Pero yo notaba vagamente algo que no sabía explicar.↓
+Alguien movía los hilos por detrás, eso me parecía.<d9><883e> Claro que también investigué a Akemi Sawano.
+--
+Pero ni sus padres ni su agencia sabían nada de la piedra, y nadie sabía dónde estaba.↓
+Fui de un lado a otro buscando testigos. Y por fin una amiga de Akemi Sawano se acordó de la piedra.
+--
+A ella también se la había regalado un hombre que decía ser fan suyo.↓
+Cada vez sospechaba más que había alguien detrás… Y pasé a investigar por qué había desaparecido Akemi Sawano.
+--
+<4ed5>Entonces, Yoko Kitazaki tuvo un accidente tras otro, y se rumoreaba que Akemi Sawano tenía algo que ver.↓
+Calumnias. Pero Akemi Sawano dejó de trabajar, como para huir de los rumores.
+--
+Al principio se dijo que estaba de baja por enfermedad, pero la gente la olvidó enseguida.↓
+Después se retiró sin hacer ruido.<d9> Eso era lo que se daba por cierto entonces.↓
+Pero en realidad Akemi Sawano estaba desaparecida.
+--
+Durante el rodaje de una serie la ingresaron de urgencia, así que seguramente fue entonces cuando desapareció, ¿no?↓
+
+<8a1e>Acerté. Por suerte, la serie era de nuestra cadena.↓
+Así que, tirando de contactos, conseguí información.
+--
+Justo antes de desaparecer, estaban rodando exteriores en Shinjuku.↓
+<4d1b>Su coche tuvo un accidente. Pero en el lugar del accidente no estaba ella.↓
+Se pensó que se había escondido para que la prensa no armara jaleo.
+--
+Pero no volvió a aparecer. Del accidente no tenía ninguna culpa; el otro conductor tuvo toda la culpa.↓
+No tenía por qué esconderse. Con su desaparición me quedé atascado.
+--
+<d8>No me quedó otra que investigar por qué se peleaban Kitazaki y Sawano.↓
+Algo sabía ya, de cuando hice el reportaje.
+--
+Entonces hice el documental por rechazo al periodismo de cotilleo, así que no lo sabía todo.↓
+Tiré de mis contactos de entonces. Sabía que se peleaban por el papel protagonista de una serie.
+--
+Decidí hablar con el productor de esa serie. Éramos de la misma cadena y nos llevábamos bastante bien.↓
+<8837><4d1d>“Sato, ¿por qué quitó a Akemi Sawano, que ya casi tenía el papel, y eligió a Yoko Kitazaki?”
+--
+“¿Qué dices?· Si me la recomendaste tú, cuando estuvimos tomando algo.· Claro, fue charlando con unas copas, normal que no te acuerdes”·· No me lo esperaba.↓
+Me quedé sin palabras. No me acordaba de haber dicho eso en absoluto.
+--
+<d8>Después de despedirnos, me daba vueltas la cabeza. ¿Qué estaba pasando…·…·?↓
+
+Yoko Kitazaki, Akemi Sawano, la pelea, la piedra…·…·. Por lo visto, yo tenía algo que ver con su pelea.↓
+Y el hombre misterioso que les dio las piedras…·…·
+--
+Todo parecía a punto de encajar y no encajaba.<4ed5> Los redactores también empezaban a atascarse.↓
+De Akemi Sawano seguía sin saberse nada. Si al menos encontráramos a Sawano o al hombre de las piedras…·…·, pensaba.
+--
+Pero no había manera de avanzar. Y un día,↓
+<8a1e><a13700><be402020><7715><4d00>me levanté como siempre y tenía una herida en la mano izquierda. No me acordaba de habérmela hecho.
+--
+Me extrañó, pero decidí que me habría cortado sin darme cuenta y no le di importancia.↓
+Creo que fue ese mismo día cuando me llamó Yoko Kitazaki al llegar al trabajo…·…·↓
+El hombre que le regaló la piedra había ido a ver el rodaje de la noche anterior.
+--
+Según ella, el hombre había venido en coche. Y lo que me dejó helado fue que su coche era del mismo modelo que el mío.↓
+Me quedé con la mosca detrás de la oreja y, al colgar, fui a ver mi coche. Y entonces…·…·
+--
+<9f1a><c0><4d00>En el volante había un poco de sangre. Parecía de la herida de la mano.↓
+Y el depósito, que había llenado la noche anterior, estaba casi vacío.↓
+¿Qué estaba pasando…·…·?·
+No entendía nada.
+--
+Pero empezaba a estar seguro de que yo tenía algo que ver con lo de las dos actrices…·…·↓
+<d8>{N}, ¿qué opinas de todo esto?·
+{OPC}(¿No será sonambulismo…·…·?)
+Serán imaginaciones tuyas
+@c35f6
+Ya, ojalá…·…·.<7715><8806><4f38d6> Y un día, de repente, Yoko Kitazaki murió.↓
+Fue en pleno rodaje. En una escena en la que bebía un café envenenado, bebió veneno de verdad y se suicidó.↓
+Entre sus cosas no apareció la piedra.
+--
+Y eso que nunca se separaba de ella… Después, miré otra vez mi piedra y…·…·↓
+<59a00401><4c0020><c0><5a>se había hecho más grande. Bueno, más que crecer, era como si se le hubiera pegado el otro trozo. ¿La piedra de ella…·…·?
+--
+…·…· Lo pensé, pero al final el caso se cerró con muchas preguntas sin respuesta.↓
+El reportaje se quedó a medias.<8a78><4c0612> Bueno, el programa lo hicimos como un especial del «mayor misterio del mundo del espectáculo», y tuvo bastante éxito. Y aquí acaba mi historia.
+--
+
+@c3726
+<59a00401><a10020><a3><8811><5a>Eso sí, me da que esta piedra esconde un secreto enorme.↓
+Hoy ya van tres…·…·. Ojalá no pase nada malo.↓
+Pero tengo la sensación de que contra esta piedra no se puede hacer nada.
+--
+Pase lo que pase, me parece que es el destino. Bueno, le toca al siguiente.
+--
+
+@c37a8
+Venga, di algo. Jaja, bueno, si ni yo lo entiendo, normal.↓
+Y un día…·…·, me acosté en mi casa… o eso creía.↓
+<4d4c>Pero de repente me di cuenta de que estaba en una casa que no conocía.
+--
+No sabía qué hacía allí de pie. Miré alrededor y en el suelo estaba tirada Yoko Kitazaki.↓
+<a12add><8824><4f0000>Y yo tenía en la mano un cuchillo manchado de sangre. Ella todavía respiraba.↓
+<a134d6><be406040><7715><8800><4f0000>La levanté en brazos y me dijo:
+--
+“Que nuestra…·…· pelea…·…· la tramaras tú…·…·.· Que me dieras… la piedra…·…·, era para… el programa…·…· para prepararlo…·…·”·· Yo no entendía nada. Y se murió.
+--
+Salí de aquella casa a escondidas.<da><c0> Fuera estaba mi coche.↓
+¿Qué estaba pasando…·…·?·
+Miré la piedra del bolsillo.↓
+Y entonces…·…·!·
+<59a00401><4e20><5a>Se había hecho más grande.
+--
+Bueno, más que crecer, era como si se le hubiera pegado el otro trozo.↓
+¿Se le había pegado la piedra de ella…·…·?·
+Me subí al coche y volví a casa.↓
+Después la policía investigó su muerte, pero a mí ni me interrogaron.
+--
+Y desde entonces la piedra empezó a manejarme sin disimulo.↓
+Me prometió la gloria, pero a cambio me exigió reunir todas las piedras.↓
+<a10612><d378><d478><b009><4f0000><5a><d5>Por eso he venido hoy. Con esta ya están todas.
+--
+<d9>Yasuaki se levanta. Tiene un cuchillo en la mano.↓
+<4e00>“Lo siento, chicos…·…·. No puedo desobedecer a esta piedra”·· Y Yasuaki levanta el cuchillo sobre mi cabeza…·…·…·…·
+--
+
+@c3a19
+<59a00401><4c0020><5a>Eso sí, me da que esta piedra esconde un secreto enorme.↓
+Ojalá no pase nada malo…·…·
+--
+<a10612><d378><d478><b009><880e><4f0000><5a><d5>Yasuaki ha terminado. El hombre misterioso de la historia, ¿no sería Yasuaki…·…·?↓
+No puedo quitármelo de la cabeza. Me lo contó una vez mamá:↓
+de pequeño, Yasuaki tenía la manía de irse por ahí de noche sin darse cuenta.
+--
+Se reía y decía que hasta el guapo de Yasuaki tenía una manía muy graciosa.↓
+Pero serán imaginaciones mías. Porque, si fuera así, Yasuaki habría enfrentado a esas dos para usarlas en su programa.↓
+Yasuaki no es así.
+--
+Y, si fuera así, no nos lo contaría, ¿no? Eso me repito.↓
+Pero…·…·. La gente con esas manías casi nunca se da cuenta, ¿verdad?…·…·↓
+Bueno, da igual. Venga, le toca al siguiente.
+--
+
+@c3b4f
+Resulta que aquel documental tenía trampa.<9d0f40><9d0f00><d0><4ed5><5a><9d0dc0><9d0dff><d418><b009><4ed6> Entre Akemi Sawano, Yoko Kitazaki y yo, que teníamos esta piedra, hubo una lucha feroz.↓
+Igual suena exagerado, pero no hay otra palabra: fue una lucha.
+--
+Los tres teníamos una piedra como esta. Bueno, para ser exactos, cada uno tenía uno de los tres trozos en que estaba partida.↓
+Esta piedra trabaja para su dueño.
+--
+Normalmente le trae buena suerte.↓
+Pero cuando chocan los intereses de dos dueños, la cosa cambia. Las piedras pelean hasta que cae uno.↓
+Y entonces yo me alié con Yoko Kitazaki para acabar con Akemi Sawano.
+--
+<d8>Akemi Sawano murió. Si tu piedra pierde, su dueño muere.↓
+Así que, si seguía con el reportaje y me enfrentaba a Yoko Kitazaki, estaba claro que volvería a ser una lucha a muerte.
+--
+¿Eh? ¿Lo de aquella vez? Es muy largo. Mejor sigo, y eso os lo cuento otro día.↓
+Por eso pensé en parar el reportaje.
+--
+Pero los redactores iban tan bien que ya no había forma de pararlo. Me lo pensé.
+--
+Y decidí enfrentarme a ella. Ella tampoco tendría otra salida.↓
+Fui solo a la entrevista.<8a78><5709><a18700><9d0f00><9d0f00><9d0d00><9d0d00><5a><d5><4d00> Ella eligió su casa como sitio.↓
+Estaba dispuesta a acabar con esto. Era un día laborable a mediodía y no se veía a nadie.
+--
+Hacía sol y una temperatura agradable; se te olvidaba que iba a haber un enfrentamiento.↓
+Cualquiera que me viera entrar en su casa pensaría que era un amigo invitado a comer.↓
+<8848>Llamé al timbre y me dijo por el interfono que la puerta estaba abierta.
+--
+Abrí sin dudarlo y entré.<d8> La casa estaba en silencio, pero tampoco se notaba nada de que fuera a haber un enfrentamiento.↓
+<4d4c>Fui directo al salón del fondo.
+--
+No parecía un chalé de urbanización: era tan lujoso que se adivinaba enseguida quién vivía allí.↓
+Me quedé un momento parado y…·…·<8837><4e00> Yoko Kitazaki salió de la cocina.↓
+Sonreía, pero la sonrisa se le borró enseguida.
+--
+Y me miró muy seria. Nos quedamos un buen rato sin hablar.↓
+Los dos dábamos vueltas buscando cómo evitarlo. Pero, por más que lo pensábamos, no había otra salida. Los dos lo decidimos.
+--
+Kitazaki salió al jardín sin decir nada. Descalza…·…·↓
+Yo fui detrás.<8a78><da> El cielo se había cubierto de nubes sin darnos cuenta.↓
+Igual que con Akemi Sawano. Las piedras ya habrían empezado a chocar.
+--
+<8840><4e00>“¿Qué pasará ahora? Jijí”·· Se rio de forma siniestra.↓
+“Lo que quieran las piedras”·· Lo solté con desgana.↓
+“Claro, las piedras decidirán”·· Ya estaba todo a oscuras, como si se hubiera puesto el sol.
+--
+Empezó a llover y de vez en cuando las nubes relampagueaban.↓
+“Sanada, a lo mejor solo somos un instrumento de las piedras”·· Lo dijo como para sí y puso cara de pena. Yo pensaba lo mismo.
+--
+La lluvia arreció y empezó a soplar el viento. Los rayos empezaban a rasgar el aire.↓
+<8843><9305><8a78><933c><8840>“Kitazaki, ¿empezamos la entrevista?”·· Al oírlo, puso cara de sorpresa y sonrió con dulzura.
+--
+“Vale, para entretenernos hasta que empiecen a pelear las piedras”·· Y empecé la entrevista.
+--
+“Kitazaki, desde entonces ha desaparecido mucha gente a su alrededor. ¿Qué ha hecho?· No me diga que, igual que a Akemi Sawano…·…·”·· Yo me acordaba de aquella vez.
+--
+“Pues sí.· Cuando alguien me molesta, desaparece sin más”·· Tenía la misma cara que Akemi Sawano aquella vez.↓
+“No los ha matado, ¿verdad…·…·?”·· En el momento en que se lo pregunté…·…·↓
+
+<5b1f1f0f0000060001><7901><7a><d318><7801><7a><881a><5c00000018>cayó un rayo entre los dos.
+--
+<a13600><be406040><7715><890f><4d00>Y mi piedra empezó a pitar, igual que aquella vez. La tierra tembló con fuerza y se oyó un rugido grave.↓
+Era como si algo se moviera bajo tierra. Me quedé mirando qué pasaba.↓
+<8b1e><9f29><c0><884d><4d00>Y alrededor de ella empezaron a salir monstruos del suelo, uno tras otro.
+--
+Bueno, más que monstruos, eran cadáveres podridos que andaban. ¿Eran enemigos o aliados? Me lo pregunté.↓
+¿Qué es esto…·…·?·
+¿He perdido…·…·?↓
+Eso pensé.<4e00> Y entonces los cadáveres se le echaron encima a ella.
+--
+Ella se defendía con un palo de golf que tenía a mano. Así que sí los había matado…·…·↓
+Eso me pareció.↓
+“¡¿Por qué, por qué hay cadáveres aquí?!”·· Gritaba.↓
+¿Tampoco ella sabía nada…·…·?
+--
+Pero, por mucho que se resistía, la iban acorralando.↓
+Los cadáveres se le acercaban despacio.↓
+“Ya lo entiendo…·…·.· Los mató la piedra…·…·”·· Agotada, lo susurró y soltó el palo.
+--
+“Al final solo era un juguete de la piedra…·…·”·· Ya la tenían rodeada.↓
+Y entonces los cadáveres la cogieron de brazos y piernas y empezaron a tirar…·…·↓
+Y la levantaron en el aire…·…·
+--
+
+@c4377
+Y en un instante todo terminó. Los cadáveres se pararon y cayeron al suelo.↓
+Volvió la calma. La piedra ya no pitaba, y entre las nubes asomaba el sol.↓
+Era como si anunciara que la pelea había terminado.
+--
+Y cuando se despejó del todo y el sol iluminó el jardín,<d8> Kitazaki y los cadáveres desaparecieron, como si se fundieran con el aire.↓
+Saqué mi piedra del bolsillo.<59a00401><4c0020><5a> Como imaginaba, había crecido. Se le había pegado la de ella.
+--
+Si me volvía a encontrar con alguien que tuviera piedra, ¿tendríamos que pelear?↓
+
+¿O, si no nos enfrentábamos…·…·?·
+Eso me preguntaba.
+--
+<a10612><a4><880a>
+@c447c
+Bueno, aquí acaba mi historia. Pero con esta ya se han juntado tres piedras.↓
+¿Qué pasará esta noche? Esto no es como otras veces.↓
+Solo sé que va a pasar algo.
+--
+Como con Kitazaki, no podemos escapar del destino.↓
+No queda otra que seguir hasta el final.
+--
+
+@c44db
+Bueno, aquí acaba mi historia. No me imaginaba que en la familia hubiera alguien con piedra.↓
+Pero mientras no nos enfrentemos, no pasa nada, ¿no? Y si pasa algo, podemos pelear juntos.
+--
+
+@c451e
+Aquí acaba mi historia. Bueno, rezo para no encontrarme con nadie que tenga una piedra como esta. Venga, le toca al siguiente.
+--
+
+@c454e
+Abrí la puerta.↓
+<a100d6><a3><883b>“Kitazaki…·…·”·· Allí estaba Yoko Kitazaki.↓
+Me quedé rígido. De pronto algo cortó el aire y…·…·↓
+<882d>me pasó algo por encima de la cabeza. Miré hacia el ruido y…·…·
+--
+<4bdd>
+@c45ae
+<931e><be406040><7715><a134d6><a4><8800>Volví a mirarla. Tenía una sonrisa siniestra.↓
+Se me heló la sangre. ¿Por qué…·…·? ¿Por entrar en su casa me quería matar?↓
+
+Estaba hecho un lío. Pero me levanté despacio y fui retrocediendo paso a paso.
+--
+Arrancó el cuchillo del pilar y vino hacia mí despacio.↓
+No sabía qué hacer. No entendía nada.↓
+Pero estaba en peligro, eso seguro. Salí corriendo.
+--
+Giré el pomo de la entrada con todas mis fuerzas, pero no se abría. No tenía echada la llave, pero estaba pegada como con cola.↓
+Ella, como si lo supiera, se acercaba despacio. Corrí hacia otra puerta.
+--
+<a14c00><c0><4d00>La abrí y era el salón. Esquivé el sofá y fui hacia el fondo.↓
+Salí al jardín por la terraza.<d8> El jardín tenía césped y era enorme.↓
+Parecía un green de golf. Busqué la salida.
+--
+Hacia la calle había una puerta, pero cerrada a cal y canto. El jardín estaba rodeado por una tapia alta con pinchos de metal arriba.↓
+(La tapia tampoco…·…·)·
+<be402020><7715><4d34>No sabía qué hacer. ¿Cómo salía de esta…·…·?
+--
+Miré alrededor. Pero era un callejón sin salida.↓
+{N}, ¿tú qué harías?·
+¿Saltarías la tapia aunque te hicieras daño?
+--
+O sea, ¿te arriesgarías a hacerte daño para salvarte?<8a1e>{OPC}Si me salva la vida, qué más da
+¿Y si hablas con ella?
+Yo creo que hay que pelear
+@c4808
+Vaya, qué valiente, jaja. Yo no fui capaz. Y no porque me diera miedo hacerme daño, ¿eh?↓
+Es que todavía pensaba que a lo mejor era una broma. Normal, ¿no? En plena vida normal, de repente, intentan matarte. Y encima una gran actriz.
+--
+Me había tirado un cuchillo, pero no me sentía en peligro de muerte.↓
+Así que esperé a que viniera Yoko Kitazaki, a ver qué pasaba.↓
+<4ed6>Al rato se acercó despacio, como antes.
+--
+Volvía a sonreír con dulzura. Pero yo ya no podía esperar más.↓
+La esquivé y fui hacia la puerta del salón. Si conseguía esquivar un golpe…·…·↓
+Y quise colarme por su lado.
+--
+<da><8804>Pero, al cruzarnos, me rozó el brazo y perdí el equilibrio; me caí en la terraza.↓
+Ella se volvió y me miró desde arriba. Entonces, por primera vez, lo tuve claro. Me iba a matar de verdad…·…·
+--
+Cogí un palo de golf que había apoyado en la pared y se lo di.↓
+Noté un golpe sordo…·…·. Enseguida me arrepentí, pero ella solo se encogió un poco; ni se cayó. Era un monstruo…·…·
+--
+<4f0000>Pensé que tenía que pelear. Ella seguía acercándose.↓
+Y en ese momento…·…·!·
+La piedra de mi bolsillo empezó a pitar, como un zumbido en los oídos.↓
+<8a1e><d8><c0><890f>Por primera vez se le borró la sonrisa y se llevó las manos a la cabeza.
+--
+Parecía que se tapaba los oídos para no oír el pitido de la piedra.↓
+Soltó un chillido y, con las últimas fuerzas, quiso lanzarse sobre mí.↓
+Pero el pitido era cada vez más fuerte…·…·. Y al final desapareció, como si se fundiera con el aire.
+--
+
+@c4a86
+<8b78><d478><5709><d9><5a><d5>Así acabó aquella pesadilla. Le di vueltas, pero no encontré ninguna respuesta que me convenciera.↓
+A cambio, en su casa encontré un diario. Parecía de su madre.
+--
+<8806><4d29>Por lo visto, su madre adoraba al diablo. Y se quedó embarazada de Yoko, la hija del diablo.↓
+Yoko, que desde pequeña tenía algo distinto, entró en el mundo del espectáculo como actriz infantil a los cuatro años.
+--
+Pero hacía cosas raras, como matar animalitos, y cada año iba a peor.↓
+Cuando Yoko cumplió dieciséis, su madre por fin se dio cuenta de lo que había traído al mundo.↓
+Y quiso matar a la hija del diablo.
+--
+Pero acabó muerta ella.<4c0600><8a1e>
+@c4baf
+Pero no estaba la cosa para charlas. Miré alrededor.↓
+<8800>Vi un putter de golf. Lo cogí y lo levanté por encima de la cabeza.↓
+Pero en ese momento,<d8><c0> el putter desapareció de mi mano como evaporado.
+--
+(¿Q-qué es esto…·…·?)·
+Por fin me di cuenta. No era humana. ¿Iba a morir…·…·?
+--
+
+@c4c32
+Eso pensé. Y entonces la piedra de mi bolsillo empezó a pitar.↓
+<8a1e><4ed6><890f>Ella se llevó las manos a la cabeza, como tapándose los oídos. Y cayó de rodillas chillando.↓
+Yo me quedé mirando, alucinado.
+--
+Al final se cayó al suelo y desapareció, como si la tierra se la tragara.
+--
+
+@c4cb1
+Jaja, pero era una gran actriz. Intenté hablar con ella.↓
+“Kitazaki, esto…·…·”·· Pero no sirvió de nada.<d8><c0><8800> El cuchillo me rozó la mano.↓
+Entendí que hablar no servía de nada.
+--
+¿Iba a morir…·…·?
+--
+
+@c4d0f
+¡Había un cuchillo enorme clavado en un pilar!·
+Y el cuchillo desapareció de mi vista.↓
+<d9>Es lo último que recuerdo.
+--
+<d478><d378><b009><4f0612>Yasuaki se ha callado. Y…·…·. ¡¿Eh…·…·?!↓
+
+<da><8824>De repente, la cabeza de Yasuaki cae rodando al suelo.<92><880f> Y yo pierdo el conocimiento…·…·…·…·
+--
+
+@c4d86
+<da>Bueno, la piedra había vuelto. Seguí investigando, pero no había forma de saber adónde había ido.↓
+Me puse a investigar a Yoko Kitazaki por mi cuenta. Y resultó que a su alrededor había desaparecido mucha gente. Y había muerto mucha.
+--
+<4ed6>Estaba bastante claro que ella tenía que ver con muchas de esas muertes y desapariciones.↓
+A lo mejor los desaparecidos también estaban muertos.↓
+Pero, con tanta gente muerta o desaparecida, ni la policía ni la prensa mostraban ningún interés.
+--
+Yo también me enteré entonces. ¿Qué lo provocaba?↓
+Pero no pude averiguar más.<a10612><a4><8903> Perdonad, el teléfono.↓
+<8904>“¿Cómo? ¿Que habéis encontrado el rastro de Degawa? Sí…·…·, sí…·…·, la agenda…·…·, vale, entendido.· Voy para allá”.
+--
+<8904>Lo siento, chicos. Trabajo. Parece que voy a saber cómo sigue la historia.↓
+La próxima vez que nos veamos, os lo cuento.
+--
+
+@c4ecf
+<6e78><5710><d9><5a><d5>Yasuaki lo dijo todo de carrerilla y salió de la habitación. Fuera se oye un coche.↓
+“Jo, se ha ido”·· La que protesta sin disimulo es Yukari.
+--
+“Vaya, vaya, y eso que la idea fue de Yasuaki”·· “Famosillo, famosillo”·· Qué tranquilo está Yoshio diciendo esas cosas.↓
+Yasuaki también tiene que trabajar.
+--
+La reunión se termina aquí, pero ¡ánimo, Yasuaki!↓
+
+<d8><8801>…·…·…·…·…·…·…·…·?·
+¿Y eso?·
+Donde estaba sentado Yasuaki hay un libro.↓
+Anda, es el guion de una serie. A ver…·…·, ¿el título?
+--
+«Historias de miedo sobre piedras: Capítulo de primavera»·
+¡¿Cómo…·…·?!
+--
+
+@c4fc3
+<da>Después busqué por toda la mesa, pero no encontré ninguna pista.↓
+<4d6c>Así que volví a mirar el portátil que tenía encima.↓
+Abrí el archivo de la agenda.
+--
+<d8>Y en el día que desapareció había una dirección.↓
+Había ido allí…·…·, pensé. Y decidí ir yo también.↓
+La dirección del portátil era de un pueblo de montaña, tierra adentro.
+--
+Pero al llegar no se parecía en nada a lo que me había imaginado.↓
+<883e><4d84>Era una especie de ciudad dormitorio, nada que oliera a secretos.↓
+Una urbanización nueva, muy tranquila, que no pegaba nada con un suceso.
+--
+Me rehíce y fui al sitio del archivo.↓
+Estaba dentro de una urbanización de chalés.<4a39> Era un solar, todavía sin edificar.↓
+¿Qué haría Degawa aquí…·…·?·
+Me puse a dar vueltas por allí sin rumbo.
+--
+Era un día laborable a mediodía y no se veía a nadie. Hacía sol y una temperatura muy agradable; costaba creer que allí pasara nada raro.↓
+Al poco rato volví al solar. Y entonces…·…·
+--
+<4a87>Me quedé clavado mirando la casa de al lado. En la puerta ponía «Kitazaki».↓
+…·…· ¿Sería la casa de Yoko Kitazaki?·
+Degawa la estaba investigando. Que su dirección saliera en la agenda no tenía nada de raro.
+--
+O sea, que no había ningún misterio…·…·. Supongo que esperaba un caso lleno de enigmas, porque me quedé chafado.↓
+Pero podía ser casualidad, ¿no?·
+Y algo dentro de mí me decía que allí había algo…·…·. …·…· O no.
+--
+A lo mejor solo quería seguir creyendo en un gran misterio.↓
+El caso es que me armé de valor y llamé al timbre.↓
+<8848>No contestaba nadie. ¿No habría nadie…·…·?
+--
+
+@c5286
+<da>Bueno, con la agenda sabía por dónde había ido. Decidí ir a ver el sitio.↓
+Era un pueblo de montaña, tierra adentro. Un buen sitio para que una actriz viviera tranquila de incógnito.↓
+Pero al llegar no se parecía en nada a lo que me había imaginado.
+--
+<883e><4d84>Era una especie de ciudad dormitorio, nada que oliera a secretos.↓
+Una urbanización nueva, muy tranquila, que no pegaba nada con un suceso.↓
+Me rehíce y fui al sitio de la agenda.
+--
+Estaba dentro de una urbanización de chalés.<4a39> Era un solar, todavía sin edificar.↓
+¿Qué haría Degawa aquí…·…·?·
+Me puse a dar vueltas por allí sin rumbo.↓
+Era un día laborable a mediodía y no se veía a nadie.
+--
+Hacía sol y una temperatura muy agradable. Costaba creer que allí pasara nada raro.↓
+Al poco rato volví al mismo sitio. Y entonces…·…·↓
+me quedé clavado mirando la casa de al lado.
+--
+<4a87>En la puerta ponía «Kitazaki»…·…· ¿Sería la casa de Yoko Kitazaki?↓
+
+Degawa la estaba investigando. Que su dirección saliera en la agenda no tenía nada de raro.↓
+O sea, que no había ningún misterio…·…·
+--
+Supongo que esperaba un caso lleno de enigmas, porque me quedé chafado.↓
+Pero podía ser casualidad, ¿no?·
+Y algo dentro de mí me decía que allí había algo…·…·. …·…· O no.
+--
+A lo mejor solo quería seguir creyendo en un gran misterio.↓
+{N}, ¿qué te parece esa casa?·
+{OPC}En la agenda ponía el solar, ¿no?
+Mira un poco más por los alrededores
+@c54e3
+Eso. Yo también lo pensé y me puse a mirar el solar.↓
+<4a39>En la agenda ponía el solar, no la casa de al lado.↓
+Estaba lleno de hierbajos. Los aparté y lo miré palmo a palmo.
+--
+Y casi en el centro estaba la piedra que le había dado a Degawa.↓
+Había estado allí, seguro. Busqué por más sitios, pero aparte de la piedra no encontré nada.↓
+<4a87>Y me armé de valor y llamé al timbre de aquella casa.
+--
+
+@c5591
+Ya. Pero decidí volver a mirar la mesa de Degawa.↓
+<4a6c>Al llegar a la cadena, registré su mesa a lo loco. Y en el cajón de arriba a la derecha encontré la piedra.↓
+Pero aparte de eso, ninguna pista. ¿Qué hacía…·…·?
+--
+Al final, la única pista era aquel sitio.<d8> Investigué quién era el dueño de la casa de «Kitazaki».↓
+Pero no saqué nada en claro. Tenía que probar suerte en esa casa.↓
+La piedra me llevaría por buen camino.
+--
+Vamos, que me agarraba a un clavo ardiendo.<4d87> Al día siguiente volví a esa casa.↓
+Y me armé de valor y llamé al timbre.
+--
+
+@c56c1
+Yo también lo pensé. Bueno, más bien pensé que esa casa no tenía nada que ver.↓
+Que fuera la casa de Yoko Kitazaki sería demasiada casualidad.↓
+Que no contestara nadie me alivió, no sé por qué. Fuera suya o de otro, me habría llevado un chasco.
+--
+Decidí volver. Crucé aquella urbanización tan tranquila a mediodía y fui hacia la estación.
+--
+
+@c573d
+Ya. Notaba que me estaba metiendo en algo que no era normal, pero no podía olvidarme del sentido común.↓
+Decidí volver. Crucé aquella urbanización tan tranquila a mediodía y fui hacia la estación.
+--
+
+@c578e
+Ya. Si me ve alguien, no tengo excusa. Decidí volver.↓
+Crucé aquella urbanización tan tranquila a mediodía y fui hacia la estación.
+--
+
+@c57c4
+Bueno, le toca al siguiente.
+--
+
+@c57ce
+<d8>Y así se fue al traste el reportaje. Tenía el presentimiento de que iba a ser algo gordo…·…·↓
+<8903><4f0612>Perdonad, el teléfono.<8904> “¿Diga? Sanada.· Hombre, ¿qué pasa?· ¿Cómo? ¿Que ya sabéis de quién es la casa? …·…· ¡¿Cómo?! ¡¿De Yoko Kitazaki?! Vale, voy para allá ahora mismo.· Sí…·…·, sí…·…·, vale”.
+--
+<8904>Lo siento, chicos, trabajo. La próxima vez que nos veamos igual os puedo contar cómo sigue.
+--
+

@@ -1,0 +1,350 @@
+@d8103
+Venga, me toca a mí.↓
+A ver, ¿qué cuento? Mi cole es bastante viejo, por lo visto.↓
+Dicen que tiene no sé cuántas décadas, así que igual hasta mi padre fue. Eso es raro, ¿no?
+--
+No me imagino a mi padre de crío. Que fuera al cole con la mochila a la espalda, qué raro.↓
+Ah, hablando de ir al cole: en el camino hay un poste de la luz. ¿Estaría desde siempre?↓
+
+<4a64>Pues a veces, al pie del poste, se sienta un tío rarísimo.
+--
+Con una camiseta dada de sí, una faja en la barriga y sandalias de esas de masaje. Pone una esterilla y vende cosas raras, todo sonriente.↓
+Es sospechosísimo, pero por eso mola. Yo me paraba mucho al volver del cole.↓
+<8a1e><a0a7><a3><880c>Un día, allí estaba otra vez el tío.
+--
+Había puesto un trapo oscuro con colgantes y anillos encima. Me vio mirando y me hizo señas.↓
+“¿No quieres una joya que trae suerte?· ¿El «Especial Kazama»?”·· Eso me dijo.
+--
+Pero yo soy un tío. Un tío con joyas es raro, ¿no?·
+{OPC}No es raro
+Sí, es raro
+@d82a1
+¿A que sí? Anillos y colgantes no son cosas de tíos.↓
+Para qué los quiero.
+@d82cb
+Así que se lo dije.↓
+“Hoy paso, lo siento”·· “Vale.· Pues otro día”
+--
+El tío puso cara de pena, pero lo dejó estar.<8a1e><da> Y me fui a casa.↓
+Al día siguiente ya no estaba.↓
+Siempre igual. Solo un día, y hasta que se pone el sol.
+--
+Por eso lo llamábamos el tío misterioso.↓
+
+@d8346
+Al tiempo, volvió a aparecer.<4f64a7><880e> Esta vez tenía peceras transparentes en fila.↓
+Me vio, sonrió de oreja a oreja y me dijo:
+--
+“¿No quieres un escarabajo rinoceronte que trae suerte?”↓
+…·…·…·…·¿Qué es eso?· Lo de las joyas vale, pero ¿cómo te va a traer suerte un bicho?↓
+
+“¿Y cómo trae suerte un escarabajo?”
+--
+“Secreto profesional.· Cómpralo y lo averiguas tú”↓
+Me lo dijo con una sonrisita. Da rabia, ¿eh?{OPC}No me da rabia
+Qué antipático
+@d8429
+Si le digo que lo quiero, se viene arriba.↓
+
+@d8443
+<da>Mejor no. Si quiero un escarabajo, voy al monte y lo cojo.↓
+Pero el tío también, ¿eh?
+--
+A los de ciudad, que no saben ni coger un bicho, igual se lo vende.↓
+Pero ¿a nosotros vendernos escarabajos? ¿En qué piensa? Qué tío más raro.↓
+Le dije que no.
+--
+“Vaya.· Qué pena”·· Y ahí se quedó la cosa.↓
+
+@d84d2
+Al tiempo, el tío volvió al sitio de siempre.<8a1e><4f64a7> Paso de largo haciéndome el loco y va y me llama.
+--
+“¿No quieres un muñeco que trae suerte?”·· Un muñeco…·…·↓
+De eso sí había oído. Miré los muñecos sin darle importancia.↓
+<8801><a100e2><a3><931e><880c>……Había muñecos con la cara del tío, en fila.
+--
+De unos veinte centímetros. Y se le parecían un montón. Daba risa.↓
+“¿Qué? Tiene pinta de funcionar, ¿eh?”·· El tío, todo contento.
+--
+Pero·…·… son muñecos de él. ¿Tú crees que funcionan?·
+{OPC}Puede que sí
+Creo que no
+@d85bd
+Yo también lo pensé. Así que se lo dije tal cual.↓
+“Lo siento·…·… pero no parece que funcionen mucho”↓
+El tío se puso serio de golpe. “Ya·…·…”·· Pensé que me iba a echar la bronca.
+--
+<d9>Pero bajó la voz y me salió con algo raro.↓
+“Parece que tienes un poder especial.· Bueno, no queda otra.· Te enseñaré un objeto especial”↓
+Metió la mano en la faja y sacó algo.
+--
+Redondo, del tamaño de la palma de la mano·…·… un huevo.↓
+<4b99>“Te lo doy.· Un objeto que trae suerte, auténtico de verdad.· A ti te lo regalo”↓
+El tío, no como otras veces, miraba alrededor.
+--
+Parece imposible, pero igual es de verdad, ¿no?{OPC}Puede ser
+Ni de broma
+@d86dd
+Así que alargué la mano. “Me lo quedo.· Pero ¿seguro que es de verdad?”↓
+“¿Cómo te voy a mentir yo a ti?”· El tío me puso el huevo en la mano.
+--
+Calentito, y pesaba más de lo que parecía.↓
+“Dale calor con cuidado.· Seguro que nace la suerte”·· El tío lo dijo muy serio.↓
+<8a1e><d9>¡Esto es de verdad!·
+Envolví el huevo en la camiseta y me fui corriendo a casa.
+--
+Pero ¿cómo le doy calor?↓
+
+¿Habrá alguna forma buena? Pensando, me acordé de una cosa.↓
+<4b69>¿Sabes que cerca de mi casa hay una granja de gallinas?·
+{OPC}Lo sé
+No lo sé
+@d87bb
+Claro, los huevos, mejor a las gallinas. Mañana lo llevo.↓
+Pero ¿y hasta mañana?↓
+
+<a11f00><a2><883e>Lo pensé. Y de momento me lo metí debajo de la ropa.
+--
+Así, con el calor del cuerpo, aguantará hasta mañana. Aunque cuesta moverse.↓
+Pero si con esto viene la suerte, chupado. No me bañé y estuve toda la noche dándole calor.↓
+Al día siguiente me despertó un ruido raro.
+--
+Me había quedado dormido sin darme cuenta. El ruido salía de debajo de la camiseta.↓
+<a10099><a3><5b1808003c003c0001><7701><7a><b50001><b8000107>Miro y… ¡el huevo se estaba agrietando!↓
+
+¡Bien, que se rompe! ¡Que nace la suerte!
+--
+Lo miraba emocionado. La grieta se hacía cada vez más grande.↓
+Como si algo empujara desde dentro, la cáscara empezó a moverse. Crac·…·…↓
+<8a1e><b9><5c00000018><bc0001><7901><7a><940b><5a>Al final se rompió. Y de dentro salió una manita.
+--
+Luego la cabeza, el cuerpo·…·…: aunque parezca mentira, del huevo salió una personita de cinco centímetros.↓
+Se sacudió y me miró desde abajo.<8815><be402020><7715><4f362f><931e><880c> Sonrió, y tenía la cara igualita que el tío.↓
+Mientras yo me quedaba pasmado, saltó al suelo de un brinco.
+--
+Para ser tan pequeño, iba rapidísimo. En un momento se escapó.↓
+Antes de desaparecer, se volvió. Con una sonrisa igualita que la del tío.
+--
+<a10602><c0><4f0000>¿Que qué pasó con el tío?·
+Pues desde entonces no lo he vuelto a ver.↓
+No ha vuelto ni una vez. Si viene, le voy a decir cuatro cosas.↓
+Porque de aquel bicho raro no me vino ninguna suerte.
+--
+Eso de que soy especial, se lo inventó. Solo buscaba a alguien que le calentara el huevo.↓
+¿Sabes el cuco?↓
+Pone los huevos en nidos de otros pájaros y hace que se los críen.
+--
+Lo del tío es lo mismo. ……Sí, eso es.↓
+Yo creo que era un huevo del tío. Su propio huevo, no sé por qué, me lo hizo criar a mí.↓
+<d704><5a>Jo, qué cara más dura.
+--
+La familia de ese tío vivirá así, digo yo.↓
+Parecía una persona, pero·…·… ¿qué sería?↓
+Bueno, se acabó mi historia. ¿Quién va ahora?
+--
+
+@d8b29
+Bueno, ya sabía que dirías eso. La verdad es que yo también lo quería.↓
+Si con ponértelo ya tienes suerte, me pongo pendientes o anillos, lo que haga falta, ¿no?·
+Como todo el mundo.
+--
+Así que le pregunté el precio.↓
+“Quinientos yenes·…·… bueno, te lo dejo en trescientos”·· Me lo dijo el tío con una sonrisa muy tranquila.
+--
+¿Una joya de la suerte por trescientos yenes?·
+Todavía más sospechoso, ¿no?{OPC}Sí
+No
+@d8bd8
+Pero lo sospechoso es lo que mola. A lo mejor, a lo mejor, era de verdad.↓
+Le di los trescientos yenes y me dio un colgante pequeño.<2e100c><8a1e><da> Y a la vuelta,
+--
+iba andando y del otro lado vino un camión.<8802> Es un camino del cole; casi nunca pasan coches.↓
+Iba rapidísimo. Y venía derecho hacia mí.
+--
+Me tiré corriendo al arrozal de al lado.<8820><931e><8802> El camión pasó por detrás.↓
+Me salvé, pero quedé lleno de barro. ¡Menudo colgante de la suerte!↓
+
+Lo saqué del bolsillo, rabioso, y estaba hecho añicos.
+--
+Se rompería con el golpe al tirarme al arrozal.↓
+<4a64>Al día siguiente fui a quejarme al tío y ya no estaba.↓
+Siempre igual. Solo un día, y hasta que se pone el sol.
+--
+Por eso lo llamábamos el tío misterioso. Me quedé sin nadie con quien enfadarme y se me pasó.↓
+<8a1e><d8>Pero, pensándolo con calma, parecía que el colgante se había llevado el golpe por mí.↓
+A lo mejor sí que era un colgante de la suerte, empecé a pensar.
+--
+
+@d8d96
+·…·…Ah, ¿sí?·
+Anda, {N}, ¿así eres tú?↓
+
+A mí me parece sospechosísimo. Gastar dinero en eso es una tontería.↓
+
+@d8dcf
+¿Qué? ¿Tú, {N}?·
+Te haces la buena porque está Yasuaki.↓
+Bueno, da igual. El tío me dio rabia, pero me entraron ganas de tenerlo.↓
+Escarabajos, en el monte hay a montones.
+--
+Pero uno que trae suerte, lo quiere cualquiera.↓
+Así que le pregunté el precio.↓
+“Mil yenes·…·… bueno, te lo dejo en quinientos”
+--
+Quinientos. Si lo coges tú, es gratis; carísimo, ¿no?{OPC}Caro
+No tanto
+@d8e87
+Con quinientos te tomas cuatro refrescos y te sobra. Ya lo sé.↓
+Pero lo quería. Le di quinientos yenes y me quedé el escarabajo.↓
+<2e100c>Si averiguaba cómo trae la suerte, yo también podría vender escarabajos de la suerte.
+--
+Y me haría rico.↓
+<da>Pero a la vuelta tropecé y se me cayó la caja del escarabajo.↓
+El cartón se aplastó y el escarabajo salió volando por un hueco.
+--
+“¡Mierda!”· Fui detrás corriendo.↓
+Se fue volando a un bosquecillo cercano. Me metí detrás.↓
+Y volví a tropezar. Esta vez no aguanté y me caí.
+--
+La ropa sucia y el escarabajo perdido. Qué mala suerte.↓
+Al levantarme, vi que había tropezado con una cartera negra.↓
+Miro dentro y<cd00><8801> ¡está llena de billetes!·
+<931e><880e><ce>Me dio miedo y la llevé a la policía.
+--
+Apareció el dueño. Y me dio una propina por encontrarla.↓
+El escarabajo no apareció, pero igual eso era la suerte.↓
+
+@d9037
+¿A que sí? Barato no es, pero se puede comprar.↓
+Pensé en comprarlo. ……Pero qué pena gastarlo.↓
+
+@d9061
+…·…·…·…·¿En serio?··
+{N}, ¿estás bien?↓
+
+Yo pensé que eso era mentira seguro.↓
+Pero viendo al tío esperando mi respuesta, no pude decírselo. Qué bueno soy, ¿eh?
+--
+“Sí, parece que funcionan”·· Me salió así.↓
+Y al decirlo, me empezó a parecer verdad.↓
+
+@d90cb
+<4c64a7>Me entraron ganas de comprarlo. Así que pregunté el precio.
+--
+El tío sonrió y me dijo: “Mil yenes justos.· No te lo puedo dejar más barato”↓
+¿Mil yenes? ¡Eso es un montón!·
+Y llevaba justo lo justo.↓
+<4c0602>Pero lo quería como fuera.
+--
+Tenía la sensación de que funcionaría seguro. Así que·…·… lo compré. ¿Que si me ha pasado algo bueno?↓
+
+<d704><5a>…·…·…·…·¡Qué pesados!·
+Todavía no.
+--
+Pero eso no quiere decir que me timaran. A lo mejor hace efecto hoy.↓
+Que nos hemos metido en la habitación que no se abre nunca; puede pasar algo.↓
+Igual nos ataca un espíritu malo.
+--
+Y el único que se salvará seré yo. ¡Los que no tengan muñeco de la suerte morirán a manos del espíritu!↓
+
+Reíos ahora, reíos. ¡Se acabó mi historia!↓
+
+El siguiente, venga, habla ya.
+--
+
+@d9207
+Yo también lo pensé. Así que casi le digo que no iban a funcionar.↓
+Pero, espera. La otra vez sí que funcionó.↓
+A lo mejor este también es de verdad. Empecé a pensarlo.
+--
+
+@d924a
+¿Tú crees? Yo me lo creí bastante.↓
+Se me notaría en la cara. Es que soy muy sincero.↓
+Y el tío aprovechó para insistir.
+--
+“Este es auténtico de verdad.· Luego no te arrepientas”·· Lo miro y tiene la mirada seria.↓
+No parecía el de siempre. A lo mejor decía la verdad.↓
+Casi me lo creo.
+--
+¿Tú crees que soy de los que se dejan engañar?·
+{OPC}Sí
+No
+@d92f3
+Hum·…·… puede ser.· Porque al final me lo quedé.↓
+
+@d930e
+¿Ves como me conoces? A mí no me la dan. Ese tío no me inspira confianza.↓
+Le dije que no, claro. Y el tío se puso como una fiera.↓
+<881a><be402020><7715><4f36a7><931e><880c>“¡No te pases!· ¿Me vas a rechazar el favor
+que te hago?”
+--
+Me eché para atrás del susto. Se puso hecho una furia.↓
+“¡No te lo perdono!· ¡Que te vaya mal!· ¡Estás acabado!· Te he echado la maldición especial que guarda la noble familia Kazama desde hace cincuenta generaciones”
+--
+El tío soltó todo eso a gritos y se fue.<da><c0> Dejándose allí todas sus cosas.↓
+No me dio tiempo ni a llamarlo. Al día siguiente, las cosas ya no estaban.↓
+Eso es todo.
+--
+<4f0602>Pero·…·… desde entonces me pasan cosas raras. Meto dinero en la máquina de refrescos y no sale nada.↓
+En el comedor falta justo mi ración, en gimnasia se me rompe el cordón en plena carrera, el día de excursión me duele la barriga.
+--
+¿Será esta la maldición del tío ese, el Kazama?↓
+
+Pero·…·…·…·…. Mala suerte sí que es.↓
+Tampoco es para tanto. Solo cosas de tener un mal día, muchas veces.
+--
+Con lo chulo que se puso. Bueno, que te maldigan no le pasa a cualquiera.↓
+Ninguno de mis amigos está maldito. Puedo fardar, así que bueno, ¿no?
+--
+Se acabó mi historia. Le toca al siguiente.
+--
+
+@d954c
+Ah, no lo sabes.· Pues·{T} sí·{T} que·{T} la·{T} hay.↓
+<883e>Así que lo llevé allí para que una gallina lo empollara.↓
+Las gallinas saben de esto, ¿no? Tranquilo, por una noche nadie se entera.
+--
+Lo llevé y, como pensaba, enseguida se puso encima.<d9> Asunto arreglado.↓
+Ya nacería solo. Dormí a pierna suelta toda la noche.↓
+Al día siguiente, tempranito, fui a ver el huevo.
+--
+<8a1e><a099><a3><5b1808003c003c0001><7701><7a><b50001><b8000107>Y……· ya tenía una grieta.↓
+La grieta se hacía cada vez más grande. ¡Bien, que se rompe!↓
+¡Que nace la suerte! Lo miraba emocionado.↓
+<b9><5c00000018><bc0001><7901><7a><940b><5a>Como si algo empujara desde dentro, la cáscara empezó a moverse.
+--
+Crac·…·….· Al final se rompió.↓
+Y de dentro salió una alita.↓
+Luego la cabeza, el cuerpo·…·….· No me lo creía.↓
+¡¿Cómo puede ser?!·
+Del huevo salió un pollito con alitas.
+--
+<8815><4b6a><931e><880c>Pero en vez de la cabeza amarilla de siempre, ¡tenía cara de persona! ¡Un pollito con cara humana!↓
+
+No me creía lo que estaba viendo. ¿Este es el que me iba a traer suerte?
+--
+Pero un bicho así·…·…·…·… ¿cómo lo tengo sin que lo vea mi madre? Me lo planteé en serio.↓
+“¡Pero qué has hecho!”· De repente, una voz detrás.↓
+<4c36a7>Sin darme cuenta, el tío estaba allí.
+--
+¿Cómo supo dónde estaba?·
+Pero no estaba la cosa para preguntar.↓
+El tío estaba enfadado de verdad.↓
+“¡Hiciste que lo empollara ese pájaro!· ¡Si lo hubieras calentado tú, habría nacido con forma humana!”
+--
+El tío alargó la mano rapidísimo y me quitó el pollito. En ese momento, el pollito y yo nos miramos.↓
+<4c006a>El pollito tenía la cara igualita que el tío.↓
+“¡Fui tonto por fiarme de ti!· ¡Me has dejado de piedra!”
+--
+Gritó eso y se fue corriendo.<4c0602> Yo me quedé con la boca abierta, mirándolo.↓
+¿Qué iba a hacer, si no?·
+Todavía no lo entiendo.↓
+¿De qué sería aquel huevo?
+--
+¿Qué quería el tío que hiciera?·
+Desde entonces no lo he vuelto a ver.↓
+Seguro que está haciendo lo mismo cerca de otro cole.↓
+Bueno, se acabó mi historia. ¿Quién va ahora?
+--
+

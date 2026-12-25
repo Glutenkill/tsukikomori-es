@@ -1,0 +1,1137 @@
+@cd764
+Ahora me toca a mí, ¿no?↓
+Es raro preguntarlo así de golpe, pero bueno.· ¿Alguna vez habéis querido morir?↓
+
+¿Y tú, {N}?·
+{OPC}Sí
+No
+Prefiero no contestar
+@cd7a0
+Vaya, así que hasta tú has pensado en eso, {N}.↓
+Hum, últimamente hay cada vez más chavales de colegio e instituto que lo piensan.↓
+¿Eh? ¿Yo?··
+Yo no valgo para eso.↓
+Una vez me pregunté qué pasaría si me muriera en ese mismo momento…·…··.
+--
+Sería en el instituto o así.↓
+Pero entonces llegué a la conclusión de que no podía morirme porque quería saber cómo seguían el cómic que leía y la serie que veía.↓
+Y ya no le di más vueltas.
+--
+¿Y ahora?··
+Ahora, la verdad, me da un poco igual.· Pero hasta para eso me da pereza…·…·↓
+Si está bien o mal, eso no lo sé.
+--
+
+@cd87c
+El caso es que lo que os voy a contar tiene bastante que ver con eso.↓
+Me lo contó un compañero mayor que yo…·…·↓
+<8a78><4c0062>A ver, se llama Shiro Inoue, y también vive de trabajillos.· Va detrás de los trabajos mejor pagados, como yo; vamos, que es mi rival.
+--
+“Oye, el otro día hice un curro alucinante”·· Empezó a contármelo con los ojos brillantes.↓
+<880e><4b00>…·…·¿Has oído hablar de los lugares famosos por los suicidios?··
+Sitios donde, no se sabe por qué, la gente va a morir sin parar.
+--
+Sitios a los que va gente de todas partes para eso.↓
+Urbanizaciones enormes llenas de bloques iguales, lugares turísticos preciosos.↓
+Acantilados cortados a pico, lagos donde se refleja la luna… Hay de todo.
+--
+Pero el más famoso es el bosque de Aokigahara.·<4a69> Se extiende al pie del monte Fuji y le pega lo de «bosque donde te pierdes». Es el lugar más siniestro de Japón.
+--
+No es solo que los árboles sean muy espesos: el suelo es lava magnética que se enfrió, así que en algunas zonas del bosque ni las brújulas funcionan.
+--
+Y además hay cuevas de lava por todas partes, así que no hay quien avance como quiere.↓
+¿A que es el bosque donde te pierdes?··
+Dicen que allí encuentran entre treinta y cuarenta muertos al año.
+--
+El curro de Inoue era buscar cadáveres en el bosque.↓
+Como allí muere tanta gente, unas cuantas veces al año reúnen a policías, bomberos voluntarios y estudiantes que hacen el trabajillo para rastrear todo el bosque.
+--
+Dicen que son unas trescientas personas, repartidas en grupos.↓
+Pero, claro, es el «bosque donde te pierdes».· Los de la búsqueda se juegan la vida.· Si se pierden ellos, menuda gracia.
+--
+Van atando una cuerda, que es como su salvavidas, y se adentran en el bosque llamándose unos a otros.↓
+Aun así, si el que va en cabeza se cae en un agujero, se acabó.↓
+Igual pasan bastantes cosas de esas.
+--
+Al grupo de Inoue le pasó algo y tuvieron que pasar la noche en el bosque.· Justo cuando ya tocaba volver…·…·↓
+<8a0c><4c3b60>Inoue vio a alguien vestido de blanco andando entre los árboles.
+--
+Lo vio solo un segundo.·<e8><7909> Enseguida se perdió en el fondo del bosque.↓
+Pensó que sería otro grupo, pero lo del abrigo blanco le dio mala espina y se lo dijo al jefe.
+--
+“A lo mejor es alguien que ha entrado para quitarse la vida”·· Lo más probable, ¿no?↓
+Pues habrá que ayudarle…·…·.· Así que se metieron cada vez más adentro por donde desapareció el del abrigo blanco.
+--
+Al avanzar…·…·.·<7a><883e><5700><d9><e9><4e60> Sí, se veía algo como el bajo de un abrigo blanco entre los árboles.· Asomando entre las hojas verdes, ondeando…·…·↓
+<e8><7909>Pero al final no lo alcanzaron.
+--
+Sin darse cuenta, lo perdieron de vista.↓
+En el bosque, que hasta de día está oscuro, en cuanto se pone el sol todo se vuelve negro en un momento.↓
+Y entonces ni los de la búsqueda pueden hacer nada.· Con la luz de una linterna, el bosque es demasiado peligroso.
+--
+Andar por el bosque de noche es una locura.↓
+Encontraron un hueco un poco llano entre los árboles y decidieron pasar allí la noche.· Todos llevaban equipo de emergencia y comida de sobra, así que no estaban preocupados.
+--
+<7a><da><e9><5a>
+@cde1b
+Juntaron ramas secas, encendieron un fuego y se sentaron alrededor.↓
+Con una luz calentita, el ambiente cambia, ¿no?· Cenaron algo y por fin pudieron respirar.
+--
+Decidieron hacer turnos de guardia y echar una cabezada.↓
+<7a><d9><b4><9d0b53><4e62>El primero en hacer guardia se ofreció Inoue.· ¿Por qué será…·…·?·
+{OPC}Se sentía culpable
+No tenía sueño
+Le preocupaba el del abrigo blanco
+@cdec7
+Seguramente, como dices, {N}, se sentía un poco culpable.↓
+
+@cdee7
+(Si no hubiera dicho lo del abrigo blanco…·…·. Ahora estaríamos en un baño calentito, tomándonos algo…·…·)
+--
+No me lo dijo, pero creo que lo pensaba.↓
+No por lástima de sí mismo, sino por remordimiento de haber metido en el lío a los demás.
+--
+Y encima no habían podido ayudar al del abrigo blanco.↓
+<8a0c><dd01><4c4000><5a>Los demás, que no sabían lo que pensaba y estaban agotados de andar por el monte, dormían como troncos.
+--
+Nadie roncaba ni rechinaba los dientes.↓
+Nadie se daba ni la vuelta: estaban todos quietos, que daba mal rollo, y solo se oía respirar flojito.· Ni un insecto: una noche silenciosísima.
+--
+No sabe cuánto tiempo estuvo así…·…·↓
+<d8>
+@ce00f
+De repente el fuego se avivó…·…· y<7a><d410><5709><d9><b4><9d0b53><d5> se apagó de golpe.↓
+Todo se quedó a oscuras.↓
+Vaya, hombre…·…·
+--
+Inoue sacó el mechero a tientas y prendió una rama.↓
+
+@ce082
+Al rato, el fuego volvió a avivarse un instante…·…·<7a><d410><5709><d9><b4><9d0b53><d5> y se apagó.↓
+Por más que lo intentaba, el fuego se avivaba un momento y se apagaba.
+--
+Le pareció raro, pero siguió encendiéndolo una y otra vez.↓
+“Cuando se avivaba, la llama se veía blanca.· Me recordaba al abrigo blanco…·…·”·· Lo murmuró Inoue, acordándose.
+--
+Mirando el fuego con una sensación muy rara, al final se pasó la noche en vela.↓
+Amanecía…·…·.·<8828><5c00000030><4d3b><5c00000018> Con el sol, poco a poco se iba viendo el paisaje.↓
+Con los ojos hechos a la oscuridad, con un poco de luz ya ves bastante.
+--
+Para entonces el fuego ya era normal…·…·.· Pero Inoue vio algo que le dio un vuelco el corazón…·…·↓
+Os lo cuento como me lo dijo:
+--
+“Primero cayó un zapato.· Sucísimo, hecho polvo.·· Miré arriba y había unos pies balanceándose.· Uno con zapato y el otro sin…·…·”
+--
+<8a0c><da><8841><b000><4e4f><5a><92>Donde acamparon ya había alguien.<9019> Sin saberlo, habían dormido justo debajo de un cuerpo colgado de un árbol.·<91> “¡¡Uaaaaaaah!!”··<92><8843> Sus gritos retumbaron por el bosque.
+--
+Ese día los rescató el grueso de la búsqueda y salieron sanos y salvos del bosque.↓
+En aquella búsqueda encontraron cinco cuerpos.· Todos hombres.↓
+Incluido el que pasó la noche con ellos.
+--
+Llevaba mucho tiempo muerto y no tenía abrigo blanco.· La persona del abrigo blanco que vieron la noche anterior la encontró otro grupo, sana y salva.↓
+<8a0c><4b00>Era una mujer con un abrigo blanco; buscando dónde morir, se cayó en un agujero y no podía moverse.
+--
+“Todavía no lo entiendo.· ¿Qué sería aquel fuego…·…·? ¿Quería el que estaba encima de nosotros que lo encontráramos?”
+--
+
+@ce3b7
+<8810><4c060b>Así acabó Inoue la historia…·…·.· …·…·¿Qué tal, {N}?·
+¿Te ha dado miedo?·
+{OPC}Mucho
+Nada
+@ce3e9
+Las cosas que le han pasado de verdad a alguien que conoces dan miedo, ¿eh?↓
+¿Eh? Tú no conoces a Inoue, ¿no?· Un día te lo presento.↓
+
+Mejor oírselo a él.· Por bien que lo cuente yo, no hay color.
+--
+Y esta no es la única historia de Inoue…·…·{OPC}Pues cuéntame más
+Bah, ya está, siguiente
+@ce471
+Si tú lo dices, {N}, te la cuento.· Esto pasó antes de lo del bosque.↓
+Inoue trabaja de monitor en un gimnasio.· Lo suyo son los deportes acuáticos.
+--
+Windsurf, motos de agua y, sobre todo, el submarinismo.↓
+Siempre se va de viaje al extranjero a bucear en un mar u otro.↓
+Un día lo llamó alguien que había conocido en uno de esos viajes.
+--
+<8a0c><8837><da>“¿Diga? ¿Inoue? Soy Nikaido…·…·.·· Sí, nos conocimos en Guam.· Cuánto tiempo…·…·”·· Algo así, ¿no?··
+Y le dijo:↓
+
+“Estoy por aquí cerca, ¿nos tomamos algo?”·· Eso, que lo invitaba.
+--
+No tenía por qué decir que no, así que fue a tomar algo con él.↓
+<4d49>“Te he llamado yo.· Hoy invito yo”·· Y Nikaido pedía solo platos de lujo y bebidas carísimas.
+--
+Y se los ponía a Inoue uno detrás de otro. Sería rico, digo yo.↓
+
+Inoue al principio iba con cuidado, pero lo engatusó con lo generoso que era y lo bien que hablaba.· Y, después de charlar un rato,
+--
+“¿Y si un día buceamos juntos? Es aquí, en Japón, pero hay un sitio buenísimo”·· “Suena bien.· Llévame, hombre”·· Ya estaban tan a gusto que dijo que sí sin pensarlo.↓
+“Pues, si te parece, ya mismo…·…·”
+--
+…·…·Y así quedaron para el fin de semana.↓
+Y llegó el fin de semana…·…·.·<8a0c><d8><881d><92><881c> Metieron todo el equipo en el coche de Nikaido y salieron hacia el sitio de buceo.<92><881e><933c><8823>· El coche iba por la autopista…·…·.· Al cabo de un rato,
+--
+“…·…·?”·· Inoue se dio cuenta de algo raro.↓
+<4a1c>Por la ventanilla ya solo se veían montes y campos, todo muy de pueblo.↓
+El coche salió de la autopista y empezó a subir por una carretera de montaña.
+--
+Para bucear se va al mar, ¿no?· Y alrededor todo eran montañas; del mar, ni rastro. Normal que le pareciera raro.↓
+<8a0c><4a00>Cuando llegaron a una cuesta llena de curvas cerradas, Inoue ya se olería adónde iban.
+--
+<882a><4d4d>Llegaron a una cascada famosísima en todo Japón por los colores del otoño.↓
+Y tan famosa por los suicidios como Aokigahara.
+--
+Esa cascada, siempre llena de turistas, se hizo famosa así desde que a finales del siglo XIX se tiró un chico de dieciocho años,· y en menos de diez años más de doscientas personas se tiraron o lo intentaron.
+--
+Dicen que ahora son menos, pero aun así cada año se tiran cinco o seis.↓
+Es un clásico de los especiales de la tele y las revistas: dicen que allí siempre salen fotos con espíritus.↓
+Los que tienen sensibilidad dicen que alrededor de la cascada ven un montón de espíritus y que su rencor pone los pelos de punta.
+--
+Dicen que si estás mal o eres de los que atraen espíritus, mejor no te acerques.↓
+¡El sitio buenísimo de Nikaido era la poza de esa cascada!↓
+
+Si es un sitio así, en la poza tiene que haber cuerpos, claro.
+--
+Si alguien lo hace delante de todo el mundo, sale la búsqueda enseguida, pero casi siempre lo hacen cuando no hay nadie.↓
+Así que aquí también hay días fijos para buscar cuerpos en la poza.· Como en Aokigahara.
+--
+A Inoue lo llevaron justo el día de la búsqueda.↓
+«Bucear» quería decir «bajar a la poza a sacar cuerpos».↓
+Y Nikaido…·…· ya estaba en la barca con el traje de neopreno y el chaleco salvavidas.
+--
+Inoue no es ningún cobarde, pero se deja llevar.· Vio que todos se ponían el traje y se metían en el agua, y pensaría que él también tenía que hacerlo.
+--
+Y al meterse en el agua…·…·.·<8a0c><8803><be402020><9f35><7715><e2> (¡¡Uaaaaaaah!!)··
+Bajo el agua no podía gritar, pero gritaba por dentro.↓
+Justo donde el agua hacía remolinos, unas formas humanas daban vueltas y vueltas.
+--
+Mirando bien, había hasta trozos, una mano sola, un pie solo…·…·↓
+¿Te imaginas lo que sintió cuando entendió que eso era lo que tenía que sacar?·
+{OPC}Puro terror
+Ilusión y ganas
+Ni me lo imagino
+@ceb5b
+Ya.· Lo normal es pasar un miedo tremendo.↓
+Los muertos ya dan miedo, y encima dando vueltas.· Como si no pudieran descansar y vagaran por este mundo con todo su arrepentimiento y su rencor.
+--
+
+@cebb9
+<4a00><c0>Inoue sacó la cabeza del agua, con la cara desencajada, se quitó el tubo y pidió que lo dejaran irse.↓
+Pero,·
+<4e75>“Ni hablar.· Ya te he pagado por adelantado”·· Eso le contestaron desde la barca que dirigía a los buzos.
+--
+¡¿Qué?!, ¿no?··
+El que contestó desde la barca era el mismísimo Nikaido.↓
+La comida y la bebida que le pagó eran el sueldo por buscar cuerpos.↓
+Se dejó engatusar por la buena comida y bajó la guardia. Ese fue su error.
+--
+Me han engañado…·…·, ya, pero darse cuenta entonces no sirve de nada.· Lo listo es volver al trabajo.↓
+Y como Inoue no se decidía a bajar, Nikaido le daba golpecitos en la cabeza con el remo.
+--
+<4c4d00>Al final se sumergió,·
+¡Es trabajo! ¡¡Solo es trabajo!!·
+repitiéndoselo para convencerse, y sacó los cuerpos.↓
+No le daba muy fuerte, pero creo que a Inoue le daba más miedo Nikaido con el remo que los muertos o los fantasmas que dicen que flotan en el acantilado.
+--
+<8a0c><4c0062>“¡Era un demonio del infierno!”·· Así terminó Inoue cuando me lo contó, escupiendo las palabras.↓
+Después, pensándolo con calma, lo de engañarlo así y pegarle con el remo era todo un atropello, ¿no?
+--
+Le daba rabia no haberse dado cuenta entonces.↓
+“Esos son los que se tendrían que morir”·· Murmuró alguien de repente.↓
+<8810><4c060a>Ah, no os lo había dicho.
+--
+Lo de Inoue me lo contó una noche, en un campamento de verano.↓
+Su gimnasio organiza muchas salidas a bucear para los que acaban de sacarse el título.↓
+Verano y campamento: por la noche tocan historias de miedo.
+--
+Justo como ahora, unos cuantos juntos, pasándolo en grande.↓
+Así que no fui yo la única que oyó a Inoue.↓
+Y alguien de los que estaban allí soltó una barbaridad.
+--
+“Yo también lo creo”·· Dijo otro.·
+“No hay derecho a que alguien así siga vivo”·· Y se armó un buen jaleo…·…·↓
+Iban todos bebidos, claro, era cosa del alcohol.
+--
+Solo Inoue se quedó callado.· A saber qué pensaba…·…·↓
+Como era de esperar, a la mañana siguiente nadie se acordaba de nada, y yo tampoco pregunté…·…·
+--
+«Cuando algo es muy bonito, hay trampa».··
+Con esa especie de moraleja, la historia de Inoue se quedó en un rincón de la memoria de todos.↓
+…·…·Lo que me contó Inoue acaba aquí.{OPC}Pues vamos con la siguiente
+Jo, cuéntame más
+@cefca
+<d70d><5a>¿Y eso qué tiene que ver?·
+
+@cefdc
+Que yo todavía no he terminado.↓
+Resulta que un día le dije a Inoue:·
+“Preséntame a ese Nikaido…·…·”·· Claro, para la búsqueda de la cascada.
+--
+Pues claro.·<8a78><884c><4c0000><be402020><7715><4d35> Los cuerpos dando vueltas en el remolino.↓
+Lo de los brazos y piernas que se pierden al caer no tiene remedio, pero, con el agua helada y el remolino, los cuerpos se conservan bien.↓
+Inoue decía que no se pudren ni se hinchan como los ahogados normales.
+--
+Mientras me lo contaba, me acordé de un libro de arte que vi en la biblioteca.↓
+<9f29><c0><e2>Todo eran esqueletos bailando; creo que se titulaba «La danza de la muerte» o algo así…·…·↓
+Los cuerpos bailando bajo el agua.
+--
+Una danza de la muerte, total.· ¿No os gustaría verla?··
+Y encima te pagan.↓
+Es una experiencia única.· Sin esto, Inoue tampoco habría ido a la búsqueda del bosque.
+--
+Pero me contestó a secas.·<8a0c><4c0062> “Lo siento, no tengo su contacto”·· Eso.↓
+Raro, ¿no?··
+Porque Nikaido sí tenía el de Inoue.
+--
+Y él no tenía el suyo.· ¿De verdad lo conocía?↓
+
+Eso de·
+“nos conocimos en Guam”·· a saber si era verdad…·…·
+--
+Me quedé sin que me presentara a Nikaido y pensé que adiós a mi plan.· Pero la suerte no me dejó tirada.↓
+<8903><d9>Hace nada, me llamaron a casa…·…·
+--
+<8b02><8904>“¿Diga? ¿Yukari Suzuki? Soy Mitamura…·…·.·· Sí, nos conocimos en Saipán.· Cuánto tiempo…·…·”·· …·…·Eso dijo.↓
+Y luego,·
+“Estoy por aquí cerca, ¿nos tomamos algo?”
+--
+Me suena de algo, ¿no?↓
+
+No tenía por qué decir que no, así que fui, claro.↓
+<8806><4d49>“Te he llamado yo.· Hoy invito yo”
+--
+Y Mitamura pedía solo platos de lujo y bebidas carísimas.· Sería rico, digo yo.↓
+
+Hasta ahí, igual que con Inoue.· Pero yo ya sabía la historia y no me dejé engatusar ni por lo generoso que era ni por lo bien que hablaba.
+--
+Después de charlar un rato, Mitamura me salió con lo mismo que Nikaido.↓
+“¿Y si un día buceamos juntos?· Es aquí, en Japón, pero hay un sitio buenísimo”·.↓
+¿Tendrán un manual para captar buzos?
+--
+Idéntico a lo que me contaron, me daba la risa.↓
+Así que,·
+“Suena bien.· Llévame, hombre”·· le dije que sí, tan tranquila, y le solté:↓
+“Por cierto, ¿qué tal está Nikaido?”·· …·…·Así.
+--
+¡La cara que puso Mitamura…·…·!··
+Se quedó a cuadros.↓
+“Esto…·…·…·…·”·· Lo mío no venía en el manual, y Mitamura se quedó sin palabras.
+--
+A ver qué me contestaba…·…·↓
+“Pues, si te parece, ya mismo…·…·”·· “…·…·…·…·”··<8a78><4c060a> Me quedé sin habla.↓
+De verdad que no sabía decir nada fuera del manual.
+--
+Llegué a pensar que era un robot.·<8810><d70b> Bueno, si consigo lo que quiero, me vale.↓
+Me ha invitado a bucear a finales del mes que viene.· Antes de los puentes de mayo.
+--
+Ya estoy con unas ganas…↓
+Ah, sí.· Después me enteré por casualidad de algo de Nikaido.↓
+Sería en la tele…·…·.· Un programa de esos de personas desaparecidas, o igual en las noticias…·…·
+--
+Eso: Nikaido había desaparecido.↓
+¿Adónde habrá ido?· Nadie sabe por qué desaparecería.↓
+Yo creo que…·…·
+--
+<d60c><4a4d>Nikaido está en esa cascada.· Es solo una idea, ¿eh?↓
+Me da esa sensación, no sé.··
+Dando vueltas en la poza…·…· o algo así.
+--
+<d70a><5a>¿Eh? ¿Que si se tiró él?··
+Qué va…·…·↓
+Bueno, da igual.· Ya os contaré.↓
+Esta vez voy yo también a la búsqueda.· Para algo me saqué el título de buceo, ¿no?
+--
+Pues ya está, se acabó mi historia.· Venga, el siguiente.
+--
+
+@cf67c
+<d70b><5a>Si no quieres contestar, es que alguna vez lo has pensado.↓
+Y te da corte, por eso te da miedo contestar claro, ¿no?↓
+
+Es un tema que se ve como algo malísimo.
+--
+Para la sociedad y para la religión.↓
+En la Europa medieval, a los que se quitaban la vida les quitaban todos sus bienes y ni siquiera los enterraban en el cementerio de la iglesia.↓
+Despreciar la vida que te ha dado Dios se veía tan grave como matar a alguien.
+--
+Tranquila, {N}.· En el Japón de hoy, si encuentran el cuerpo, te entierran como es debido.↓
+Eso sí, dicen que esos espíritus tardan mucho en descansar, así que lo pasarían peor que en vida.
+--
+Espíritus que no se dan cuenta de que han muerto y se meten en el cuerpo de otros para repetirlo una y otra vez,· espíritus atados a un sitio que atraen a otros,· en los programas de espíritus salen mucho.
+--
+“Estaremos juntos en el otro mundo”·· Hay parejas que se van juntas, pero dicen que casi ninguna acaba junta después.
+--
+Al final, eso no es más que una huida momentánea.↓
+Aunque hay quien le ve una especie de belleza, así que qué opina cada uno, no lo sé.
+--
+
+@cf869
+¿Que no tenía sueño?↓
+
+Qué tontería.· Inoue tiene buena forma física, eso sí.↓
+En el instituto era «la gran promesa del club de natación» y tenía hasta club de fans.
+--
+Dice que al acabar el instituto le empezó a gustar más bucear que nadar.↓
+Pero, por muy deportista que sea, andar por el monte sin costumbre cansa a cualquiera.
+--
+A no ser que tengas músculo hasta en el cerebro, como alguno que yo me sé.↓
+Si se ofreció para la guardia, sería porque se sentía un poco culpable, digo yo.
+--
+
+@cf942
+Eso es.· No se podía quitar de la cabeza al del abrigo blanco que desapareció en el bosque.↓
+A lo mejor en ese momento estaba…·…·.· ¿O le había pasado algo peor…·…·?··
+Sin poder hacer nada…·…·
+--
+¿O no lo vieron más porque se cayó en un agujero del bosque…·…·?↓
+
+En cuanto empezaba a pensarlo, solo se le ocurría lo peor y no había manera de dormir.↓
+Mejor hacer guardia despierto…·…·
+--
+A lo mejor fue una corazonada.·<8a0c><dd01><4c4000><5a> Los demás estarían cansados de andar por el monte, porque dormían como troncos y no se movían nada.↓
+Una noche silenciosísima.
+--
+Solo le llegaba una respiración flojita.· No sabe cuánto tiempo estuvo así…·…·↓
+<d8><8811>
+@cfa4d
+De repente el fuego se avivó…·…· y<d410><5709><d9><b4><9d0b53><d5><5a><7a> se apagó de golpe.↓
+Todo se quedó a oscuras.
+--
+Vaya, hombre…·…·.· Inoue quiso encenderlo, pero no tenía ni mechero ni cerillas.↓
+¿Despertaba a alguien…·…·? Estaba dudando cuando,
+de repente, todo se iluminó.
+--
+Le extrañó y miró arriba…·…·.·
+@cfaf7
+Una llama azulada flotaba entre los árboles, temblando.↓
+¿Sería un fuego fatuo de esos?··
+Inoue se quedó mirándolo, embobado.
+--
+El fuego no hacía nada, solo flotaba.↓
+Y entonces, de la oscuridad del bosque, salió la persona del abrigo blanco.↓
+<8a0c><880e><d9><b4><4e60>Alargó el brazo hacia el fuego que flotaba entre los árboles, y el fuego se le posó en la punta de los dedos.
+--
+“Como un pájaro que se posa en una rama”·· Eso me dijo Inoue.↓
+
+@cfbc5
+Con el corazón cada vez más acelerado, Inoue no podía hacer otra cosa que mirar.↓
+La persona del abrigo blanco se llevó despacio el fuego a la boca…·…·
+--
+<d9><b4>Y se lo comió de un bocado.↓
+“Aquello sí que me dejó de piedra.· En ese momento no tenía nada de miedo ni de inquietud.· Solo tenía la mente en blanco y miraba con la boca abierta”
+--
+<4c0060>Cuando apareció la persona del abrigo blanco, Inoue sintió alivio:·
+menos mal, está vivo.·↓
+Pero eso se le pasó del todo, por lo visto.
+--
+Después de comerse el fuego, la persona del abrigo blanco volvió a perderse en el bosque…·…·↓
+<8a14><d9>
+@cfcbf
+Al rato, de no se sabe dónde, apareció otro fuego flotando.↓
+Y detrás salió la persona del abrigo blanco y se lo comió.
+--
+Así una y otra vez.↓
+Cada vez se iluminaba todo y luego volvía la oscuridad, qué pesadez.↓
+Mirando aquella cosa tan rara, Inoue se pasó la noche en vela.
+--
+<8828><d9><b4><d360><4d3b><d5>Amanecía…·…·.· Con los ojos hechos a la oscuridad, con un poco de luz ya ves bastante.↓
+Ya no aparecían más fuegos.· Entre la neblina de la mañana, los demás seguían durmiendo.
+--
+Ya va siendo hora de despertarlos…·…·.· Y entonces se dio cuenta de algo horrible.↓
+<d8>¡La respiración que se oía flojito por la noche ya no se oía!↓
+
+¡¡Y alrededor seguía el mismo silencio!!
+--
+Fue corriendo a despertarlos.· Tenían las manos y la cara heladas, que daba miedo.↓
+<8a0c><8819><4d29>“¡¡Uaaaaaaah!!”·· Ya no había nada que hacer.↓
+Todos los del grupo estaban muertos, menos Inoue.
+--
+Y lo raro es que habían muerto de frío en pleno julio en el monte.· Muy extraño, ¿no?↓
+<883e>Ese día lo rescató el grueso de la búsqueda y fue el único de su grupo que salió vivo del bosque.
+--
+En aquella búsqueda encontraron cinco cuerpos.↓
+Y los de la búsqueda muertos en accidentes, contando otros grupos, fueron nueve.· Más víctimas que muertos encontrados, qué cosa.↓
+<d8>Nunca se supo quién era la persona del abrigo blanco.· Es un sitio al que llaman bosque donde te pierdes, o bosque maldito.
+--
+A saber qué hay escondido.↓
+Aunque se escondiera un asesino, no se enteraría nadie.· Y menos si es algo del mundo de las tinieblas.↓
+“Mira, he estado investigando y creo que el del abrigo blanco era un monstruo.· En China hay uno que se come los fuegos fatuos.· Lo pone en un libro, así que seguro”
+--
+<8a0c>
+@cffaa
+<d70a><5a>Vale.· Normal.↓
+Estas historias, si no te han pasado a ti o a alguien que conoces, no parecen reales.↓
+Inoue es conocido mío, pero tú no lo has visto en tu vida, {N}.
+--
+Así no tiene gracia…·…·↓
+Pues cambio de tema.· ¿Vale?··
+No te dejo decir que no.↓
+Esto solo te lo pregunto a ti, {N}.
+--
+
+@d0030
+<d70a><5a>Vaya…·…·.· Qué chasco.↓
+Inoue es que…·…·.· Bueno, da igual.↓
+Para qué marear la perdiz.· Venga, el siguiente.
+--
+
+@d006d
+Ni te lo imaginas…·…·.· Exacto.↓
+Porque, piénsalo.· Sería una mezcla de muchas cosas.↓
+Delante de algo que te hace pensar en la muerte, lo normal es tener miedo.
+--
+A no ser que Inoue fuera aficionado a los cadáveres, pero de eso nunca se ha oído nada…·…·↓
+<d8><c0>Así que lo primero, miedo.· Pero un muerto lo normal es que esté quieto, ¿no?
+--
+Lo que se mueve…·…· son los fantasmas.↓
+Bueno, eso aparte.· Mi abuela decía que antes, al incinerar a los muertos, el fuego se ponía solo por debajo.↓
+<4b29>Y, al quemar el cuerpo, con el aire caliente que subía, los brazos y las piernas se levantaban y bailaban.
+--
+Justo me lo contó mientras me hacía una tortita japonesa en la plancha; vería moverse la cebolleta picada y se acordaría.↓
+Algo que ni está vivo ni es un fantasma, moviéndose por la fuerza de la naturaleza.
+--
+Habrá quien se emocione viendo una fuerza así, digo yo.· ¿Me paso?↓
+
+<be502018><9f35><7715><e2>O a lo mejor tenía una belleza surrealista…·…·, o una gracia cínica…·…·, esas cosas pensaba yo.
+--
+Pero Inoue tiró por tierra todas mis teorías:·
+“Me dio miedo”·· Solo eso…·…·↓
+Bueno, en mis teorías también estaba el «miedo», así que tampoco iba tan desencaminada.
+--
+
+@d0278
+<d70d><5a>Pues yo no. Ni hablar.
+@d0286
+Vaya, a ti los muertos te ponen contenta, {N}.· ¿No serás aficionada a los cadáveres?↓
+
+Es broma, es broma.· No te enfades.↓
+Que de Inoue tampoco se decía nada de eso.
+--
+<d8><c0>Le daría un miedo tremendo, digo yo.↓
+Así que sacó la cabeza del agua, con la cara desencajada, se quitó el tubo y pidió:↓
+“Por favor.· Déjeme volver”
+--
+Y Nikaido, que daba órdenes a los buzos desde la barca, le dijo al oído, bajito:↓
+<8a0c><882a><4d2b>“Olvídate de los cuerpos.· En el fondo de la poza hay una bolsa amarilla.· ¿Me la traes?”
+--
+“¡¿Eh?!”·· “Te lo pagaré bien.· Lleva algo importante.· ¡Por favor!”·· Nikaido estaba nervioso, como si escondiera algún secreto importante.↓
+Inoue lo notó, se volvió a preparar y se metió en el agua.
+--
+<be503020><9f35><7715><e2>Bajó al fondo con cuidado de que no lo atrapara el remolino y procurando no mirar los cuerpos.↓
+Cuanto más bajas, menos luz llega.· Llegar al fondo
+es imposible, pensó.·
+Y entonces…·…·
+--
+De reojo vio algo amarillo.·<4b73> Alargó la mano y sí, era una bolsa amarilla.↓
+Estaba en una especie de repisa que hacía una roca del acantilado; la bolsa no había llegado al fondo y se había quedado ahí enganchada.
+--
+Inoue la abrazó bien fuerte y empezó a subir despacio.↓
+<8a1e><5709><d330><da><d5><5a><c0>…·…·Cuando volvió, ya casi habían terminado de sacar los cuerpos.↓
+Y Nikaido lo recibió todo sonriente.
+--
+Inoue le enseñó la bolsa amarilla y le preguntó:↓
+<4b73>“¿Era esto lo que buscaba?”↓
+“Sí, sin duda.· Es la bolsa que buscaba.· Qué alegría recuperarla”
+--
+Nikaido cogió la bolsa llorando y la acariciaba con la mejilla una y otra vez.↓
+¿Qué llevaría esa bolsa para que fuera tan importante?·
+{OPC}Joyas
+Una llave
+Estaba vacía
+@d059b
+Para ti estaba vacía, {N}.· O sea…·…·, que lo importante era la bolsa en sí.↓
+Muy aguda.· Has a-cer-ta-do…·…·↓
+Bueno, vacía no estaba.
+--
+
+@d05de
+Había un pañuelo, una especie de agenda, cosillas.↓
+Pero todo eso eran recuerdos de la difunta mujer de Nikaido.↓
+<4c4d00>Habían ido los dos a ver los colores del otoño y a ella le dio un mareo y se cayó a la poza.
+--
+Sacaron el cuerpo enseguida, pero la bolsa que llevaba se fue al fondo y no hubo forma de encontrarla.↓
+Era la bolsa favorita de su mujer, y quería recuperarla como fuera.
+--
+<4c060a>Inoue se emocionó tanto que hasta rechazó el dinero de Nikaido.↓
+Si te lo dan, pues lo coges, ¿no?↓
+Pero ¿no os parece que ese Nikaido tiene algo sospechoso?
+--
+<d70c>No sé…·…·.· ¿De verdad su mujer se cayó sin querer…·…·?↓
+¿Qué pondría en la agenda…·…·?↓
+¿Por qué se lo pidió a Inoue a escondidas…·…·?↓
+…·…·Hay muchas preguntas, ¿no?
+--
+<d70b>Bueno, Inoue estaba encantado con aquella experiencia tan única.↓
+Por eso se apuntaría también a la búsqueda del bosque, ¿no?↓
+
+Qué envidia…·…·.· Igual este año me apunto yo.{OPC}Ánimo
+Por favor, no
+@d07a9
+<5a>Gracias.· Si tú me animas, {N}, a la próxima búsqueda de la cascada me apunto seguro.↓
+
+Para algo me saqué el título de buceo, ¿no?
+--
+Pues ya está, se acabó mi historia.· Venga, el siguiente.
+--
+
+@d081e
+<d60c><5a>Ni hablar.· ¡Si lo digo, lo hago!↓
+
+Para algo me saqué el título de buceo, ¿no?↓
+Pues ya está, se acabó mi historia.· Venga, el siguiente.
+--
+
+@d0879
+¿Joyas, dices?··
+Muy aguda.· Eso es.↓
+La bolsa amarilla estaba a reventar de joyas.· Pesaría muchísimo.↓
+A Inoue no le extrañó lo que había dentro. ¿No le parecería raro?
+--
+Aquí os lo cuento.↓
+<4c060d>Nikaido era de una banda que atracaba joyerías.↓
+Hace unos años hubo un montón de delitos de chavales que se hacían llamar «los Justicieros», ¿os acordáis? El último fue el atraco a una joyería.
+--
+El jefe de los Justicieros era Nikaido.↓
+Uno de la banda quiso quedarse con todas las joyas, y Nikaido, furioso, lo tiró por la cascada con joyas y todo.↓
+La banda se disolvió hace tiempo y, aparte de Nikaido, no debe de quedar ninguno vivo.
+--
+Ya nadie se acuerda.· Por eso decidió recuperar las joyas.↓
+¿Eh? ¿Que si esto también me lo contó Inoue?··
+<d70b><5a>Qué va.
+--
+Inoue cogió cuatro perras de propina y se fue tan contento.· Sin preguntarse nada.↓
+De Nikaido sé yo mucho más que él.↓
+¿Por qué?··
+Vete a saber.
+--
+¿Será porque Nikaido y yo somos dos mujeres a las que nos pierden las joyas?··
+Nadie ha dicho que Nikaido fuera un hombre.↓
+Pues ya está.· Vamos con el siguiente.
+--
+<8835>
+@d0a6e
+¿Una llave?··
+¿De dónde te sacas eso?↓
+
+Bueno, a lo mejor había una llave. Sin llave no puedes entrar en casa…·…·↓
+Si en la bolsa había una llave o no, no lo sé…·…·
+--
+
+@d0ab3
+Eso es porque te han criado sin que te faltara de nada, {N}.· Has tenido suerte con tu familia y tus amigos.↓
+Eso también es un talento, creo yo.↓
+Si sigues así, {N}, seguro que tendrás una vejez tranquila y calentita.
+--
+Si quieres una vida tranquila, mejor no meterte en cosas como accidentes o que te maten.↓
+Tú, {N}, te casarás con tu primer amor y tendrás tres hijos, ¿no?··
+Y de mayor, en una casa en las afueras, tan tranquila.
+--
+Rodeada de hijos y nietos, días animados pero tranquilos.↓
+Y una tarde calentita, en la terraza, con un gato en las rodillas,·
+“¡Abuelaaa!”·· viene a llamarte un nieto, y te encuentra ya sin vida, con una sonrisa…·…·.· …·…·Ese sería tu ideal, ¿no?
+--
+<d70b><5a>Pero ¿cuánta gente tiene un final así, de cuento?↓
+{N}, ¿tú has visto alguna vez morir a alguien, o un muerto?
+--
+Yo encontré un cadáver una vez.· Todavía me da escalofríos acordarme.↓
+{N}, tú
+“nunca has querido morir”··, eso has dicho…·…·
+--
+
+@d0c4d
+<da>Si un día te tocara irte, ¿dónde crees que sería?↓
+
+Contesta en serio o lo primero que se te ocurra.· Vale cualquier cosa que imagines.{OPC}Junto al agua
+Entre árboles y flores
+En mi cuarto
+Me da igual
+@d0cb2
+Junto al agua…·…·.·<8a1e>
+@d0cbf
+<be503020><7715><4d33><880e>Dicen que en lagos y ríos son sobre todo mujeres.↓
+Pero yo creo que me pondría a nadar sin querer…·…·
+--
+Nadar es lo mío desde antes de empezar el colegio.↓
+Hay quien nada bien en la piscina pero no en el mar, ¿no?· Yo aprendí a nadar en el mar.
+--
+Con olas o con agua salada, me da igual.↓
+Cuando encontré el cadáver, también estaba nadando.· …·…·Fue el verano de primero de instituto.↓
+<9f31><c0><e2>Más o menos como tú ahora, {N}.
+--
+Fui a la playa con unas amigas del instituto.↓
+Nada de playas de lujo, ¿eh?· Una playa normal, llena de familias y parejas.↓
+Hacía un calor que no veas, así que estaba
+hasta los topes, como sardinas en lata.
+--
+No había sitio para nadar.↓
+Solo cabía para chapotear como en una bañera.↓
+A los que solo iban a refrescarse les bastaba, claro.
+--
+Pero yo quería nadar.↓
+Así que me fui bastante mar adentro buscando sitio.↓
+Pero en una playa que presume de poca profundidad, hay gente por todas partes.
+--
+Bueno, me quedo aquí…·…·, pensé, ya rendida.↓
+¿Eh…·…·?··
+<8a0c><9f33><be503020><7715><e2>Vi que en un extremo de la playa había un rincón donde no nadaba nadie.↓
+Había un montón de bloques de hormigón desde la arena hasta el agua, y mirando bien, flotaba una boya de «prohibido bañarse».
+--
+Pero…·…·↓
+<4e29>…·…·Chof.· Justo al lado de la boya salpicó el agua y salió una mano blanca.↓
+La mano blanca braceaba con fuerza, se hundía y volvía a salir, y se hundía.
+--
+¡Hay alguien nadando!··
+En cuanto lo pensé, oí al demonio susurrándome al oído.↓
+Anda, si hay gente nadando.· Ahí hay sitio de sobra para nadar a gusto,· me tentaba.
+--
+Algo de conciencia tengo, ¿eh?· Ahí está prohibido.· Mejor quedarse en un sitio estrecho pero seguro…·…·, dudé.
+--
+Como cuando el semáforo está en rojo pero no pasa ni un coche.· Esperar a que se ponga verde parece perder el tiempo…·…·.· ¿Sabes?↓
+
+<a1060a><c0><e4>Pasa mucho, ¿no?
+--
+{N}, ¿tú cruzas en rojo si no viene nadie?··
+¿O esperas a que cambie?{OPC}Espero bien
+Depende
+Si cruzan todos, no pasa nada
+@d10c7
+<d70b><5a>“Si cruzan todos, no pasa nada”·· Es lo que dice todo el mundo.↓
+Ves a alguien cruzar y piensas:·
+bah, y cruzas tú también.↓
+Lo que no quieres es ser el primero.
+--
+A lo mejor yo también soy así.·(Si esa nada, ¿por qué no voy a nadar yo?)··
+Y le hice caso al demonio.
+--
+
+@d114b
+<8803><a13300><be503020><7715><e2>Me metí en la zona prohibida a escondidas, para que no me vieran los socorristas.· Estaba nerviosa, me latía el corazón.↓
+Entonces me di cuenta de que desde la torre de vigilancia apenas se ve la zona prohibida.
+--
+Las tiendas de recuerdos, los chiringuitos y la caseta de barcas la tapan justo.↓
+O sea, que era toda para mí.↓
+Como era zona prohibida, cubría un poco más.· Aun nadando de pie, no hacía pie.
+--
+¡Pero no hacer pie me daba igual!↓
+
+Nadar se me da bien.· Nadaba tan tranquila.↓
+<d8><c0>Y de repente me acordé de la de la mano blanca que nadaba antes.
+--
+¿Dónde estará?, pensé, y miré alrededor…·…·.↓
+
+…·…·Chof.·<be503020><7715><4f3329> Con un ruidito, salió la mano blanca.↓
+Era la mano de una mujer, blanca y fina.· Se balanceaba como haciendo señas para que fuera, y volvía a hundirse.
+--
+Lo hizo varias veces.↓
+<d9>No recuerdo haber seguido a esa mano, pero igual me arrastró la corriente.↓
+<8a0c><884d>
+@d1328
+De repente tenía la mano blanca justo delante.
+--
+¡¿Eh?!··
+Cuando quise darme cuenta, ya era tarde.↓
+¡La mano blanca se hundió y a la vez algo me tiró de los pies!↓
+
+No me lo esperaba.· En un segundo estaba bajo el agua.
+--
+Y lo que vi fue…·…·.·<dd04><a11500><c0><e2><5a> la mano blanca agarrándome el tobillo, sin soltarme…·…·.· ¡¡Y debajo, una cara blanca con los huesos al aire…·…·!!↓
+
+Unos ojos vacíos me miraban como suplicando.
+--
+Ayúdame…·…·, ayúdame…·…·.· Parecía que hasta oía la voz.↓
+Me revolví como pude para soltarme.↓
+Pero cuanto más me revolvía, más me hundía.
+--
+Ya está…·…·, pensé, y entonces,↓
+
+<9f33><be503020><7715><e2>“¡¿Estás bien?! ¡¡Aguanta!!”·· Oí una voz y alguien me sacó por detrás.↓
+Así…·…·, con una especie de flotador entre la barbilla y el cuello.
+--
+La mano blanca, que tiraba con tanta fuerza, me soltó como si nada y me salvé.↓
+<8a0c>El que me salvó la vida era un estudiante que hacía de socorrista.
+--
+<d8><c0>
+@d14e3
+Luego supe que había ido a mi instituto, unos cursos por delante.·<4c0062> A ver, creo que era Shiro Inoue.
+--
+
+@d1508
+Volvía de mar adentro después de su descanso y me vio meterme en la zona prohibida, así que vino corriendo.↓
+O sea, que tuve muchísima suerte.↓
+<8810><4c060a>Luego me cayó la bronca de todos los mayores.
+--
+“¡¿No ves el cartel de prohibido bañarse?! ¡¡Por eso te ahogas!!”·· Venga a gritarme.↓
+Solo se ponen de mayores para eso.· Pero una cosa sí la dije bien clara:
+--
+“No me he ahogado.· ¡Alguien me ha tirado de los pies!”·· Que no me iba a quedar callada.↓
+
+Pero nadie me hizo caso.
+--
+Pensarían que eran cosas de cría, ¿no?↓
+
+Pues de esas cosas de cría salió algo inesperado.↓
+¿El qué?··
+<dd04><4a15><5a>Un cadáver.↓
+Después de lo mío, la playa tuvo que cambiar cosas.
+--
+Pusieron más torres de vigilancia; tenían que volver a dar imagen de playa segura.↓
+Y quitaron un tiempo todos aquellos bloques de hormigón.· Lo que hay que hacer para recuperar la imagen.↓
+Y en la obra encontraron el cuerpo de una chica.
+--
+Era una chica que llevaba tiempo desaparecida: se le quedó el pie enganchado en un cable grueso enredado en los bloques y se ahogó.↓
+Estaría buceando por ahí y se le quedaría enganchado sin querer.
+--
+Eso ya no lo sé.↓
+Cuando la encontraron era casi solo huesos, y miraba hacia la superficie con las cuencas vacías…·…·.· Con los brazos estirados hacia arriba…·…·
+--
+A dos pasos había un montón de gente bañándose, y nadie se dio cuenta de que estaba allí.· Ni antes ni después de morir…·…·↓
+Seguro que quería que alguien la encontrara.
+--
+
+@d17ae
+<d70b><4a06><5a>¿Qué te parece? Morir en el agua no tiene nada de bonito.· Los ahogados, menos.
+--
+Esa chica, antes de quedarse en los huesos, estaría hinchadísima,· y seguro que se la comieron los peces.
+--
+Si te importa cómo quede tu cuerpo, piénsatelo.· …·…·Bueno, se acabó la historia del cadáver que encontré.· Vamos con la siguiente.
+--
+
+@d184b
+<d70b><4a06><5a>Yo lo tengo resuelto: me vas a matar tú, {N}.· Que para eso tienes el tique especial de Yukari.↓
+Bueno, {N}.· ¿Cuándo me matas? ¿Cómo?
+--
+Ya, es secreto.· Así es más emocionante.↓
+Hasta que me mates, {N}, no pienso morirme.· Aunque me muera en un accidente o de una enfermedad, volveré las veces que haga falta.
+--
+Qué divertido.· Me siento como una niña la noche que viene un tifón.↓
+Bueno, lo dejamos aquí.· El siguiente.
+--
+
+@d190f
+<d70c>Siempre hay alguien así.↓
+No digo que ser formal sea malo,· pero deberías aprender lo que es adaptarse.↓
+
+Si solo sabes hacer lo que pone el manual, lo vas a pasar mal cuando haga falta.· No todos los problemas vienen en el manual.
+--
+A veces hay que desmadrarse.·<d60b><5a> Como yo.↓
+Yo hago lo que me apetece en cada momento.
+--
+Y esa vez, como confiaba tanto en lo bien que nado,·
+(Si esa nada, ¿por qué no voy a nadar yo?)··
+le hice caso al demonio.
+--
+
+@d19f4
+<d70b><5a>Eso, eso, es la respuesta más sensata.↓
+En mi cabeza siempre hay un ángel y un demonio discutiendo.· Casi siempre gana el demonio.↓
+No solo cruzo en rojo: cruzo hasta donde no hay paso de cebra.
+--
+Eso sí, con cuidado.↓
+Y esa vez, como confiaba tanto en lo bien que nado,·
+(Si esa nada, ¿por qué no voy a nadar yo?)··
+le hice caso al demonio.
+--
+
+@d1aa9
+Vaya, entre árboles y flores.·<8a1e> Muy romántico.↓
+<8837><4d4e>Hasta hay un dicho: bajo los cerezos hay muertos enterrados…·…·↓
+Aunque, tal como están las cosas en la ciudad, no hay ni sitio para enterrar a una mascota, cuanto más un cerezo.
+--
+Entre flores…·…·.· Por cierto, ¿os acordáis de que hace poco encontraron el cuerpo de una chica entre los setos de una zona de oficinas del centro?↓
+
+Durante un tiempo, en los magacines no se hablaba de otra cosa: si se la habían quitado ella o la habían matado.↓
+Pues la que la encontró fui yo.
+--
+Creo que era en temporada de flores…·…·↓
+<d8>Al final dijeron que se la quitó ella.· Encontraron una nota en su diario.↓
+Por lo visto era guapísima, pero con un empaste se le estropeó un poquito la línea de la boca y le dio muchísimas vueltas.
+--
+«Me da miedo mirarme al espejo…·…·»··
+«¿Me opero…·…·?»··
+«Todos se ríen de mí…·…·»··
+El diario estaba lleno de cosas así,
+--
+«…·…·Qué cara tan fea.· Mis amigos y mis padres dicen que no ha cambiado nada…·…·.·· Pero yo lo veo clarísimo.· Antes que vivir con esta cara…·…·»↓
+
+Eso ponía en la última página.
+--
+Murió de un golpe en la cabeza.·<880f><92><890a>
+@d1cc7
+Desde lo alto de un edificio.↓
+No querría dejar a la vista una cara fea, digo yo.
+--
+Aunque, cuando la encontraron, llevaba meses muerta y no quedaba nada de su cara.↓
+Increíble, ¿no?· Nadie se dio cuenta en todo ese tiempo.↓
+Con la gente que pasa por allí.
+--
+Los que iban todos los días a esos edificios, a un paso del cuerpo… ¿Qué pensarían al ver la noticia?↓
+Como cuando te dicen que tu vecino era un asesino, supongo.
+--
+¿Nadie la vio caer?··
+¿Al cabo de una semana no olía?··
+¿No había cuervos armando jaleo?
+--
+Durante un tiempo dejaron flores e incienso donde estaba el cuerpo, pero ahora ya nadie se acuerda.↓
+Los únicos que todavía se acuerdan son las azaleas del seto, que la estuvieron velando todo ese tiempo.
+--
+<880e><dd03><4a4e><5a>Antes daban flores blancas, y ahora, no se sabe por qué, dan flores rojas.↓
+Yo lo he visto: entre un montón de flores blancas hay una sola mata de azalea roja.
+--
+Es una cosa rarísima, pero la gente que pasa, no sé si se da cuenta o no…·…·↓
+Nadie se fija.· A la gente que pasa de los demás le da igual, seguro.↓
+<8a0c><8810><4c060a>Si yo fuera ella, habría preferido que no la encontraran nunca.
+--
+Deshacerse poco a poco, en silencio, y servir de abono a las plantas…·…·↓
+Que lo que queda vuelva a la tierra.↓
+Los huesos…·…· siempre quedan, pero al final también se deshacen y vuelven a la tierra.
+--
+Y de esa tierra salen árboles, flores y hierba.↓
+Con una tierra tan rica, seguro que crecen unas plantas preciosas.↓
+El ciclo de la naturaleza, de lo más normal, ¿no?
+--
+En estos montes, eso todavía se podría.· En las macetas de mi balcón, ni de broma.↓
+<d70b><5a>Aunque yo creo que lo mío será más bien que me mate alguien.
+--
+Bueno, lo dejo aquí.· Me está entrando frío.
+--
+
+@d2041
+<4c060a>¿Te imaginas tu cuarto?↓
+
+Es donde más tiempo pasas, así que se entiende…·…·↓
+Pero elegir sitios cerrados, como un cuarto o una cueva, es típico de la gente que está muy agobiada.↓
+Y cuanto más agobiada, más pequeño se imagina el cuarto.
+--
+Hay mucha gente que lo hace en el baño; será porque está muy al límite.↓
+{N}, parece que sin darte cuenta estás muy agobiada.· ¿No se te ocurre por qué?·
+{OPC}Para nada
+Ahora que lo dices…·…·
+@d2106
+“Para nada…·…·”·· Niego con la cabeza.↓
+<8a1e><d70c>“Vaya, no se te ocurre nada…·…·”·· Yukari lo dice un poco decepcionada.↓
+“Entonces, lo que se te ha venido a la cabeza tiene que ser por aquel día…·…·”
+--
+¿Aquel día…·…·?··
+<883c>…·…·Pum.↓
+Oigo el latido de mi corazón.· A lo mejor es algo que no debería oír.↓
+Pero, pero…·…·.· “Yukari, ¿qué día…·…·?”
+--
+<d60a><5a>“Jugamos las dos solas, ¿no?
+Acuérdate, {N}”·· ¿Yukari y yo solas…·…·?↓
+
+Habremos jugado unas cuantas veces.· Vino a mi casa, fuimos al parque de al lado, a la feria, y en esta casa también.↓
+Y además…·…·?
+--
+<883d>…·…·Pum,· …·…·pum.· Ay, el corazón me va cada vez más deprisa.↓
+“{N}, el día que viniste a jugar a mi casa…·…·.·
+Se te ha olvidado, ¿verdad?”↓
+<d8>¿A casa de Yukari?··
+No puede ser.
+--
+Porque…·…·.· Porque…·…·↓
+…·…·¡Pinchazo!··
+¡¡Ay!! La cabeza…·…·↓
+“Yo… no fui…·…·”↓
+Pinchazo…·…·, pinchazo…·…·.· Cierro los ojos con fuerza por el dolor y, como borroso, aparece un paisaje.
+--
+¿Dónde será…·…·?··
+<8a0c><8812><d9><9d0d28><9d0d00><9d0fd8><9d0f00><ca33><cf44><c7fc><bd1030><59b00c01><bbc05001><51d1><53><5a><de02><51ae><53><7802><9301><e9><7a><5a>…·…·Parece dentro de una casa.↓
+…·…·Una niña, dos.· Pinchazo…·…·↓
+“¡Yo no conozco la casa de Yukari!”·· ¿Me sale la voz?
+--
+Me duele tanto la cabeza que no oigo ni mi propia voz…·…·.· Solo veo la casa y a las dos niñas.↓
+Con un vestido de su madre, jugando a princesas…·…·?··
+Una se pone ahora… un lazo precioso al cuello…·…·
+--
+Y la otra le tiene envidia…·…·.· ¿Esa… soy yo?↓
+
+<8a0c><8841><7902><7a><ca03><9403><9404><9d0d00><9d0d00><9d0f00><9d0f00>“¿Por qué dices eso?”·· La voz de Yukari suena clarísima, pero temblando.
+--
+En lo que veo con los ojos cerrados, alargo la mano hacia el lazo de la niña…·…·.· Y la niña del lazo…·…·!↓
+
+“¡¿Si no viniste, por qué tengo esto en el cuello?!”
+--
+<8835><880f>“¡¡Aaaaaaaah!!”··
+@d2429
+<8804>¡¡Y en ese momento lo veo!!↓
+
+¡Yukari con el lazo enredado en el cuello!↓
+
+El lazo le aprieta el cuello y le cae sangre…·…·.·<d8><9d0dd8><9d0d00><ca33><cf44><d0><510a><53><5a><51d1><53><7802><9301><e9><7a><ca03> Yukari se superpone con la niña del lazo que veo y me mira con rencor.
+--
+…·…·¡Pinchazo!··
+Aquel día, jugando las dos…·…·↓
+…·…·¡Pinchazo!··
+Tiré del lazo…·…·↓
+…·…·¡Pinchazo!·· …·…·¡Pinchazo!··
+Cuando lo solté, Yukari ya…·…·…·…·
+--
+“Por fin te acuerdas”·· “…·…·Sí”↓
+“No tengas miedo”·· …·…·¿Qué es esto? Me voy calmando.↓
+<8a1e><9f37><be502018><7715><e2>Es una voz dulce.· Yukari se ha convertido en una niña y sonríe con cariño.
+--
+“Solo quería que te acordaras”·· Ya no veo el lazo apretándole el cuello.↓
+“Como te has acordado, me voy.· Adiós”·· Yukari se desvanece despacio, temblando…·…·
+--
+<8838><d480><7909><9301><e8>…·…·El dolor de cabeza, tan fuerte, se va como si nada.↓
+<7a><9404><9d0d00><9d0d00><e9>Ahora que lo pienso, este año también es el sexto aniversario de la muerte de Yukari.· La abuela la quería mucho, así que se la habría llevado con ella,· eso decían todos, me parece…·…·
+--
+Yukari, perdona por olvidarme.· Gracias por perdonarme.↓
+…·…·Pum, …·…·pum.· El corazón también se me calma.· Ya está.↓
+Yukari me ha perdonado.
+--
+Y entonces…·…·.· “Huy, {N}, pero bueno”··<a1063f><c0><e4> Abro los ojos de golpe.↓
+La tía Kazuko me mira con cara de apuro.↓
+“¿Y eso qué es? ¿Es lo que se lleva ahora?”·· “Bah, {N}, qué hortera”
+--
+¿Qué les pasa a todos?··
+¿Tengo algo en la cara?↓
+
+“Ahora que lo pienso, cuando murió Yukari también iba así”·· “¡No digas eso, que da mala suerte!”↓
+“Pero este año es su sexto aniversario, ¿no? A lo mejor está aquí”
+--
+“Oye, ¿de qué habláis?”·· Ya les da igual lo que me pase.↓
+Me quedo pasmada y la tía Masami, muy fría,·
+“Quítate esa cosa tan sucia”·· me da una polvera.
+--
+En el espejo de la polvera…·…·!?↓
+
+<8a1e>
+@d2771
+¡¡Mi cara, con un lazo ensangrentado al cuello!!↓
+
+Ahora que lo pienso, ya no me duele la cabeza, pero…·…·.· Ahora me cuesta respirar…·…·…·…·
+--
+
+@d27a7
+<8a1e>“Ahora que lo dices…·…·”··<880e><4c1600> En el fondo de la memoria aparece un paisaje borroso.· Parece dentro de una casa vieja.↓
+Tatamis amarillentos, pilares de color miel.· Levanto la vista al techo y…·…·↓
+<4c0032>“{N}, ¿te acuerdas de algo?”
+--
+“Un columpio…·…·”·· Sí, aquello es un columpio…·…·.· Una cuerda que cuelga de una viga, balanceándose.↓
+“Alguien juega en el columpio…·…·?”·· Pero ¿por qué?··
+Solo veo una cuerda.
+--
+“Oye, {N}.· Esa persona…·…·, ¿no tenía esta cara?”·· Lo que veo es…·…·↓
+<8a0c><880f>“¡¡Aaaaaaaah!!”··<4b75> La cara de Yukari, con la boca abierta de par en par, sufriendo…·…·, con rencor…·…·, los ojos inyectados en sangre.↓
+Era tan horrible que solté un grito tremendo.
+--
+…·…·…·…·.· Mientras perdía el conocimiento, pensaba:↓
+esa cara horrible me suena de algo…·…·↓
+Pero ¿de dónde…·…·?
+--
+<d9>“{N} ya está otra vez con pesadillas”·· …·…·De repente, una voz en la oscuridad.↓
+“Bueno, ¿y qué? Es muy de {N}”·· “Ya puestos, que sueñe algo más alegre”
+--
+“Pero qué raro…·…·, soñar estando muerto…·…·”·· Lo que veo borroso delante es un paisaje con muertos.·<884f><b009><5709><d330><5401000401><4f0948><5a> La tía Kazuko, la tía Masami, Yukari, el tío Tetsuo y Yasuaki.↓
+Hasta el pesado de Yoshio: todos en un estado horrible.
+--
+¿Cuánto tiempo llevamos así…·…·?·<5709><d418><a12900><5a><d5><e2> Desde aquel día, la noche del aniversario de la abuela, nuestro tiempo se ha parado.↓
+“A lo mejor no deberíamos haber contado los siete misterios…·…·”·· Murmura Yasuaki, que ya es solo huesos.
+--
+Es verdad…·…·.· Aquella noche, al terminar la séptima historia, pasó algo horrible…·…·.· Y morimos todos…·…·↓
+Lo de las otras habitaciones no lo sé.· Solo que pasó algo horrible…·…·.· Pero ¿qué fue…·…·?
+--
+Mi cabeza no consigue acordarse.· Es que no me queda casi nada dentro.
+--
+“Bueno, como no tenemos otra cosa que hacer, ¿contamos los siete misterios?”·· El columpio que vi…·…·.· Yukari, colgando de la viga, castañetea los dientes.↓
+“Venga, tiempo tenemos de sobra”·· Y otra vez caemos en un miedo que no se sabe cuándo acabará…·…·
+--
+
+@d2af0
+<4c060b>No le das importancia a esas cosas.· Eso está bien, ¿no?··
+No quieres ni pensarlo, ¿no?↓
+
+Yo…·…·, si me tengo que morir, no digo que de forma bonita, pero sí a lo grande.
+--
+Solo se muere una vez.↓
+Aunque yo creo que, antes, me matará alguien.· Seguro que no tengo una vejez feliz como la tuya, {N}.
+--
+<d70d>«¡Tú no te mueres en tu cama! ¡Un día te voy a apuñalar!»… ¿Cuántas veces me lo habrán dicho…·…·?↓
+Así que siempre les digo:· “Voy a repartir números, esperad”··.
+--
+<d60a>Un tique que da derecho a matarme.· {N}, ¿quieres uno?·
+{OPC}Sí
+No
+@d2bf3
+Vaya, {N}, así que querías matarme.↓
+Yo intento vivir sin arrepentirme por si me muero en cualquier momento.· Aunque me apuñalaran aquí mismo, me daría igual.↓
+Eso sí, si luego te ves metida en líos de policía y juicios, allá tú.
+--
+¿Qué hacemos?··
+¿Me matas aquí mismo?↓
+
+El tique te lo escribo ahora mismo.· «Derecho a matar a Yukari Suzuki, válido una vez.· El primero de todos»··
+Ya está, perfecto.
+--
+Venga, {N}, ¿qué pasa? ¿No decías que querías uno?{OPC}Ya que está, me lo quedo
+Mejor no
+@d2cc9
+<d70b><5a>Me alegra que lo cojas sin más.· Bueno, sigo con lo de antes.↓
+Tú, {N}, has dicho·
+“me da igual”··, pero dicen que entre hombres y mujeres hay mucha diferencia en las formas.
+--
+<da>
+@d2d20
+“¡No quiero ningún derecho a matarte!”·· Lo digo claro.↓
+¡Porque algo tan horrible no lo quiero ni en broma!
+--
+Pero Yukari, sin inmutarse,·
+<d70b><5a>“Jo, qué aburrida.· Te había hecho un tique.·
+Mira, ¿a que ha quedado bien?”·· Y me pone un papelito delante de la nariz.
+--
+En el papelito…·…·, seguramente una hoja de cuaderno arrancada…·…·, ponía
+«Derecho a matar a Yukari Suzuki, válido una vez.· El primero de todos»··
+garabateado con rotulador.
+--
+De verdad, es una broma de mal gusto.↓
+
+@d2e14
+“¡Yukari! ¡Para ya!”·· Iba a decirlo cuando…·…·!!↓
+
+<8a0c><4c0072>Un brazo pasó como un rayo delante de mi nariz.· En un instante.↓
+Al momento, el «tique» que tenía delante estaba en la mano de Yasuaki.
+--
+<880a><4c0613>Yukari y yo nos quedamos mirando a Yasuaki, pasmadas.· Y entonces…·…·,↓
+
+“Yukari, qué buena idea.· ¡Esto se puede usar!· A ver, vuelvo a la cadena y montamos un especial…·…·.·· Lo ideal sería en directo desde el plató…·…·”
+--
+Y Yasuaki se pone a mirar su agenda.· Y luego saca el móvil y se pone a llamar a todo el mundo.↓
+Parece que no tiene paciencia ni para marcar…·…·↓
+Qué guapo está Yasuaki cuando se pone así con el trabajo.
+--
+“¿Diga? Hola.· Sí, soy yo.· Que tengo un temazo.·· Que sí, que da audiencia seguro.· El título…·…·, a ver…·…· «¡¡Totalmente en directo!! La chica que muere ante las cámaras»… no sé, le falta algo.· «¡¡La chica que reparte tiques para matarla: el instante escalofriante!!»… ¿qué tal…·…·?”
+--
+Ay, qué guapo…·…·↓
+“Pues quedamos así.· Venga, adiós”·· Yasuaki guarda el móvil y se pone a recoger sus cosas a toda prisa.
+--
+<4c0900>“Venga, Yukari.· Prepárate tú también”·· “¡¿Queeé?!”·· Yukari no está nada contenta.↓
+Pero Yasuaki,·
+“¡Nada de «queeé»! Ahora vamos a la cadena a preparar el programa”·· No le hace ni caso.
+--
+“Oye, ¿os vais ahora a Tokio?”·· “Es peligroso.· ¿Por qué no lo dejáis para mañana?”·· Todos intentan pararlo.↓
+Es peligroso, sí.· Con la carretera oscura y subiendo y bajando montes…·…·
+--
+Pero nadie puede frenar la pasión de Yasuaki por su trabajo.↓
+“¡Pues nada, chicos, no os perdáis la emisión!”··<d8> Y Yasuaki agarra del brazo a Yukari, que no quiere ir, y sale como el viento.
+--
+Cuando se pasa el torbellino…·…·.·<883e><4c060e> La tía Masami murmura:↓
+“Yasuaki…·…·, ¿pensará ir corriendo hasta la estación?”·· Ahora que lo pienso, como estaba lejos, Yasuaki dejó el coche en Tokio, que en tren llegaba antes…·…·
+--
+<4b08>“Huy, si se le ha olvidado lo más importante”·· Lo que recoge la tía Kazuko es el «tique» especial de Yukari.↓
+Sin esto, no hay programa, ¿no…·…·?↓
+Por cómo estaba Yukari, no creo que vuelva a hacer otro…·…·
+--
+Y, pensándolo bien, ¿se puede emitir en directo por la tele la muerte de Yukari?↓
+
+Abuela, desde el cielo, cuida de que lleguen bien a Tokio, por favor.
+--
+
+@d31f1
+“Mejor no”·· Porque me da miedo.↓
+Algo tan horrible no lo quiero ni en broma.↓
+<d70b><5a>“¿Qué dices?· Antes has dicho que sí”·· Y me pone delante de la nariz el «tique» recién hecho.
+--
+

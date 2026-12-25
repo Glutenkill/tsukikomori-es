@@ -1,0 +1,961 @@
+@d3396
+Bien, pues os lo contaré yo.↓
+A ver… Así de pronto, {N}, ¿te importaría mirarme a la cara?↓
+¿Soy guapa?·
+¿O soy fea?
+--
+Me contestarás, ¿verdad?{OPC}Guapa
+Fea
+@d33e2
+Vaya, qué alegría. Por mucho que digan que lo que importa es el interior, que te alaben el físico siempre gusta.↓
+
+@d3408
+A cualquier mujer le pasa. Querer estar un poco más guapa. Es el deseo eterno de las mujeres.
+--
+Por eso está tan de moda la cirugía estética.↓
+
+@d343f
+Hay quien se enfada porque te estropeas el cuerpo que te dieron tus padres·…·…, pero a mí eso me parece lo de menos.↓
+La vida de cada uno es suya. Si así vive más a gusto, es lo mejor.
+--
+·…·…Vaya, qué cosas tan solemnes he dicho.↓
+En realidad lo repito de una cirujana plástica que conozco. La doctora Urano, una mujer joven y guapísima.↓
+<8a1e><a10061><a3><880e>Decían que seguro que ella también se había operado.
+--
+Cuando le venían con esas envidias, la doctora siempre sonreía.↓
+“Pues sí.· En mis manos, cualquiera puede quedar así de guapa”·· Eso decía.↓
+Operarse la propia cara es imposible, claro.
+--
+Pero gracias a eso, la clínica Urano siempre tenía la agenda llena. Sin hacer publicidad, se había hecho famosísima por el boca a boca de las pacientes.↓
+Sea como sea, joven, rica y guapa: los hombres no la iban a dejar en paz, ¿verdad?
+--
+Tenía muchísimo éxito, por lo visto.↓
+Entre ellos había un joven muy formal.<4b64> No tenía ni dinero, ni posición, ni estudios.↓
+Solo que se enamoró de la doctora Urano a primera vista y desde entonces solo pensaba en ella.
+--
+Por cierto, dicen que el amor más puro es el flechazo.↓
+Si te enamoras después de ver a alguien muchas veces, es porque calculas: que si tiene dinero, que si te trata bien.↓
+El flechazo, que llega antes de saber nada de eso, es el amor de verdad.
+--
+Lo de aquel joven fue un flechazo. No le atraía su dinero ni nada parecido.↓
+Era una persona purísima.· Se llamaba…·…· sí, Takeuchi, creo.↓
+Takeuchi pensó cómo acercarse a la doctora Urano.
+--
+Pero tampoco hay tantas formas. {N}, ¿tú qué harías?·
+{OPC}Que me contraten
+Ir como paciente
+@d36e4
+Eso, rápido y seguro. Aunque, sin título de nada, solo podría ordenar papeles.↓
+<4c8100>Por suerte, la doctora Urano estaba muy ocupada y querría alguien que le hiciera de secretario.
+--
+Lo contrató sin más. Y así empezaron los días felices de Takeuchi.↓
+<4e64>La doctora estaba muy ocupada y apenas podían hablar. Y encima solo de trabajo.
+--
+Aun así, él era feliz.↓
+Para sorpresa de todos, Takeuchi tenía mano para eso, y la oficina quedó de lo más ordenada.↓
+La doctora valoró su trabajo y empezó a cuidarlo mucho como secretario.
+--
+Todo iba a salir bien.↓
+<8a1e><4c060e>Lo estropeó una sola cosa·…·…. Quieres saber cuál, ¿verdad?·
+{OPC}Sí
+No
+@d3818
+Vaya, no quieres saberlo.↓
+Pues entonces no te lo cuento·…·…, diría. Pero así no hay historia.↓
+Si tú no quieres saberlo, {N}, se lo contaré a los demás.
+--
+Si no quieres oírlo, tápate los oídos, si eres tan amable.↓
+Aquel día, como siempre, estaba ordenando papeles.<a10065><a3><8837> Y encontró un frasco con un líquido transparente.↓
+Sí, en una clínica no tiene nada de raro un frasco de medicamento.
+--
+Pero ¿qué hacía en el archivo?·
+Le pareció raro, pero se le olvidó en ese mismo momento.↓
+<4c060e>Con tanto trabajo, por la tarde ya ni se acordaba, por lo visto.
+--
+¿Cómo definirías en una palabra a Takeuchi?{OPC}Despistado
+Descuidado
+Entrañable
+@d3934
+Sí.<d711> Seguro que era de los que, sin mala intención, sacan de quicio a los demás.↓
+Sería tranquilo por naturaleza.
+--
+{N}, ¿qué te parece la gente así?
+·{OPC}No la soporto
+Ni fu ni fa
+Es mi tipo
+@d3990
+<d610><5a>O sea, que ni hablar. Normal.↓
+
+@d39a6
+<8a1e>Jujuju, volvamos a la historia.↓
+
+@d39b6
+Todo empezó una tarde.<a18100><a2><8802> Al volver a la oficina después de la consulta, la doctora se desplomó de repente.
+--
+Se retorcía de dolor. Takeuchi, nerviosísimo, quiso llamar a una ambulancia.↓
+Pero ella no le dejó.↓
+“Espera·…·… mejor dame… la jeringuilla… del cajón·…·…”
+--
+Takeuchi abrió el cajón como le dijo. Dentro había una jeringuilla fina.↓
+<4c0067>Se la dio, y la doctora Urano se pinchó ella misma en el brazo. El líquido transparente le entró en el cuerpo.
+--
+Suspiró y se secó el sudor de la frente.↓
+“¿E-está bien?”··<4c8164> Takeuchi se lo preguntó con miedo, y ella sonrió.↓
+“Gracias, ya estoy bien.· Pero·…·… esto, que quede entre nosotros”
+--
+Con la belleza de la doctora tan cerca, Takeuchi se puso por las nubes.↓
+Por eso no se dio cuenta de lo raro que era lo que le pidió. Al contrario, pensó que era su oportunidad.
+--
+Takeuchi le cogió la mano y le dijo:↓
+“Lo que usted diga, encantado.·
+¡Es que la quiero!”·· La doctora Urano puso cara de sorpresa.↓
+Y luego sonrió y le apretó la mano.
+--
+“Qué alegría, Takeuchi.· Si alguna vez tengo un problema, ayúdame”↓
+“¡C-claro que sí!”·· Takeuchi asintió con ganas.↓
+Que te necesite la persona a la que amas, no hay alegría mayor.↓
+No es raro que pensara que daría la vida por ella.
+--
+Lo entiendes, ¿verdad?·
+{OPC}Lo entiendo
+No lo entiendo
+@d3bf4
+Sabía que tú lo entenderías, {N}.↓
+Takeuchi estaba en una nube. Y la doctora le dijo:↓
+“Quiero que ayudes en la clínica de mi hermana.· Te lo pagaré, claro”
+--
+Su hermana tenía una consulta de ginecología muy cerca.↓
+“Me has ayudado muchísimo.· Ahora quiero que ordenes los papeles de la clínica de mi hermana”·· Dicho así, Takeuchi no iba a decir que no.
+--
+Fue a la clínica sin pensárselo.<8a1e><4c2b00> La hermana era tan guapa como la doctora.↓
+“E-esto·…·… vengo de parte de la doctora Urano”·· “Usted es Takeuchi.· Ya me lo ha contado”
+--
+La hermana asintió y lo llevó al despacho. Al fondo de la clínica estaba su casa.↓
+“Ordéneme estos papeles, por favor”··<d8> En el despacho había montañas de libros de medicina y revistas extranjeras.
+--
+Takeuchi se puso enseguida. Con mucha soltura, clasificó los libros por encima y decidió limpiar las estanterías.↓
+Para eso necesitaba un trapo. Yendo por el pasillo, oyó un ruido raro.
+--
+<8858>Fue hacia el ruido. Y llegó a una puerta.↓
+<dd04><4f5ff4><5a>De cerca, se oía mucho mejor. Prestó atención.↓
+Era un ruido que había oído antes.
+--
+¿Qué será…·…·?· Es como·…·… sí, como si algo hirviera…·…·?↓
+
+Takeuchi cayó en la cuenta. Aquello tenía que ser la cocina. Estarían haciendo un guiso para la cena.
+--
+Entonces habría alguien. Eso se figuró él solito.↓
+“Perdone, ¿tiene un trapo?”·· Y abrió la puerta.<881b><a10059><a3><933c><8800> Sí que era la cocina.
+--
+En el fuego había una olla enorme hirviendo a borbotones.↓
+Hasta ahí, lo que se imaginaba.↓
+Pero el olor…·…·.· Como manteca caliente mezclada con basura.
+--
+¿Te lo imaginas?·
+{OPC}Sí
+No
+@d3f17
+Claro. Es un olor que no se entiende si no se huele.↓
+Con aquella peste, a Takeuchi le dio un mareo.↓
+Se agarró sin querer a la puerta entreabierta, y mala suerte.
+--
+Se quedó sin apoyo y cayó al suelo de la cocina.↓
+<882d><a12b00><a2><931e><8800>“¡¿Quién?!”· Con un grito seco se volvió la hermana de la doctora Urano.↓
+Con las cejas levantadas y una cara que daba miedo.
+--
+Removiendo la olla, parecía una bruja.↓
+“Takeuchi·…·… Ha visto la olla”↓
+“¿Q-qué quiere…·…·?”··<8909> Iba a preguntar qué quería decir cuando sintió un golpe fuerte en la cabeza.
+--
+<8a1e><d8>Lo pilló desprevenido y perdió el conocimiento sin más. Cuando volvió en sí, todo estaba negro.↓
+Una oscuridad total, en la que no sabía si tenía los ojos abiertos o cerrados. Movía la mano delante de la cara y no la veía.
+--
+Por suerte, no lo habían atado. Takeuchi se levantó con cuidado.↓
+Arrastrando los pies, enseguida chocó con una pared. Por lo visto, lo habían encerrado en un cuarto a oscuras.
+--
+Pero algo de puerta o de ventana tendría, ¿no?↓
+Y no había nada. Hasta Takeuchi se dio cuenta de que aquello era grave.↓
+“¡Socorro! ¡Que alguien me ayude!”
+--
+Como respondiendo al grito, se abrió una parte del techo.<8842><d360><4e3d><d5> Y alguien se asomó.↓
+“¡Ayúdeme! ¡Por favor!”·· Takeuchi gritó desesperado.
+--
+“Eso no puede ser…·…·”· Takeuchi contuvo el aliento.↓
+No porque la voz sonara fría. Porque la conocía.↓
+Era la de la mujer a la que admiraba y amaba…·…·.·<8803> Sí, la doctora Urano.
+--
+¿Por qué le hacía eso? Takeuchi no lo entendía.↓
+“¡Doctora, es usted, doctora Urano! ¡¿Por qué me hace esto?!”·· “Porque has visto nuestra olla secreta”
+--
+<5502b80000><4b3d><5a>Por el tragaluz se asomó otra silueta.↓
+Esa voz también la conocía. La hermana de la doctora Urano.↓
+“¿Qué olla? ¡Yo no sé nada!”·· “Sí, la has visto.· La olla de la cocina”
+--
+A esas alturas, hasta él lo entendió.↓
+“¿La olla enorme que hervía en la cocina?”↓
+“¿Ves como lo sabes?· Habiéndola visto, no podemos dejarte vivir”·· Una voz de la doctora tan fría como nunca la había oído.
+--
+“Es nuestra crema de belleza secreta.· Si todas mis pacientes quedan guapas, es por ella.· Si se la ponen cada día después de operarse, cuando les quitan las vendas ya están guapísimas”↓
+“Su receta no la puede saber nadie.· Vas a morir aquí”
+--
+<4b64>Takeuchi negó con la cabeza con todas sus fuerzas.↓
+“¡No la he visto! ¡No sé nada! ¡Y aunque lo supiera, nunca la traicionaría!”↓
+·…·…Pero la doctora Urano ni se inmutó.↓
+“No me fío de nadie.· Vas a morir aquí, con los ingredientes de la crema”
+--
+<8827><931e><c801><6640><5706><8819><9305><8a60><d9><5a>Lo dijo con toda la calma, y a la vez el suelo desapareció bajo los pies de Takeuchi. Se lo tragó un agujero enorme.↓
+Por un instante creyó que moría. Pero en vez de estrellarse contra el suelo, cayó en un líquido tibio.
+--
+<8862>Salpicó muchísimo. Se hundió hasta el fondo y salió a flote pataleando.↓
+<4e3c>Muy arriba se veía la luz borrosa del tragaluz. Cogió aire a fondo para gritar.
+--
+Y en ese momento le dieron unas náuseas terribles. El aire del fondo del agujero apestaba.↓
+Mientras tosía, desde arriba le cayó una risa cruel.↓
+“Ahí estás bien, tú que andas husmeando.· ¡Haz buenas migas con tus amigos!”
+--
+¿Amigos……?·
+Entonces Takeuchi se dio cuenta de que en el líquido flotaban otras cosas con él.↓
+Alargó la mano y notó algo resbaladizo. Algo que le puso los pelos de punta.
+--
+“¿Q-qué es esto…·…·?”·· Forzó la vista con la poca luz que entraba de arriba.↓
+Y lo que vio fue…·…·.·<a040><d360><a3><8800><d5> una cabecita.↓
+Un bracito que salía del agua, inmóvil, como queriendo agarrarse a algo.
+--
+Los párpados entreabiertos, hundidos, eran dos agujeros oscuros. La boquita, llena de viscosidad, seguía abierta como gritando.↓
+<cd00><8819>Takeuchi gritó con todas sus fuerzas.<933c><8800><ce> El grito retumbó en el agujero.
+--
+¿De qué metal estaría hecho? Con cada eco el grito cambiaba…·…·.· Parecía el llanto de un bebé.↓
+Por mucho que apartara «aquello», le llegaba el doble o el triple.
+--
+Y encima, como al patalear removía el líquido,↓
+de vez en cuando subía a flote, delante de él, otra «cosa». Takeuchi no paraba de soltar gritos entrecortados.
+--
+Ya no se sabía si estaba en sus cabales.↓
+“No lo trates tan mal.· Sin esos ingredientes no puedo hacer mi crema especial”↓
+Al contrario que el pánico de Takeuchi, la voz de la doctora era tranquila.↓
+“Son ingredientes mágicos que consigue mi hermana por su trabajo.· Mejor que los usemos bien que no que acaben en el olvido”
+--
+·…·…Eso era.·<4b65> El secreto de la doctora era la crema especial que se ponía tras la operación.↓
+Y sus ingredientes los conseguía su hermana, la ginecóloga…·…·
+--
+“Te cuento otra cosa.· Te dije que era mi hermana, pero es mentira. En realidad es mi madre.· La crema es increíble, ¿eh?”↓
+La voz triunfal de la doctora seguramente ya no le llegaba a Takeuchi.
+--
+Con la baba cayéndole y la cara ida, ya estaba en otro mundo.↓
+“Vámonos.· Tiene compañía; no se sentirá solo”
+--
+Y con esas palabras se cerró el tragaluz.<8842><933c><884b><931e><d360><a1060e><a4><b10d60><d5><7a> Takeuchi se quedó solo en la oscuridad.↓
+Si se dio cuenta o no, es dudoso. En cierto modo, igual tuvo suerte.
+--
+Si hubiera estado en sus cabales hasta el último aliento·…·…, solo de pensarlo.↓
+La oscuridad apestosa, el líquido viscoso y los pobres ingredientes de la crema.· ·…·…Yo no lo soportaría.
+--
+Tú también lo crees, ¿verdad, {N}?·
+{OPC}Claro que sí
+Yo lo aguantaría
+@d48c3
+Igual que todo el mundo. Y más nosotras, que somos tan delicadas.↓
+Ah, por cierto, la clínica Urano ya no existe. El año pasado ardió entera en un incendio que nadie se explica.↓
+Desde entonces, la doctora está desaparecida.
+--
+No, no encontraron ningún cuerpo. Si estará bien en alguna parte o si…·…·↓
+Qué caso más extraño.↓
+Y aquí termina mi historia. Que cuente algo el siguiente.
+--
+
+@d4950
+<d710>Qué claro lo dices. ¿De verdad crees que soy fea?·
+{OPC}De verdad
+Era broma
+@d497b
+<d60e><5a>Ay·…·… {N}, qué mala eres.· Nunca me habían llamado fea.↓
+Me lo había creído. Por mucho que digan que la cara no importa, a todas nos gusta que nos digan que somos guapas.
+--
+A ti también, {N}. No, no hace falta que contestes. Ya lo sé.↓
+
+@d49ef
+<d611>·…·…·…·…Ya.· Lo dices en serio.↓
+Muy bien.<d70e>· ·…·…Pues empecemos.↓
+Esto le pasó a una conocida mía. No era lo que se dice guapa; tenía una cara muy particular.
+--
+Era rechoncha; las batas siempre se las tenían que hacer a medida.↓
+Ojo, que no digo que fuera fea. Y aunque lo fuera, no lo diría.↓
+Al contrario que tú, {N}, yo sé que no hay que hacer daño a los demás.
+--
+El caso es que era enfermera, como yo. Se llamaba Ohara: cariñosa y muy competente.↓
+Trataba igual a todos los pacientes. Y un día ingresó un hombre, Ikenami.
+--
+Tendría veintipocos años. Tan guapo que podría haber salido en la tele.↓
+{N}, ¿te gustan los chicos guapos?·
+{OPC}Sí
+No
+@d4b2a
+Entonces seguro que te habría gustado Ikenami. Era guapísimo.↓
+La enfermera que lo llevaba era Ohara. Y desde ese día empezó a comportarse de forma rara.
+--
+<5a><8a1e><a16800><a2><880e>Se le caía una jeringuilla y se rompía, iba a tomarle la temperatura tres veces en una hora·…·…: fallos impensables en alguien tan competente.↓
+Era tan raro que se lo pregunté. Y se puso colorada.
+--
+“Es que·…·… me he enamorado de Ikenami”·· Me sorprendió.↓
+Ella, que solo vivía para el trabajo, diciendo eso.↓
+Pero, bien pensado, también era una mujer joven. No era raro que se enamorara.
+--
+Al poco tiempo lo sabía todo el hospital. Con lo rara que estaba, normal.↓
+Pero Ikenami hacía como si nada. Los que mirábamos estábamos más nerviosos que ella.
+--
+Y Ohara, en cambio,↓
+“No pasa nada.· Me basta con mirarlo……”·· Eso decía.↓
+Así no se consigue novio.
+--
+Me desesperaba lo apocada que era. Eso de esperar a que te busquen ellos por ser mujer está pasadísimo.↓
+Y ella, nada, venga a lamentarse.
+--
+<d8>Así que se me ocurrió una cosa. Se lo diría yo a Ikenami.↓
+Como un Cupido. Si se enteraba de lo que sentía, a lo mejor cambiaba de idea.
+--
+Fui a su habitación y se lo dije.↓
+<4d20>“La enfermera Ohara está enamorada de usted.· ¿Qué piensa de ella?”↓
+Abrió mucho los ojos y se echó a reír.↓
+Y de repente oí una voz detrás de mí.
+--
+“¿De qué te ríes?”· En la puerta había una chica.↓
+Bajita, de ojos grandes, muy mona.↓
+“Escucha esto.· Esta señora me viene a decir que alguien está enamorado de mí”
+--
+Ikenami se partía de risa. La chica, al oírlo, se volvió hacia mí y dijo:↓
+“Ikenami ya tiene novia: yo.· Dígale que se olvide”··· “Además, Ohara es esa enfermera tan sosa y tan triste, ¿no?· Ni loco”
+--
+Los dos soltaban lo que les daba la gana. Y en ese momento sonó algo en el pasillo.↓
+<d8>Era Ohara, que se iba corriendo. Lo había oído todo.
+--
+Esa noche apenas dormí. Al día siguiente, en el hospital, había un revuelo tremendo.↓
+Faltaba un medicamento peligroso del servicio. Tuve un presentimiento y fui corriendo a la habitación de Ikenami.
+--
+
+@d4ecf
+Nada más abrir la puerta, lo vi.↓
+Ikenami, con los ojos en blanco, muerto, medio caído de la cama.↓
+Tenía el gotero puesto en el brazo. Y a su lado estaba Ohara.
+--
+El frasco que tenía en la mano era sin duda el medicamento desaparecido.<9f2f><a2><8800> Ohara me miró y sonrió.↓
+“Por tu culpa he hecho el ridículo.· Pero gracias a eso me he atrevido.· Igual debería darte las gracias”
+--
+“¿Atreverte…·…· a qué?”·· Creo que me temblaba la voz.↓
+“Como dijiste, pensando no se cambia nada.· He decidido quedarme con Ikenami”
+--
+Lo gritó y se bebió de golpe lo que quedaba en el frasco.↓
+“¡Ohara!”· Corrí hacia ella, pero cayó delante de mí, encima de Ikenami.↓
+“Ikenami·…·… a-ahora·…·… eres mío·…·…”
+--
+De los labios le cayó un hilo de sangre. Y no volvió a despertar.↓
+<5b1808006000600050><7701><7a><8a30><9403><5b1808000030300050><7701><7a><5b0000000060600050><d360><b10d60><4f060e><d5><5a>Ohara era una enfermera excelente. Sabía muy bien lo que iba a provocar.
+--
+Y aun así no pudo evitarlo.↓
+¿Tanto lo quería, o tanto le dolió…·…·?·· ¿Será así el amor?{OPC}Creo que sí
+Ella se equivocó
+@d50f1
+<d711>·…·…¿Usted cree?· Desde entonces se aparece su espíritu.↓
+Una enfermera fantasma que se acerca con sangre en la boca y los ojos brillantes……↓
+Tira con una mano del pie del gotero y, cuando se acerca, se oye el chirrido de las ruedas.
+--
+Yo no la he visto, pero dicen que da mucho miedo. Si fuera feliz, no andaría vagando así.↓
+Entonces, ella·…·….<d60e>· ·…·…No, mejor lo dejo.
+--
+Aquí termina mi historia. El siguiente, por favor.
+--
+
+@d51bc
+<d710>Sí. Se equivocó.↓
+No por desesperarse porque no le hiciera caso el hombre que le gustaba.↓
+Se equivocó en enamorarse siendo como era.
+--
+Las que solo viven para el trabajo, que se dediquen al trabajo. Por eso fui a ver a Ikenami.↓
+Sabía que tenía novia y que ese día iba a visitarlo.↓
+Ya que le iba a enseñar la realidad, mejor hacerlo bien dramático, ¿no?
+--
+Calculé el momento a la perfección.<9f34><be402020><7715><a2>· ·…·…No es que ella me cayera mal.↓
+Pero·…·… me estorbaba.·· Y con Ikenami tampoco tenía nada personal.
+--
+Solo que, observándolo, vi cómo era.↓
+Un hombre así de frío, sin una pizca de consideración, ¿para qué quiere vivir?↓
+
+Jujuju·…·… vamos, que salió como lo planeé.
+--
+Y no sirve de nada contarlo. Al fin y al cabo, yo no hice nada.↓
+A lo mejor hasta esto es mentira. No hay ninguna prueba.
+--
+Jujuju·…·….·· Huy, qué cara ponéis.↓
+Ay, os lo habéis creído. ¿De verdad pensáis que yo haría algo así?↓
+
+Es broma, una broma inocente·…·…
+--
+Bueno, pues termino aquí. Escuchemos al siguiente·…·…·…·…jujuju.
+--
+
+@d53a0
+<d610>Vaya, no te gustan. Qué retorcida eres.↓
+¿No será por lo mismo que me llamaste fea y que no te gustan los guapos?↓
+
+Tendrás complejo con tu físico.
+--
+Por eso contestas así. Entonces tengo una historia que te gustará más que esta.↓
+Una de cirugía estética.
+--
+<d70e><d60e><5a>
+@d543a
+Eso mismo hizo él. Así lo atendería de cerca, pensaría.↓
+Y lo pasaron a la consulta.<4c4a61> Al verse frente a la doctora Urano, Takeuchi se puso nerviosísimo.
+--
+A solas, frente a frente, con la persona que amaba. Normal.↓
+Cuanto más la miraba, más destacaba su belleza. Casi le parecía que brillaba.↓
+Y él, en cambio, qué vulgar era.
+--
+Alguien como yo no está a la altura de la doctora·…·…. Eso pensó Takeuchi.↓
+“¿Y usted qué quiere?”·· Cuando se lo preguntó, le salió sin pensar:
+--
+“¡Quiero ser tan guapo como usted!”·· Y al decirlo se arrepintió.↓
+Pensaría que estaba loco·…·…, se temió.
+--
+Pero la doctora sonrió.↓
+“Si eso es lo que quiere”·· Takeuchi no se lo podía creer.↓
+La doctora Urano lo miraba con una sonrisa preciosa. Podría estar a su altura.
+--
+<8a1e><4c060e>¿Te imaginas cómo se sintió?·
+¿Qué pensaría?{OPC}Que estaría contento
+Que estaría inquieto
+@d55d9
+¿Eso crees?·
+Lo que sintió de verdad, no lo sé.↓
+Pero se decidió. Hizo los trámites para ingresar, como le dijo la doctora.↓
+Le pusieron una condición muy rara, y también la cumplió.
+--
+¿Quieres saber qué condición?·
+{OPC}Sí
+No
+@d5649
+Ya, pero ahora no te lo digo. Ya lo sabrás cuando avance la historia.↓
+
+@d5667
+<4c2000>El caso es que ingresó. Y, para su sorpresa, no lo operaron enseguida.
+--
+Solo reposo en la habitación. Le pusieron una dieta para ponerlo a punto, pero por lo demás ni parecía que hiciera falta ingresar.↓
+Así pasó un mes.
+--
+Al final, Takeuchi no pudo más y se lo dijo a la doctora.↓
+“¿Cuándo me opera?”↓
+Pensó que se enfadaría. Pero ella le cogió la mano.
+--
+“Sí, ya iba siendo hora.· Empecemos los preparativos”↓
+Los ojos de la doctora tenían un brillo húmedo y febril.<d8><8802> Le dio un mal presentimiento, pero ya no había vuelta atrás.↓
+La operación sería al día siguiente, y le sirvieron la cena pronto.
+--
+Lo de siempre: varias verduras y una bebida de miel. Aquella noche no le pasaba nada por la garganta.↓
+Al día siguiente, en la mesa de operaciones, lo anestesiaron. Mientras miraba el techo atontado, la doctora Urano se asomó.
+--
+<4a2b>“Con mi menú especial tienes el cuerpo bien limpio por dentro.· Así seguro que le gustas·…·…”·· Un murmullo, como para sí.↓
+Él ya no podía pensar qué significaba.<d8> Dormido, la camilla pasó de largo por el quirófano.
+--
+Al fondo, oculta tras una puerta secreta, había una rampa que bajaba a un sótano.↓
+La doctora Urano sonrió con aquella cara preciosa.↓
+“Que seas tan guapo como yo es imposible.· Pero al menos te haré parte de mí·…·…”
+--
+Murmurando eso, empujó la camilla. Bajó por la rampa, cogiendo velocidad, y se perdió en la oscuridad.↓
+<8a3c><931e><5029><a2><8859>Al momento se oyó un rugido, como de una fiera enorme. Y algo duro que se rompía.
+--
+Mirando bien, se notaba que había algo escondido en la oscuridad.↓
+Olía a sangre fresca y·…·… a agua.↓
+Agua como la de una charca del fondo del bosque, espesa, verde y podrida.↓
+¿Eran del agua aquellos chapoteos?
+--
+¿O la sangre de Takeuchi?·
+Y una respiración, un resoplido flojito.↓
+La doctora Urano escuchaba con los ojos cerrados, como quien oye una música maravillosa.↓
+“¿Está rico? Cuando estés lleno, dame la loción de siempre·…·…”
+--
+Su voz dulce se fundió con la oscuridad. Antes de que se apagara el último eco, salió algo.↓
+
+@d5a1f
+Un tubo larguísimo·…·…, como una lombriz.·· De la punta goteaba un líquido verde claro.
+--
+La doctora, encantada, se llenó la palma con aquel líquido. Y se lo extendió por toda la cara.↓
+“Con esto seré guapa para siempre.· Si soy guapa, tendré todas las pacientes que quiera·…·…”
+--
+Lo murmuraba como en sueños. Con la loción, curiosamente, la piel parecía ponérsele tersa.↓
+Fuera lo que fuera lo que había en la oscuridad, ese era el secreto de su belleza.
+--
+¿De dónde lo habría sacado……? Si se supiera, más de una querría imitarla, ¿no?↓
+<8a1e><d418><5709><a10600><b4><5110><5a><d5><a4><880d>¿Yo?·
+·…·…Jujuju, quién sabe.↓
+El caso es que la doctora usó a Takeuchi para alimentarlo.
+--
+Lo listo fue tenerlo ingresado un mes.↓
+Le dijo que no le contara nada a nadie y esperó a ver.↓
+Comprobó que nadie lo buscaba y entonces se lo dio de comer.
+--
+A lo mejor antes ya habían desaparecido unos cuantos pacientes sin familia.↓
+Delincuentes que querían cambiar de cara·…·…. Aunque la doctora no sería tan tonta como para guardar sus historiales.↓
+·…·…¿Os preguntáis cómo sé yo esta historia?
+--
+Jujuju, eso no lo puedo decir. Pero, si queréis saberlo, miradme la cara.↓
+Ni una arruga, ni una mancha. Tersa, como de porcelana.↓
+Es gracias a un cosmético.
+--
+<de02><4c0065>Y la tía Masami saca un frasquito. Dentro hay un líquido verde claro, espeso.↓
+Ese color·…·…. La loción de la historia, no será·…·…?!↓
+
+Quiero reírme y decir que no me lo creo.
+--
+Pero tengo la cara rígida y no me sale.↓
+Tía·…·… ¿quién es la doctora Urano?··
+¿Qué tiene que ver contigo?!
+--
+Cuando me decido a preguntarlo,·· “Bueno, escuchemos la siguiente historia”↓
+La tía Masami sonríe con dulzura.
+--
+
+@d5cf9
+Pues no te lo cuento.↓
+
+@d5d03
+Puede ser. Ingresó.↓
+Para él sería la ocasión perfecta de ver a la doctora cada día.↓
+Estaba tan contento que no se dio cuenta. De que en una clínica con la agenda tan llena no se veía a ningún otro paciente.
+--
+<4c2000>Una noche, la doctora Urano fue a verle en su ronda.↓
+Llevaba una jeringuilla.↓
+“Takeuchi, dijiste que querías ser tan guapo como yo.· ¿Sigues pensando igual?”
+--
+“¡Claro!· ¡Quiero estar a su altura!”·· Asintió con fuerza.↓
+La doctora se sentó en la cama.↓
+<4a2b>“Qué alegría·…·…”·· Su perfume dulce le hizo cosquillas en la nariz.
+--
+“Qué alegría, un compañero más”↓
+“¿Eh?”· Iba a preguntar y notó un pinchazo en el brazo.↓
+<a10067><a3><890e>Sin darse cuenta, la doctora le había clavado la aguja. Y al momento sintió un calor enorme.
+--
+Le ardía todo el cuerpo. Le picaba muchísimo por todas partes.↓
+<a13800><be402020><7715><a2>Se rascaba con las uñas por todo el cuerpo. Con las manos no le bastaba; se frotaba la espalda contra la pared.↓
+Le picaba, le picaba muchísimo.
+--
+De tanto rascarse, se le agrietó la piel. Por las grietas salía un líquido transparente.↓
+Pero le daba igual. Le picaba.↓
+Le picaba tanto que se volvía loco.
+--
+Como si bichitos le corrieran bajo la piel, entre los músculos. Los dedos le rascaban como una máquina.↓
+Poco a poco se le fue soltando la piel. Debajo asomaba una piel algo rosada.
+--
+Al final se arrancó la piel vieja de un tirón. Las piernas y la cara también.↓
+Su cuerpo, al desnudo, estaba húmedo y brillante. Parecía un animal recién nacido.
+--
+La doctora Urano, que lo miraba callada, sonrió satisfecha.↓
+“Así está bien.· Hay pocos compañeros hombres; vas a tener éxito……”↓
+Oyéndola, Takeuchi se miró al espejo.↓
+Lo que se veía no era su cara de siempre, tan sosa.
+--
+En el espejo había un hombre guapísimo, de nariz alta y doble párpado perfecto.↓
+“Ya eres de los nuestros.· Una vez al mes tendrás que cambiar de piel así, pero tendrás una belleza casi eterna”↓
+Y la doctora le tocó el hombro.
+--
+“Este método es lento, pero seguro para sumar compañeros.· Ya una cuarta parte de esta ciudad es de los nuestros”↓
+<9f2f><c0><4d00>Al sonreír asomaron unos colmillos enormes. Grandes y afilados, como de fiera.
+--
+Ya no soy humano·…·…. Takeuchi lo comprendió.↓
+Pero ¿qué más daba? Era compañero de su querida doctora Urano.
+--
+Él es feliz.<8b1e><a1060e><a4><880d> Lo que pasó con ellos después, no lo sé.↓
+A lo mejor ahora hay alguna ciudad entera convertida en lo mismo que la doctora y Takeuchi.↓
+Para qué quieren tantos compañeros, no lo sé.
+--
+<d710>Pero, por una belleza eterna, ser uno de ellos·…·…, ¿solo lo pienso yo?↓
+
+·…·…·…·…. Aquí termina mi historia. Que nos cuente algo el siguiente.
+--
+
+@d61c3
+<d710>Jujuju, qué obediente eres, {N}. Te lo contaré.↓
+<d610><5a>
+@d61e3
+<d710><5a>Sí. Los despistados, en cierto modo, tranquilizan.↓
+Pero a otros esa misma forma de ser los saca de quicio.↓
+¿Qué quiero decir?·
+Pues que, después de encontrar el frasco, se le olvidó guardarlo.
+--
+<4c8100>Al volver a la oficina, la doctora Urano vio el frasco encima de la mesa y se le congeló la cara.↓
+Hasta Takeuchi se apresuró a guardarlo.↓
+Ahí tendría que haber sospechado. Pero estaba enamorado.
+--
+Aun así, siguió todo tranquilo un tiempo.↓
+Y un día volvió a olvidarse de guardar una carpeta. La doctora se quedó callada, enfadada, y Takeuchi le pidió perdón una y otra vez.↓
+Pero ella salió de la oficina sin contestar.
+--
+Soltó, eso sí: «Dos veces».<8a1e><4c0064> Takeuchi se arrepintió.↓
+He hecho enfadar a mi querida doctora. No me volverá a pasar. Se lo juró.
+--
+·…·…Pero la forma de ser no cambia tan fácilmente.↓
+Esta vez se olvidó de guardar un trapo. Al verlo, la doctora cogió una pluma del portalápices.
+--
+Y, en un abrir y cerrar de ojos, se la clavó a Takeuchi en el brazo.↓
+
+@d63ac
+“¡Ya van tres! ¡No hay manera contigo! ¡Así lo aprenderás con el cuerpo!”↓
+La voz cortante le golpeó como un látigo.
+--
+A él se le aceleró el corazón. La rabia de la persona amada le llegó al alma junto con el dolor del brazo.↓
+Qué sentimiento tan extraño. Desde entonces, Takeuchi empezó a disfrutar de que lo regañara.
+--
+La doctora, por su parte, parecía desahogarse riñéndole. Visto desde fuera, sería una relación rarísima.↓
+Pero algo así no podía durar. Su familia empezó a sospechar de tantas heridas.
+--
+Y le prohibieron volver con la doctora. Takeuchi pasaba los días sin poder estarse quieto.↓
+<4c3661>Quiero verla. Quiero que me riña. No pensaba en otra cosa.
+--
+Solo pensaba en eso, como poseído. Pasarían dos semanas.↓
+<da>Sin poder aguantar más, se escapó de casa. En la clínica Urano había un cartel de «Cerrado».
+--
+Entró con la llave que tenía y estaba todo patas arriba. Como si hubieran entrado a robar.↓
+Takeuchi fue directo al archivo.<8a1e><4c8161> Allí estaba la doctora, como pensaba.
+--
+“¡Doctora!”·<890e> Corrió hacia ella.↓
+“Me he escapado.· ¡Ya no puedo vivir sin que me riña!”↓
+“Takeuchi·…·…”·· La doctora estaba algo demacrada.
+--
+Pensar que había adelgazado de ganas de verle le hizo feliz.↓
+“Yo tampoco, si no te riño, no se me pasan los nervios.· Estoy tan alterada que no duermo”↓
+“Ríñame, doctora.· Antes de que venga mi familia a llevarme”
+--
+<4c2b00>La doctora abrió mucho los ojos.↓
+“No dejaré que te lleven.· Eres mío”·· Takeuchi escuchaba feliz aquella voz febril.↓
+Bien mirado, es la mejor declaración de amor.
+--
+
+@d666d
+Siguió sonriendo hasta cuando le clavó el cuchillo en el pecho.↓
+Al rato llegó su familia. Y se encontró el suelo teñido de rojo.↓
+Sentada en él, abrazada al cuerpo de Takeuchi, estaba la doctora Urano.
+--
+Lo había abierto en canal, por lo visto.↓
+Y ella dormía agarrada a él, chupándose el pulgar como un bebé, con una cara de lo más plácida.↓
+El cuerpo de Takeuchi sonreía, por lo visto.
+--
+Le tuvo que doler muchísimo. Y murió con una sonrisa limpia, sin una sombra.↓
+<8a1e><a1060e><a4><880d>Cuesta entenderlo, pero los dos eran felices. ¿Existirá un amor así?{OPC}Supongo que sí
+Eso es muy raro
+@d678f
+<d710>Ay, {N}. ¿No tendrás tú gustos peligrosos?↓
+
+Jujuju·…·… es broma.· Bueno, aquí termina mi historia. Escuchemos al siguiente.
+--
+
+@d67cf
+<d710>Vaya, entrañable. {N}, qué buena eres.↓
+¿O será tu tipo?·
+Yo, ni hablar.↓
+Esa gente, solo de verla, me pone nerviosa.
+--
+Pero lo que me guste a mí da igual. Perdona.↓
+<d610><5a>
+@d682c
+Sí. No es raro que caiga mal.↓
+Pero la doctora Urano no se enfadaba. Aunque Takeuchi metía la pata cada vez más, seguía teniéndolo contratado sin cansarse.
+--
+Así que Takeuchi se confió. Ya sabéis, los que se olvidan de su sitio y se crecen.↓
+Él era de esos. Como así veía a su querida doctora, se pasaba allí el día entero.
+--
+Un día.<5a><da> Takeuchi fue como siempre a la clínica y estaba cerrada.↓
+Le extrañó y dio la vuelta a la puerta de atrás: estaba abierta.<4f4a61> Entró sin cortarse y, en la consulta a oscuras, estaba la doctora Urano.
+--
+“¿Qué hace aquí?”· Ella se volvió al oírlo y sonrió.↓
+“Hoy estamos solos.· Esperaba esta ocasión·…·…”·· Takeuchi se puso por las nubes.↓
+Creyó que la doctora le quería.
+--
+En pleno éxtasis, oye una voz dulce.↓
+“Venga·…·… cierra los ojos·…·…”·· Como le dijo, cerró los ojos embelesado.↓
+
+@d699f
+Al momento sintió un dolor tremendo encima del ojo. Un dolor agudo y profundo; enseguida supo que era un corte.
+--
+Luego, algo caliente que le corría por la cara.↓
+“¡Uaaah!”· Estiró el brazo sin querer.↓
+“¡Ah!”· Con el golpe, empujó a la doctora.
+--
+Pero no podía abrir los ojos ni verlo. Notó que se levantaba.↓
+“No te escaparás.· Tus cejas tienen una forma perfecta·…·…”··· La voz de la doctora, como en sueños.
+--
+No entendía nada, pero parecía querer sus cejas. ¡¿Y para eso cortarlas?!↓
+
+Aterrado, quiso echar a correr. Pero antes, una hoja afilada se le echó encima.
+--
+<8a78><d360><d8><d5>·…·…Lo encontraron dos meses después.· La policía fue porque los vecinos avisaron de un olor raro.↓
+Cuando entraron, la doctora Urano, sentada a la mesa, se volvió con toda la calma.
+--
+<4c4a61>“¿Qué quieren?· Qué falta de educación”··· Pero nadie la escuchaba.↓
+Ni siquiera le miraban la cara. Por lo que había encima de la mesa.
+--
+<a12900><a2><8804>Por encima de su hombro se veía·…·… un frasco de cristal enorme.↓
+Lleno de un líquido transparente. Y flotando, una cara.↓
+A través del cristal miraban unos ojos rasgados. Nariz alta, labios firmes.
+--
+Mirando bien, todo estaba cosido con mucho cuidado. Tan bien hecho que casi no se notaba.↓
+Y encima de las largas pestañas estaban las cejas de Takeuchi. Una cara espantosa.↓
+Una cara que, pieza a pieza, era preciosa y que, sin embargo, tenía algo torcido, siniestro.
+--
+Parecía una colección de insectos de mal gusto.<4e61> Y la doctora Urano acariciaba el frasco con la mejilla, con todo cariño.↓
+“Por fin está terminada·…·… mi cara ideal·…·…”··· Lo repetía una y otra vez.
+--
+Para hacerse una cara a su gusto, se había acercado a Takeuchi y a otros hombres.↓
+El dinero y hasta su belleza no eran más que herramientas para eso.↓
+Y al final la terminó……
+--
+<8a1e><a10611><a4><880d>Los cuerpos de Takeuchi y los demás los encontraron junto al incinerador de la azotea de la clínica.↓
+No, dentro no. Amontonados al lado, sin más.↓
+Para la doctora, un cuerpo sin las piezas que quería no era más que basura.
+--
+Ni se molestó en esconderlos.· ·…·…Pero ¿sería feliz?↓
+
+Yo, ni hablar. Un novio que es solo una cara, por muy guapo que sea, da pena.
+--
+<d710>Por eso, si yo hiciera lo mismo, no me quedaría a medias con la cara.↓
+El cuerpo, los brazos, las piernas: buscaría todas las piezas a mi gusto. ¿No os parece?↓
+
+·…·…Jujuju, escuchemos la historia del siguiente.
+--
+
+@d6dab
+<d610><5a>¿De verdad?·
+Yo, ni hablar.↓
+Esa gente, solo de verla, me pone nerviosa.↓
+Pero lo que me guste a mí da igual. Perdona.
+--
+
+@d6de3
+Vaya, qué pena. El amor es algo grandioso.↓
+A lo mejor todavía es pronto para ti, {N}.↓
+El caso es que Takeuchi estaba en una nube. Y la doctora le dijo:
+--
+<4c0061>“Pero antes, ¿me demostrarás que puedo fiarme de ti?”··· Él estaba dispuesto a todo, claro.↓
+Pero lo que le pidió fue de lo más inesperado.
+--
+Lo llevó al sótano del edificio de la clínica.<dd04><4c5f00><5a> Allí había una puerta de hierro enorme, de dos hojas, cerrada con un travesaño.↓
+“Detrás de esta puerta está mi archivo”··· “¿Archivo?”
+--
+Takeuchi abrió mucho los ojos; no se lo esperaba.↓
+“¿Es raro que una cirujana plástica tenga un archivo? Pues yo estoy dispuesta a entregarme al avance de la medicina”↓
+Y sonrió con dulzura.
+--
+“Lo que quiero es que vigiles esta sala.· Últimamente parece que alguien anda husmeando”↓
+“Un espía.· ¡Déjemelo a mí!”··· Takeuchi se dio un golpe en el pecho.↓
+La doctora lo miró, contenta, y quitó el travesaño.
+--
+“Pues mira dentro.· Si sabes lo que proteges, te esforzarás más”↓
+Algo de razón tenía. Por eso, sin sospechar nada, se asomó al interior.
+--
+Y de repente lo empujaron por la espalda.↓
+<cd00><8909>“¡Uah!”·<ce><931e><890a><931e> Takeuchi cayó dentro.↓
+<d8><8842>Detrás sonó un golpe pesado y la puerta se cerró.↓
+“¡¿D-doctora?!”·· Takeuchi apoyó las dos manos en la puerta, asustado.
+--
+Se le pegaron las palmas, con un escozor.↓
+Las apartó de golpe y, con un dolor, se le desgarró la piel. La puerta estaba congelada.↓
+Y no solo la puerta. Toda la sala estaba helada.
+--
+<a13564><a4><8811>“¿Qué tal se está ahí?”·· Al otro lado de la puerta, la voz apagada de la doctora.↓
+“Te quedarás ahí un tiempo.· Tranquilo, en tres días te saco”↓
+“¡En tres días me muero! ¡¿Por qué me hace esto?!”
+--
+Gritó con todas sus fuerzas. Y el aire helado le entró en los pulmones y se atragantó.↓
+“Sé que eres un espía.· Podría quitarte de en medio sin más, pero, ya que estás, te sumaré a mi colección.· Te advierto que esta puerta no se abre desde dentro”
+--
+La voz de la doctora se oía más lejos. Takeuchi empezó a aporrear la puerta, aunque se le pegaba y se le rompía la piel de las manos.↓
+“¡Doctora! ¡Doctora, se equivoca!”↓
+·…·…·…·…Pero ya no contestó nadie.
+--
+<8a1e>Se acercó a ella porque la quería, y ella sospechaba de él.↓
+El frío le cortaba la piel. ¿Por qué hacía tanto frío?↓
+Como si estuviera en un congelador. Y entonces, con los ojos ya hechos a la oscuridad, vio algo.
+--
+¿Habría alguien?·
+Takeuchi forzó la vista.↓
+<a10050><a3><8824><933c><8804>Había cuerpos humanos colgando. Y no uno ni dos.↓
+Más de diez cuerpos colgaban del techo.
+--
+Enganchados de la nuca a unos ganchos gruesos. Los brazos y las piernas, que tendrían que colgar sin fuerza, estaban congelados, tiesos.↓
+Y había muchos, muchos, en fila, detrás del vaho blanco del frío.↓
+Parecía una parodia grotesca de una carnicería.
+--
+Takeuchi gritó con todas sus fuerzas. ¡Esto es un congelador de verdad!↓
+
+¡¡Es donde nos guarda!!·
+¡¡Por eso la doctora estaba tan alerta!!↓
+
+Sus gritos retumbaron en la oscuridad.
+--
+Pero no salieron de allí y nadie se enteró.↓
+A los pocos días, la doctora abrió la puerta del sótano. Takeuchi estaba muerto, apoyado en la puerta.↓
+<4c2f00>“Hacía tiempo que quería una cara de este tipo”
+--
+Miraba encantada su cara llena de rencor.↓
+“El archivo va quedando completo.· Así podré atender cualquier encargo de cara”↓
+·…·…Eso era.· Teniendo modelos de muchas caras, puede consultarlos.
+--
+Con un cadáver, se puede comprobar de verdad cómo están la grasa y los músculos.↓
+Normal que dijeran que tenía tan buena mano. La doctora arrastró el cuerpo de Takeuchi para colgarlo del techo.
+--
+Pero, al hacerlo, la pierna de él chocó con la puerta entreabierta.<d8><8842><933c><884d> Con un chirrido, la puerta de hierro se cerró.↓
+La doctora, pálida, tiró de la puerta. Pero que no se abría desde dentro lo había dicho ella misma.
+--
+Por más que empujaba o tiraba, no había manera.↓
+“¡Socorro! ¡Que alguien me ayude, estoy aquí!”··· La oscuridad helada se le iba acercando.↓
+Que los gritos no se oían fuera ya lo habían demostrado las víctimas anteriores.
+--
+Aunque aporreara la puerta hasta que se le congelara la piel y le sangrara, no iba a venir nadie.↓
+<8a78><a1060e><933c><a4><880d>Sí, no vino nadie. Seguramente sigue ahí·…·…·…·…↓
+Eso sí, menos mal que la encerraron en una cámara frigorífica.
+--
+Hasta que alguien los encuentre, sus cuerpos se conservarán perfectos.↓
+Jujuju·…·….· Bueno, aquí termina mi historia. ¿Quién va ahora?
+--
+
+@d7598
+Huy, no me lo creo. Es un olor que pasa de todo lo imaginable.↓
+{N}, qué imaginación tienes. ¿O eres una mentirosa?↓
+Jujuju·…·… muy bien.
+--
+Sigo. Con aquella peste, Takeuchi se mareó.↓
+Apenas se tenía en pie cuando alguien le tocó el hombro por detrás.↓
+<4c2b00>Se volvió y era la hermana de la doctora Urano.
+--
+“¿Qué hace?”· Con voz tranquila.↓
+Eso daba más miedo, y Takeuchi se echó a temblar. La hermana tenía los ojos entornados, como una serpiente al acecho.↓
+“Andar husmeando así·…·… qué despreciable.· Si tantas ganas tiene de verlo, se lo enseño”
+--
+Le agarró el brazo y se le clavaron las uñas como un cable de acero.↓
+Y lo llevó delante de la olla.<4c0059> El olor le daba náuseas.↓
+“Esto es un caldo muy nutritivo.· Para criar a nuestro hijo”
+--
+La hermana hablaba embelesada. Pero no a Takeuchi.↓
+Miraba más allá de él, al otro lado de la cocina. Siguió su mirada y vio algo increíble.↓
+En la sala de tablones junto a la cocina, un recipiente de cristal cilíndrico.
+--
+Dentro había un ser humano diminuto.<4b41> Del tamaño de un bebé, pero con cara de adulto, mirándolo.↓
+“Yo, ginecóloga, y mi hermana, cirujana·…·… Juntando lo que cada una aportaba, por fin creamos a ese niño.· Es nuestro orgullo”
+--
+Con aquella voz soñadora, a Takeuchi se le puso la piel de gallina. No parecía la voz de alguien de este mundo.↓
+Y aquella cosa del cristal, que no se sabía si era niño o adulto·…·…↓
+El borboteo de la olla le molestaba.
+--
+De repente se dio cuenta de que la hermana estaba cogiendo caldo de la olla. El olor era más fuerte.↓
+“Usted quiere separarnos de él.· Lo sé·…·… ¡Pero no lo permitiré!”↓
+Y le tiró el caldo hirviendo encima.
+--
+
+@d7891
+“¡Ay!”· Se tapó la cara y se quemó el brazo.↓
+¡Me va a matar!·
+Takeuchi lo comprendió y empujó a la hermana con todas sus fuerzas.↓
+Ella cayó abrazada a la olla.
+--
+Y se le cayó el caldo encima de la cabeza. Salió una nube de vapor y un olor horrible.↓
+La preciosa cara de la hermana se quemó y la piel se le arrugaba a ojos vista. Al tirar, se le rompía, y debajo brillaban los músculos.
+--
+Rojos por las quemaduras, más rojos que la sangre. Él estuvo a punto de desmayarse.↓
+Pero no podía caer allí. Takeuchi levantó una silla y la estampó contra el cristal.
+--
+<4c0047>El ser, que cayó al suelo con los cristales hechos añicos, se fue deshaciendo a ojos vista.↓
+Un ser tan parecido a una persona deshaciéndose·…·… sería una visión asquerosa.↓
+Takeuchi lo vio y se fue.
+--
+Y desapareció para siempre.<8a78><d360><a1060e><d5><a4><880d> Por las mismas fechas encontraron el cuerpo de la hermana de la doctora Urano.↓
+Pero del pequeño ser no quedó ni rastro. Y la doctora también había desaparecido.
+--
+Así que dónde está Takeuchi y qué hace ahora, no se sabe.↓
+A lo mejor huye de la doctora Urano, o a lo mejor ya lo han atrapado y matado.↓
+No sé, me da que no volverá a aparecer en su vida.
+--
+Ah, por cierto, cuando encontraron el cuerpo de la hermana, analizaron lo que quedaba en la olla.↓
+Pero la policía no lo hizo público. ¿Sabes por qué?·
+{OPC}Lo sé
+No lo sé
+@d7af0
+<d710>·…·…Ya.· Entonces no hace falta decirlo.↓
+Ya os veo a todos con el estómago revuelto. Pasemos al siguiente.
+--
+
+@d7b34
+<d710>Vaya, ¿no lo sabes?·
+·…·…Yo investigué un poco por mi cuenta.↓
+Dicen que hay formas de crear seres artificiales juntando partes de seres vivos.↓
+Magia negra de por el sur·…·… o algo así.
+--
+Y que esos seres, si salen del recipiente donde los crearon, mueren.↓
+Y que para mantenerlos vivos hay que darles siempre un caldo especial.↓
+Un caldo hecho con carne humana·…·….
+--
+Una persona normal no podría conseguirlo, claro. Pero la doctora Urano y su hermana sí.↓
+¿Lo entendéis?·
+Para eso no hace falta un cuerpo entero·…·…
+--
+Más no puedo decir. Escuchemos al siguiente.
+--
+
+@d7c45
+<d710><5a>Lo he oído bien claro. {N}, tú lo aguantarías, ¿verdad?↓
+
+¡¿No será mentira?!↓
+
+·…·…·…·…Qué alivio.· Por fin me quito un peso de encima.
+--
+{N}, ¿no te has preguntado·…·…·· cómo sé yo estas historias?↓
+
+Yo oigo la voz de los muertos. Los espíritus de los que murieron con rencor vienen a contármelo.
+--
+Con imágenes de sus últimos momentos, y todo. Esto, todos los días, no hay quien lo aguante.↓
+Lo veo con mis propios ojos. Un agua oscura y una pared vertical sin nada a lo que agarrarse.
+--
+Así me voy a volver loca. Pero tú lo aguantarías, {N}.↓
+Entonces te quedarás con el espíritu de Takeuchi en mi lugar, ¿verdad?↓
+<8aff>Muchísimas gracias·…·… jujuju.
+--
+La tía Masami se ríe, contenta. Qué rara es.↓
+Que salga con esto, me sorprende un poco·…·…↓
+<8843>Estoy pensando eso cuando noto un aire frío en la espalda. ¿Una corriente?
+--
+<da><4e40>Me vuelvo y hay una carita. Bajo los párpados entreabiertos, hueco.↓
+Flotando en agua negrísima. ¿Qué es esto?·
+¿Qué estoy viendo?
+--
+«Los espíritus de los que murieron con rencor vienen a contármelo·…·…»··· La voz de la tía Masami se repite en mi cabeza.↓
+¿Era verdad? ¿Me ha atrapado el espíritu de Takeuchi?
+--
+¡¿Es esto lo último que vio antes de morir?!↓
+
+Empieza a oler a podrido. Sin darme cuenta, a mi alrededor solo hay oscuridad.↓
+Takeuchi me va a enseñar esto una y otra vez.
+--
+¿Hasta que se quede satisfecho……?·
+No·…·…·…·… hasta que corra su misma suerte.↓
+Ya no tengo escapatoria.
+--
+
+@d7ea8
+Eso crees.<d711>· ·…·…Sí, puede parecer un poco raro.↓
+La verdad es que investigué un poco. Donde estaba la clínica Urano, hace cientos de años, hubo un lugar de ejecuciones.↓
+Una vez ejecutaron allí a un asesino terrible.
+--
+Sin arrepentirse, maldijo a todos los que fueron a ver la ejecución y murió.↓
+Al poco, el verdugo murió de una enfermedad que nadie se explicaba.↓
+Luego hubo una epidemia de fiebres y murió casi la mitad del pueblo.
+--
+La gente, temiendo la maldición del asesino, cerró el lugar. Lo leí en una historia local de la biblioteca.↓
+¿Qué tiene que ver·…·…, dices?··
+No lo sé.↓
+Solo que·…·… al condenado lo encontraron abrazado con cariño a las entrañas de su amante, a quien había matado.
+--
+<d610>·…·…·…·…¿No se parece?··
+No, no digo que la maldición siguiera.↓
+Si lo hizo sin querer·…·…, pobre doctora Urano.
+--
+Y Takeuchi tampoco descansaría.↓
+Pensemos que los dos murieron fieles a un amor que solo ellos entendían. ¿Verdad, {N}?↓
+·…·…Aquí termina mi historia.· ¿Quién va ahora?
+--
+

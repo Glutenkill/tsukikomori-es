@@ -1,0 +1,547 @@
+@e83bf
+Me toca a mí, ¿verdad? Como todos saben, soy enfermera.↓
+Por eso tengo muchos conocidos del mundo sanitario. Enfermeras, farmacéuticos, técnicos de rayos, médicos…·…·
+--
+Por cierto, {N}, ¿qué imagen tienes de los médicos?·
+{OPC}Gente sacrificada por los demás
+Unos creídos con aires de élite
+Todos son un poco raros
+@e8463
+<d711>Quizá tengas razón. Pero, tratándolos, una va comprendiendo.↓
+Los que llaman la élite suelen tener un carácter algo peculiar. Cuanto más brillantes, más extraña su vida privada.
+--
+Hay quien duerme abrazado a un peluche, o eso dicen.↓
+<d60e><5a>¿Te sorprende? ¿No se te ha venido abajo la imagen?·
+{OPC}Sí, un poco
+Tampoco tanto
+@e84f5
+No te veo muy sorprendida.· Tienes cara de «ya me lo imaginaba».↓
+
+@e8511
+Habrás oído que entre los médicos hay gente rara. Es un rumor de lo más típico.
+--
+
+@e8539
+Pero que no es solo un rumor lo sabemos mejor que nadie. Y por eso a veces nos da problemas.↓
+Esto ocurrió en mi hospital…·…·.·<8a78> Ingresó un paciente.
+--
+<a11800><8837><a2>No, el problema no era él.↓
+Aunque un paciente dé problemas, nosotras tenemos que suplirlo.↓
+Que el paciente pase su ingreso a gusto es el deber de las enfermeras.
+--
+Yo siempre trabajo con esa idea. Es lo natural.↓
+Bueno, aquel paciente se llamaba Wada y tenía una fractura. Por lo visto, se le fue el pie en una escalera.↓
+Fue la primera noche de su ingreso.
+--
+<8a1e><4a20>Después de apagar las luces, fui a la habitación del señor Wada. Si tenía fiebre, había que darle algo.↓
+Y resulta que ya había alguien allí.<51a8><a3><880c> Un hombre con bata blanca. Pero no era médico del hospital.
+--
+Porque no lo había visto nunca.↓
+“¿Qué tal te encuentras?”· Habló el hombre.↓
+El señor Wada no parecía sospechar nada.↓
+“No me duele.· Será que hace efecto la medicina que me dieron”
+--
+<59a80401><d7a8><5a>“Bien, me alegro.· Ah, puedes llamarme doctor”·· …·…·Raro, ¿verdad?↓
+Pero el señor Wada no se dio cuenta de nada.
+--
+“Sí.· Y, doctor, ¿qué desea?”↓
+<d6a8><5a>“Pues verás, hemos descubierto que tienes una enfermedad especial”↓
+Que te digan eso de repente… el señor Wada se llevó un buen susto. Normal.
+--
+Pero ¿cuándo se había descubierto eso?↓
+
+Desde que lo trajeron, no le habían hecho ninguna prueba así. El señor Wada ni se daba cuenta de eso.↓
+“¡¿Y qué tengo que
+hacer?!”
+--
+“Tranquilo.· Si te trato yo, seguro que te curas”··<8a78><4c0067> El doctor se dio un golpe en el pecho y sacó una jeringuilla.↓
+“Hoy te pongo esto y a dormir.· El tratamiento de verdad, a partir de mañana”·· El doctor sonrió muy seguro.
+--
+{N}, ¿tú te dejarías pinchar?·
+{OPC}Claro que sí
+Ni hablar
+@e882c
+Normal. Claro, el señor Wada tampoco quería.↓
+“Pare.· ¡Antes dígame qué enfermedad tengo!”··<4c20a8> Lo dijo tajante, y el doctor se encogió de hombros.
+--
+“Los mortales siempre se fijan en tonterías.· Si un genio como yo dice que estás enfermo, basta, ¿no?”↓
+“¡Ni hablar! Explíquemelo”·· Al insistir el señor Wada, el doctor puso de repente cara seria.
+--
+“Qué remedio.· Habría preferido no decírtelo…·…·”·· Con ese tono tan grave, el señor Wada se asustó.↓
+<9f36><be402020><7715><a2><8800>Por dentro le hervirían las dudas. ¿Tendría algo gravísimo?
+--
+Mejor no saberlo…·…·.·<8a3c> Pero antes de poder pararle, el doctor habló muy solemne.↓
+“Lo que tienes es…·…·…·…· pie de atleta”··<9f20><c0><a2><880c> “…·…·¿Cómo?”↓
+“No te lo tomes a broma.· Tu pie de atleta es un arma del fin del mundo.· Hay quien dice que es un virus que desarrolló cierto país…·…·”
+--
+Entonces, cortando al doctor que no paraba de hablar, el señor Wada dijo con timidez:↓
+“Esto… el pie de atleta, ¿no era un hongo?”·· El doctor volvió a encogerse de hombros.↓
+“Bueno, hay quien lo dice”
+--
+“¡¿Me está tomando el pelo?!”·· El señor Wada levantó la voz.↓
+Pero al doctor le daba igual.↓
+“Estaba poniendo a prueba tus conocimientos médicos.· ¡Lo que tienes de verdad es oídio!”↓
+“…·…·…·…·Eso es una enfermedad de las plantas.· La de las hojas con polvo blanco…·…·”
+--
+<59a80401><d7a8><5a>El doctor empezó a aplaudir con grandes aspavientos.↓
+“Magnífico.· ¡Magníficos conocimientos, Wada!· A ti puedo decirte el nombre de la enfermedad”↓
+El señor Wada se recostó en la almohada, agotado.↓
+“Por favor.· Dígamelo…·…·”
+--
+<8a3c>“Claro.· Te lo digo.· Lo que tienes es…·…·”··<ad><9f36><be402020><7715><a2><4ea8><890e> El doctor se inclinó hacia el señor Wada.↓
+Yo, que miraba escondida, también agucé el oído. En la habitación en silencio, la voz del doctor sonó grave.
+--
+<8b3c>“¡Una caries…·…·!”··<9f20><c0><a2><880c> Después, un silencio pesado llenó la habitación.↓
+Como para quitarse de encima aquel silencio, el señor Wada dijo con voz seca:↓
+“Ya está bien…·…·.· Estoy cansado, ¿me deja dormir?”
+--
+Me pareció muy sensato. Siguiendo así, aquel hombre no iba a decir nada con sentido.↓
+Pero el doctor negó con la cabeza.↓
+“No, no puede ser.· Necesitas esta inyección”
+--
+<4c0067>Y levantaba la jeringuilla. El señor Wada tenía la pierna escayolada.↓
+Así le iban a poner una inyección de a saber qué.
+--
+<8a1e><4c060e>¿Tú qué harías en un caso así, {N}?·
+{OPC}Pararle
+Esperar un poco más
+@e8c6d
+<883e>¿Ah, sí?·
+Yo me quedé donde estaba.↓
+Si me pasaba algo, mis pacientes lo sentirían mucho.↓
+No es que abandonara al señor Wada, pero no había más remedio, ¿verdad?
+--
+Eso es. Porque yo tengo pacientes muy importantes.↓
+Lo entiendes, ¿verdad?·
+{OPC}Lo entiendo
+No lo entiendo
+@e8cd6
+<d710><5a>¿Verdad que sí? Qué alegría.↓
+
+@e8ce6
+El caso es que me quedé mirando.↓
+
+@e8cf3
+Y entonces el doctor tiró la jeringuilla sin más.
+--
+<da>“Pensándolo mejor,·no me gustan las inyecciones”·· Dijo, sacó una pastilla del bolsillo y se la metió al señor Wada en la boca.↓
+Fue tan de repente que el señor Wada se la tragó sin querer.
+--
+Y se quedó dormido en un momento.<4e0e> Aquello no era normal.↓
+Ya no sabía si había hecho bien. Aun así, no creo que me equivocara.
+--
+No, no lo creo. No lo dejé morir por salvarme yo.↓
+Porque soy enfermera. Las enfermeras tienen que ser dulces. Y fuertes, claro.
+--
+Lo más importante es entregarse a los demás.↓
+Las enfermeras estamos siempre dispuestas a sacrificarnos por los demás.↓
+Pero todo tiene un límite, ¿verdad? Morir sin saber por qué, eso sí que no.
+--
+Sabiendo lo que pasa, con mucho gusto me sacrifico por el señor Wada.↓
+Por eso seguí escondida, mirando.<8a1e><d9> El doctor comprobó que el señor Wada dormía.↓
+Y salió de la habitación.
+--
+Por suerte, no me vio.↓
+Aproveché para llamar a alguien. Fui al control de enfermería y volví con una compañera.↓
+Si no voy sola, no me da miedo.
+--
+Pero al entrar en la habitación, vimos algo terrible.·<8841><931e>↓
+
+<5020><5155><a4><884c><9303><de01><5155><53><5a>¡En la cama se retorcía una masa de carne enorme y llena de bultos!↓
+
+Grité sin querer. Como respondiendo a mi grito, la masa se movió.
+--
+¡Y, como hundida en la masa, la cara del señor Wada!·
+Aplastada contra aquella albóndiga gigante, medio enterrada.↓
+De momento intentamos sacar al señor Wada.↓
+Las demás enfermeras y médicos que vinieron por el jaleo se quedaron pasmados.
+--
+Entonces sonó una voz clarísima.↓
+<8a1e><59a80401><a100a8><a3><5a><880c>“Perdón por la espera.· ¡Ahora que he llegado yo, todo irá bien!”·· El doctor que le dio aquella pastilla rara al señor Wada.↓
+Estaba allí, sonriendo orgulloso.
+--
+“¡Ah, doctor Kazama!”·· Gritó uno de los médicos.↓
+¡¿Doctor Kazama?!··
+Entonces sí que era médico…·…·↓
+¿No le había pasado eso al señor Wada por su culpa?
+--
+El doctor Kazama empezó a dar órdenes con soltura.↓
+“Preparad el quirófano.· Opero yo”··<d9> Siguiendo sus órdenes, llevaron al señor Wada al quirófano.↓
+Ante nuestros ojos se encendió la luz de «en quirófano».
+--
+Al día siguiente, ya por la tarde, por fin terminó la operación.<4c22a8> Mientras esperábamos conteniendo el aliento, apareció el doctor Kazama.↓
+“La operación ha sido un éxito.· Llevadlo a su habitación y que repose un tiempo.· ¿Entendido?”
+--
+El señor Wada salió… como cuando ingresó la noche anterior.↓
+Aquella masa de carne enorme y horrible que lo cubría había desaparecido.↓
+“¡Qué grande, doctor Kazama!”···<59a80401><d7a8><5a> “Nada, nada, conmigo es fácil.· Bueno, lo demás, como siempre”
+--
+Lo dijo sin más y se cargó al hombro una bolsa grande. Al irse parecía Papá Noel o el dios de la fortuna con su saco.↓
+<8a1e><da>Paré a un médico conocido que estaba cerca y le pregunté:↓
+“¿Ese señor es médico de aquí? No lo había visto nunca”
+--
+“Ah, el doctor Kazama suele estar encerrado en su laboratorio”↓
+Sabía que en el hospital había un laboratorio. Pero que no pasara consulta y solo investigara era un trato especialísimo.↓
+Me entró curiosidad y decidí seguir al doctor.
+--
+<5022><a2><880e>El doctor Kazama pasó de largo el ascensor y fue hacia el pasillo del fondo.↓
+Allí solo hay quirófanos que no se usan y cuartos de material.↓
+Y creía que el pasillo no tenía salida.
+--
+Pero en la pared del fondo había una puerta. El doctor entró por ella.↓
+Entonces, ¿era ese el laboratorio? Qué sitio tan raro para ponerlo.
+--
+<d8>Pensando eso, me acerqué a la puerta.↓
+Y de repente se abrió.<8a1e><5037><59a80401><51a8><6030><cb0c><b003><be402020><7715><a4><880c><5a> Delante tenía al doctor Kazama.↓
+Me quedé sin habla del susto, y él va y me guiña un ojo.
+--
+“Quieres conocer el secreto de este servidor, el genial doctor Kazama.· Muy bien, mira cuanto quieras.· ¡Pero ojo! Si tus ojos ven la verdad, caerás rendida ante mí.· Si no te da miedo…·…·”↓
+…·…·Qué hombre tan raro.
+--
+El doctor Kazama me dejó entrar.<da><c0> Había frascos de cristal de todos los tamaños.↓
+Dentro flotaban masas rosas, grises o negras que no se sabía qué eran.↓
+El doctor dio la vuelta a la bolsa encima de un frasco vacío enorme.
+--
+Resbaló y cayó dentro del frasco una masa de carne grande.↓
+<4c0055><9303><de01><5155><53><5a>Lo que sobresalía, el doctor lo apretó con la mano. Lo tapó a la fuerza y le pegó una etiqueta.
+--
+«Varón, veintitantos, tumor de Funafunapolnikov, talla XL»··· …·…·Lo leí en voz alta sin querer.↓
+<59a80401><4ba8><5a>El doctor Kazama sonreía.
+--
+“Yo lo llamo Funapoli, para abreviar.· Es más mono.· Una enfermedad rarísima: en el mundo solo se han visto unos pocos casos.· Cuando le vi los síntomas, pensé: ¡qué suerte!”
+--
+Le pregunté en voz baja:↓
+“Oiga, no será que… esto es del señor Wada…·…·”↓
+“Exacto, su tumor.· Quise hacerlo crecer y el medicamento funcionó de más, y mira cómo se puso.· Ja,·ja,·ja”
+--
+Eso era. Aquella masa como una albóndiga era el tumor, que había crecido.↓
+Lo que le dio anoche sería un medicamento para que creciera el tumor.↓
+<d7a8><5a>“Con esto, mi colección será de talla mundial.· Quería un Funapoli lo más grande posible”
+--
+Entonces me fijé en que los otros frascos también tenían etiqueta.↓
+«Mujer, cuarenta y tantos, tumor de Kanapopokun, talla M»··· «Varón, ocho años, tumor de Menjiltalepu, talla L»↓
+…·…·Eso es.
+--
+Lo que había en los frascos de todo el cuarto eran tumores extirpados a pacientes. Y de enfermedades rarísimas que nadie conocía.↓
+Me dio vértigo. Pero al doctor le daba igual y se me acercó.
+--
+“Me has caído bien.· Te enseñaré mi colección privada”·· La mano del doctor fue hacia mi hombro.↓
+<d9>“¡No me toque!”· Le di un empujón sin querer.
+--
+No quería que me tocara ni con un dedo el dueño de aquella colección tan siniestra.↓
+Así que salí corriendo del cuarto.↓
+<4d22>“¡Espera, vergonzosilla! ¡No hay por qué avergonzarse!”· Oí la voz del doctor a mi espalda.
+--
+Qué descaro de hombre. Yo, claro, seguí corriendo sin hacerle caso.↓
+No paré hasta llegar al control de enfermería.<8a1e><a1060e><a4><880d> Desde entonces no he vuelto a ver al doctor Kazama.
+--
+El hospital es grande, así que podría ser…·…·.· Después me informé bastante.↓
+De quién era el doctor Kazama, de qué era en realidad.
+--
+¿Tú qué crees que era?·
+{OPC}Un duende de la casa
+Un fantasma
+Un médico excéntrico
+@e982c
+<d711>Eso mismo. Por lo visto, por su carácter, no lo dejan ver a los pacientes.↓
+Que no lo echen es uno de los misterios del hospital, dicen.
+--
+Unos dicen que opera como nadie y que en los momentos clave es imprescindible.↓
+Otros, que tiene pillado al director y se queda a la fuerza.
+--
+<d60e><5a>…·…·La verdad, no sé quién es el doctor Kazama.··Pero que exista un médico así…·…·↓
+A mí me parece mucho más terrorífico que cualquier fantasma.
+--
+Así que esta será mi historia, ¿verdad que sí?↓
+
+@e991a
+Bueno, pidámosle al siguiente.
+--
+
+@e992a
+Así es. Creo que lo que piensas, {N}, es correcto.↓
+La bata blanca del médico es el símbolo de un ideal puro. Y las enfermeras somos sus manos y sus pies para entregarnos a los pacientes.
+--
+Yo creo que el hospital es una especie de utopía.↓
+<8a1e><d711><5a>Pero… hay pacientes que no lo entienden.↓
+Los habrás visto. Pacientes que se dan aires porque, según ellos, están enfermos.
+--
+<880c>En mi hospital ingresó uno. Muy caprichoso; desde el primer día no paraba de quejarse.↓
+Y de tonterías.↓
+“La almohada está muy dura”·· “Me duele porque pinchan fatal el gotero”
+--
+“En mi habitación pega el sol de la tarde y hace calor”·· “Apagan las luces muy pronto”·· “Las cortinas son horrorosas”↓
+“En la sopa me han puesto dos zanahorias menos que a los demás”·· “Han suspendido el béisbol por la lluvia”·· …·…·Y así, no acabaría nunca.
+--
+Y además, cómo decirlo… le interesaban muchísimo las mujeres.↓
+A las enfermeras y a las pacientes les decía algo a todas. A mí no sé cuántas veces me invitó a salir.
+--
+Hasta a las visitas les tiraba los tejos.↓
+<4c20b9>Con una sonrisa de galán, “Tú y yo estábamos destinados a conocernos desde antes de nacer”<a60470>; imagínate que te dicen eso.↓
+O te ríes, o huyes con asco, o te enfadas…·…·
+--
+Las mujeres reaccionaban de una de esas tres maneras. Él se creería todo un galán.↓
+<8a3c><a1060e><a4><8837>{N}, tú eres muy mona, seguro que te invitan mucho. Hay que aprender a calar a los hombres desde ya.
+--
+Ay, no debería haber contado esto. A ver, ¿de qué hablaba?·
+{OPC}De que era caprichoso
+De que era un mujeriego
+De que yo soy muy mona
+@e9bc8
+<d710>Eso es. Qué despiste, me he ido por las ramas.↓
+
+@e9be6
+El caso es que aquel paciente era muy caprichoso.↓
+<d60e><5a>Pero era un paciente. Lo cuidaba con todo mi cariño.
+--
+Con amplitud de miras, se perdona algún capricho. ¿No crees?·
+{OPC}No lo creo
+Puede que sí
+@e9c38
+Estamos de acuerdo. Qué alegría.↓
+<de02><4c20b9><5a>Y así, cuidándolo cada día, él empezó a cambiar.↓
+Perdió energía, hablaba menos y, además, se le empezó a resecar la piel…·…·
+--
+Claro que le hicimos pruebas. No le encontraban nada malo.↓
+Y aun así estaba cada vez peor. Ya ni le salían sus bromitas.
+--
+“Este no es el señor Kazama”·· decíamos todos.↓
+Ah, el señor Kazama era aquel paciente. Y al final ya no podía ni levantarse de la cama.↓
+Así que no hubo más remedio que operarlo.
+--
+<4c00a1>Cuando lo llevaron al quirófano, el señor Kazama tenía la cara ya casi terrosa.↓
+El médico fue a meterle el bisturí enseguida.↓
+Y justo cuando la punta le rozó…·…·<8a1e><a13800><be406040><7715><4d00> sonó un crujido leve y seco, como al pisar una hoja.
+--
+Mirando bien, la piel que tocó el bisturí se había abierto de par en par. Y la raja se hacía más grande mientras mirábamos.↓
+Al romperse aquella piel oscura, debajo aparecía una piel rosada, como de bebé.
+--
+La raja crecía y crecía. ¡¿Cómo puede pasar algo así?!↓
+
+Era como si…·…·↓
+<a100b9><c0><cf44><53><d0><51a1><53><7801><7802><9301><cf47><5a><880c>“Vaya, qué apuro”··· De repente, el señor Kazama, que debía estar dormido con la anestesia, habló.
+--
+Y se levantó.↓
+“No me lo imaginaba, pero era esto.· Perdonen el lío.· Es el rito de mayoría de edad de la familia Kazama”↓
+El señor Kazama sonreía.
+--
+“Pero no sabía que dolería tanto.· Creía que estaba enfermo y me ingresé”↓
+Hablando solo, fue hacia la puerta.↓
+Detrás iba dejando caer trozos de piel vieja.
+--
+Para entonces, el cuerpo del señor Kazama brillaba fresco, como recién pulido.↓
+Cuando iba a salir empujando la puerta, el médico le llamó corriendo:↓
+“¡E-espere! ¡¿Q-qué rito de mayoría de edad?!”
+--
+Él se volvió despacio y movió el índice de un lado a otro.↓
+“Chis,·chis.· ¿No se nota? Es una muda.· {T}Mu, {T}da, {T}ra.· Un yo renacido, distinto al de ayer.· Jujuju”↓
+<8a78>Dijo esas cosas raras y se fue.
+--
+<a10611><a4><880d>Pero… {N}, ¿tú has mudado alguna vez la piel?·
+Claro que no.↓
+Lo normal es no hacerlo. Nos quedamos unos minutos pasmados, creo.↓
+<d70e>Luego reaccionamos y fuimos corriendo a la habitación del señor Kazama.
+--
+…·…·…·…·No había nadie.↓
+Las cosas seguían allí, así que se iría con la bata de quirófano.↓
+Él sería capaz. El caso es que desde entonces nadie lo ha vuelto a ver.
+--
+No se sabe quién era. Los médicos lo lamentaron muchísimo, pero yo no quiero volver a verlo.↓
+Mi historia termina aquí. ¿A quién le toca?
+--
+
+@ea0c0
+<d711>Huy, eso no está bien. Hay que tener amplitud de miras.↓
+De verdad, mejor ser lo más comprensiva posible.↓
+<d60e>Hasta alguien como yo, que quiere entregarse a los pacientes, llega al límite.↓
+Quien no tiene esa intención se enfadará mucho antes, ¿no crees?
+--
+Hay que tener cuidado. ¿Lo entiendes?↓
+
+<8a1e><d710>¿Qué pasa? ¿Que qué hice yo…·…·?↓
+
+Nada del otro mundo.<884c> Es que aquel paciente era tan caprichoso.
+--
+Que el único rato tranquilo sea cuando duerme es demasiado, ¿no le parece? Desear que se quede dormido para siempre es comprensible, ¿verdad?↓
+Jujuju… no fue nada difícil.· Solo le apreté la almohada contra la cara mientras dormía.
+--
+Se resistió un poco. Pero, al fin y al cabo, era un enfermo.↓
+Cuando dejó de respirar del todo, llamé al médico. Como tenía el corazón débil, dijeron que sería un ataque.
+--
+Y asunto terminado. Fácil, ¿verdad? Jujuju.
+--
+<d60e>…·…·¿Eh? ¿De qué hablaba?·…·…·…·…·…·…·…·…·.…·…·…·…·…·…·…·…·.…·…·…·…·…·…·…·…·.<8aff><d710> Bueno, da igual, ¿verdad?
+--
+Estoy cansada de hablar. Puedo terminar aquí, ¿no?·
+Venga, le toca al siguiente… jujuju.
+--
+<8835>
+@ea28d
+Ay, sí, sí. ¿No habíamos terminado ya con eso?↓
+
+Cuánto te ha gustado que te llame mona. Qué remedio.↓
+Ya me acuerdo yo.<d711> A ver, era lo del paciente caprichoso.
+--
+
+@ea2e0
+<d711>Eso mismo. Una se preguntaba a qué había venido al hospital.↓
+Una vez se lo dije. ¿Y qué crees que contestó?
+--
+<8a1e><ad><510e><a3><880c>“Estoy enfermo de amor por ti”··· …·…·…·…·Eso dijo.↓
+Ah, te has reído. Te has reído, ¿eh? Normal.↓
+Yo, que estaba enfadada, también me reí sin querer.
+--
+Seguro que le digas lo que le digas no le afecta. Desde entonces ya no tuve ganas de decirle nada.↓
+<d711>A todas les pasaba lo mismo, y ya nadie le decía nada al señor Kazama.↓
+Así que el señor Kazama sigue ingresado. No sé qué tiene.
+--
+Ni si el médico pasa a verle. Pero desde que ingresó, pronto harán dos años.↓
+Ya es todo un veterano. Sigue quejándose de la comida y tirándoles los tejos a las enfermeras nuevas, cada día.
+--
+Supongo que, cuando se aburra del hospital, se irá a algún sitio.↓
+…·…·Ay, no quería contar esto.<d60e> Perdóname.↓
+Pero tengo la cabeza llena de las rarezas del señor Kazama.
+--
+Si sigo, solo podré explicar lo raro que es.↓
+De verdad, perdón. No era mi intención.↓
+Las historias de miedo, mejor esperemos al siguiente.
+--
+
+@ea4a4
+Huy, ¿sí? Lo ves todo con bastante frialdad.↓
+
+@ea4bd
+<d711><5a>Ay, perdona.
+--
+
+@ea4cc
+Vaya, {N}, qué obediente. Pues el señor Wada también se dejó pinchar, obediente.↓
+Y justo después le entró un sueño tremendo y se durmió.<d9> Cuando se durmió, el doctor también salió.
+--
+Pero… era raro.·<5018><a2><8803> Yo no había visto nunca a aquel médico.↓
+Por muy grande que sea el hospital, un médico que no conozco de nada. Me extrañó.↓
+Pero al día siguiente yo libraba, después de la guardia de noche.
+--
+Así que lo que pasó después no lo vi con mis ojos. Es lo que me contaron…·…·↓
+<4a20>El caso es que, cuando el señor Wada despertó, ya era otro día.
+--
+El médico que pasó visita no era el de la noche anterior. Al señor Wada le extrañó y preguntó:↓
+“Oiga, ¿y el doctor de anoche…·…·?”·· Pero el médico y la enfermera se miraron.↓
+“Anoche no vino nadie a verte, que yo sepa”
+--
+<d8>El señor Wada no se lo creía. Pero también le entraron dudas.↓
+Y otra vez lo aceptó sin más. Será de los apocados.
+--
+<8a3c>Y aquella noche.<59a80401><a120a8><a4><5a><880c> Otra vez, tras apagar las luces, apareció el doctor de la noche anterior.↓
+No era un sueño. El doctor se acercó sonriendo.↓
+“Venga, hoy también te pongo la inyección.· Tu enfermedad te la curo yo”
+--
+En esa sonrisa el señor Wada notó algo raro y le entró miedo.↓
+“D-doctor… ¿quién es usted? El médico de por la mañana dice que no le conoce”↓
+“¿Que no me conoce? Malo.· Quien no conozca al genial doctor Kazama tiene que ser un intruso”
+--
+Lo dijo sin más y acercó la jeringuilla.<da> En ese momento se abrió la puerta.↓
+“¡¿Qué hace, señor Kazama?!”·· Entraron varias enfermeras y médicos y lo sujetaron.
+--
+“¡¿Qué hacéis?! ¡¡Que soy un médico genial!!”·· Y se lo llevaron gritando.↓
+<4d20>El médico que se quedó se volvió hacia el señor Wada.↓
+“Perdone.· ¿Está bien?”
+--
+“S-sí…·…·”·· Sin entender nada, asintió.↓
+Por lo menos se había librado de la inyección misteriosa.↓
+“Pero… ¿quién es de verdad el doctor Kazama?”↓
+“Ah, es un paciente del pabellón especial.· Se cree médico”
+--
+¿No era médico?·
+¿Y encima paciente del pabellón especial?·
+Especial… ¿no será…·…·?↓
+O sea, que la inyección de ayer…·…·…·…·↓
+Del susto, el señor Wada se desmayó allí mismo.
+--
+<8a64><d364><6864><7908><a1060e><c0><a4><880d><d5>Al tiempo, se le curó la fractura y le dieron el alta. Pero aún no se sabe qué había en aquella inyección.↓
+Al señor Kazama no se lo va a decir. Y él, tan apocado, no se atrevió a hacerse pruebas.
+--
+Solo de pensar que se hubiera infectado de algo, no podría dormir.↓
+<d711>Pero yo creo que, aunque se hiciera pruebas, no encontrarían nada.
+--
+Lo que le inyectó el señor Kazama a lo mejor era un simple reconstituyente… o una sustancia preparada por él que la medicina actual no puede detectar.↓
+¿Es raro pensar esto? Pero, tratándose del señor Kazama, no me parece imposible.
+--
+<d60e>{N}, si vieras al señor Kazama con tus propios ojos, creo que me entenderías.↓
+El caso es que el señor Wada vivirá toda la vida con esa inquietud.
+--
+Temiendo enfermar o que pase algo imprevisto…·…·.· Qué vida tan desdichada, ¿no?↓
+Bueno, aquí termino. ¿Quién cuenta ahora?
+--
+
+@ea9ff
+Así es. Salir corriendo, ¿y qué se consigue?↓
+
+Hay que mantener la calma.<ae><5110><a3><883e> {N}, veo que lo entiendes muy bien.↓
+Por eso me quedé mirando.
+--
+
+@eaa47
+…·…·Vaya, con lo que te estoy explicando, y sigues sin entenderlo.↓
+Por muy buena que sea yo, todo tiene un límite.·<d710> …·…·…·…·Es broma, jujuju.↓
+Ya lo sé. Solo querías hacerte la malvada un poquito, {N}.
+--
+No lo dices en serio, ¿verdad? Claro que lo sé.{OPC}Pues sí
+De verdad que no
+@eaabb
+Lo sabía.·Ay, {N}…·…·…·…· jujuju.↓
+
+@eaace
+<d60e>Ya. Veo que no hay manera de que lo entiendas.↓
+Digan lo que digan, yo tengo una misión. No puedo morir por un solo paciente sin cumplirla.
+--
+Si no lo entendéis, me da igual.<8a78><d711> Ay, qué desagradable.↓
+Gente como vosotros no va a entender lo que valgo. Si no sabéis lo entregada que trabajo siempre.
+--
+Además, contar historias de miedo en el aniversario de la abuela es de muy poco tacto.↓
+Ay, no debería haber venido. Vine expresamente por la abuela…·…·↓
+Mi bondad y mi formalidad me han jugado una mala pasada.
+--
+<d60e>Sea como sea, ya no digo nada más.↓
+Historias de miedo, qué tontería. Si queréis contarlas, ¡allá vosotros!
+--
+<8835>
+@eabe3
+Pues sí, eso era.
+@eabec
+¿Te lo crees?·
+Un duende en un gran hospital con lo último en equipos.↓
+Pero luego volví a mirar y la puerta que había al fondo había desaparecido.↓
+Al verlo, no tuve más remedio que creerlo.
+--
+Por lo visto, mientras él esté, el hospital prospera.↓
+Y además los enfermos graves se recuperan antes, así que para el hospital, ¡viva Kazama!, vamos.↓
+A cambio, a veces hace travesuras, dicen…·…·
+--
+Lo que yo vi no era ninguna travesura inocente.↓
+…·…·Y hay otro problema.·En realidad, el director me llamó y me dijo:↓
+“Si Kazama se ha fijado en ti, haz lo que sea para que se quede en el hospital.· Mientras él esté, estamos a salvo”
+--
+…·…·…·…·Eso.·<d711> Una enfermera no puede decirle «no» a la cara.↓
+Pensarlo me deprime. Si lo vuelvo a ver y me invita a salir, no podré negarme.
+--
+De verdad, ¿qué hago…·…·…·…·?↓
+Termino aquí. Lo demás, que lo cuente el siguiente.
+--
+
+@ead77
+Un fantasma… ojalá.·¿Te parece raro?↓
+
+Te digo por qué. En realidad era un duende de la casa.
+--
+
+@eadb0
+<d711>Por cierto, otra vez un Kazama. Me acabo de dar cuenta.↓
+¿Tendrán todos algún vínculo profundo con un tal Kazama?↓
+
+<d60e>…·…·No, serán imaginaciones mías.
+--
+El apellido Kazama no es muy común, pero tampoco tan raro.↓
+Será casualidad. Bueno, pidámosle al siguiente.
+--
+

@@ -1,0 +1,1214 @@
+@c8235
+“¡Bueno, ya era hora, {N}!”·· El tercero es el tío Tetsuo.· Dice que es aventurero.↓
+Eso dice él, pero a mí me parece un señor que no da ni golpe…·…·.· ¿De qué vivirá?
+--
+“{N}, así que ya vas al instituto.· Cómo pasa el tiempo.·· Si hace nada eras como un monito.↓
+Bueno, eso era cuando eras un bebé.·<d717> ¡Juajajajajá!”
+--
+El tío Tetsuo siempre se ríe con la boca abierta de par en par.↓
+Viéndole la cara, te diga lo que te diga, no te enfadas. Es curioso.· El tío Tetsuo lo tiene fácil.
+--
+<d616>“Por cierto, {N}.· ¿Te acuerdas de cuando te llevé al río?··
+Fue más o menos cuando ibas a empezar primaria”·
+@c8335
+{OPC}Me acuerdo
+No me acuerdo
+@c8341
+Aquella vez te caíste al río y menudo susto, ¿eh?↓
+Yo me tiré al momento y te saqué.· Es que no sabías nadar.
+--
+
+@c8378
+Te revolvías tanto que casi me ahogo yo también.↓
+Cuando por fin te saqué, ¡no respirabas!· Me puse de los nervios.↓
+<d718>…·…·¿Eh? ¿No te acuerdas?··
+Te hice la respiración artificial y te salvé.
+--
+El boca a boca, ¿sabes lo que es?↓
+
+Si yo no supiera hacer la respiración artificial, igual ahora estarías en el cielo.·<d617> ¡Juajajajajá!↓
+Huy, qué cosas pasaban.
+--
+Qué recuerdos, {N}.· Bueno, a lo que iba.·
+@c842f
+<d716><5a>{N}, ¿te acuerdas?··
+Hace unos años hubo un verano que hizo un calor tremendo, ¿no?
+--
+Pues fue ese año.↓
+Me fui con cuatro chavales más jóvenes a remontar un barranco.· Fuimos en taxi hasta la presa de Takigaya.
+--
+
+@c8490
+<8a0c><8832><4c6900>Desde allí, unas cinco horas andando por una pista forestal.↓
+Ahí ya no llega casi nadie.· La naturaleza está intacta.↓
+Árboles de cientos de años, plantas verdes y frondosas.
+--
+En medio de esa naturaleza tan grandiosa, íbamos a pasar cuatro días remontando el barranco.<4a0e> Bueno, era un barranco bastante divertido.↓
+Dos de los chavales tenían mucha experiencia.· Casi era yo el que les estorbaba.
+--
+Vas andando por pedregales, y donde no se puede andar, te metes en el agua y nadas.↓
+No basta con subir y ya está, ¿eh?· Hay que pensar bien por dónde vas.
+--
+Si no, te cansas más o te quedas atascado.· Es una lucha de ingenio con la naturaleza.↓
+<4c0618>¿Qué me dices, {N}? Suena divertido, ¿no?·
+
+@c85cf
+{OPC}Suena divertido
+No sé yo
+@c85da
+<d717><5a>¡Anda, {N}, qué bien nos entendemos!· ¡Ya está, un día te llevo a remontar un barranco!↓
+Tranquila, es más fácil de lo que crees.· Y no iremos a ningún sitio muy difícil.
+--
+¿Eh? ¿Vale?·
+¡Juajajajajá!↓
+Huy, ya tengo algo que esperar.· Este verano vamos, ¿eh, {N}?
+--
+
+@c864d
+<4c0e00>Bueno, sigo.· Fuimos subiendo despacio, disfrutando de la naturaleza.↓
+Pasó el primer día, pasó el segundo…·…·.· Y por fin, el tercero: el último campamento.↓
+<8a0c><8836><4a6d>Decidimos acampar en una especie de orilla cubierta de piedras más bien pequeñas.
+--
+El arroyo se había vuelto estrecho y tranquilo.· Su murmullo te quitaba el cansancio de encima.↓
+Alrededor había árboles frondosos que brillaban con el sol. Precioso.
+--
+Montamos allí las tiendas y nos preparamos para la última noche.↓
+<4a00>Como era la última, estuvimos alrededor de la hoguera con una cerveza en la mano, charlando a gusto.↓
+Entre la charla y el cansancio, nos entró un sueño muy agradable.
+--
+Nos metimos en las tiendas y a dormir.↓
+<8a1e>…·…·…·…·…·…·…·…·.(¿Qué hora será…·…·?)↓
+
+Me quedé dormido nada más entrar en la tienda.· Pero me desperté a media noche.
+--
+Y luego no había manera de volver a dormirme.·<8836><4a7b> Fuera se oía el arroyo.↓
+Si lo escucho, me dormiré…·…·.· Así que me concentré en el murmullo del agua.
+--
+¿Eh?· Se oye a alguien…·…·.· Mezclado con el agua, me pareció que se oían voces.↓
+Hay alguien, sí…·…·.· Habíamos montado dos tiendas y dormíamos separados.· Pensé que serían los de la otra tienda.
+--
+Yo dormía con uno que se llamaba Fujisawa.↓
+En la otra tienda estaban los otros tres.· Pensé que tampoco podrían dormir y habrían salido.
+--
+¿Salgo a charlar con ellos?· Eso pensé.↓
+Pero me pareció que, si me ponía a hablar, me iba a desvelar más.·<8a78> No sabía qué hacer. ¿Tú qué harías, {N}?·
+{OPC}Salir
+Asomarme
+Dormir sin más
+@c88e2
+Eso, yo también lo pensé.· Al día siguiente tocaba subir otra vez.↓
+Mejor dormir algo, pensé, así que me quedé acostado.↓
+<5c00000030><4a00><5c00000018>Pasaría una media hora.
+--
+<8836><4a7b>…·…·Yo seguía sin dormirme.· Sueño tenía, ¿eh?· Pero estaba incómodo, no sé, no había manera.↓
+Y otra vez se oían voces fuera.· Estos siguen despiertos…·…·
+--
+Qué pesados, pensé. ¿Les llamo la atención?·
+{OPC}Sí
+Que hagan lo que quieran
+@c89b1
+Eso hice yo.· Ya no son críos.· No hacía falta decirles nada.↓
+Y sin darme cuenta me quedé dormido.·<8a50><5613><7300003003><7901><d8><7300003000><5a> Dormí un rato.
+--
+<8836><4a7b>Pero me volví a despertar.↓
+Estos siguen despiertos…·…·.· Sí, fuera seguían las voces.↓
+Qué pesados…·…·, pensé.
+--
+Pero entonces caí en una cosa.·<4a00> Habíamos ido solo hombres, y se oía una voz de mujer.↓
+Entre los que hablaban parecía haber una mujer.
+--
+Al principio pensé que sería el ruido del agua.·<8a0c><8804> Pero no.· Era una voz de mujer, seguro.↓
+Y en aquel monte no podía haber nadie más que nosotros.
+--
+Entonces, lo que había fuera era…·…·↓
+Me entró un miedo… Me tapé los oídos y me metí debajo del futón.↓
+Y las voces se callaron en seco.· Y no porque me tapara los oídos, ¿eh?
+--
+Solo esas voces se callaron.· Me dio un mal rollo… Quise dormirme cuanto antes.↓
+Y entonces, {N}…··
+¡¡Empecé a oír risitas justo a mi lado!!
+--
+<be403030><7715><4a34>Yo dormía junto a la entrada de la tienda.↓
+Y me parecía que alguien estaba en la entrada, mirando y riéndose.↓
+Y también se oía la risa de una mujer.
+--
+Esos no eran los de la otra tienda. ¡Estaba seguro!↓
+
+¿Qué hago?·
+¡¡{N}!!·
+¿Tú te atreverías a mirar?·
+
+@c8be6
+{OPC}Mirar
+No mirar
+@c8bef
+Yo también me moría de curiosidad.· Así que miré.· ¡Aparté el futón de golpe!↓
+
+
+@c8c15
+<8a0c><a1005e><c0><8824><e3>“¡¡!!”··<92><8800> ¡Fue tal el impacto que creí que se me paraba el corazón!
+--
+En la ventanita de la entrada de la tienda.· ¡Se veía una cara, borrosa!··
+Y no solo una.
+--
+¡¡Había tres caras!!↓
+
+¡¿Te lo puedes creer?!·
+¡¡{N}!!··
+Dos hombres jóvenes y una mujer.↓
+Todos con sangre cayéndoles de la cabeza.· Pálidos, mirándome con rabia.
+--
+Del susto, casi se me corta la respiración.↓
+<4b00>Me dio un miedo terrible y me fui corriendo al fondo de la tienda.↓
+Pero las tiendas son estrechas, ¿no?··
+Enseguida no tuve adónde ir.
+--
+Así que volví a mirar la ventanita.↓
+<4b5e>¡Y me estaban mirando, esas caras!··
+¡Como si me siguieran!↓
+
+Sentí un escalofrío que me congeló entero.
+--
+Desperté corriendo a Fujisawa, que dormía conmigo.↓
+Y le señalé la entrada, donde estaban los fantasmas, para que mirara.↓
+Fujisawa pegó un grito y salió despedido hasta mi lado.· Y se puso a temblar como yo.
+--
+Yo no sabía qué hacer.· Solo temblaba, sin poder hacer nada.↓
+{N}, ¿tú qué harías en un caso así?·
+@c8de3
+{OPC}Rezar un sutra
+Mirar sin hacer nada
+@c8df5
+Ya veo.· Fujisawa hizo lo mismo.↓
+De repente se puso a murmurar.· Me sorprendió un poco, pero, escuchando bien, estaba rezando un sutra.
+--
+Fujisawa tenía una cara desesperada, que daba hasta miedo.↓
+Siempre decía que tenía mucha sensibilidad para lo sobrenatural y que veía fantasmas a menudo.· A lo mejor sabía qué hacer en esos casos.↓
+No quise molestarlo, así que me quedé mirando callado.
+--
+¡¿Y qué pasó?!··
+<8a78><4b00>Las caras, que nos miraban con odio, se fueron calmando poco a poco. Y al final desaparecieron con cara de felicidad.
+--
+Qué alivio.· Hasta se me saltaron las lágrimas.↓
+<8816><4c0619>Le pregunté a Fujisawa y me dijo que nunca había visto espíritus con tanto rencor.↓
+Si se asustó así Fujisawa, que veía fantasmas a menudo…
+--
+Debían de ser algo muy gordo.· Seguro que eran espíritus de gente que murió en un accidente en el barranco.↓
+No sé si es verdad.· Pero me dio esa impresión.
+--
+<d716>Y luego, como nos daba miedo dormir en aquella tienda, fuimos a la otra, les contamos lo que había pasado y nos dejaron dormir allí, aunque estábamos un poco apretados.↓
+Al final, de lo que me acordaba, no pegué ojo.
+--
+Eso me pasó.↓
+
+@c8fba
+<5a>Bueno, aquí acaba mi historia.· ¿A quién le toca?·
+{N}.
+--
+
+@c8fd6
+<d718>¿Eh? ¿No te acuerdas?··
+{N}, ¿estás bien…·…·? La cabeza…·…·↓
+Ay, no, perdona, perdona.·<d619> Vaya, no te acuerdas…·…·.· ¿Y tampoco te acuerdas de que empujaste al río a Yoshio, que estaba con nosotros?·
+@c9024
+{OPC}Eso sí me acuerdo
+No me acuerdo…·…·
+@c9034
+<5a><4c0900>¡¿Qué?! ¿En serio, {N}?·
+Me llevé un susto de muerte.↓
+De repente empujaste a Yoshio, que apenas sabía andar…·…·.· “¡Qué mala! ¡¿Hiciste eso, {N}?!”
+--
+Menos mal que lo saqué a toda prisa; si no, habría sido una desgracia.↓
+“No me acuerdo de nada…·…·”·· Ya, normal…·…·.· Porque es todo mentira…·…·↓
+<4c0617>“¡Pero qué maloooo!· ¡Tío Tetsuo, eres increíble!”
+--
+¡Juajajajajá!· Perdona, perdona.· Solo te estaba tomando el pelo.↓
+Un día te invito a un helado, perdóname.
+--
+A lo que iba: en un río me pasó esto.↓
+
+@c9127
+<d718>¿Eh?··
+Te acuerdas, ¿no?··
+Me puse de los nervios.↓
+Menos mal que lo saqué a toda prisa…·…·.· Un poco más y no llego.↓
+Lo saco y Yoshio no respiraba.
+--
+Si no le llego a hacer la respiración artificial, se muere, seguro.↓
+<5a><4c0900>“¡¿Qué?!·
+¡¿Me hiciste eso, {N}?!”·· “Ni yo sé por qué lo hice.· Cuando me di cuenta, ya te había empujado…·…·”
+--
+Mientras le hacía la respiración, te reías diciendo que nos estábamos dando un beso.↓
+“Es que no sabía qué estabas haciendo…·…·”··<4c0619> Bueno, se salvó, que es lo importante.↓
+Tengo recuerdos así de los ríos.
+--
+Lo que os voy a contar también pasó en un río.· Bueno, no en un riachuelo cualquiera como al que te llevé a ti.↓
+
+@c924a
+Aquella vez te caíste al río y menudo susto, ¿eh?· Te pusiste nerviosa y te ahogabas.↓
+Yo me tiré al momento y te saqué.· En realidad sí que sabías nadar, ¿no?··
+Ya entonces…·…·
+--
+
+@c929b
+Aquella vez te caíste al río y menudo susto, ¿eh?· Yo me tiré al momento y te saqué. Es que casi no sabías nadar.
+--
+
+@c92d7
+¡Anda, igual que yo!· Yo también salí. Si me quedaba acostado, no me iba a dormir.↓
+
+@c92ff
+<8840><dd04><4a6d><5a>Fuera soplaba una brisa fresquita.· El aire estaba frío y hasta me dio un poco de destemplanza.↓
+Como en la tienda hace bochorno, lo notaba más.
+--
+Miré a ver dónde estaban los demás.· Pero, por más que miraba, no había nadie.· Y no se oía hablar a nadie…·…·↓
+<8a0c><8843>En ese momento sopló una ráfaga de viento.
+--
+<dd01><4a40><5a>Los árboles de alrededor hicieron ruido con las hojas.· El bosque, que de día brillaba verde, de noche era negro.· Me pareció siniestro a más no poder.↓
+Me dio mal rollo y me volví a la tienda enseguida.
+--
+<8a1e><d8>…·…·…·…·…·…·…·…·.<b1361e> Ya ni sé cuántas vueltas habría dado.↓
+Después de acostarme otra vez, no había manera de dormirme.· Fuera se oía el arroyo.↓
+Y otra vez se oyeron voces.
+--
+{N}, ¿salimos otra vez?·
+{OPC}Salir
+Dormir sin más
+@c945a
+Volví a salir.·<8a0c><880e><9d3132><dd04><c801><be304020><7715><bbc02001><bdd020><506d><5502e10003><5176><cf04><52><53><5a><5168><53><bc1050><7801><bdd010><7809><9301><e8><7a><5a> Se había levantado niebla. Todo estaba blanco.↓
+Pero, mirando bien, detrás de la niebla se veían siluetas.· Pensé en unirme a ellos y me acerqué.
+--
+
+@c9506
+Pero, qué raro, me acercaba y no reaccionaban.· Normalmente, si se acerca alguien, lo notas por los pasos, ¿no?↓
+Pero ellos no se daban cuenta de nada.
+--
+Como había niebla, pensé que sería por eso y les hablé. Les pregunté qué pasaba.↓
+Y otra vez ni caso.· Así que le puse la mano en el hombro a uno para volver a hablarle.
+--
+“¡¡!!”<930c><8a0c><883b><b6><9301> Creí que se me salía el corazón por la boca.↓
+¡En cuanto alargué la mano, desaparecieron!↓
+
+¡¿Te lo puedes creer?!·
+¡¡{N}!!
+--
+¡¿Que no aparté la vista ni un segundo?!··
+¡Y desaparecieron!··
+Como fundiéndose con la niebla, de golpe.↓
+Al principio no entendía qué había pasado.· Miré alrededor.
+--
+Y no había nadie.↓
+De pronto me entró un miedo… Porque una persona normal no desaparece así, ¿no?··
+Eché a correr hacia la tienda.
+--
+<d418><bd5010><5709><da><c807><c0><9301><c802><d5><5a><e9><7a><8819>“¡¡Aaaaaaaah!!”··<92> De repente, {N}, alguien me agarró del hombro.· Por detrás, de golpe.↓
+Del susto casi me desmayo.· Y miré hacia atrás.
+--
+Y…·…·.·<884d><5f644664><cb0c><b000><515e><7703><a3> ¡Detrás de mí, {N}!··
+¡Había un hombre, lleno de sangre!↓
+
+No era ninguno de los míos.· Era un chico joven al que no había visto en mi vida.
+--
+Y no estaba solo.↓
+Detrás de él··
+<5f460064><7703><5a>¡había otro chico joven y una chica, también llenos de sangre!↓
+
+Grité tanto que casi se me rompe la garganta.↓
+Enseguida supe que eran fantasmas.
+--
+Porque se les transparentaba un poco el cuerpo.↓
+Los fantasmas venían hacia mí sin apartar los ojos de los míos.· Sin expresión, despacito, despacito.↓
+Quise salir corriendo.
+--
+Pero no podía correr.· Las ganas iban por delante, pero el cuerpo no me respondía.↓
+¿Se me habían aflojado las piernas?·
+A lo mejor sí, a lo mejor no.↓
+Pero las piernas no me hacían caso, como si no fueran mías.
+--
+Los fantasmas se acercaban cada vez más.· Ya los tenía delante.↓
+¡No! ¡¡Me van a coger!!··
+<8a1e><d9>…·…·Y ahí me desmayé.·<880e><cf44><be304020><7715><d0><5168><53><5a><515f><53><bc1070><7801><9301><e9><7a><5a> Cuando volví en mí, Fujisawa me tenía en brazos.
+--
+Todavía era de noche y seguía la niebla.· No parecía haber pasado mucho tiempo.↓
+Miré alrededor de golpe.· Pero los fantasmas no estaban por ninguna parte.
+--
+Fujisawa me preguntó qué me había pasado.↓
+Le conté lo que acababa de vivir, tal cual.· Pensando que no me creería.· Y Fujisawa me dijo una cosa.
+--
+{N}, ¿qué crees que me dijo?·
+{OPC}«Lo sabía»
+«Yo también los vi»
+@c9938
+¡Eso es!··
+Fujisawa suspiró y dijo flojito: «Lo sabía».↓
+Y me preguntó si no eran los espíritus de dos chicos jóvenes y una chica.↓
+Me quedé pasmado.· Le pregunté cómo lo sabía.
+--
+Y Fujisawa me salió con esto:· “Yamazaki, usted sabe que tengo mucha sensibilidad, ¿no?· Pues lo noté nada más llegar”·· Eso dijo.
+--
+
+@c99c2
+Le pregunté por qué no me lo había dicho antes.↓
+Y me dijo que no quería asustarme.↓
+De momento, volvimos a la tienda.
+--
+Después de oír eso, me dio miedo quedarme fuera.· Aunque volver a la tienda tampoco arreglaba nada.↓
+<a17b00><c0><e2>Volví a la tienda, me metí en el futón y quise dormirme cuanto antes.
+--
+Pensé que, si me dormía y se hacía de día, ya no daría miedo.· Fujisawa me dijo que lo despertara si pasaba algo y se acostó.↓
+Cerré los ojos con fuerza, rezando para que no pasara nada más.
+--
+<8a1e><d330><d8><d5>
+@c9a9e
+<b12b96>Al rato…·…·.· Me despertó un ruido como de lluvia.↓
+
+@c9abd
+Si hacía nada el tiempo era buenísimo.· Pero sonaba como si cayeran gotas enormes contra la tienda, como en un tifón.
+--
+¡Y entonces me invadió una sensación rarísima!··
+¡Como si me levantaran en el aire!
+--
+Abrí los ojos y me quedé de piedra.·<b7806000><be403020><7715><cbc0><af07><4d33><5a> ¡Estaba fuera de la tienda!↓
+
+¡Y encima flotando en el aire, mirando desde arriba la tienda donde dormía!··
+¿Eso es un viaje astral o qué?↓
+
+Miré alrededor de la tienda y casi se me para el corazón.
+--
+¡El arroyo, que corría tan tranquilo, con la lluvia estaba a punto de desbordarse!↓
+
+¡Los demás están en peligro!··
+Quise ir a la tienda corriendo.↓
+¡Pero solo podía mirar desde arriba, sin hacer nada!
+--
+El agua subía y subía…·…·.· ¡No! ¡Se los va a llevar!··
+Y por mucho que lo pensara, no podía hacer nada.↓
+En la tienda dormían Fujisawa y los demás.· Si se los llevaba el agua, se acabó.
+--
+¡¿No se dan cuenta?!··
+Grité con todas mis fuerzas para avisarlos.↓
+¡Pero la lluvia ahogaba mi voz!··
+¡¿Qué hago?!↓
+
+¡Al final, el agua llegó a la tienda!
+--
+“¡Ah!”·· ¡Y al final se llevó la tienda!↓
+
+“¡¡Fujisawaaaaaa!!”··<8a1e><d8><c0><932d>
+@c9cce
+<4a7b>Cuando me di cuenta, estaba dentro de la tienda.· Empapado de sudor de la cabeza a los pies.
+--
+“Un sueño…·…·”·· Había soñado que la crecida se llevaba la tienda…·…·.· Miré al lado y Fujisawa respiraba flojito, dormido.
+--
+¿Por qué habría tenido aquel sueño?↓
+Todavía no era de día.· Quise dormir un poco más y me metí otra vez en el futón.↓
+Fue entonces.·<885f> ¡Con unos golpes, la tienda empezó a moverse!
+--
+Como si alguien estuviera golpeando la tienda…·…·.· ¡Así!↓
+
+“¡¿Q-qué pasa?!”·· Me incorporé de un salto.· ¡Miré la pared de la tienda y se ondulaba toda!
+--
+Como si se retorcieran decenas de serpientes.↓
+Las partes hundidas tenían forma de mano.· ¡Como si decenas de personas golpearan la tienda!↓
+
+Me puse de los nervios.· No sabía qué hacer.
+--
+¿Por qué me pasa esto a mí?· ¡¿Qué he hecho?!··
+¡¡Si no he hecho nada!!↓
+
+Solo temblaba.· Lo único que podía hacer era soltar gemidos y encogerme.
+--
+Pero así la cosa no iba a cambiar.· ¿Y qué crees que hice?·
+{OPC}Despertar a Fujisawa
+Salir de la tienda
+@c9e91
+Eso.· Intenté despertar a Fujisawa.·
+@c9ea1
+<d8>Me había dicho que lo despertara si pasaba algo.↓
+“¡Fujisawa! ¡Fujisawa!”·· Lo zarandeé con fuerza.
+--
+¡Pero no se despertaba!··
+Por mucho que lo sacudiera, nada.↓
+¡Y mientras, los golpes contra la tienda eran cada vez más fuertes!
+--
+¡Parecía que la tienda se iba a caer!··
+Ya no podía más.· Salí de la tienda.
+--
+<8a0c>“¡Uaaah!”·· En cuanto salí, grité.↓
+Y me metí otra vez en la tienda.·<8811>
+@c9f68
+¡Fuera volaban un montón de fuegos fatuos!↓
+
+¡Bolas de fuego con una luz azulada, tantas que no se podían contar!
+--
+Flotaban de un lado a otro, como riéndose de mí.↓
+<d418><5709><a17b00><b4><5a><d5><e2>Respiré hondo para calmarme, que con el miedo jadeaba.↓
+Cuando me di cuenta, los golpes habían parado y en la tienda había un silencio absoluto.
+--
+{N}.· ¿Tú has visto alguna vez un fuego fatuo?·
+{OPC}Sí
+No
+@ca022
+¿No?··
+Bueno, no se ven todos los días.↓
+Yo tampoco había visto ninguno hasta entonces.
+--
+
+@ca054
+Los que yo vi eran como una pelota de béisbol.· Y ardían con una luz
+azulada.↓
+Su luz era más fuerte de lo que esperaba.· Lo iluminaba todo como si fuera de día.
+--
+<d418><5709><a17b00><b4><5a><d5><e2>
+@ca0bf
+La luz de los fuegos fatuos entraba en la tienda.· Mirando dentro, parecía de día.↓
+Me daba un mal rollo… Quise despertar a Fujisawa otra vez.
+--
+¡Y en ese momento!··
+¡¡Noté a alguien fuera de la tienda!!↓
+
+Miré alrededor y en la tienda…·…·.·<8a0c><883b><bbc02001><bdd020><cac3><5502e10003><4e76><5a><ca03> ¡¡En la tienda se veían siluetas de personas!!··
+<7a>Y no solo una.
+--
+Una…·…· dos…·…· tres.· O más.↓
+<885f>¡Las siluetas corrían alrededor de la tienda dándole golpes!
+--
+“¡Fujisawa! ¡Fujisawa, despierta!”·· ¡Lo sacudí con todas mis fuerzas!··
+¡Y ni así se despertaba!↓
+
+Me puse a rezar un sutra con desesperación.· Aunque no me sé ninguno.
+--
+Repetía una y otra vez cualquier cosa que me sonara.· A la desesperada.↓
+Y entonces, {N}.· ¿Qué crees que pasó?·
+{OPC}Se salvó
+Los espíritus se enfadaron
+@ca226
+Eso esperaba yo.· Pero mi sutra a medias no servía de nada.↓
+Ya no sabía qué hacer.·<cac3><7901><7902><7a><b6><9403><9404><ca03><be502030><7715><4d38> Los golpes eran cada vez más fuertes; creía que me volvía loco.
+--
+Aunque pensara que no servía, era lo único que podía hacer, ¿no?↓
+
+Así que seguí rezando.· Más alto que los golpes contra la tienda.↓
+Me pareció que la luz de fuera se suavizaba un poco.
+--
+¿Estaría funcionando el sutra?· ¡Y cuando me relajé un poco!··
+Mezclada con mi voz…·…·.· ¡Por detrás…·…· se oía otra voz!↓
+
+Como si hiciera coro con mi sutra…·…·
+--
+¡Se oía un sutra!··
+¡Y aunque yo parara, el sutra seguía sonando!↓
+
+¡Me daba miedo hasta mirar hacia atrás!··
+¡Me entiendes!··
+¡Di! ¿Tú te atreverías a mirar atrás?·
+{OPC}Sí
+No
+@ca392
+¿Verdad?··
+Yo no fui capaz de mirar atrás. Temblaba como una hoja.↓
+
+@ca3b3
+Metí la cabeza en el futón, me tapé los oídos con fuerza.· Temblaba y lloraba.
+--
+<8a0c><d8><c0>¿Y qué pasó?· Los golpes se fueron calmando poco a poco.· Hasta que dejó de oírse nada.
+--
+El sutra tampoco se oía ya.↓
+Saqué la cabeza del futón despacio.·<4a7b> La luz de los fuegos fatuos había desaparecido.· La tienda estaba a oscuras.
+--
+<883e><4b5f>“Yamazaki”·· Pegué un bote. De repente Fujisawa me habla.↓
+Y antes, por mucho que lo sacudiera, no se despertaba.· Luego me contó lo de la voz de detrás.
+--
+Era Fujisawa rezando un sutra.↓
+Se despertó con mi voz.· Bueno, más bien, se le pasó la parálisis del sueño.↓
+Normal que no se despertara por mucho que lo sacudiera.
+--
+Seguro que se le pasó porque recé.· Gracias a eso me salvé.↓
+<da>Estuvimos un rato atentos.· No parecía que los espíritus fueran a volver.· Pero por si acaso,
+--
+Fujisawa purificó la tienda.· Bueno, solo echó en la entrada la sal que llevábamos para comer.↓
+Pero algo haría, porque no pasó nada más hasta la mañana.· Eso sí, yo, del miedo, no pegué ojo.
+--
+<8a0c><8816><4c0616>Al volver a casa le conté a Fujisawa el sueño de la tienda arrastrada.↓
+Y me dijo que seguramente aquellos espíritus querían enseñarme cómo murieron.
+--
+Seguro que murieron allí, arrastrados por una crecida del río.↓
+Se golpearían contra las rocas. Por eso salían llenos de sangre…·…· Y como acampamos justo en el mismo sitio, aparecieron.· Eso me pasó.
+--
+Pensándolo ahora, si el río hubiera crecido estando acampados allí, no habríamos tenido adónde escapar.↓
+Desde entonces, cuando acampo, me fijo en eso al elegir el sitio.· Bueno, es lo normal.↓
+Eso me pasó.
+--
+<d718><5a>¿Qué te ha parecido?·
+{N}.· ¿Te ha dado miedo?↓
+
+Yo lo dejo aquí.· Todavía queda mucha gente sin contar.↓
+Bueno, ¿quién va ahora?·
+{N}.
+--
+
+@ca6ef
+Yo también me asomé con cuidado.· Pero estaba oscuro y desde dentro no se veía nada.↓
+Así que decidí salir.
+--
+
+@ca71e
+<d716>¡¿Qué?!·
+¿No te parece divertido?↓
+
+Pero ¿cómo puede ser…·…·?· {N}, ¡piénsalo bien!··
+¿No te hierve la sangre?↓
+
+Algo así que te borbotea aquí, en el fondo del pecho, ¿no?
+--
+¿No lo notas?··
+Venga, {N}.· Lo notas, ¿a que sí?↓
+
+<d619>…·…·¿Solo me pasa a mí…·…·?· No puede ser.↓
+¡Si a mí me parece divertido, a los demás también tiene que parecérselo!
+--
+<d716><5a>¡Ah, ya lo sé!··
+{N}, eres un caso especial.↓
+¡Por eso no te parece divertido!··
+Claro, claro, ahora lo entiendo.↓
+Pobrecita, {N}.· Es como si te faltara la mitad de la gracia de la vida.· Pobrecita…·…·
+--
+…·…·El tío Tetsuo cree que los demás sienten lo mismo que él…·…·↓
+Bueno, da igual.· Mejor no hacerle caso.· Diga lo que diga, no hay manera.
+--
+
+@ca830
+¡Eso es!· Fujisawa también los había visto.↓
+Mientras bebíamos cerveza y armábamos jaleo, Fujisawa miró hacia el río.· Y entonces,
+--
+encima del río había tres personas de pie, mirándonos.↓
+Si estaban de pie encima del río, desde luego no eran personas.
+--
+
+@ca89f
+¡Eso es!··
+Salí de la tienda.· No podía más.↓
+Y entonces.·<8a0c><dd04><b009><d418><a16d68><c801><be304018><7715><e8><e4><5a> ¡Fuera no había nadie!
+--
+Pensé que a lo mejor eran los míos intentando despertarnos.↓
+No quería pensar que fueran los fantasmas de antes.
+--
+Pero fuera había un silencio absoluto.· Como si lo de antes no hubiera pasado.
+--
+Me daba miedo volver a la tienda.· Podía volver a pasarme lo mismo.· {N}, ¿tú qué harías?·
+{OPC}Volver a la tienda
+Quedarme fuera
+@ca970
+Yo tampoco quería volver a la tienda.↓
+Pero fuera también daba miedo…·…·.· Dentro dormía Fujisawa. Mejor que estar solo, pensé.
+--
+Así que volví a entrar.↓
+Entré con miedo.·<5709><a17b00><5a><d5><c807><c0><9301><c802><e9><e2> En la tienda solo se oía la respiración tranquila de Fujisawa.↓
+Me metí rápido en el futón para dormirme.
+--
+Pero, como pensaba, no había manera.↓
+A mi lado se oía a Fujisawa respirar a gusto.·(Ojalá pudiera dormirme así de bien…·…·)··
+Eso pensaba debajo del futón.
+--
+Al cabo de un rato.· Me di cuenta de algo raro.↓
+Se oía respirar a dos personas.· Una era Fujisawa.· Pero se oía otra. A mi lado.
+--
+<8804><9f36><be402018><7715><e2>En aquella tienda solo dormíamos Fujisawa y yo, ¿no?··
+Y se oía.↓
+Pensé que sería mi propia respiración. Y contuve el aliento.↓
+¡Y aun así…·…· aun así se oía!··
+¡Esa respiración!
+--
+Entonces, ¿quién era?· Pensé en no hacer caso y dormirme.· Pero da que pensar, ¿no?
+--
+Me moría de curiosidad y miré.· A mi lado.↓
+Y entre Fujisawa y yo…·…·.· {N}.· ¿Qué crees que vi?·
+{OPC}Un fantasma
+A un desconocido
+@cab62
+¿Un fantasma?··
+Sí, puede ser.↓
+<8a1e><9f7b><c0><e2>¡A mi lado no había nadie!··
+Solo Fujisawa.↓
+(Entonces, esa respiración…·…·)
+--
+Quise despertar a Fujisawa.· Lo siento por él, pero quería que se quedara despierto hasta la mañana, charlando.↓
+Y…·…·.·<8834> Al ir a despertarlo, me di cuenta de algo.· Creí que se me salía el corazón.
+--
+El suelo entre Fujisawa y yo estaba mojado…·…·↓
+¡Y allí no había nada con agua!↓
+
+¡Es más, en la tienda no había nada con agua!· ¡Y el suelo estaba mojado!
+--
+Desperté a Fujisawa corriendo.· Y se lo conté.·<4b5f> Y Fujisawa dijo:· “Esta tienda tiene algo raro.· Mejor nos vamos a la otra…·…·”
+--
+Me pareció perfecto. En la otra tienda no parecía pasar nada.↓
+Así que nos fuimos a la otra.·<da> Estábamos apretados, eso sí, pero mucho más a gusto que en la nuestra.· Dormí de maravilla.
+--
+
+@cacd6
+<8a1e>A la mañana siguiente supe por qué me había pasado aquello.↓
+<880e><4a6d>Estábamos recogiendo la tienda donde dormimos al principio.· Al quitar la lona del suelo, encontramos algo raro.↓
+En el suelo había enterrado algo como un trapo.
+--
+Al montar la tienda no lo vimos.· Me picó la curiosidad y decidí desenterrarlo.↓
+Mientras cavaba, me di cuenta.· Era una cazadora.
+--
+Me dio un pálpito y cavé a toda prisa.· Y lo que me temía.↓
+<4a29>Junto a la cazadora había un esqueleto enterrado.↓
+Yo no sabía si era de hombre o de mujer; luego supe que era de un chico joven.
+--
+Lo dejamos tal cual y bajamos corriendo a avisar a la policía.↓
+En aquella orilla encontraron dos cuerpos más.· El de un hombre y el de una mujer.· …·…·Igual que los fantasmas que vi.
+--
+Seguro que eran los fantasmas de esos muertos.· Eso me pasó.↓
+La policía decía que habrían muerto en algún accidente acampando allí.
+--
+
+@cae61
+<8a0c><8816><4c0616>Yo sé por qué murieron.↓
+Por lo que soñé.· La crecida se llevó la tienda y murieron.↓
+No sé por qué tuve aquel sueño.
+--
+Se golpearían contra las rocas al arrastrarlos el agua. Por eso estaban llenos de sangre…·…·
+--
+<d718>Y, {N}.· Los cuerpos que encontramos estaban enterrados justo debajo de donde yo dormía.↓
+Por eso me pasaría todo aquello.
+--
+Igual es casualidad.· Esa es la historia.· ¿Qué? ¿Te ha dado miedo?↓
+
+
+@caf26
+<d616><5a>Pues aquí acaba mi historia.· ¿A quién le toca?·
+·{N}.
+--
+
+@caf47
+Anda, {N}, así que tú también has visto uno.↓
+Entonces ya sabes.· Los fuegos fatuos brillan más de lo que parece, ¿verdad?··
+Con esa luz, lo iluminaban todo como si fuera de día.
+--
+
+@caf8a
+¡Eso es!··
+¡¡Los espíritus se enfadaron!!↓
+
+Mi sutra a medias no servía de nada.· Es más, fue peor el remedio que la enfermedad.· ¡Los golpes se volvieron todavía más fuertes!
+--
+Creía que me volvía loco.· Bueno, a lo mejor aquella vez me volví loco de verdad.↓
+¡Para defenderme de los que golpeaban la tienda, me puse a golpearla yo desde dentro!··
+Bueno, más que golpear, me puse a dar golpes a lo loco.
+--
+Si me hubierais visto, habríais pensado que estaba chiflado.· Así de fuerte me revolví.↓
+<8a0c><cac3><7901><7902><7a><b6><9403><9404><ca03>Y, claro, la tienda se vino abajo.· Me quedé debajo de la lona.
+--
+Imagínate el miedo que pasé…·…·.· ¿Te lo imaginas, {N}?↓
+<890e>Quieres ver lo que hay alrededor y no ves nada.↓
+¡Los fantasmas están fuera!··
+¡Y no sé qué me van a hacer!
+--
+¡¡Y no puedo mirar!!↓
+
+Salí de debajo de la tienda como pude.· Y fuera…·…·.·<8b08><8824><4b5e> “¡¡!!”·· ¡Los fantasmas llenos de sangre me miraban desde arriba!
+--
+<4c0616>Cuando volví en mí, los compañeros me estaban curando.↓
+Me había desmayado.· ¿Te parece patético?··
+Te lo parece, ¿no?··
+Lo estás pensando, ¿verdad?
+--
+<d718><5a>¡Di, {N}!··
+Lo estás pensando, ¿no?··
+¡¿Lo estás pensando?!··
+¡¡Lo estás pensandoooooo!!·
+<884d><4c2b00>“¡¡Aaaaah!!”·· “¡Para, Tetsuo!”··<d8> ¡El tío Tetsuo me agarró del cuello de repente!
+--
+Por suerte, la tía Kazuko y Yasuaki lo sujetaron y me salvé.↓
+<8a1e><4a06><8803>Luego el tío Tetsuo se desmayó…·…·.· La tía Masami lo está cuidando con todo su empeño.↓
+(¿Qué le habrá pasado al tío Tetsuo…·…·?)
+--
+Los ojos del tío Tetsuo en ese momento…·…·.· Como si algo lo hubiera poseído…·…·.· Eso parecía.↓
+<4b16>“Uuuh…·…·”·· Ah, parece que el tío Tetsuo se despierta.
+--
+“¿Estás bien,·
+tío Tetsuo…·…·?”·· “{N}…·…·.· ¿Qué me ha pasado…·…·?”·· No se acuerda de lo de antes.↓
+Yasuaki le cuenta por encima lo que ha pasado.
+--
+“Vaya, ¿hice eso…·…·?·· Lo siento mucho.· {N}.··<d719><5a> Es que a veces me pasa.· Esto.↓
+Estoy con gente y de repente se me va la cabeza…·…·.·· Y cuando me doy cuenta, estoy en mi cuarto.· El otro día, cuando quedé con Kazuhiro…·…·”
+--
+Y el tío Tetsuo se queda callado.↓
+<4c0900>“Por cierto, Kazuhiro tarda mucho.· ¿No nos habrá dejado plantados?”·· Al salir el nombre del tío Kazuhiro, Yukari lo dice.
+--
+“Huy, es verdad, todavía no ha llegado”·· “Sí, tarda…·…·”↓
+“Ahora lo que importa es Tetsuo”·· Cómo se nota que la tía Masami es enfermera.↓
+Le preocupa más el enfermo que tiene delante que el que no está.
+--
+“¿Se encuentra bien?·
+Tetsuo…·…·.↓
+Cualquiera se daría cuenta de que no está usted bien.·· ¿No sería mejor que se tumbara un poco…·…·?”
+--
+“No, estoy bien.· Perdonad el susto.·· Sentado y calladito estoy bien.· Venga, sigamos”·· El tío Tetsuo está blanco como el papel…·…·.· ¿De verdad estará bien?
+--
+Todos me miran.· De momento, seguimos.· A ver, ahora…·…·
+--
+
+@cb40e
+¡Anda!··
+{N}, eres más valiente de lo que pensaba.· Yo no sería capaz.↓
+Yo no fui capaz de mirar atrás. Temblaba como una hoja.↓
+
+@cb449
+Vaya, tú también harías eso.· Yo también lo pensé.↓
+<8843><5709><dd01><a14000><c807><c0><9301><c802><e9><e2><5a><d5>Pero cada vez que soplaba el viento, los árboles crujían al rozarse.· Y sonaba como voces.
+--
+Da mal rollo, ¿no?··
+Aunque sepas que son imaginaciones.↓
+Después de lo que había pasado.· Me moría de miedo.↓
+Dentro estaba Fujisawa durmiendo.· Eso ya da ánimos, ¿no?
+--
+Así que volví a la tienda.↓
+Entré con miedo.·<8a0c><d8> En la tienda solo se oía la respiración tranquila de Fujisawa.↓
+Me metí rápido en el futón para dormirme.
+--
+¡Y entonces!··
+<885f>¡Otra vez alguien golpeaba la tienda!··
+Pam, pam.↓
+Me dio miedo.· Quise despertar a Fujisawa.
+--
+
+@cb567
+¡No era eso!··
+¡No había nadie!↓
+
+<9f7b><c0><e2>¡Es más, Fujisawa tampoco estaba!··
+¡Quise despertarlo, pero no lo veía por ningún lado!↓
+
+¿Adónde habría ido…·…·?
+--
+La tienda tenía una sola entrada.· Yo estaba despierto junto a la entrada.· No noté que saliera nadie.↓
+Y cuando salí yo, no me separé de la entrada, y fue solo un momento.
+--
+<d8>¿Cuándo pudo salir?··
+¡No le dio tiempo!··
+¡Y Fujisawa no estaba!··
+{N}, ¿tú qué harías?·
+{OPC}Buscar fuera
+Avisar a la otra tienda
+Dormir sin más
+@cb647
+Claro.· Fui corriendo a la otra tienda.↓
+Me daba miedo salir, pero más miedo me daba quedarme solo en la tienda.· Así que me metí en la otra.
+--
+
+@cb686
+<8a0c><4d7b>“¡Eh, que pasa algo!”··
+@cb698
+“¿Qué? ¿Qué pasa…·…·?”·· Allí dormían tres felices que no sabían nada.↓
+“¡¿Cómo que qué pasa?!·
+¡Que pasa algo!·
+¡¡Fujisawa no está!!”·· “¡¿Qué?!”
+--
+Los de esa tienda quisieron salir enseguida a buscar a Fujisawa.↓
+Los paré al momento.· Y les conté lo de los fantasmas.
+--
+Así, de repente.· ¿Crees que se lo creyeron?·
+Lo que les conté.{OPC}Se lo creyeron
+No se lo creyeron
+@cb735
+Eso.· No me creyeron.· Que cómo iba a ser eso.↓
+Ninguno creía en fantasmas ni en nada de eso.
+--
+No se lo iban a creer.· Pero uno sí me creyó.· Uno que se llamaba Kawamura.↓
+También él había notado algo raro.↓
+Los dos que no me creyeron dijeron que iban a buscar a Fujisawa y se fueron.
+--
+Kawamura y yo nos quedamos en la tienda.· A mí me daba miedo salir, y Kawamura dijo que le daba mal rollo y que se quedaba conmigo.↓
+<8803><d8>Los dos nos quedamos sin hablar, envueltos en el futón, esperando a que volvieran.
+--
+…·…·…·…·…·…·…·…·.Una hora desde que salieron a buscarlo.↓
+Por suerte, no se nos apareció nada.· Pero, a cambio, los que salieron tampoco volvían.
+--
+Es demasiado, ¿no?·
+Aquella orilla era pequeña.· Buscar no podía llevar una hora.· Nos pareció raro.
+--
+Pensamos en ir a buscarlos.· Pero nos daba miedo separarnos de la tienda.· A Kawamura también.↓
+Así que esperamos un poco más.· Luego me arrepentí…·…·
+--
+Esperándolos, nos quedamos dormidos sin darnos cuenta.↓
+<4a7b>Cuando me desperté, el sol ya estaba alto.·(Qué raro…·…·)·
+Eso pensé.· Los demás no habían vuelto.
+--
+“¡Eh, Kawamura! ¡Despierta!”·· Desperté a Kawamura corriendo.↓
+Se lo expliqué, que estaba medio dormido, y fuimos a buscarlos.·<dd04><4a6d><5a> Pero no estaban en ninguna parte.
+--
+Claro que miré en la tienda donde dormí al principio.· Allí tampoco había nadie.↓
+<4a3b>Si se habían metido en el bosque, no había nada que hacer.· Encontrar a alguien en el bosque es casi imposible.↓
+Pensé que a lo mejor habían bajado por el barranco.
+--
+Pero ¿bajar el barranco en plena noche, con niebla y sin ver nada?· Eso es un suicidio.· No habrían bajado.↓
+Buscamos hasta el último momento, pero no los encontramos.
+--
+Así que, sin más remedio, nos volvimos sin ellos.↓
+<8a0c><d8>Al bajar, avisamos a la policía, claro.· Para que buscaran por toda la zona. Y los encontraron.· Ya sin vida.
+--
+<883e>Los encontraron en el bosque, un poco más abajo de donde acampamos.↓
+Cuando nos lo dijeron, no nos lo podíamos creer.· No te haces a la idea de que alguien que estaba contigo hace nada esté muerto.
+--
+Le pregunté a la policía cómo habían muerto.· Pusieron cara de apuro y me lo dijeron bajito.↓
+Al oírlo, me quedé helado.· Habían muerto de una forma que no tenía explicación.
+--
+<4a29>¡Estaban en el bosque y habían muerto ahogados!··
+¡¿En el bosque?!↓
+
+Es raro, ¿no? ¡No tiene sentido!··
+Y no solo eso.↓
+Junto a sus cuerpos encontraron tres esqueletos.
+--
+Llevaban muertos más o menos un año.↓
+Eran de dos hombres y una mujer.· …·…·Igual que los fantasmas que vi.· Entonces, los fantasmas eran de esos esqueletos…·…·
+--
+A lo mejor fueron los fantasmas los que los mataron.↓
+Si no, no hay forma de explicar que aparecieran ahogados en el bosque…·…·↓
+Eso me pasó.
+--
+<8a1e><8816><4c0618>{N}. ¿Tú has visto alguna vez a un ahogado?··
+A mí me los enseñaron entonces, para identificarlos.· Eso no se debería ver.↓
+Solo de acordarme se me revuelve el estómago.
+--
+¿Para qué te enseñan eso? Si no hay forma de saber quién es.↓
+¿Será por el trámite?··
+Ya podrían ahorrárselo.↓
+Bueno, aquí acaba mi historia.· ¿Quién va ahora?
+--
+
+@cbc95
+<d617><5a>{N}, que no se te quiten las ganas de remontar barrancos por esta historia, ¿eh?↓
+Hay que dormir fuera, pero tranquila.· No iremos a sitios donde pase eso.↓
+Aunque eso no lo sabes hasta que vas.
+--
+¡Juajajajajá!· Y, {N}.· Tú dormirás sola en otra tienda.· Que eres una chica.· ¡Huy, qué ganas, {N}!·
+¡Juajajajajá!
+--
+
+@cbd27
+Yo también quise buscar fuera.· Había niebla y daba muy mal rollo.↓
+Me dio miedo y quise volver enseguida a la tienda.↓
+Pero volver a la mía me daba mala espina.
+--
+Así que me fui a la otra.·
+@cbd7e
+¡Anda! {N}, eres más valiente de lo que parece.· Yo no sería capaz.↓
+Yo fui a la otra tienda a avisar a los demás.
+--
+
+@cbdb5
+Pensaba que, contándolo así de repente, no me iban a creer.↓
+Pero me escucharon muy en serio.· Y dijeron que a lo mejor lo de Fujisawa también era cosa de los espíritus.
+--
+Yo también lo pensaba.·<d8> Pero había uno que se empeñaba en que no.↓
+Ese nunca se había creído nada de fantasmas ni de esas cosas.· Por mucho que le dijera, no me creía.
+--
+Dijo que iba a buscar a Fujisawa aunque fuera solo.· Y quiso salir de la tienda.↓
+Intenté pararlo como pude.· Pero dijo que estaba preocupado por Fujisawa, se soltó y se fue a buscarlo.
+--
+En la tienda quedamos tres, yo incluido.·<8803><4a7b> Nos quedamos callados, envueltos en el futón, esperando a que volviera.↓
+Pero no volvía.· Nos fuimos poniendo nerviosos.
+--
+Uno dijo que fuéramos a buscar a los que faltaban.↓
+Yo notaba que buscarlos no serviría de nada.· No sé por qué.↓
+<d8>Me daba la sensación de que los dos que faltaban ya no estaban vivos.
+--
+Si íbamos a buscarlos, solo habría más víctimas.· Eso pensé, y quise pararlo como fuera.↓
+Pero no me hizo caso.· Pensándolo ahora, a lo mejor los espíritus los estaban llamando.
+--
+Y, como me temía, ese tampoco volvió.·<4a7b> En la tienda quedábamos solo dos.↓
+La linterna que colgaba del techo se balanceaba despacio.· Mirándola, no me lo creía.
+--
+Hacía nada no cabíamos todos en la tienda.· Dije que fuera era peligroso y que no saliéramos por nada del mundo.↓
+Y aun así el que quedaba, Kawamura, también dijo que iba a buscarlos.
+--
+Intenté pararlo.· Pero Kawamura tampoco me hacía caso. Se empeñaba en ir.↓
+Así que esta vez fui con él.· Dejarlo ir solo era peligroso y, sobre todo, me daba miedo quedarme solo.
+--
+<8a1e><d418><b009><dd04><a16d68><c801><be304020><7715><e8><e4><5a>Fuera seguía una niebla muy espesa.· Bueno, a lo mejor más que antes. Esa impresión me daba.↓
+Primero miramos dentro de la tienda donde dormí al principio.
+--
+Igual estaban todos en esa.·<5709><a17b00><d5><e9><c807><c0><9301><c802><e2> Pero no.· En la tienda había un silencio que daba mal rollo.↓
+Entonces, ¿dónde buscamos ahora…·…·?
+--
+<8834><b009><d418><dd04><a16d68><c801><be304020><7715><e8><e4><5a>En ese momento.· “¡Allí!”·· Kawamura había visto algo.↓
+Miré hacia donde señalaba.· Y se veía, más o menos, a alguien tirado en el río.
+--
+¡Pensé que se había ahogado y se me heló la sangre!··
+¡Si hubiéramos venido antes, a lo mejor se habría salvado!↓
+
+Corrimos al río.· Kawamura y yo, desde la orilla, intentábamos ver quién era el que estaba tirado en el agua.
+--
+Pero con la niebla no se sabía quién era.· Kawamura se metió en el río con cuidado.↓
+Iba a decirle que tuviera cuidado cuando resbaló y se cayó al agua.
+--
+<5709><a13800><d5><c807><c0><9301><c802><e9><be502030><7715><e2>“¡Kawamura!”·· Fui corriendo y le tendí la mano.↓
+¡En ese momento!··
+¡Vi a alguien junto a los pies de Kawamura!↓
+
+¡Me pareció que le tiraba de los pies y lo arrastraba al fondo!
+--
+Le agarré la mano con fuerza y tiré para sacarlo.· Pero algo lo arrastraba con una fuerza increíble.↓
+“¡Glub…·…·, buaaah!”·· Kawamura luchaba desesperado por respirar.
+--
+¡Así, me iba a arrastrar a mí también!··
+Y en ese momento.· ¡¡Se me resbaló la mano y lo solté!!↓
+
+“¡¡Kawamuraaaaaa!!”·· Cuando grité, Kawamura ya había desaparecido bajo el agua…·…·
+--
+<8a0c><8836><b009><d418><dd04><a16d68><c0><c801><be304020><7715><e8><e4><5a>Aparte del murmullo del río, no se oía nada. Me quedé un rato pasmado, mirando el agua.· ¿Se habrían llevado así a los demás…·…·?↓
+Y entonces me acordé de la cosa que se había agarrado a Kawamura.
+--
+Me entró un miedo terrible. Volví corriendo a la tienda.↓
+A la de Kawamura y los demás, claro.↓
+<5709><8a0c><a17b00><e9><c807><c0><9301><c802><d330><e2><d5><5a>A la mañana siguiente.· Me desperté hecho polvo.
+--
+Ojalá fuera un sueño…·…·.· Pero en la tienda había un silencio que me decía que lo de anoche había pasado de verdad.↓
+<8836><4a6d>Miré el río con miedo.· Pero corría tranquilo, como si no hubiera pasado nada.
+--
+No me quedó otra que bajar solo.· Avisé a la policía para que los buscaran, claro.↓
+Pero sus cuerpos no aparecieron nunca…·…·.·<8a0c><8816><4c0616> Eso me pasó, {N}.
+--
+Lo que arrastraba a Kawamura y a los demás.·<d719> ¿Qué sería?↓
+Todavía a veces sueño con eso.· Que en el agua algo me agarra de los pies.↓
+Y veo la cara del que me tira de los pies.
+--
+Los que tiran de mí son los compañeros que fueron conmigo…·…·.· ¿Me estarán llamando?↓
+<d616><5a>
+@cc54e
+Desde entonces no he vuelto a remontar un barranco.· Me han invitado muchas veces.
+--
+Me da mala espina y no pienso ir nunca.·
+@cc583
+Esa es la historia.· Bueno, aquí lo dejo.· ¿Quién va ahora?
+--
+
+@cc59e
+Yo también quise no hacer caso de esa voz y no mirar.· Pero da miedo, ¿no?↓
+
+No saber qué había allí no había quien lo aguantara.· Lo entiendes, ¿verdad?
+--
+Así que me atreví a mirar.· Aparté el futón de golpe y miré.↓
+
+@cc5fa
+A Fujisawa le pasó igual.· También temblaba y lloraba.↓
+Yo me puse a rezar un sutra.· Como no me lo sé, lo que me salió.↓
+<d330><d9><d5>Pero algo hizo, porque los espíritus de la ventanita desaparecieron poco a poco.
+--
+Pero podían volver en cualquier momento, ¿no?··
+Así que salimos corriendo de la tienda, nos metimos en la otra y nos dejaron dormir allí.↓
+Pero con solo acordarme temblaba. Al final no pegué ojo hasta la mañana.
+--
+<8a0c><4c0616>Eso me pasó.· Pero, {N}.· La historia sigue.· Tiene que ver con aquellos espíritus.
+--
+
+@cc6df
+Era el piso donde vivía entonces.· ¡En la ventana se apareció el fantasma de aquella vez!↓
+
+<d8><890e><d418><b009><d0><515e><a3><5a><d718><d430>¡¡Las mismas caras empezaron a verse por la noche en la ventana de mi cuarto!!··
+Me dio un miedo…
+--
+Me mudé enseguida a otro piso.· ¡Pero allí también se aparecía aquel fantasma!↓
+
+Me mudé muchas veces y no sirvió de nada.· El fantasma me seguía.
+--
+Si iba a dormir a casa de un amigo, también me seguían.· Ya me he acostumbrado, eso sí.↓
+Pero hasta acostumbrarme lo pasé fatal.· No dormía nada del miedo.· Al final me dio algo y estuve un tiempo ingresado.
+--
+Y aun así el fantasma me seguía.· Por la noche aparecía en la ventana junto a mi cama.· Aquellas caras…·…·
+--
+<8b1e><8816><e506><d616><7a>Y como me revolvía tanto, la enfermera me ató a la cama.· No me podía mover.↓
+Gracias a eso me acostumbré.·<d717> ¡Juajajajajá!
+--
+
+@cc85b
+<5a>¿Qué me dices?·
+{N}.· ¿Duermes esta noche en mi cuarto?··
+Igual ves al fantasma.↓
+¡Juajajajajá!· ¿Te da miedo y prefieres que no?
+--
+Tranquila, el fantasma no hace nada.· Solo se te queda mirando, {N}.↓
+Ojo, no me malinterpretes.· El que mira es el fantasma, no yo.· ¡Juajajajajá!
+--
+
+@cc8df
+<d719><5a>A los dos o tres días de volver a casa.· Mi cuarto empezó a crujir de una forma rara.↓
+En ese momento no caí, pero aquello era…·…· ¿cómo se llama? ¿Ruidos de espíritus?··
+Eso era.
+--
+No le hice caso y seguí allí un tiempo.· Y al final se apareció.· En mi cuarto.↓
+<8906><4c1f00>Estaba durmiendo.· Me desperté porque no estaba a gusto.· Y el cuarto crujía.
+--
+Esa vez crujía más que nunca.↓
+Me dio miedo.· Y cuando iba a meterme bajo el futón…··
+de repente no podía moverme.·<be503018><9f34><7715><e2> Parálisis del sueño.
+--
+Me quedé con los ojos cerrados con fuerza, sin poder mover ni un dedo.↓
+Y entonces.· ¡Noté a alguien a mis pies!↓
+
+Yo vivo solo, ¿no?··
+Así que era imposible que hubiera nadie allí.
+--
+Y tenía la puerta cerrada con llave.↓
+Me dio miedo.· Recé un sutra mentalmente sin parar.↓
+Y me pareció que la parálisis se aflojaba un poco.· ¡Y relajarme fue lo peor que pude hacer!
+--
+Abrí los ojos sin querer.· ¡Y, {N}!··
+¡A mis pies había tres desconocidos de pie!↓
+
+¡Bueno, desconocidos no es la palabra!··
+<8b0c><8824><a1005e><c0><e3>¡Eran los de aquella vez! ¡Las caras de la tienda!
+--
+¡¡Los fantasmas de aquellas caras estaban de pie a mis pies!!·
+¡Y me miraban con rencor!↓
+
+No me atrevía a mirarlos.· Volví a cerrar los ojos con fuerza y seguí rezando.
+--
+Y sin darme cuenta me quedé dormido.· Por la mañana, el cuarto estaba como siempre.↓
+<8816><4c0618>Solo que, {N}.· Donde estaban los fantasmas.· El suelo estaba empapado, como si hubiera goteado agua.
+--
+Eso me pasó.↓
+Y no fue solo ese día.· ¡Todos los días!·· ¡Todos!·
+Pasaba todos los días.↓
+No podía más.· Me iba a dormir a casa de amigos.
+--
+Y pasaba lo mismo.· El fantasma me seguía a mí.↓
+O sea, que también se aparecía en casa de mis amigos.↓
+Fui de casa en casa.
+--
+Y acabé siendo famoso entre ellos.· Que si duerme Yamazaki, sale un fantasma.· Y ya nadie me dejaba dormir en su casa.↓
+<d716><5a>Pero para entonces ya me había acostumbrado. Ahora me da igual.
+--
+“…·…·O sea, tío Tetsuo.·· ¿Hoy también…·…· sale?··
+¿El fantasma…·…·?”·· Se lo pregunto, preocupada.↓
+“Sí, sale.·· Bueno, más bien, ya ha salido”··<da> “¡¡!!”·· Me vuelvo sin querer.
+--
+
+@ccc81
+<4c0616>“Tranquila, tranquila.·· Ahora no está.↓
+Pero lo de que en esta habitación pasan cosas debe de ser verdad.· Normalmente no sale hasta que me duermo, y hoy ya ha salido”·· El tío Tetsuo está tan tranquilo, admirado.
+--
+De ver fantasmas todos los días, de verdad que te acostumbras…·…·.· “Bueno, aquí acaba esta historia.· ¿Quién va ahora?”
+--
+
+@cccf2
+Y la historia todavía sigue…·…·.· {N}, ¿quieres oírla?·
+{OPC}Sí
+No
+@ccd1b
+<d619><5a>Vaya…·…·.· No me apetecía mucho contarlo. Pero si tú lo dices, qué remedio.↓
+Había pasado poco más de un mes desde el barranco.·<8a0c><da> Ya me había olvidado de todo.
+--
+Trabajaba de jornalero en obras de carreteras.· Aquel día, después del trabajo, estaba tomándome algo tan a gusto.↓
+Entonces sonó el teléfono. Lo que me dijeron me dejó de piedra.
+--
+Era la noticia de la muerte de Fujisawa.↓
+Fujisawa.·<890e><4c345f> Por lo visto, resbaló al ir a bañarse.↓
+Pensarías que murió de un golpe en la cabeza, ¿no?··
+Pues no.↓
+Fujisawa fue a meterse en la bañera y, mala suerte, resbaló con el jabón.
+--
+Se cayó hacia la bañera.· Se dio en la cabeza con el borde.· Hasta ahí, vale.· Pero perdió el conocimiento y metió la cabeza en el agua.↓
+Fujisawa ya no volvió en sí.
+--
+Ahogado, claro.↓
+<4c0616>Pero tardaron casi un mes en encontrarlo.↓
+No tenía trabajo fijo, como yo.· Nadie lo echó en falta.↓
+Un mes con la cabeza metida en la bañera.
+--
+<8b0c><8816><d718>Ya te imaginas cómo estaría, ¿no?↓
+
+Dicen que tenía la cabeza tan hinchada que era más ancha que los hombros…·…·↓
+Y, {N}.· Desde que murió Fujisawa han pasado unos años, y en ese tiempo han muerto tres amigos más.
+--
+Todos de los que vinieron al barranco.↓
+{N}, ¿qué te parece?··
+¿No crees que hay algo?↓
+
+Ahora me toca a mí.· Soy el único que queda.· Bueno, que vengan si se atreven.
+--
+Ya los espantaré yo.·<d617><5a> ¡Juajajajajá…·…·!↓
+…·…·Sé que el tío Tetsuo se está haciendo el fuerte.· Porque se ríe sin ganas.· Y todos se han dado cuenta.
+--
+Todos miran muy serios, callados, la cara del tío Tetsuo.· …·…·¡Juajajajajá!· ¿Qué os pasa?· Tenéis mala cara.↓
+Tranquilos.· Yo no me voy a morir.
+--
+A mí no me mata cualquier cosa.· Tú también lo crees, ¿verdad, {N}?·
+¡Juajajajajá!· “…·…·…·…·…·…·…·…·”
+--
+
+@cd015
+Eso pensarías, ¿no?··
+Yo también quise llamarles la atención.· Así que salí de la tienda.↓
+<8a0c><880e><da><9d3132><dd04><c801><be304020><7715><bbc02001><bdd020><506d><5502e10003><5176><cf04><52><53><5a><5168><53><bc1050><7801><bdd010><7809><9301><e8><7a><5a><9301>Y se había levantado niebla.· Todo estaba blanco.
+--
+Mirando bien, detrás de la niebla se veían siluetas.· Había unos tres de pie donde la hoguera.↓
+“Eh, a dormir ya, que mañana lo vais a pasar mal”·· Les dije, acercándome.
+--
+
+@cd0f3
+<4c0617>“¡¡Juajajajajá!!··
+Tranquila, {N}.· Es mentira”·· “¡Jo! ¡¡Tío Tetsuo!!”·· El tío Tetsuo y su manía de tomar el pelo.
+--
+“Huy, qué divertido es tomarte el pelo, {N}.· Pero lo de que sale en mi cuarto es verdad, ¿eh?”·· Eso dice, pero ¿será verdad?· Ya no me creo nada de lo que dice.
+--
+<8a1e><9f34><be502020><7715><e2>“¡Ay!”·· De repente noto frío en el trasero.↓
+¡Miro y justo detrás de mí hay un charco!··
+¡Con ese agua se me ha mojado el pijama!
+--
+<8804>(Nadie se ha puesto detrás de mí, y aquí no había ningún vaso…·…·.·· Y tampoco parece que haya goteras…·…·)··
+Me recorre un escalofrío.
+--
+<a10617><c0><e4>Miro al tío Tetsuo y sigue riéndose a carcajadas, tan tranquilo.· “¿Qué te pasa?·
+{N}.· ¡Qué mala cara!↓
+¿Te ha dado miedo mi historia?·· ¡Juajajajajá!”
+--
+Me fijo bien en sus ojos.· No se están riendo.↓
+¿No será que el tío Tetsuo sabía que había alguien detrás de mí…·…·?
+--
+
+@cd273
+<8816><4c0618>Eso me pasó.· Todavía sueño con ello a veces.↓
+Que debajo de mí hay un cadáver enterrado que dice «Pesas, pesas»…·…·.· Da miedo, ¿eh, {N}?↓
+<d716><5a>Pero gracias a nosotros encontraron los restos de aquel espíritu.
+--
+Seguro que ya descansa en paz.· Esa es la historia.· Bueno, {N}.· ¿De quién oímos ahora la historia…·…·?
+--
+
+@cd2fc
+<5a>¿No?··
+Ah, vale, mejor.↓
+La verdad.· Yo tampoco tenía muchas ganas de contar lo que viene.
+--
+Da mal rollo, o más bien asco…·…·.· Pasó algo que preferiría no recordar.· Bueno, vamos con el siguiente.· {N}, ¿quién va ahora?
+--
+
+@cd364
+<d616>¡Ah! ¡Por cierto!··
+…·…·Parece que el tío Tetsuo se ha acordado de algo importante.↓
+“¿Qué pasa, tío Tetsuo?”·· Le pregunto.↓
+<8a1e>…·…·{N}, cuando se cuenta esta historia.
+--
+Hay que tener cuidado con una cosa.· Se me había olvidado decirlo…·…·↓
+Detrás del que la escucha no puede haber ni ventanas ni espejos.↓
+<8804>Si detrás del que escucha esta historia hay una ventana o un espejo…·…·
+--
+se refleja el fantasma.· Las tres caras llenas de sangre…·…·↓
+Y si el que escucha la historia ve el fantasma…·…·.·<d718> Venga, mira detrás.· A lo mejor hay una ventana o un espejo.
+--
+…·…·…·…·…·…·…·…·.· ¿Qué te pasa? Te has quedado de piedra.↓
+¿No tendrás una ventana detrás?··
+¿O un espejo…·…·?· Entonces, mala cosa.↓
+Ahí estará el fantasma lleno de sangre.
+--
+Mirándote la espalda…·…·.·<8a1e><8816><d617><5a> ¡Juajajajajá!· Menos mal, {N}. Detrás de ti no hay ni ventana ni espejo.↓
+Bueno, aquí acaba mi historia, pero, {N}.
+--
+Si alguna vez cuentas esta historia, no te olvides de lo que te he dicho.· Podría pasar algo gordo.· ¡Juajajajajá!
+--
+

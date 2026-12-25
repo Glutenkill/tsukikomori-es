@@ -1,0 +1,778 @@
+@dea8a
+Uf. Cuántas historias sabéis todos.↓
+Se me ha quedado la espalda helada. Oye, ¿por qué no descansamos un poco?↓
+Mirad, el otro día Yoshio hizo una cápsula del tiempo en el colegio.
+--
+<d707>Ya sabéis, esconder tesoros o lo que sea y sacarlos muchos años después.↓
+Qué ilusión hacen esas cosas. Pues resulta que tú, {N}, también escondiste algo en esta casa hace tiempo.↓
+Jiji, qué cara pones. No te acuerdas, ¿verdad?
+--
+Lo escondiste con alguien de los que estamos aquí. Lo que escondisteis, no lo sé.↓
+Sería un tesoro, ¿no?·
+O un mensaje para tu yo del futuro.
+--
+<d606><5a>De pequeños pensamos mucho en lo que queremos ser de mayores.↓
+Ver esas redacciones o esos dibujos de antes da mucha nostalgia.↓
+Así que pensaba esto…·…·, y piensas en cómo eres ahora.
+--
+Y en cómo serás un poco más adelante. ¿Qué me dices, {N}?↓
+¿No quieres saber qué escondiste?·
+{OPC}Sí
+No
+@debf7
+Ya me lo imaginaba. ¿Por qué no lo buscas?·
+Con quien estaba contigo entonces. Venga, decidido.
+--
+{N}, ¿con quién crees que lo escondiste?·
+@dec25
+<4c0900>{OPC}La tía Kazuko
+La tía Masami
+Yukari
+Yasuaki
+El tío Tetsuo
+Yoshio
+@dec39
+<4c0607>“Jiji, ¿eso crees?↓
+
+Pues buscad un poco Yasuaki y tú”·· La tía Kazuko sonríe.↓
+Una cápsula del tiempo. Mi yo del pasado y mi yo del futuro…·…·↓
+Normalmente no pienso en esas cosas. La verdad es que hace ilusión.
+--
+
+@deca4
+<4c0900>{OPC}Hablar con Kazuko
+Hablar con Masami
+Hablar con Yukari
+Hablar con Yasuaki
+Hablar con Tetsuo
+Hablar con Yoshio
+Ir a otro sitio
+@dece1
+<4c0606>Nosotros os esperamos aquí. Buscad con calma.
+--
+
+@decfa
+<4c060e>{N}, ¿qué tesoro escondiste?
+--
+
+@ded0f
+<4c060a>Un tesoro…·…· Me encantaría buscar con vosotros, pero espero aquí.
+--
+
+@ded2a
+<4c0612>¿Fui yo el que lo escondió contigo?·
+No sé, no me acuerdo, pero busquemos.↓
+¿Qué sería un tesoro para ti de pequeña?
+--
+Qué emoción.
+@ded61
+<4c0616>¡Hombre, {N}! ¿Jugando a buscar tesoros? Hacías lo mismo que yo.↓
+Así se hace, {N}. Pero ¿seguro que lo escondisteis vosotros dos?
+--
+
+@ded9c
+<4c0602>{N}, igual lo escondiste conmigo. Antes jugaba mucho contigo, ¿no?
+--
+
+@dedbf
+<4c0612><8853>“Venga, {N}, vamos a buscar.·
+Pero ¿tienes alguna idea?”·· Yasuaki se levanta conmigo. Una idea…·…·
+--
+¿Adónde voy?·
+<dd04><4c1400><5a>{OPC}La cocina
+El dormitorio
+El jardín
+@dee17
+<dd03><4c3d12><5a>Fui con Yasuaki a la cocina. Ay, qué nervios.↓
+“La cocina… si lo escondimos aquí…·…·”·· Yasuaki abrió unos cuantos armarios.↓
+Dando golpecitos en las puertas, me sonríe.
+--
+“{N}, ¿dónde crees que está?·
+Si quieres mirar en los armarios altos, te subo a caballito”·· ¡Huy, pero qué dice!·
+{OPC}¡Qué tonto eres!
+Sí, súbeme
+@deeb0
+“¡Qué tonto eres, Yasuaki!”··<d713> “Jaja, es broma”
+--
+
+@deec6
+Yasuaki se ríe, divertido. Qué guapo es hasta cuando se ríe…·…·↓
+<d612><5a>“¡Ah, {N},
+cuidado!”·· “¿Eh? ¡¡Aaaah!!”·· ¡Una cucaracha!↓
+
+¡Ay, no, aquí no me quedo!
+--
+“¡Eh, {N},
+¿adónde vas?!”·<dd04><4c1400><5a>
+@def34
+{OPC}El dormitorio
+El jardín
+A caballito
+@def42
+<4e12>“¿Eh? ¿Al final quieres ir a caballito? {N}, todavía eres una cría”·· ¡N-no!↓
+
+Que no me traten como a una niña.↓
+“N-no, mejor no”·· Me corregí enseguida.
+--
+A ver, ¿adónde voy?·<d9>
+@def8e
+<4a7e>De momento, al dormitorio…·…·. Esta casa da un poco de miedo.↓
+Las paredes, el suelo, los muebles, todo viejo y pesado. ¿Cuándo la harían?↓
+<4e12>“{N}, ¿por qué hemos venido al dormitorio? Que los hombres somos todos unos lobos”·· ¿Eh…·…·?
+--
+¡¿Y-Yasuaki?!·
+<d713><5a>“Jaja, es broma.· Venga, ¿dónde buscamos?”·
+@df018
+<4a7e>……A ver, ¿dónde busco?·
+
+@df02a
+<d9>{OPC}En el estante
+En el armario
+Bajo el tatami
+Ir a otro sitio
+@df042
+<4e12>Busqué en el estante. Yasuaki se asoma por detrás.↓
+Ay, qué nervios. Qué apuro.↓
+“¿Qué te pasa, {N}?·
+Aquí no hay nada”·· Uf, me había quedado embobada.
+--
+Tengo que buscar en otro sitio.
+@df095
+<4e12>“El armario…·…·”·· Yasuaki abrió la puerta. Solo hay futones.
+--
+Hum, ¿y ahora dónde busco?·
+@df0c4
+Bajo el tatami…·…·. No, eso ya es demasiado.↓
+<4e12>“{N}, ¿qué pasa? Te has quedado mirando el tatami”·· “Ah, no…·…·, nada”
+--
+“¿Qué, te has acordado? ¿No me digas que escondiste el tesoro aquí debajo?”·· Yasuaki señala el tatami.↓
+“Vale, espera un momento”·· ¿Eh? Espera tú. ¿Qué vas a hacer?
+--
+“Yasuaki, debajo del tatami no se puede mirar”·· “Claro que sí.· ¿Hay algún palo? Ah, esto vale.· Mira, así…·…·”↓
+“¡Hala!”·· Q-qué bárbaro. Los tatamis se levantan…·…·↓
+Yasuaki sabe hacer de todo.
+--
+“Anda, {N}, mira esto…·…·”··<4c11ae> Debajo del tatami había una foto.↓
+Una foto mía de pequeña. ¿Eh? ¿La escondí yo?↓
+
+¿Cómo la metería ahí?
+--
+¿Y por qué sería un tesoro?<4c0612> “{N}, detrás pone algo.↓
+
+A ver, «…·…·la foto en la que salgo más guapa.· Me la llevo cuando me case».↓
+
+<d712>Jaja, qué mona”·· ¡¿Qué?! ¿Yo pensaba eso?
+--
+<d612><5a>“Bueno, volvamos.· Se lo contamos a la tía Kazuko”·· Yasuaki me anima y salimos del dormitorio.
+--
+<dd04><4a14><5a>“Cuando se case…·…·. {N}, igual con quien la escondiste dijisteis que os casaríais de mayores”·· Hum, entonces sería con Yasuaki.↓
+Con Yoshio, ni pensarlo. Y con el tío Tetsuo, tampoco…·…·
+--
+Ay, qué hago. Me arde la cara.↓
+<4c0900>“¡Tía Kazuko, hemos encontrado el tesoro!”·· Volvemos al salón.↓
+“{N},
+¿qué has encontrado?”·· “Ah, tía Masami.· Pues…·…·”
+--
+“{N}, qué rápido.· ¿Dónde está el tesoro? Vamos a medias”·· Calla, Yoshio. Los críos, a la cama.
+--
+“Jiji, {N}, ¿qué has encontrado? Eso lo escondiste con Yoshio, ¿no?· Lo metisteis los dos cuando cambiamos los tatamis”·· La tía Kazuko se asoma a mirar.↓
+¿Eh? Espera. ¿Con Yoshio?
+--
+“Me lo acaba de contar mamá y tenía ganas de verlo.· {N},
+¿qué escondimos?”↓
+“¡¿Qué?! ¡No, para!”·· ¡Qué disgusto!
+--
+“¡Jejé, lo tengo!· …·…·¿Eh?· ¿Qué es esto, una foto?”·· “¡No!”↓
+“¡Eh, detrás pone algo!”↓
+“¡Oye, no lo leas sin permiso!”
+--
+Yoshio se me escapa de las manos.↓
+“A ver, a ver…·…· «La foto en la que salgo más…·…·»”·· “¡Yoshio! ¡Ya basta!”·· La tía Kazuko le quita la foto a Yoshio.
+--
+<4c0606>“Gracias, tía Kazuko”·· “Toma.· Oye, ¿quién es esta chica?”↓
+“¿Eh?”·· “Se parece a ti.· Irá a secundaria, ¿no?· Tendrá tu edad, más o menos”·· La tía Kazuko me mira fijamente. Espera un momento.
+--
+En la foto salía yo de pequeña.<4c11ae> La miro y sí, salgo yo de pequeña.↓
+¿Qué le pasa a la tía Kazuko? Miro la foto pensando.↓
+Yo veo a mí misma de pequeña.
+--
+La tía Kazuko ve a una chica de mi edad. …·…·Ahora que lo pienso, lo he oído alguna vez.↓
+Que a veces la gente de una foto se ve distinta. Que se ve el futuro de quien sale…·…·↓
+¿Habrá visto la tía Kazuko mi futuro?
+--
+…·…·Qué va. Se habrá equivocado. Guardo la foto rápido para que nadie vea lo de detrás.↓
+<4c0606>“Oye, ¿quién era?”·· La tía Kazuko lo dice extrañada.↓
+Parece que quiere volver a verla.
+--
+…·…·Ni hablar. Si la ve Yoshio, menudo apuro.↓
+“Nada, nada.· Bueno, perdonad la espera.· ¿Quién cuenta ahora?”↓
+<4c0900>“{N}, escondes algo; luego me lo enseñas”·· Yukari lo dice animada.
+--
+“Oye, {N}.· Luego enséñaselo al tío también”·· Al tío Tetsuo ni caso.↓
+“…·…·…·…·”·· Yasuaki sonríe de lado. ¡Qué malo!↓
+“Venga, sigamos con la siguiente”·· Nos anima la tía Masami.
+--
+“{N}, ya verás luego”·· ¿Qué dices, Yoshio?↓
+El caso es que todos vuelven a sentarse. Y entonces la tía Kazuko me susurra al oído.
+--
+<8a24><4c0606><8837>“Oye, lo de la foto de antes.· ¿Era de una obra de teatro o algo?”·· ¿Eh?↓
+
+“La de la chica que se parecía a ti”·· No se parecía: era yo.↓
+Aunque no de ahora.
+--
+¿Habrá visto de verdad mi futuro?↓
+“¿Cómo veías la foto?”·· Se lo pregunto sin más.↓
+<d708><5a>La tía Kazuko frunce el ceño y me dice esto:
+--
+<8a3c>“¿Cómo? …·…· Era una foto rara.· Una chica que se parecía a ti, asesinada.·
+Oye, es de teatro, ¿no…·…·?”
+--
+
+@df711
+Eso dices. Pero en el fondo te pica, ¿a que sí? Tranquila, que no te voy a mandar sola.↓
+A estas horas da miedo andar por ahí sola. Búscalo con quien lo escondiste.↓
+
+A ver, {N}. ¿Con quién crees que lo escondiste?·
+@df768
+<d713>“Jaja, es broma.· Lo alto lo miro yo.· ¿O quieres ir a caballito?”
+--
+
+@df78e
+<dd04><4a14><5a>¿Adónde voy?·
+{OPC}La cocina
+El jardín
+@df7a5
+<dd03><4a3d><5a>Fuimos a la cocina. La cucaracha ya no está.↓
+<4e12>“{N},
+¿dónde buscamos?”·· Yasuaki abre unos armarios.↓
+Pero no hay nada que parezca un tesoro.
+--
+¿Qué será el tesoro?<dd04><4c1400><5a> Hum, ¿y ahora adónde voy?·
+{OPC}El dormitorio
+El jardín
+@df817
+La cocina…·…·, no, ahí no hay nada. ¿Adónde voy?·
+{OPC}El dormitorio
+El jardín
+@df83b
+“Yasuaki, ¿vamos al jardín?”·· Invito a Yasuaki al jardín.↓
+<dd03><4a80><5a>Así me siento un poco como en una cita. Un jardín tranquilo, los dos solos…·…·↓
+<4e16>“¡Anda, {N}!”·· …·…·¿Eh?·
+¿Qué hace aquí el tío Tetsuo?
+--
+“Es que oigo tesoro y no me puedo estar quieto.· He mirado por fuera.· Si quieres, el tío te ayuda…·…·
+¡Eh, {N}!”··<dd04><4c1400><5a> Ni hablar. No me lo va a estropear.
+--
+¿Adónde voy?·
+{OPC}La cocina
+El dormitorio
+@df903
+<dd03><4c8017><5a>“¡Anda, {N}!”·· El tío Tetsuo sigue aquí.↓
+“¿Qué, quieres que te ayude…·…·?
+¡Eh, {N}!”·· El jardín, nada.
+--
+<dd04><4c1412><5a>“{N}, ¿seguro? Qué fría con él”·· “Seguro”·· Que no quiero que nos moleste.↓
+<d9>Hum, ¿y ahora adónde voy?{OPC}La cocina
+El dormitorio
+@df982
+<dd03><4a80><5a><880f>“¡¡Aaaaah!!”<92> En el jardín estaba tirado el tío Tetsuo.↓
+<4e12><883a>“¡¿Qué te pasa, Tetsuo?!”·· Yasuaki lo levanta. El tío Tetsuo sangra por la cabeza.
+--
+“Esta piedra tiene sangre…·…·.· ¿Se habrá dado aquí?”↓
+“¿L-lo habrán matado?”··<d714> “{N}, no digas esas cosas.↓
+
+Se habrá caído o algo.
+--
+Llamemos a una ambulancia.· No está muerto”·· “¿Cómo lo sabes?”↓
+<d612><5a>“Le late el corazón”·· Yasuaki pega la oreja al pecho del tío Tetsuo.↓
+“Sí, está vivo.· Avisemos rápido”·· Ay, qué hago.
+--
+Si no hubiera sido tan fría con él…·…·↓
+“{N}, no llores”·· Yasuaki me da una palmadita en el hombro.↓
+“A Tetsuo lo cuido yo.· Ve a avisar a los demás”·· “Sí”·· Voy corriendo al salón, donde está la tía Kazuko.
+--
+<4c0800>“¡Rápido! ¡El tío Tetsuo…·…·!”·· Lo explico y llamamos a una ambulancia.↓
+<4e0e>“¡Voy a ver cómo está Tetsuo!”·· La tía Masami sale corriendo.↓
+<dd04><4c1400><5a>Claro, la tía Masami es enfermera.
+--
+Menos mal, con ella me quedo tranquila. Fuimos detrás de la tía Masami.↓
+<dd03><4c8012><5a>…·…·Al salir al jardín, Yasuaki viene corriendo.↓
+“¿Habéis llamado a la ambulancia?”·· La tía Masami mira cómo está el tío Tetsuo.
+--
+<d713><5a><8aa0>“Oye, Tetsuo solo se había desmayado.· Se cayó y se dio en la cabeza, por lo visto.· Qué susto nos ha dado, jaja”·· Yasuaki se ríe con apuro, y el tío Tetsuo, tumbado en el suelo, se incorpora.↓
+<4b16><8816>“Huy, perdonad”·· …·…·Pues vaya.
+--
+“Tetsuo, ¿está bien?”·· La tía Masami se acerca.↓
+“Un chichón y poco más.· Habrá que cancelar la ambulancia”·· “Pero… la cabeza es importante.· ¿No sería mejor ir al hospital?”
+--
+“¡Juajajá! ¡Estoy acostumbrado!· Hago aventuras por todas partes.· Me hago daño cada dos por tres.· No es nada.· Juajajajá…·…·”·· …·…·Qué hombre.
+--
+<8a1e><4b12>“Venga, volvamos a la habitación.· Sigamos con las historias de miedo”·· Yasuaki nos anima a todos.↓
+Menos mal que no ha sido nada. …·…·¿Eh? Un momento.↓
+<b11132><d9>El tío Tetsuo sangraba por la cabeza.
+--
+Había una piedra con sangre al lado…·…·. Y aquí no hay ninguna piedra así.↓
+¿La habrá limpiado Yasuaki? Ah, no.↓
+El tío Tetsuo estaba tirado más allá. Sí, junto a aquella piedra. Por ahí.
+--
+¿Movió Yasuaki al tío Tetsuo?·
+¿Qué significa esto?↓
+
+…·…·Ah. Esa piedra me suena.↓
+Como si de pequeña hubiera hecho algo allí.
+--
+Con lo del tío Tetsuo no me había dado cuenta…·…·{OPC}Comprobarlo
+No darle importancia
+@dfd52
+<8a10><4e12>“{N}, volvamos”·· Me llama Yasuaki.↓
+…·…·Bueno, da igual. No será nada importante.↓
+Volvimos al salón.
+--
+<880e><4c0900>“Ay, qué susto nos ha dado Tetsuo”·· La tía Kazuko lo dice, harta.↓
+“Perdonad.· Pero qué mal rollo.· Caerme así de repente.· Entre nosotros, fue como si algo tirara de mí desde abajo”
+--
+“¿Ahora vas a decir que fue un fantasma?”·· “No sé.· Era como una manita de bebé…·…·”↓
+<8835>“¡¡Tetsuo!! ¡No digas tonterías!”·· Yasuaki levanta la voz de golpe. Todos se callan un momento.
+--
+…·…·¿Qué le pasa a Yasuaki?↓
+
+“Jo, tío Tetsuo, no nos asustes.· Oye, ¿y vosotros habéis encontrado el tesoro?”·· Yukari arregla la situación.
+--
+<b10ec8>“Eso, ¿habéis encontrado el tesoro?”·· Dice la tía Kazuko.↓
+“Con Tetsuo tirado, no estábamos para eso”·· “Claro”·· Yasuaki y la tía Kazuko sonríen un poco. Vaya lío.
+--
+…·…·Pero ¿qué sería el tesoro que escondí? Quiero saberlo, pero nada.↓
+No hay ambiente para decir que quiero seguir buscando. Bueno, otro día vuelvo y lo busco.↓
+El año que viene, o el otro. Otra vez con Yasuaki… es broma, ¡huy!
+--
+¿Cómo seré entonces? Jiji.↓
+Por cierto, Yasuaki me ha dado un poco de miedo antes. ¿Pasará algo?↓
+Mirando donde se cayó el tío Tetsuo, igual lo sabría. …·…·Qué va. Vamos con la siguiente historia.
+--
+Miro a todos y digo: “Bueno, ¿a quién le toca ahora…·…·?”
+--
+
+@dffa0
+<4b12>“Yasuaki, ¿por qué hemos venido aquí?”·· “¿Eh?”↓
+“El tío Tetsuo estaba tirado allí, ¿no?”··<d714><5a> “…·…·…·…·”
+--
+“Ay, perdona.· Es que me ha llamado la atención.· Me parece que de pequeña hice algo en aquella piedra…·…·”·· Yasuaki se pone serio de golpe. Huy, ¿he metido la pata?
+--
+<4b0a>“{N}, volvamos ya, que hace frío”·· Yukari me da una palmada en el hombro.↓
+Yasuaki echa a andar sin decir nada. Todos van detrás hacia la casa.
+--
+<4b12>“Id delante”·· De repente, Yasuaki dice eso.↓
+<4b06>“¿Y eso?”·· La tía Kazuko ladea la cabeza y Yasuaki le sonríe con dulzura.
+--
+“{N} está un poco cansada.· Descansamos aquí un poco y vamos”↓
+“Ah, vale”·· Todos siguen andando.<8a14><4b02> Yoshio se vuelve y nos mira.↓
+¿Le habrá parecido raro Yasuaki?
+--
+Pero la tía Kazuko tira de él y entran en la casa.↓
+<d9><890b>…·…·¿Qué es esta inquietud? Cuando ya no se ve a nadie, Yasuaki me agarra fuerte del hombro.↓
+<4e12>“{N}, tú me quieres, ¿verdad?”·· …·…·¿Eh?
+--
+¿A qué viene esto?↓
+
+<d713>“Pues entonces, ¿te callas?”·· Yasuaki sonríe torciendo la cara.↓
+¿Qué es esto? ¿Yasuaki sonríe así de feo?
+--
+“Vaya lío.· La tía Kazuko va y se pone a buscar tesoros”·· Yasuaki echa a andar hacia donde estaba tirado el tío Tetsuo.
+--
+“Pensaba hacerme el despistado… ¿Te has acordado? De lo que enterramos bajo aquella piedra”↓
+“¿Eh?”·· “Lo que enterramos no era ningún tesoro”·· Y Yasuaki me aprieta más fuerte el hombro.
+--
+<d612>“Tú tendrías unos cuatro años.· Yoshio acababa de nacer…·…·”·· “Yasuaki, me haces daño”↓
+“Después de tener a Yoshio, la tía Kazuko estuvo un tiempo en cama.· Fue un parto difícil.· Mientras, mi familia y la tuya vinimos a ayudar”
+--
+“Me haces daño, suéltame”·· Yasuaki no afloja.↓
+“Pero el día que nació Yoshio… yo bajaba la escalera con él en brazos.· Y se me cayó”·· “¿Qué…·…·?”↓
+“Yoshio murió de bebé, al caerse por la escalera”
+--
+“Pero si Yoshio está vivo”·· “Ese no es el Yoshio de verdad.· Es el hijo de… una mujer con la que salía”·· “Pe…·…·”
+--
+“Cambié a los bebés.· Sin que nadie lo viera.· Al bebé muerto lo enterré por ahí, bajo la piedra…·…·.· {N}, tú lo viste, ¿verdad? La noche que lo enterraba, me hablaste de repente por detrás”·· Yasuaki me pasa la mano del hombro al cuello.
+--
+<8800><9f34><be503020><7715><e2>“El bebé ya estaba casi tapado.· Te contesté cualquier cosa mientras le echaba tierra encima”·· Las manos de Yasuaki me aprietan el cuello.
+--
+“Lo que no sabía es que la tía Kazuko lo había visto.· Pero ella estaba en cama.· Lo vería medio en sueños, con fiebre.· Lo mezclará con algún sueño.· Mira que pensar que enterramos un tesoro…·…·”·· “M-me ahogo”
+--
+“La memoria es curiosa.· Lo importante no lo recuerdas, pero las escenas que impresionan no se olvidan nunca”·· ¿Me va a matar?↓
+
+¿Ya no tengo futuro…·…·?·
+La cara de Yasuaki se vuelve borrosa. Voy perdiendo el sentido…·…·
+--
+<d713><5a>“Eras pequeña, era de noche; pensé que no habrías visto nada y lo dejé estar.· Pero ya no.· Hay que cerrarte la boca de verdad.· ¿Qué quieres?·
+¿No quieres morir?·
+Entonces te callarás,
+¿verdad?”
+--
+Yasuaki me sonríe con la cara más torcida que he visto nunca…·…·
+--
+
+@e04da
+<4c0607>Jiji, no es esa.
+@e04e8
+<4c060e>“¿Eh, yo?”·· La tía Masami se sorprende un poco.
+--
+<4b07>“Huy, no es esa”·· La tía Kazuko se ríe, divertida.
+@e0514
+<4c060a>“¿Eh, yo hice eso?”·· A Yukari le brillan los ojos.
+--
+<4b07>“Te encantaría, ¿eh?· Pero no es esa”·· La tía Kazuko mueve el dedo, chis, chis.
+@e0554
+<4c0606>Que no, ya te lo he dicho.
+@e0561
+<4c0617>“¡Anda, {N}!·
+¡Lo sabía!·
+¡Ya me parecía que era yo!↓
+
+¡Huy, qué divertido!·
+¡Buscar tesoros es el sueño de todo hombre!”·· El tío Tetsuo sonríe de oreja a oreja.
+--
+<4b07>“Pues, {N}.· Busca con Tetsuo a ver qué escondisteis”·· La tía Kazuko se ríe, inocente.
+--
+
+@e05d9
+<4c0900>{OPC}Hablar con Kazuko
+Hablar con Masami
+Hablar con Yukari
+Hablar con Yasuaki
+Hablar con Tetsuo
+Hablar con Yoshio
+Ir a otro sitio
+@e0616
+<4c0606>Este Tetsuo. Se ha creído del todo que lo escondió con él.
+--
+
+@e0637
+<4c060e>¿Qué clase de tesoro será?
+--
+
+@e0649
+<4c060a>{N}, ¿tú te llevabas bien con el tío Tetsuo?
+--
+
+@e065b
+<4c0612>Tetsuo, no arrastres demasiado a {N}.
+--
+
+@e0679
+<4c0618>¡Huy, qué contento estoy! {N}, tú tienes espíritu aventurero.↓
+Te ayudaré en todo. ¡A buscar el tesoro de {N}!·
+Ufff…·…·
+--
+
+@e06b5
+<4c0602>{N}, no me revuelvas el cuarto.
+--
+
+@e06c9
+<8816><4c0616>“Venga, vamos a buscar”·· El tío Tetsuo se levanta.↓
+“A ver, {N}.· Primero, calentamiento”·· …·…·¡¿Qué?!
+--
+“Que vamos a andar mucho.· Subir a sitios altos, meternos bajo la casa, ¿no? Hay que mover un poco el cuerpo”·· ¡E-espera!↓
+
+¡Ay, por qué habré dicho el tío Tetsuo!
+--
+¡¿Qué hago?!·
+{OPC}Convencerle
+Hacerme la muerta
+Calentar sin rechistar
+@e0775
+<d717>“Oye, tío Tetsuo.· Nada de cosas peligrosas”·· “Tranquila.· Cuando subas a algo alto, yo te sujeto por detrás”·
+@e07a7
+{OPC}Bueno, vale
+Ni hablar
+@e07b4
+“¡Ni hablar!”·· Grito con fuerza.↓
+<d616><5a>“¿Eh?”·· El tío Tetsuo se asusta.↓
+“No hace falta ponerse así…·…·”·· Anda, se ha enfurruñado. Qué remedio.
+--
+“Tío Tetsuo, venga, vamos”·· Buscamos un poco y volvemos.↓
+…·…·¡Ya sé!·
+Voy al cuarto de al lado, cojo cualquier cosa y digo que es el tesoro. Si no…·…·
+--
+“No pienso meterme bajo la casa”·· “¿Eh? ¿Qué dices,
+{N}?”
+--
+“N-nada.· ¡Venga, vamos!”·<dd04><4c1400><5a>
+@e0883
+{OPC}Al cuarto de la derecha
+Al cuarto de la izquierda
+@e0890
+<4e16>“{N}, busquemos en otro sitio.· Mira, el patio de atrás”·· …·…·El tío Tetsuo quiere buscar en sitios rarísimos. Pues no.
+--
+“Me estoy acordando.· Me parece que lo escondí justo en el cuarto de la derecha.· Vamos rápido”↓
+“…·…·Ya”·· Al tío Tetsuo no le hace gracia.↓
+Pero me da igual.
+--
+Me meto corriendo en el cuarto de la derecha.<da><8827> Huy, qué oscuro.↓
+“¡Eh, {N}, espérame!”·· Cierro rápido la puerta.↓
+“¡{N},
+{N}!”·· Le echo el pestillo para que no entre.
+--
+A ver, anda, el pestillo es de madera. Se corre de lado, como en un váter.↓
+Ya está…·…·↓
+<8854>“¡{N}, ¿qué pasa?!·
+¿Ha pasado algo? ¡¡No se abre la puerta!! ¡¿Estás bien?!”·· El tío Tetsuo aporrea la puerta.
+--
+“¡¡Que alguien venga!! ¡¡{N} se ha quedado encerrada!!”·· Huy, la cosa se complica…·…·↓
+Con pasos, la voz del tío Tetsuo se aleja. Habrá ido a llamar a alguien.↓
+¿Qué hago?{OPC}Salir y pedir perdón
+Que no cunda el pánico
+@e0a0c
+Que no cunda el pánico. Cojo cualquier cosa del cuarto y lo arreglo.↓
+Diré que la puerta no se abría porque al tío Tetsuo le pareció.↓
+Primero, la luz…·…·. ¿Eh?·
+¿Dónde está el interruptor? Ay…·…·?·
+No lo encuentro.
+--
+Mejor salgo un momento. …·…·¿Eh?↓
+
+La puerta no se abre.<890c> ¡El pestillo… no se abre!↓
+
+“¡{N}, he traído a todos!·
+¿Estás bien?”·· Vuelve el tío Tetsuo. ¡Ay, que no se abre de verdad!
+--
+“¡¿{N}, estás bien?!”·· La voz de Yukari.↓
+“¡{N}, qué paleta!”·· Yoshio…·…· No se lo perdono.↓
+“¡{N},
+{N}!”·· El tío Tetsuo aporrea la puerta.↓
+“¡Tranquila, yo te saco!”
+--
+<8b10>T-tío Tetsuo…·…·!·
+{OPC}Qué majo…·…·
+Qué peliculero
+@e0b0d
+Qué ma-jo…·…·. Huy, pero qué pienso.↓
+Pero el tío Tetsuo es todo un hombre.↓
+“Eh, Tetsuo, no te aceleres.· {N},
+¿no estás en un apuro?”·· Ah, Yasuaki…·…·
+--
+No, que el que me gusta es Yasuaki.↓
+“{N}, ¿has echado el pestillo?”·· La tía Kazuko.↓
+“Se abre corriéndolo a la izquierda, ¿no te has equivocado?”·· …·…·Anda.↓
+Cojo el pestillo con cuidado. ¡Se abre!
+--
+Ya está… ¿eh?·
+<8910>¿Qué es esto? Siento que me miran.↓
+Como si hubiera algo detrás…·…·↓
+<890a>“¡¡Aaaaah!!”·· De repente algo tira de mí por detrás.↓
+<be502020><7715><4d34><884c>Me doy en la cabeza con la pared y me mareo.
+--
+“¡{N},
+¿se ha abierto?!”·· “Mamá, antes ha sonado algo”↓
+“¡Ya abro yo! ¡{N}, ¿estás bien?!·
+…·…·¡Ah!”·· Las voces se alejan. Alguien grita.
+--
+Ya no podía pensar. En esta casa había algo de verdad…·…·↓
+Claro, es una casa vieja. Habrá vivido y muerto mucha gente aquí.↓
+Pero ¿por qué me hace esto a mí?
+--
+¿Porque contábamos historias de miedo por diversión en el aniversario de la abuela?↓
+
+No era momento de buscar tesoros del pasado. Ya no hay mañana…·…·↓
+Pensando eso, caí al suelo…·…·
+--
+
+@e0ce5
+“¡Huy, {N},
+¿qué haces tirada?!”·· …·…·¿Qué estoy haciendo?↓
+<4b12>“Tetsuo.· {N} está asustada.· Por decir lo de subir a sitios altos”·· Eso.↓
+Qué bien Yasuaki. Me entiende sin decir nada.
+--
+<4b17>“Vaya, vaya, perdona, {N}.· Te he asustado”·· El tío Tetsuo se acerca sonriendo.
+--
+“Tranquila.· Cuando subas a algo alto, yo te sujeto por detrás”·<d717>
+@e0d85
+Qué remedio. Desde que dije su nombre, estaba escrito.↓
+“Vale.· Tío Tetsuo, ¿qué ejercicios
+hago?”
+--
+“A ver, primero, las articulaciones.· Mira, así”·· El tío Tetsuo empieza a moverse.↓
+Lo imito. Un, dos, un, dos…·…·↓
+<4b05>“¡Jajaja! ¡{N},
+¿qué haces?!”
+--
+Yoshio se ríe de mí. ¡Qué malo!<4b13> ¡Ay, no, Yasuaki también se ríe!↓
+“¡Tío Tetsuo, vamos ya!”··<dd04><4c1400><5a> Me levanto corriendo.↓
+A ver, ¿adónde voy?·
+{OPC}Al tejado
+Bajo la casa
+@e0e62
+Ya que he calentado, al tejado…·…·. Se lo digo y el tío Tetsuo levanta el brazo, contentísimo.
+--
+<4e17>“¡Anda, {N}, quieres subir al tejado! ¡Así se hace!”·· Así se hace, dice.
+@e0eb7
+<d9>{OPC}Hablar en serio
+Seguirle el rollo
+@e0ece
+Exploramos todos los rincones posibles.
+--
+<d8>
+@e0ee2
+El tejado, bajo la casa, el patio de atrás…·…·↓
+<4e18>“{N}, no está nada mal”·· El tío Tetsuo sonríe de medio lado.↓
+Le devuelvo una sonrisa de dientes relucientes. Se hizo de noche… y cuando me di cuenta, ya era de día.
+--
+<8a1e><5003><a2><d716><5a><7a><8828>“Tío Tetsuo, al final no hemos encontrado nada”·· “Ya.· Pero, {N}, no ha sido en vano.· Mira ese amanecer…·…·”··<8832> “Qué bonito…·…·”
+--
+“¿Verdad?· Mirando un cielo tan grande, te das cuenta de lo pequeños que somos.· A mí me encantan estos momentos”↓
+“Te entiendo, tío Tetsuo.· Te entiendo”·· “{N}, ya eres toda una aventurera”
+--
+“Tío Tetsuo…·…·”·· Nos quedamos un rato mirándonos sin hablar.↓
+<8a18><4b06>“¡Eh, ¿qué hacéis?!”·· La tía Kazuko.↓
+“Como no volvíais…·…· ¿No habréis estado buscando toda la noche?”·· Pone cara de no creérselo.
+--
+“Nosotros también hemos estado toda la noche con historias.· Pensaba que os habíais ido a dormir”··<d9><8853> ¡Ay, no!↓
+
+Que estábamos con las historias. Me he perdido las de los demás. …·…·Bueno, da igual.
+--
+No hay mejor premio que este amanecer. Al otro lado del cielo me pareció ver el brillante futuro de {N}, la aventurera…·…·
+--
+
+@e10bd
+“Lo básico es bajo la casa, ¿no?”·· Lo digo y al tío Tetsuo le brillan los ojos.↓
+<4e17>“¡Genial!·
+¡¡Genial, {N}!!”·· Ay, ¿qué he hecho…·…·?
+@e10fa
+<4e16>“Tío Tetsuo, que es broma.· Eso es peligroso”·· Lo digo mirándolo un poco mal.
+--
+“¿Eh? ¿Y adónde quieres ir?”·<d9>
+@e1134
+<5a><4c0900>Bueno, vale.↓
+“Tío Tetsuo, prometido.· Cuando suba a algo alto, me sujetas por detrás”↓
+“{N},
+¿qué dices?”·· …·…·Se mete Yoshio.
+--
+“Tío Tetsuo, eso es acoso, ¿lo sabías?”↓
+“¡N-no lo decía con esa idea…·…·!”·· “Jaja, te ha reñido Yoshio, Tetsuo”·· Se ríe Yasuaki.
+--
+“…·…·…·…·”·· Huy, el tío Tetsuo está dolido.↓
+“Bueno, vamos ya”·· Salgo del cuarto con el tío Tetsuo.
+--
+<dd04><4c1416><5a>“Tío, no te desanimes.· Ya que estamos, te sigo en todo”·· Le digo con cariño.↓
+Hum, ¿qué me pasa?·
+Bueno, da igual. …·…·Y exploramos todos los rincones posibles.
+--
+<da>
+@e123e
+A ver, a la izquierda…·…·. Anda, no hay salida.
+--
+
+@e1255
+“¡Perdón,
+tío Tetsuo!”·· Salgo del cuarto gritando.↓
+<890a>“¡Ay!”·· ¡¿Eh…·…·?!·
+¿Qué ha sido eso?
+--
+<dd04><4f1416><5a>“Ay, ay, qué mala, {N}”·· El tío Tetsuo se ha pillado un dedo o algo con la puerta.↓
+<4b13>“Jaja, Tetsuo, ¿qué haces?”·· Ah, Yasuaki.↓
+Han salido todos del salón.
+--
+<4b0a>“Tío Tetsuo, qué alarmista.· {N} no está encerrada”·· Se queja Yukari.↓
+<4b16>“P-perdón”·· El tío Tetsuo está cabizbajo.↓
+“Perdona, tío Tetsuo.· Creo que… eché el pestillo sin darme cuenta”
+--
+Por lo menos me disculpo.
+--
+
+@e1346
+Qué peliculero. Ay, el tío Tetsuo es demasiado intenso.↓
+Debe de ser el hombre más intenso del momento.↓
+“{N},
+¿has echado el pestillo?”·· La tía Kazuko.
+--
+“Se abre corriéndolo a la izquierda, ¿no te has equivocado?”·· …·…·Ah, claro.↓
+Cojo el pestillo con cuidado. ¡Se abre!·
+¡Libre!↓
+
+<dd04><4f1416><5a>“¡{N}!·
+¡¡Menos mal!!”·· El tío Tetsuo me tiende la mano.
+--
+Yasuaki le da un manotazo.↓
+<4b12>“Tetsuo, no te aceleres.· ¿No serás el hombre más intenso del momento?”↓
+“…·…·Yasuaki, ¿qué quieres decir?”·· “Nada, nada”·· ¡Huy!
+--
+Yasuaki y yo hemos pensado lo mismo. ¿Qué hago?↓
+¿Estaremos unidos por el hilo rojo del destino?
+--
+
+@e144d
+<4b06>“{N},
+¿estás bien?”·· Ah, la tía Kazuko. “Perdón por el lío”↓
+“Nada, mujer.· Ya que estamos, te lo digo.· Donde escondiste el tesoro, {N}, fue en este cuarto”·· ¿Eh? No me lo esperaba.
+--
+<4a16>“Lo escondiste con Yoshio.· Me acuerdo del sitio.· Detrás de aquel estante.·
+¿Qué? ¿Lo buscas?”·· ¿Eh? ¿Con Yoshio?·
+{OPC}Buscarlo
+Dejarlo
+@e14e9
+“Pues que alguien mueva el estante”·· Yasuaki y los demás mueven el estante, como dice la tía Kazuko.↓
+“Venga, {N}, mira”
+--
+
+@e1514
+<d9><8853>Miro detrás del estante y…·…·. Hay un papel viejo, doblado.↓
+“¿Qué será?”·· Lo abro despacio. ¿Una carta?↓
+Igual es una carta para mí misma, como en una cápsula del tiempo.
+--
+<4e0a>“{N}, déjame leer”·· Yukari se asoma.↓
+“A ver… ¿qué es esto? Si todo son insultos”·· “¿Eh? Espera, Yukari”
+--
+“Oye, {N},
+¿por qué pones a parir a Masami?”·· El papel estaba lleno de quejas: que la tía Masami me puso una inyección que dolía muchísimo, y cosas así.↓
+<4b0e>¿Me cuidaría cuando estaba mala? Pero esto es pasarse.
+--
+Llamo a la tía Masami ogro, demonio…·…·↓
+“Ogro…·…·, ¿eh?”·· Ay, la tía Masami…·…·↓
+<4b06>“A-ay, perdón.· Creía que escondiste un tesoro”·· La tía Kazuko se apura.
+--
+<4b0e>“No pasa nada.· {N} lo pasaría mal entonces.· Normal que quisiera desahogarse”·· La tía Masami coge el papel y lo dice sin sonreír.↓
+Ay, mal asunto. No me acuerdo de nada, pero lo hice…·…·
+--
+<4b02>“Y-yo no sé nada”·· Yoshio quiere escaparse. Eso.↓
+Yoshio escondió la carta conmigo. Entonces igual la escribió él.
+--
+“Espera, Yoshio”·· “¿Qué?· Eso lo escondimos cuando ibas a primaria, ¿no?· Yo iba a la guardería.· No sabía escribir así de bien”·· Hum, eso también es verdad.
+--
+“Que escondiera eso contigo… vaya imagen.· Igual solo estaba allí, ¿no?·
+Yo no sé nada”·· ¡Pero bueno…·…·!↓
+<4b13>“Venga, volvamos”·· Dice Yasuaki.↓
+<4b0e>“Sí, volvamos”·· Anda, la tía Masami está muy obediente.
+--
+…·…·Claro.<8a2c><dd04><4c1400><5a><8840> La tía Masami es buena. No pasará nada.↓
+¿Eh? ¿Qué hace? La tía Masami se guarda el papel de los insultos en el bolsillo.↓
+…·…·¿Por qué?·
+¿Para qué querrá eso?
+--
+Me toco el brazo sin querer. Una inyección… de pequeña.↓
+…·…·Ahora que lo pienso. En el papel no ponía en ningún sitio que estuviera mala.↓
+¿Qué inyección me pondría la tía Masami? ¿Algún experimento?
+--
+Qué va. Ni que me hubieran abducido los extraterrestres.↓
+Ese pasado no puede ser.↓
+<4e0e>“{N}, vamos ya”·· La tía Masami me mete prisa y volvemos al salón.
+--
+<4c0605>“Vaya lío, {N}.· La próxima vez haz una cápsula del tiempo como Dios manda.· Si quieres, te ayudo”·· Yoshio se burla, riéndose.↓
+Bah. No pienso hacerla.<4c0900> Igual lo pasado es mejor dejarlo como está.
+--
+Por mucho que te arrepientas o lo eches de menos, el tiempo no vuelve. En medio de un ambiente incómodo, la tía Kazuko dice un poco alto:↓
+“Bueno, ¿a ver qué nos cuenta el siguiente…·…·?”
+--
+
+@e18fc
+<4b16>“{N}, ya que estamos, mira.· El estante lo muevo yo”·· El tío Tetsuo agarra el estante.↓
+…·…·Anda, qué fuerza. Lo ha movido él solo. Bueno.
+--
+Ya que estamos, miro.
+--
+
+@e1951
+<4c0602>…·…·¿Yoshio? Pero no quiero decirlo.↓
+No vaya a ser que me digan que lo busque con Yoshio.
+--
+A ver, ¿qué contesto?·
+@e1988
+<4c0602>…·…·Seguro que Yoshio. No, no, tengo que decir otro.

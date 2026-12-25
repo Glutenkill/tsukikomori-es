@@ -1,0 +1,641 @@
+@e1b7d
+“Huy, ¿ya me toca…·…·?”·· El tío Tetsuo se rasca la cabeza.↓
+¿Qué le pasa?·
+Que empiece ya.↓
+<d719>Igual los demás no se han dado cuenta, pero llevo un rato con escalofríos.
+--
+¡Este ambiente tan tenso solo lo puede romper el tío Tetsuo!↓
+
+Por eso lo he elegido…·…·. ¿Qué hago…·…·?·
+{OPC}¡Venga, empieza!
+Esperar un poco
+@e1c18
+“Tío Tetsuo, empieza ya…·…·”··<d616> “…·…·Ah.· Tranquila, ya lo sé”·· ¡Si está en las nubes!↓
+
+¡Pues muy bien! Entonces…·…·!·
+<d719>{OPC}Mirarle fijamente
+Esperar un poco
+@e1c6e
+Sin decir ni pío, me quedé miraaando fijamente al tío Tetsuo.↓
+Y entonces…·…·↓
+<d616>“Oye, oye, no pongas esa cara.· Ya lo sé…·…·”·· Y por fin el tío Tetsuo empezó a contar.
+--
+
+@e1cba
+<8a1e><5a><a12800><a2><8828>…·…·¿Cuándo fue aquello? Subía yo solo a una montaña.↓
+No me acuerdo de cuál, pero era bastante empinada, de las que suben los aventureros como yo para calentar…·…·. …·…·{N}.
+--
+¿Sabes qué es lo que más miedo da en la montaña?·
+{OPC}Los osos
+La lluvia
+Los fantasmas
+No sé
+@e1d2b
+¡Juajajá! ¡Mira qué lista! Pues sí.
+--
+
+@e1d3d
+Lo que más miedo da en la montaña es la lluvia. Por muy despejado que esté al salir, que empiece a llover a medio camino es de lo más normal.↓
+Ya se dice que en la montaña el tiempo cambia rápido. Ves una nube fea en una esquina del cielo y, en nada, el cielo está todo cubierto.
+--
+A veces baja la niebla enseguida.
+--
+
+@e1dc4
+<8a1e><4a3b>Y entonces ya no hay nada que hacer. Lo ves todo blanco y no puedes dar ni un paso.↓
+Aquel día, subiendo, se nubló y tenía toda la pinta de que iba a caer un chaparrón.
+--
+Vi que seguir subiendo era peligroso, así que cambié de ruta y decidí bajar.↓
+En estos casos bajar con prisas es peligrosísimo. Te haces daño o tienes un accidente donde menos te lo esperas.↓
+Bajé pisando con cuidado, paso a paso.
+--
+Y entonces…·…·<9f38><be503018><7715><a2><8811> noté a alguien detrás. Alguien me seguía…·…·↓
+Esa sensación. Pero me volví y no había nadie.
+--
+<b133a0>Pensé que serían imaginaciones y seguí, y entonces oí pasos pisando ramitas y hojas.↓
+Esos pasos me seguían siempre a la misma distancia, ni más cerca ni más lejos.↓
+Si me paraba, los pasos se paraban.
+--
+Si echaba a andar, volvía a oírlos. Pero al volverme, no había nadie…·…·↓
+<8a28><a10618><c0><e4>¿Qué te parece, {N}?·
+¿Te ha pasado algo así alguna vez?·
+{OPC}Sí
+No
+@e1f6b
+<d716>¡Anda! ¿Sí?
+--
+
+@e1f77
+Lo de los pasos raros es un fenómeno bastante conocido. ¡Bien!↓
+
+<b1113c>Te voy a enseñar lo mejor que se puede hacer cuando te encuentras esos pasos.↓
+Es…·<930a>…·<930a>…·<930a><930a><d618><5a><8835> ¡ignorarlos!·
+¿Entendido? Esto es importante.
+--
+Es un método que nos pasamos de boca en boca los aventureros.↓
+Hasta entonces solo lo había oído de oídas: que si subes solo a la montaña, a veces te sigue el fantasma de alguien que murió allí.
+--
+Por lo visto, los pasos que oí eran de un fantasma de esos.↓
+<b13396><4c3b00>Claro, yo hice caso a los compañeros e ignoré los pasos del todo y seguí bajando.↓
+No sé cuánto rato estuve así…·…·<691f1f1f0800080001><5b1f1f1f0800081070><7701><7709><7a><691f1f1f0008080001><5b1f1f1f0008081070><7701><7709><6a00000030><5c00000018> y el cielo cerca de la cima dio un fogonazo.
+--
+<7a><881a>Y al poco retumbó el trueno. Habrá que darse prisa…·…·↓
+Fue justo al pensarlo.<d8> Aquellos pasos me adelantaron de golpe a una velocidad tremenda.↓
+Ahí sí que me sorprendí un poco.
+--
+Que te adelanten unos pasos no lo había oído nunca. Pero bueno…·…·↓
+En ese momento solo fue un poco de sorpresa. El miedo de verdad llegó después.↓
+<503b><a2><8802>…·…·Seguí andando en silencio. Ya no se oían más pasos que los míos.
+--
+Solo retumbaba algún trueno. Es lo normal…·…·. Pero, qué raro, no me quedaba tranquilo.↓
+Que se parara de golpe algo que había oído todo el rato me daba aún más miedo, ¿sabes…·…·?·
+Y encima…·…·
+--
+<8a14><b12b1e>para colmo, se puso a llover. Esto es lo que se llama «a perro flaco, todo son puñetazos».↓
+<8a1e><4c0616>…·…·¿Eh? ¿No era así?·
+¿Pulgas?·
+<d717>Juajajajajá…·…·↓
+No te fijes en esas tonterías, {N}.
+--
+Así no serás nunca un hombre hecho y derecho. …·…·Ah, perdona.↓
+Que tú eres chica. Juajajajajá…·…·↓
+Bueno, da igual, son tonterías. Ante la grandeza de la naturaleza.<d616><5a> …·…·¿A que sí?
+--
+Eso es, eso es…·…·. Ante la fuerza de la naturaleza, un aventurero como yo es como una pelusa de diente de león que se lleva la brisa.↓
+<a13500><be403020><7715><a2><b12b78>Aquella vez llovía a cántaros y los truenos no paraban. No había nada que hacer.
+--
+Moverse sin cuidado es peor. Busqué, mirando dónde pisaba, algún sitio para resguardarme.↓
+Con cuidado…·…·, con mucho cuidado. Y entonces…·…· un poco más abajo vi una casa. ¿Un refugio…·…·?
+--
+El caso es que decidí ir hasta allí. Con resguardarme me bastaba.↓
+Un árbol, una cueva, lo que fuera. Encontrar una casa fue una suerte enorme.↓
+<9f63><c0><e2>Al llegar, era un refugio…·…·. Lo que yo pensaba.
+--
+¿Qué te parece? El olfato del aventurero no es ninguna tontería, ¿eh?↓
+
+…·…·De lejos no se notaba, pero el refugio estaba muy deteriorado. Parecía que nadie lo cuidaba desde hacía años.
+--
+Me paré en la puerta a ver qué había dentro, pero no se notaba a nadie.↓
+Llamé y pregunté si había alguien, pero nadie contestó.↓
+Así que abrí la puerta de par en par y entré.
+--
+<881b><d8>Dentro estaba más oscuro de lo que pensaba y hacía un frío raro.↓
+Como entra la lluvia, cierras enseguida, ¿no? Y oscuridad total.↓
+<4f0616>…·…·A ver, {N}.
+--
+¿Qué es lo primero que hay que hacer en estos casos?·
+{OPC}Comer
+Dormir
+Encender fuego
+@e24d9
+<d718>¡Eso es!·
+¡¡Mira qué bien lo sabes!!·
+¡Huy, {N}, tú tienes madera de aventurera!
+--
+
+@e2508
+¿Qué me dices?·
+¿Te vienes con el tío a recorrer el mundo en busca de aventuras?·{OPC}¡Vale!
+¡Ni hablar!
+@e252d
+<d616>“¿Eh? ¿No quieres? Vaya…·…·.· Tampoco hace falta decirlo así…·…·.· Que tu tío tiene los nervios muy blindados”↓
+“Será delicados”·· Ay, el tío Tetsuo, hasta Yoshio lo corrige…·…·
+--
+Por usar palabras que no controla.↓
+<d717><5a>“Juajajajajá, qué listo es Yoshio…·…·”·· El tío Tetsuo, sin darle importancia, se ríe a carcajadas y sigue contando.
+--
+
+@e25e1
+<da>Decidí encender fuego para calentarme. En el centro del refugio había restos de una hoguera.↓
+<882e>Dejé enseguida la mochila y busqué algo que sirviera de leña.↓
+Por suerte, el refugio tenía bastante leña guardada y no faltó de nada.
+--
+
+@e2642
+<8877>Al encender el fuego, se ilumina todo. Y así…·…·, poco a poco, vas entrando en calor.↓
+Con el cuerpo helado escuece un poco. Pero ese escozor te hace sentir más que estás vivo.
+--
+Es justo el momento de volver a la vida. Me quedé un rato mirando las llamas, embobado.↓
+Y entonces…·…·<7a><d9><b4><9d0b53><4ee8> al otro lado de la hoguera vi a un hombre acurrucado, abrazándose las rodillas.<8801><8800> ¡¿Un fantasma…·…·?!
+--
+Lo pensé un momento, pero enseguida vi que no. Tenía sombra.↓
+A la luz del fuego, su sombra, larguísima, se balanceaba.↓
+No sé en otros sitios…·…·. Yo había oído que los fantasmas no tienen sombra.
+--
+«¡Tiene sombra, así que no es un fantasma!»·
+Eso pensé.↓
+<4c6300>Además, encontrarte a otro montañero en un refugio no es tan raro.↓
+Y con aquella lluvia. Que hubiera uno o dos montañeros resguardándose como yo no tiene nada de raro, ¿no?
+--
+Y encima un novato…·…·. Quedarse quieto sin encender fuego, eso un veterano no lo haría nunca.↓
+<4c00e8>Al rato el refugio se fue caldeando, pero…·…·. El hombre seguía sin moverse ni un pelo. ¿Estaría dormido…·…·?
+--
+¿O…·…·?·
+Me daba mala espina, pero ¿debía hablarle?↓
+
+Dudé bastante.
+--
+¿Tú qué harías, {N}?·
+{OPC}Hablarle
+Dejarle tranquilo
+Mirarle fijamente
+@e2873
+¿Dejarle tranquilo?·
+Ya…·…·. Yo hice lo mismo.↓
+¿Le hablo…·…·?·
+…·…·Cada vez que lo pensaba, me sonaba una alarma en el fondo de la cabeza.
+--
+
+@e28ab
+El olfato del aventurero que te decía. Al final decidí dejarle en paz.↓
+Sentados frente a frente, con la hoguera en medio…·…·. …·…·No sé cuánto tiempo pasó.
+--
+<881a>De repente sonó un estruendo tremendo y tembló todo el refugio.↓
+Parece que cayó un rayo justo al lado. Cuando paró la sacudida…·…·↓
+<881b>Ñiiic.<92> …·…·Con un chirrido, la puerta del refugio se abrió sola.
+--
+<b12b78><7a><d9><b4><9d0b53>Entraron un viento y una lluvia tremendos y apagaron la hoguera en un momento.↓
+Y entonces…·…·<4ee8> aquel hombre, que no se había movido ni un pelo, se levantó de golpe.
+--
+Sin fijarse en mí para nada, fue hasta la puerta y salió sin más.↓
+<d9>¡Hacia la tormenta, eh! Corrí a la puerta y le seguí con la mirada.
+--
+Parecía que el hombre iba hacia la cima, bajo el chaparrón.↓
+Su espalda, subiendo por la ladera, se fue haciendo pequeña…·…·. Hasta que dejé de verla.↓
+
+@e2a44
+<881b><933c><8827><9318><b12b3c><930a><8c>Cerré bien la puerta del refugio, volví a encender fuego y esperé a que escampara.
+--
+Llovió toda la noche…·…·.<7a><d9><b4><9d0b53><8835><4d28><8828> No pude bajar hasta la tarde del día siguiente.↓
+Un cielo despejado, limpísimo, como si la lluvia del día antes hubiera sido mentira.↓
+Bajando, busqué disimuladamente a aquel hombre…·…·
+--
+Pero al final no lo encontré.<e70616><8816> …·…·Bueno, rutas para bajar hay muchas.↓
+Seguramente pasó la cima y bajó por la otra ladera.↓
+Solo eso.
+--
+A estas alturas, hasta pienso que me lo imaginé.↓
+¿Qué te parece?·
+¿Tú qué crees, {N}?·
+{OPC}Que te lo imaginaste
+Que no te lo imaginaste
+@e2b7f
+<d718>“¡Dices que no me lo imaginé!·
+¡Gracias, {N}!”·· Huy, el tío Tetsuo se ha puesto contentísimo.↓
+¿Tanto le ha gustado?
+--
+
+@e2bb6
+…·…·Pero ese brillo en los ojos da un poco de miedo…·…·↓
+“Antes has dicho que no querías venirte de viaje con el tío, pero en realidad es al revés, ¿no?· Te dio vergüenza y se te escapó «¡Ni hablar!»”·· …·…·¡¿Qué?!
+--
+Espera, ¿qué está diciendo el tío Tetsuo?↓
+
+“Yo no lo decía por…·…·”··<d617> “¡Juajajajajá!· No hace falta que lo niegues toda colorada.· Ya sé lo que sientes de verdad”·· ¿De verdad…·…·?
+--
+¡¿De verdad dice que lo sabe…·…·?!·
+<d719>“A ver…·…·.· ¡Este puente de mayo, aventura juntos! ¿Adónde te gustaría ir? ¿A la montaña?· ¿A la playa?· ¿O…·…·?”·
+@e2ca7
+{OPC}A la montaña
+A la playa
+A otro sitio
+A ningún sitio
+@e2cbf
+“Yo no quiero ir a ningún sitio…·…·…·…·”··<d618> “¡Eso no puede ser!· Tú te vienes conmigo de aventura.· Y algún día me sucederás como gran aventurera…·…·…·…·”·· ¡¡Espera un momentooo!!↓
+
+¡¿Quién ha decidido eso?!
+--
+<d717><5a>“¡Bien!· El puente de mayo, déjamelo a mí.· Te voy a planear una aventura espectacular.· ¡Juajajajajá!”·· ¡Ay! ¡Paso del tío Tetsuo!·
+Vamos rápido a la siguiente.
+--
+
+@e2d7c
+Decidí esperar un poco. Nunca había visto al tío Tetsuo pensando en algo. Porque el tío Tetsuo,
+--
+“Yo tengo músculo hasta en las neuronas.· ¡Juajajajajá!”·· eso decía siempre, tan orgulloso.↓
+Ya sabía que era broma…·…·. Pero tratándose del tío Tetsuo…·…·
+--
+¿Y si lo decía en serio…·…·?·
+…·…·Alguna vez no he sabido qué contestarle.↓
+Pensaba que el tío Tetsuo era de los que van a lo loco, sin pensar nunca en nada…·…·
+--
+A lo mejor es rarísimo de verdad…·…·. La primera vez en su vida, o una vez en la vida…·…·↓
+…·…·Pero tampoco puede quedarse aquí parada la historia…·…·
+--
+¿Qué hago…·…·?·
+{OPC}Pedirle que empiece
+Dejarle tranquilo
+@e2e99
+“Tío Tetsuo, ¿empiezas ya…·…·?”
+--
+<d616>“…·…·¿Mm? Ah, ya lo sé.· Estaba dudando qué historia contar.· Yo soy un aventurero que recorre el mundo.· Me han pasado tantas cosas de miedo que no sé ni cuál elegir.· Aaaah…·…·”·· ¡Huy, el tío Tetsuo bostezando a lo grande…·…·!
+--
+¡Pensaba que estaba pensando y estaba echando una cabezada!·
+Con lo serio que parecía, para variar.↓
+Igual al tío Tetsuo sí que se le han hecho músculo las neuronas…·…·↓
+“¡Bien, contaré esa!”
+--
+El tío Tetsuo empezó a contar todo contento.
+--
+
+@e2f76
+Mejor le dejo tranquilo…·…·. Que el tío Tetsuo piense algo tan serio es un momento valiosísimo.↓
+…·…·Que siga pensando así…·…·…·…·
+--
+“¿Pasamos a la siguiente?”·· “¿Por qué no? El tío Tetsuo está frito…·…·”·· …·…·¡¿Qué?!↓
+
+¿Se había dormido?·
+Con lo serio que parecía, para variar.
+--
+Igual al tío Tetsuo sí que se le han hecho músculo las neuronas…·…·↓
+“{N}, ¿seguro que pasamos a la siguiente? Jaja”··{OPC}¡Sí!
+¡Mejor no!
+@e303f
+“¡Mejor no!”·· Lo dejaba tranquilo porque creía que estaba pensando.↓
+Dormirse, de eso nada. ¡Hay que despertarle!
+--
+“¡Tío Tetsuo! ¡Despierta! ¡¡Oye, despierta!!”
+--
+<d616>“Mmm…·…· ¿mm? Ah, ya lo sé.· Estaba dudando qué historia contar.· Yo soy un aventurero que recorre el mundo.· Me han pasado tantas cosas de miedo que no sé ni cuál elegir.· Aaaah…·…·”·· Ay, bostezando a lo grande…·…·↓
+“Bueno, empiezo…·…·”
+--
+
+@e30fd
+“¡Sí! El tío Tetsuo está luchando contra el sueño en el mundo de los sueños; si le molestamos, se enfadará”↓
+“Jaja, claro”··<d616><5a> …·…·Anda, el tío Tetsuo está bostezando.↓
+Por fin se ha despertado. Pero ya es tarde.
+--
+Bueno, ¿a quién escucho ahora?
+--
+
+@e3165
+Los osos…·…·. Sí, los osos dan miedo. …·…·Pero.↓
+En la montaña hay cosas que dan muchísimo más miedo. Atenta…·…·
+--
+
+@e3195
+¡Juajajajajá! {N}, todavía no sabes lo terrible que es la naturaleza.
+--
+
+@e31b4
+¿No lo sabes? Pues te lo cuento. Lo que más miedo da en la montaña es el tiempo.↓
+La lluvia, la nieve, el viento fuerte dan bastante miedo. Pero lo peor de todo es la niebla.↓
+Ya se dice que en la montaña el tiempo cambia rápido.
+--
+Que por la mañana esté despejado y por la tarde llueva de golpe… no tiene nada de raro.↓
+Y la niebla aparece cerca de la cima y baja en un momento.
+--
+
+@e3249
+<d716>¡¿Eh?!·
+¿No…·…·?·
+¿En serio?·
+{OPC}En serio que no
+Bueno, sí
+@e3263
+Anda, así que sí te ha pasado.
+--
+
+@e3271
+<d619><5a>Ya…·…·…·…·. En serio que no…·…·. Entonces, por mucho que me esfuerce, no te voy a transmitir este miedo.↓
+Vale. Qué pena, pero aquí acaba mi historia. Pasad al siguiente.
+--
+
+@e32b9
+Comer…·…·. Sí, ya se dice que con la tripa vacía no se puede luchar.↓
+<d718>Pero piénsalo bien. En el refugio me libro de la lluvia y el viento, pero sigo empapado.↓
+Y dentro no hay ni una luz, oscuridad total…·…·. En estos casos, lo primero es «encender fuego».
+--
+
+@e3325
+Mal, {N}. Esto lo sabe cualquier aventurero.↓
+Un día te enseño lo básico de la aventura. Para eso, lo mejor es viajar juntos.
+--
+
+@e336b
+<d718>¿Dormir?·
+¡¿Qué dices, {N}?!↓
+
+¡¡Así te mueres!!·
+¿Sabes?↓
+
+En lo alto de la montaña hace frío hasta en verano. Al anochecer hace falta calefacción.
+--
+Y encima, empapado de lluvia, con el cuerpo helado…·…·. Dormirte así, sin secar la ropa, es ir derecho al otro barrio.↓
+Aquí la respuesta correcta es «encender fuego».
+--
+
+@e3400
+<d617><8816>¡Bien!·
+¡Qué ganas! Así podré compartir la emoción de la aventura con {N}.↓
+Las penas, a la mitad…·…·. Las alegrías, al doble…·…·↓
+¡Qué maravilla!·
+…·…·Ay, ¿qué hago?
+--
+El tío Tetsuo mira a la nada con los ojos brillantes. He contestado sin pensar mucho, ¿estará bien…·…·?{OPC}Decir que al final no
+Decir: ¡llévame seguro!
+@e34a9
+“¡Al final no quiero irme de viaje contigo, tío Tetsuo!”··<8835><d718> “¡¿Quééé?! ¡¿Qué dices, {N}?!·
+¡Si antes has dicho «¡Vale!»!”·· …·…·Y-ya, eso es verdad.
+--
+<d619>“Ilusionar a la gente y luego hundirla en la miseria…·…·.· Ay, ya de por sí tu tío tiene los nervios muy blindados”·· ¿Blindados…·…·?↓
+
+Unos nervios a prueba de bombas. Le pegan al tío Tetsuo.
+--
+<d716>“…·…·¡Juajajajajá!· Venga, chicos.· Aquí tocaba decir «¡Será delicados!».· Era mi mejor chiste”·· ¡¿Eh?! ¿Era un chiste?↓
+
+Yo creía que lo decía en serio.
+--
+“¡Juajajá! Vale, {N}.· No pongas esa cara.· Quieres oír cómo sigue, ¿no?”·· El tío Tetsuo se ríe un buen rato y sigue contando.
+--
+
+@e35f3
+“¡Llévame seguro!”·· …·…·A estas alturas no puedo decir «¡Ni hablar!».↓
+“¡Así me gusta, con ganas!”·· El tío Tetsuo parece contentísimo…·…·↓
+Me mira sonriendo.
+--
+“¡Que a {N} le gusten tanto las aventuras…·…·! ¡Qué emoción!· …·…·¡Venga, no espero más!· ¡Salimos mañana de madrugada!”↓
+“¡¿Quééé?!”·· …·…·¡Espera! Eso es demasiado de repente.
+--
+“¡Juajajajá! Me alegra que te alegres tanto”·· ¡Que no! No es de alegría…·…·…·…·
+--
+“¡Esta aventura va a ser de infarto y divertidísima! Porque voy con {N}”·· …·…·Yo me lo pasaría mejor con Yasuaki…·…·
+--
+<d718><5a>“¡Hala! Ya tenemos planeada la próxima aventura.· Aquí acaba mi historia”·· ¡Tío Tetsuo!↓
+
+¡¿Pero no estaba a medias?!↓
+
+“{N}, pasa rápido al siguiente.· Mañana madrugamos.· No podemos trasnochar”·· …·…·Ay, haz lo que quieras.
+--
+
+@e376c
+<8a1e>Hablarle, dices. ¡Muy bien!·
+{N}, qué sociable eres.↓
+Pero yo…·…·. Ya sabes…·…·, soy tímido y vergonzoso, ¿no?↓
+
+Así que no tenía ni idea de cómo hablarle en un caso así…·…·
+--
+Me quedé callado. Y entonces…·…·↓
+Él levantó la cabeza.↓
+“Aaaah…·…·”·· Un bostezo enorme. Nada, solo estaba cansado y dormía.
+--
+“¿Anda? ¿Usted también es
+montañero?”·· Me lo dijo sonriendo amable.↓
+Que se alegraba de tener compañía para resguardarse… algo así dijo, creo.
+--
+Claro, él también era un aventurero enamorado de la naturaleza. Y desde entonces…·…·↓
+
+@e386c
+<8816>Charlamos con pasión alrededor de la hoguera. Qué curioso.↓
+Éramos dos desconocidos que se acababan de ver, pero parecíamos viejos amigos de décadas.
+--
+Anocheció y la lluvia no tenía pinta de parar. Así que pasamos la noche en el refugio.↓
+Lo increíble es que de su mochila salía un banquete tras otro.↓
+Y encima me invitaba, porque solo no se lo podía comer todo.
+--
+<7a><d9><b4><94022060><94020408><9d0b53><9301><be502018><7715><4d37>Sopa calentita, arroz calentito…·…·, y un chocolate caliente con mucha nata…·…·↓
+Yo también llevaba comida de emergencia. Pero todo deshidratado para que aguante.↓
+Banquete no era, la verdad. Oye, {N}.
+--
+¿Tú aguantarías si te invitaran a un banquete así?·
+{OPC}Aguantaría
+No aguantaría
+@e39d7
+¡Eso!·
+Nadie aguanta. Yo tampoco.↓
+Además, él lo hacía con buena intención. Decirle que no habría sido de mala educación.
+--
+
+@e3a0d
+<d8><c0><4ee8>Acepté encantado. ¡Qué comida más rica!↓
+“¿Qué tal? ¿No cree que una comida caliente después de la lluvia vale más que nada en el mundo?”·· Me lo dijo sirviéndome más chocolate.
+--
+“Desde luego, lo mismo pienso yo.· ¡Y este chocolate está buenísimo…·…·!”·· Me sentía lleno y a gusto.↓
+<4c6300>Al final estuvimos toda la noche hablando y no nos despedimos hasta el día siguiente, con el sol ya alto.
+--
+Esperando volver a vernos en algún sitio…·…·<4c0618> ¿Qué te parece, {N}?↓
+Ser aventurero mola, ¿eh?·
+{OPC}Qué bonito
+¿El qué…·…·?
+@e3b0b
+“Qué bonito”·· Se lo digo y el tío Tetsuo asiente muy satisfecho.↓
+Y sigue contando.<8a14><d719><5a> Pero…·…·. Hay una sola cosa rara.
+--
+Después de despedirme, me dio pena y me volví a mirar.↓
+Acabábamos de despedirnos y no se le veía por ninguna parte.↓
+Es más, ni siquiera se veía el refugio donde había pasado la noche.
+--
+¿Qué querrá decir…·…·? …·…·…·…·Cuando el tío Tetsuo se calla.↓
+<4b0e><8811>“T-Tetsuo…·…·”·· Con la voz temblando lo llama la tía Masami.↓
+¿Qué le pasa?·
+Está pálida.
+--
+“¿Estás bien, Masami?· ¿Te encuentras mal?”·· “No te esfuerces, descansa un poco”·· La tía Masami, temblando entera, mira con atención la cara del tío Tetsuo.↓
+¿Habrá un secreto importante en lo que acaba de contar el tío Tetsuo…·…·?
+--
+“Tetsuo…·…·, a usted le robó el alma el diablo”↓
+“¿Qué…·…·?”·· “El refugio, el banquete, todo era una trampa del diablo…·…·.· A cambio de la comida, usted perdió la vida”·· …·…·Ahora que lo dice, después del banquete, el tío Tetsuo
+--
+«Una comida caliente después de la lluvia vale más que nada en el mundo»↓
+
+…·…·le dio la razón a aquel hombre misterioso.↓
+“¡Le dio la razón en que la comida vale más que nada…·…·.· O sea, más que la vida!”··<da> En ese momento…·…·!
+--
+¡El tío Tetsuo se tambalea y cae redondo sobre el tatami!↓
+
+<882d>“¡Ay, ¿qué le pasa?!”·· La tía Kazuko corre a levantarlo…·…·↓
+La cara del tío Tetsuo no tenía ni gota de color, blanca como el papel.
+--
+<8804>¡¡Cara de muerto…·…·!!·
+Como cuando murió la abuela.↓
+Una palidez azulada de muerte…·…·. …·…·…·…·O sea, que el tío Tetsuo…·…·!!↓
+
+La tía Masami le toma el pulso mirando el reloj…·…·
+--
+“…·…·…·…·”··<4d29> Sin decir nada, niega despacio con la cabeza.↓
+En el fondo de mi cabeza resonaba la risa estridente del diablo que vive en la montaña…·…·…·…·
+--
+
+@e3dfc
+Vaya…·…·. {N}, tienes agallas.↓
+¿O es que llevas la contraria?·
+¡Ya sé! Estás a dieta.↓
+Eso no puede ser…·…·. {N}, que todavía estás creciendo, tienes que comer bien.
+--
+
+@e3e4e
+“¿El qué…·…·?”·· Se lo digo y el tío Tetsuo se queda chafado.↓
+<d719>“Qué pena.· Que {N} no entienda lo bonito de ser aventurero…·…·”·· Baja la cabeza, como pensando… y entonces,<d616> de repente levanta la cara:
+--
+“¡Bien!· ¡Te voy a enseñar con todas mis fuerzas lo maravilloso de ser aventurero y la grandeza de la naturaleza!· Antes has dicho que no querías venirte de viaje con el tío, pero no me voy a rendir por tan poco”·· …·…·Eso dice.
+--
+¡¿Qué?!·
+Espera, ¿qué está diciendo el tío Tetsuo?
+--
+<d717>“¡Juajajajajá!· ¡Pues decidido, este puente de mayo, aventura juntos! ·<d619><5a>¿Adónde te gustaría ir? ¿A la montaña?· ¿A la playa?· ¿O…·…·?”<d719>
+@e3f7a
+<8a1e><4c0616>¡¿Mirarle fijamente?!
+--
+
+@e3f8d
+E-eso es de muy mala educación, yo no podría. Una vez…·…·↓
+me dijeron esto.↓
+“No me gusta que me miren fijamente”·· …·…·Eso.
+--
+No me acuerdo de quién me lo dijo, pero lo tengo grabado en la cabeza.↓
+Así que nunca hago eso.<d718><5a> ¿Entendido?↓
+
+Tú también, {N}, acuérdate.
+--
+Esa vez no hice nada. Le dejé tranquilo, vamos.↓
+Pensé en hablarle, pero cada vez me sonaba una alarma en el fondo de la cabeza.
+--
+
+@e404d
+¡¡{N}…·…·!!·
+¿Vas a hacer algo tan terrible?↓
+
+…·…·…·…·Ya. Tú no conoces las leyes de la montaña.↓
+Entonces no hay remedio.<d718><5a> ¿Sabes?·
+Acuérdate bien de lo que te voy a decir.
+--
+En la montaña viven monstruos. Lo digo yo, que me encontré uno, así que no es mentira.↓
+<8800><4c00e8>El hombre que apareció al otro lado de la hoguera…·…·. Su cara me sonaba de algo.↓
+Los ojos, la nariz, la boca…·…·. Desde la ropa hasta la mochila que tenía al lado…·…·
+--
+Me sonaba de algo. …·…·…·…·!↓
+
+Se me pasó una idea por la cabeza. Para comprobarla, levanté despacio la mano derecha. Y…·…·?!
+--
+Como me temía, él también levantó la mano de su derecha. Si levantaba la izquierda, él hacía lo mismo.↓
+Era…·…·, era mi sombra. Como si al otro lado del fuego hubiera un espejo. ¡Era mi sombra!
+--
+<a13600><be503018><7715><e2>Al pensarlo, me vino a la cabeza el rumor de aquel monstruo.↓
+«Al amanecer y al atardecer, cuando el sol toca el horizonte…·…·, el monstruo aparece en la niebla.· Pero no lo mires fijamente nunca.· Lo mejor es no mirarlo; si no puedes evitarlo, échale solo algún vistazo de vez en cuando».
+--
+…·…·Eso dice el rumor de ese monstruo. Aparté la vista enseguida.↓
+En el reloj eran las cinco y veintitrés de la tarde. Justo la hora de la puesta de sol.↓
+
+@e4270
+…·…·No sé cuánto tiempo pasó.
+--
+En realidad no pasaría mucho. Pero a mí se me hizo larguísimo.↓
+¿Seguirá ahí…·…·?·
+El sol ya se habrá puesto…·…·↓
+A lo mejor ya no está…·…·. A lo mejor sigue…·…·
+--
+Esas ideas me daban vueltas en la cabeza. Y entonces…·…·↓
+<8a1e><7a><d9><b4><94022060><94020408><9d0b53><9301>por lo visto me quedé dormido.<be303020><7715><4d37> Cuando me desperté de golpe, la hoguera estaba apagada y por la rendija de la puerta entraba el sol de la mañana.
+--
+En aquella luz blanca, como bruma, me pareció que se movía una figura blanca…·…·↓
+Igual estaba medio dormido. ¡Juajajajajá!↓
+<b11650><a10617><c0><e4>Uf, qué manera de reírse. Así solo se ríe el tío Tetsuo.
+--
+…·…·Pero, ahora que lo pienso…·…·. Antes el tío Tetsuo era mucho más tranquilo, ¿no?↓
+Por la costumbre del internado, todos los días a las tres tomaba té.↓
+En las reuniones familiares se ponía solo junto a la ventana a leer poesía…·…·. Pensándolo bien, nada que ver.
+--
+¿Desde cuándo se volvió tan bruto…·…·?↓
+
+Hace tiempo leí un cuento en el que una persona y su sombra se intercambiaban.↓
+Un chico al que nadie veía se lo comía su sombra y, sin darse cuenta, él pasaba a ser la sombra.
+--
+El chico y la sombra eran justo lo contrario…·…·. …·…·Lo demás no me acuerdo.↓
+Pero aquello también pasaba en la montaña.
+--
+“¡Juajajá!·
+{N}, no me mires tan fijamente.· ¿Qué te pasa?”·· El tío Tetsuo me mira sonriendo.↓
+“Nada, nada…·…·”·· Le contesto forzando una sonrisa.
+--
+Intentando quitarme esa idea de la cabeza…·…·↓
+“¿Seguro? Pues pasamos al siguiente, ¿no? ¡Juajajajajá!”·· …·…·Pero.↓
+¿El que tengo delante es el tío Tetsuo de verdad?
+--
+
+@e4547
+Imaginaciones…·…·. Ya. Aquello no era una persona normal ni un fantasma.↓
+Creo que era algo más parecido a un fenómeno natural, como la calima o un espejismo.
+--
+Creo que aquel hombre era como el «espíritu» de la montaña, que se juntó y tomó forma…·…·↓
+Eso también es olfato de aventurero.<d717> ¡Juajajajajá!↓
+<d618>“…·…·Desde aquello, la fuerza de la naturaleza me tiene todavía más enamorado…·…·”
+--
+Lo dice el tío Tetsuo con los ojos brillantes.
+--
+<d718>
+@e4607
+<d617>¡La montaña!·
+¡Hecho! ¡Este puente de mayo, a la montaña con el tío!↓
+
+Tranquila. Subiendo dos, no nos encontraremos con los espíritus de los montañeros perdidos.↓
+¡Juajajajajá!
+--
+
+@e465c
+Huy, qué ganas.
+@e4668
+¡Hala! Ya tenemos planeada la próxima aventura.↓
+Aquí acaba mi historia. Pasad al siguiente.
+--
+
+@e468d
+<d616>La playa…·…·. Qué bien la playa. El mar es el sueño de todo hombre.↓
+<d717>¡Juajajajajá! ¡Bien!·
+<d617>El puente de mayo, déjamelo a mí.↓
+Te voy a planear una aventura espectacular.
+--
+
+@e46f3
+Ni montaña ni playa. …·…·Mmm. Así me gusta, {N}.↓
+En tu corazón también arde un alma de aventurera como la mía.↓
+<d616>¡Bien!·
+¡Decidido!
+--
+¡Este puente de mayo nos vamos en busca de un laberinto gigante que solo aparece en noches de tormenta de arena, y del tesoro que duerme en su fondo!↓
+
+…·…·¿De qué país era aquel desierto?·
+<d718>Ah, {N}.↓
+Ten el pasaporte preparado. Huy, qué ganas.
+--
+A ver…·…·. Te regalaré una camiseta de tirantes igual que la mía.↓
+Seguro que te queda genial.<d618>
