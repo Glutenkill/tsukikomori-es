@@ -1,0 +1,78 @@
+@13a82c
+<4f060e>“Qué viento más desagradable”·· Murmuró la tía Masami, arreglándose el pelo revuelto.↓
+“¿Y ahora qué hacemos? Mi historia acaba aquí”··<4c0900> Ay, es verdad.↓
+Ya han contado todos menos yo.
+--
+Si todos han contado una, tendré que contar yo también.↓
+Pero yo no sé ninguna historia de miedo. Ya es tarde; ¿no podemos irnos a dormir sin más?↓
+
+<4c060a>“¿Qué te pasa, {N}?·
+¿No estás como apocada?”
+--
+¡¡Glups…·…·!!·
+Qué lista es Yukari. ¿Si digo «se acabó», se enfadarán?↓
+
+<4b05>“Ajá.·{N}, te has cagado con las historias, ¿eh?”·· ¡Grr…·…·!↓
+
+¡Pero qué dice el Yoshio!
+--
+·…·…·Pero me fastidia que medio tenga razón. Diciendo eso, ya no puedo decir «se acabó».↓
+<4c0900>Qué remedio, contaré cualquier cosa…·…·. Mmm. ¿Qué había…·…·?
+--
+De pequeña la abuela me contó un montón, creo…·…·↓
+Y no me acuerdo de nada.↓
+<4c0606>“Ahora que lo pienso…·…·.·La abuela contaba historias de maravilla, ¿eh?”·· Murmuró la tía Kazuko, con nostalgia.
+--
+<4b13>“Sabía historias de todo tipo…·…·.·Jaja”···…·…·Sí.↓
+<4c0900>Yo también me acuerdo. La abuela contaba de maravilla y me contaba historias de todo tipo.
+--
+“De chistes a grandes historias emotivas…·…·”··“¡Pero en lo que mejor se le daba eran las de fantasmas! ¡En verano hacíamos concursos de historias de miedo en un cuarto con solo velas!”<8a28><4c0616> “{N} y Yoshio no se acordarán…·…·.·
+<884f><d718>A la hora del buey, cuando hasta las plantas duermen…·…·…·…·.
+--
+Un viento tibio te acaricia la mejilla y, mezclado en él, un leve olor a sangre…·…·.↓
+
+Y si aguzas el oído, entre el rumor de los árboles, el grito de una mujer, como de seda rasgada…·…· ¿Eh?”·<8835> El tío Tetsuo se cortó de golpe al llegar ahí. ¿Qué le pasa?
+--
+Parece que escucha algo…·…·↓
+<d616><5a>“Oye, ¿no se oye algo?”··<4b12>“Venga ya, ¿qué dices? No se oye…·…·”·· Hasta Yasuaki está escuchando.↓
+¿Pero qué se oye…·…·? ¡Ah!·
+Ahora sí, una voz…·…·
+--
+<b14364><930d><8c>·…·…·…·…·…·…·…·…·…·.·…·…·…·…·…·…·…·…·…·.·…·…·…·…·…·…·…·…·…·.↓
+“Bah, es el viento.·Qué alarmista eres, Tetsuo…·…·”·· ¿Seguro?↓
+
+Pero si lo dice Yasuaki, tendrá razón.
+--
+<8835><4b0b>“Eso, eso, hablando de la abuela, me acuerdo…·…·.·La que más se me quedó fue la de la noche de luna”·· Anda, ¿ahora Yukari…·…·?↓
+
+<884c>“Una noche de luna brillante…·…·.·
+Despierta el demonio que duerme en el fondo del alma, y el cuerpo hambriento corre por montes y campos buscando sangre y carne…·…·.
+--
+Cuando la sombra alargada de la puerta de papel sobre el tatami se une a la sombra de un monstruo enseñando los colmillos… ¡¿…·…·?!↓
+
+<d70d><5a><cd00><880f>¡¡Kyaaaaah!!”<ce><933c> Yukari se quedó un rato mirando la puerta de papel y, pálida, soltó un grito agudo.↓
+Y no para de señalar la puerta.
+--
+Todos miramos la puerta a la vez.<da> Pero en ella solo se reflejaba, nítida, la sombra de un árbol a la luz de la luna…·…·↓
+·…·…·…·…·…·…·…·.·…·…·…·…·…·…·…·.·…·…·…·…·…·…·…·.
+--
+<4d09>“Hay que ver, ahora Yukari también…·…·.·¿Pero qué os pasa a todos?”↓
+“Yo sé lo que es.·Esto se llama
+«ver fantasmas en las cañas»”·· Qué sabiondo, el Yoshio.
+--
+Eso ya lo sé yo. Pero ¿de verdad son cañas?↓
+
+No me creo que Yukari, con lo lista que es, se confunda…·…·↓
+<8811>¿Los demás también tendrán un mal presentimiento?
+--
+Están todos inquietos.<4c0610>·…·…·Ah, pero la tía Masami está como siempre.↓
+Sentada quieta, sonriendo tranquila. Una sonrisa que se te queda…·…·…·…·.·…·…·¡Eso!
+--
+Salía en una historia que me contó la abuela hace mucho…·…·↓
+Un yokai del monte que baja al pueblo para comerse a la gente.<a13600><be402020><7715><4d00> Y entonces…·…·↓
+el pelo de la tía Masami se levantó, sin viento. Parecía una araña enorme.
+--
+<b20bc8>En la cara, una boca roja y cinco ojos como agujeros…·…·. La abuela lo decía…·…·↓
+Que el yokai del monte se disfraza de mujer guapa…·…·…·…·
+--
+

@@ -1,0 +1,428 @@
+@142a17
+<4c0900>·…·…·Pero bueno. Empezando por la tía Kazuko, hasta el tío Tetsuo…·…·…·…·↓
+¿Por qué hay tantas historias con piedras?·
+{OPC}Pura casualidad
+Están compinchados
+@142a52
+Será casualidad. Salvo que salgan piedras, las historias no tenían nada en común.↓
+Y la piedra del tío Tetsuo era del extranjero…·…·
+--
+
+@142a8b
+Piedras hay a montones por todas partes…·…·. Que haya muchas historias con piedras tampoco es raro.↓
+·…·…·Pensándolo, me quedé más tranquila.
+--
+
+@142acf
+Por orden, la última soy yo, pero ¿al final tengo que contar yo también una de miedo?↓
+
+No sé muchas historias de miedo…·…·. ¿Qué hago…·…·?↓
+
+{OPC}Contar una
+Que cuente otro
+Irnos a dormir
+@142b27
+Al final no puedo ser la única que no cuente. ¡Me armo de valor y cuento una!↓
+
+Si hasta Yoshio ha contado una. Yo también puedo.↓
+“Pues, para acabar, mi historia…·…·…·…·”···…·…·¡Y justo al empezar!
+--
+
+@142b74
+<8b18><4c0603>“¡Uoh! ¡¿Pero qué es esto?!”·· De repente Yoshio soltó un grito raro.↓
+¡Yoshio está jugando a poner piedras en fila!·
+¡Jo, pasa de lo que dicen los demás!!↓
+
+No te pienso hablar en la vida.
+--
+Así de enfadada estoy, ¿lo pillas?↓
+
+Pero…·…·.“¡{N}! ¡Eh, mira!·Un descubrimiento bestial”·· Y Yoshio me tira del brazo a lo bruto.↓
+·…·…·No hay manera. No lo pilla.
+--
+“Ay, qué pesado.·¿Qué descubrimiento?”·Qué remedio; miro adonde señala Yoshio y…·…·↓
+<59a00401><a100ce><a3><8801><5a><9336><8811>allí estaban la piedra de Yoshio y la del tío Tetsuo, encajadas a la perfección.
+--
+Como juntar trozos de un plato roto.↓
+Como un puzle en 3D a medio montar.
+--
+<4c0605>“¿Qué, a que es una pasada?·
+¿A que soy un crack?!”·· El Yoshio no para de decir «pasada», deseando que le alaben.↓
+Pues no.↓
+“Bah, eso”···…·…·Hice como si no me interesara nada.
+--
+Por dentro no, ¿eh?·…·…·Pero si alabo a Yoshio, se pondrá aún más chulo.↓
+Eso, nada de mimos.↓
+<d704><5a>“Jo…·…·”·· Yoshio chasqueó la lengua, decepcionado.↓
+Pero es rarísimo, la verdad.
+--
+<59a00401><4c00ce><5a>Que la piedra del zapato del amigo de Yoshio y la que el tío Tetsuo trajo de la selva encajen tan perfectas…·…·↓
+<4c0612>Yasuaki pensó lo mismo, parece. Miró con cuidado las dos piedras de delante de Yoshio y las comparó una y otra vez con la suya.
+--
+Y puso las dos piedras en el tatami…·…·↓
+
+“Parece que la mía también encaja”···…·…·y puso la suya al lado.↓
+<59980401><8914><4c00ce><5a>La piedra de Yasuaki encaja perfecta con la de Yoshio.
+--
+<4c060e>“La mía también parece del mismo sitio”··<8914><931e> Dijo la tía Masami, y puso también la suya.↓
+<4b06>“¡Anda! ¿Dejaréis que mi piedra se una también?”·· La tía Kazuko sacó la piedra del altar budista y dudaba dónde ponerla.
+--
+Al final, la piedra quedó al otro lado de la de Yoshio, justo simétrica a la de Yasuaki.↓
+<8914><931e><d707><5a>“¿Veis? Encaja”·· Qué contenta está la tía Kazuko.
+--
+<4c0900>“Con esto ya encajan cinco piedras”··“Queda…·…·”·· Todos miran a la vez a Yukari.↓
+“Yukari, saca la tuya ya”·· Apremiada por Yoshio, Yukari pone su piedra a regañadientes.
+--
+<8914><931e>·…·…·Y así quedaron seis piedras en el centro del cuarto.<d8> La de la historia de la tía Kazuko, la que le dio a Isao en la frente…·…·↓
+La de la tía Masami, que mata a sus dueños uno tras otro…·…·. La de Yasuaki, que trae exclusivas…·…·
+--
+La del amuleto que le dio a Yukari una adivina…·…·↓
+Y la de Yoshio y la del tío Tetsuo…·…·. Las piedras de todos encajan perfectas.↓
+“Increíble, ¿eran una sola piedra…·…·?”·· No, no solo eso.
+--
+Su forma…·…·…·…·↓
+<9024><4e43><91>“¡Eh! ¡Esto es una muñeca…·…·
+…·!!”<92><8879> ¡Eso! Juntando las piedras de todos salía una muñeca. Una muñeca tallada en piedra.
+--
+A simple vista parece artesanía de sitio turístico o un colgante de los que venden en la calle…·…·↓
+¿Para qué haría alguien esta muñeca…·…·?·
+Cada uno le daba vueltas a su manera. Y al rato…·…·
+--
+<4c060a>“¿Y si las piedras nos han usado a nosotros…·…·?”·· Lo dijo Yukari.↓
+<4b0e>“Es verdad.·Piedras conseguidas de formas y sitios distintos, que resultan ser trozos de la misma muñeca, y que se juntan sin faltar ni uno…·…·.·Normal no es”
+--
+<4b13>“O sea, ¿qué? ¿Que la voluntad de esta muñeca o algo nos manejó para conseguir los trozos y reunirnos aquí…·…·?·¿Eso decís? Jaja”·· Yasuaki intenta sonreír como puede, pero se le nota forzado.
+--
+<4b06>“Igual la muñeca eligió… a los dueños que juntarían su cuerpo hecho pedazos…·…·”··<4c0900> Dicho eso, todos se van pasando la muñeca de piedra y la miran con atención.
+--
+Y cuando la muñeca llegó a manos del tío Tetsuo, pasó algo raro.↓
+El tío Tetsuo abrazó fuerte la muñeca y↓
+
+<8835><4c0618>“Mmm, qué monada…·…·.·Qué muñequita…·…·”···…·…·…·…·dijo.↓
+Y hasta le restregó la mejilla…·…·
+--
+Qué hombre más raro…·…·. Todos miran al tío Tetsuo, pasmados.
+--
+
+@143224
+<de03><a100b3><a3><8878><5a>Y entonces…·…·. De la muñeca de piedra salió de repente una niña.↓
+Más bien el fantasma de una niña. Con un vestido blanco, preciosa…·…·↓
+El espíritu no hace nada; solo está ahí de pie…·…·
+--
+Con la cara un poco gacha, triste a más no poder. ¿Será por eso?↓
+
+Curiosamente, no da miedo. Yoshio sí se asustó bastante, eso sí.↓
+Pero el que más embobado estaba con el fantasma era el tío Tetsuo.
+--
+<4c0616>Mirada derretida. Boca abierta. Igual me lo imagino, pero tiene las mejillas algo coloradas…·…·↓
+“·…·…·…·…·!!”·· Pero entonces,<d9> el tío Tetsuo se levantó de golpe, como decidido, y salió corriendo del cuarto.
+--
+<4e16>·…·…·Y volvió enseguida. ¿Qué hace…·…·?↓
+
+Ah, el tío Tetsuo lleva unas flores en la mano…·…·↓
+<4c0900>“Ay, Tetsuo, ¿esas no eran las de la tablilla de la suegra?”··“¡¡Aaaah, es verdad!!”
+--
+“Eso no se haceee…·…·”·· Tienen razón. Si coges los crisantemos del altar, te castigan.↓
+·…·…·Pero lo que decíamos ni le llegaba al tío Tetsuo.↓
+<ca33><7902><d0><de03><51b3><7a><53><5a><4e16><ca03>El tío Tetsuo se puso delante del fantasma de la niña y le ofreció los crisantemos.
+--
+Y…·…·↓
+
+“Y-yo… esto… es que…·…·…·…·”·· El tío Tetsuo, rojo como un tomate…·…·↓
+·…·…·¡Qué mono!·
+Pero el fantasma de la niña solo le miró un instante.
+--
+Enseguida volvió a bajar la cabeza. Y desapareció como fundiéndose con el aire…·…·
+--
+<8ab0><d378><d8><5709><d43c><d9><5a><d5><b138a0>Solo quedó la muñeca de piedra. El tío Tetsuo, que vivió del encuentro al desengaño en pocos minutos, desde entonces se va de aventura más que nunca.
+--
+En la última carta que mandó ponía
+«¡Al final, la naturaleza es el amor de mi vida! ¡Juajajajá!»↓
+
+·…·…·algo así. Pero yo me fijo en los detalles, ¿eh?
+--
+<4e43>En la foto que venía, en el bolsillo del pecho del tío Tetsuo, estaba aquella muñeca de piedra.↓
+Si el fantasma ha vuelto a aparecer o no, no lo sé, pero si el tío Tetsuo es feliz, pues bien…·…·↓
+Pero las flores para regalar, al menos, que las traiga él.
+--
+Que el corazón de una mujer es más complicado que el tiempo en la montaña…·…·
+--
+
+@143561
+Tengo un mal presentimiento. Están compinchados…·…·. No me lo quito de la cabeza.
+--
+¿O serán imaginaciones mías?·
+Ojalá…·…·…·…·↓
+{OPC}Tantearlos
+Enfadarme
+Serán imaginaciones
+@1435b3
+“Oye, todos…·…·”·· Decidí tantearlos con disimulo.↓
+“Qué raro.·Tantas historias con piedras…·…·.·Como si algo nos manejara…·…·”·· Lo dije tranquila, pero mirándoles la cara a todos.
+--
+Pero todos me escuchan sin inmutarse. ¿Qué hago…·…·?↓
+
+{OPC}Esperar un poco
+Enfadarme
+Serán imaginaciones
+@143645
+Los tanteo un poquito más, a ver…·…·. Son duros de pelar.
+--
+“Seis historias, todas con piedras.·Eso no puede ser casualidad, ¿no? ¿No os parece que tiene un sentido profundo?”·· Lo dije y miré de reojo a Yoshio, al lado, y…·…·?↓
+
+<4c0604>“¡Y yo qué sé!”·· Yoshio giró la cara.
+--
+¡Grr, qué maleducado!·
+Qué chulo. ¡Qué rabia me da!!↓
+
+¡Pues paso de ti del todo!·
+<4c0900>¡Que sea casualidad, un complot o un destino, me da igual!
+--
+Piedras hay a montones por todas partes; no es raro ni da nada de miedo…·…·!!↓
+
+Uf, ya me he calmado un poco.
+--
+
+@143763
+<8b0c>En estos casos, lo mejor es enfadarse. Cojo aire y… ¡a la de tres!
+--
+“¡Estáis todos compinchados! ¡¡Me dejáis fuera y os divertís asustándome!!·¡¿Os parece bien asustar a una pobre chica?! ¿Os lo pasáis bien? ¡Qué malos, qué malos, qué malooos!!”···…·…·…·…·¿Qué?
+--
+Algo habrá hecho efecto, ¿no?·
+¿Ya os entran ganas de decir «perdona, {N}»?↓
+
+Mirad, si hasta tengo lágrimas en los ojos. ¿Eh, todos…·…·…·…·?↓
+
+<4c0612>“{N}…·…·”···…·…·¿Qué, Yasuaki?
+--
+“¿Te diviertes pensando esas cosas?·Esa no es la {N} que yo conozco”···…·…·¡¿Qué?!↓
+
+<4b0a><8806>“Eso.·{N} es una chica sincera que no sospecha tonterías así”
+--
+<4b06>“Es verdad…·…·.·Yukari igual sí, pero {N} sabe fiarse más de la gente”↓
+<4b0e>“Yo también lo creo”···…·…·¡Eh!·
+¡¡Esperad un momento!!
+--
+<4b03>“¡A esta yo la odio!”···…·…·¡¡Hasta Yoshio dice eso…·…·!!↓
+
+Cuando ya no sabía qué hacer…·…·!!
+--
+
+@1438df
+<8a18><4b0d>“¡Eh, tú!”·· Me sobresalté y miré hacia la voz.↓
+“¡¿Qué has dicho?!”·· Yukari, con una cara terrible, se le echa encima a la tía Kazuko.
+--
+<8805>“¡¿«Yukari igual sí»?! ¿Qué te crees que soy?”↓
+<4b08>“Ay, ¿no lo sabes? Que, al revés que {N}, eres una desconfiada”·· E-eh, ¿qué os pasa a las dos?↓
+
+<4c0900>Con la mirada endurecida, las que parecen otras son ellas.
+--
+La pelea entre Yukari y la tía Kazuko va a más…·…·↓
+Y entonces↓
+
+<4c0615>“¡Callaos las dos!”·· Gritó Yasuaki.
+--
+Con eso, Yukari y la tía Kazuko se callaron.↓
+<4c0900>Pero…·…·. Se miran con los ojos centelleando.↓
+No, no solo ellas. Yasuaki…·…·. El tío Tetsuo…·…·
+--
+La tía Masami…·…·. Yoshio…·…·. A todos les brillan los ojos.↓
+¡Al mínimo gesto raro, se lanzan encima!·
+·…·…·Ese ambiente.↓
+Saltan chispas invisibles…·…·. Al pensarlo…·…·
+--
+<9f36><be503040><7715><e2>Vi claramente una sombra negra moviéndose detrás de todos.↓
+Una sombra terrible llamada desconfianza…·…·. Alimentándose del odio y la sospecha de todos, en un momento llenó el cuarto.
+--
+Desde ese instante, se me llenó el corazón de un sentimiento.(Esta gente…·…·, ¡¡no me puedo fiar de ellos!!↓
+
+Siempre riéndose a mi costa.·
+¡No se lo perdono!·
+Un día los mato…·…·!!·)
+--
+
+@143b19
+<8a1e><4b18>“¡¿Pero qué decís todos?!”·· El tío Tetsuo nos miraba a todos, apretando los puños.
+--
+<8853>“Todos…·…·.·Calmaos un poco y escuchad lo que pienso yo…·…·.·Todos queréis a {N}.·¿Verdad? Claro, yo también la adoro.·A {N} le dejaría el nombre de «Tetsuo Yamazaki II»…·…·, no, querría que lo heredara; así de mucho quiero a {N}”
+--
+·…·…·Tío Tetsuo…·…·…·…·. Mientras habla con el corazón, se le saltan las lágrimas…·…·↓
+·…·…·¿Tanto me quería?
+--
+“Pero vosotros…·…·.·Vosotros empezáis a sospechar que esta {N} no es la {N} de verdad.·¿Verdad?!”·· Ante la voz cortante del tío Tetsuo, todos bajaron la cabeza, callados.↓
+Yo…·…·. Me había quedado embobada con lo que decía.
+--
+“La verdad…·…·…·…·”··“Tío Tetsuo, yo…·…·”··“¡Yo pienso igual que vosotros!”<8835>·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¿Qué?!
+--
+<8876>“Con esto, todos estamos de acuerdo en que esta no es la {N} de verdad”·· ¡¿Hasta el tío Tetsuo dice eso?!↓
+
+<4b03>“¡Bien, esta es una {N} falsa, decidido!”··“¡Que no! ¡Que soy la de
+verdad!!”
+--
+<4b10>“¿{N}? Por mucho que te opongas, no sirve.·Tú eres una, nosotros seis.·
+En este mundo, la mayoría tiene razón, esa es la regla,
+¿no?”···…·…·¡No puede ser!↓
+
+¡¿Y qué queréis que haga?!
+--
+<4c0900>“Si no es la {N} de verdad, aquí sobra”··“Es verdad…·…·.·Pues que desaparezca”↓
+“Eso.·Es lo mejor”·· Dicho eso, el tío Tetsuo sacó un cuchillo brillante.↓
+<d8>Al instante, el cuchillo me había rajado el cuello.
+--
+No dolió…·…·. Solo noté calor un instante…·…·. Después ya no hubo nada…·…·…·…·
+--
+
+@143daf
+Seguro que son imaginaciones mías. Que estén todos compinchados para tomarme el pelo…·…·↓
+Eso no puede ser…·…·. Decidí pensar eso.
+--
+
+@143de0
+“Esto…·…·.·Las historias de miedo no se me dan bien; casi no sé ninguna.·Así que, si alguien se ha quedado con ganas, que cuente por mí…·…·…·…·”··…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·. Nadie contesta.
+--
+¿Nadie quiere contar?·
+Pues ya podemos irnos a dormir, ¿no?↓
+“Bueno, es tarde, vamos a dejarlo…·…·…·…·”···…·…·¡Y justo al decirlo!
+--
+
+@143e60
+Lo dejo ya. Es que me muero de sueño.↓
+Y todos llevan un rato bostezando…·…·
+--
+<8b0c>“Bueno, ya es muy tarde.·¿Lo dejamos y nos vamos a dormir?”·· Y, como si esperaran esas palabras, todos asintieron fuerte.↓
+Claro, ellos también tenían sueño. Todos vuelven a sus cuartos…·…·
+--
+<4c0612>Cuando salí del cuarto cerrado, solo quedaba Yasuaki.↓
+Parece que mira su piedra fijamente, pensando.↓
+Para no molestarle, salí del cuarto cerrado sin hacer ruido.
+--
+<8825><4c1f00>Al volver a mi cuarto y meterme en el futón, me quedé dormida al momento…·…·↓
+Y soñé. Con Yasuaki.<a13712><be502020><7715><a4><8878> En el sueño, Yasuaki me dijo:↓
+“{N}, pareces una muñeca…·…·”·· así…·…·…·…·
+--
+·…·…·No sé cuánto dormí.<d8><c0> Al despertar, lo primero que vi fue la cara de Yasuaki.↓
+·…·…·¿Será todavía el sueño?·
+Me da esa sensación…·…·
+--
+“{N}, ¿no te gustaría ser una muñeca?”···…·…·¿Ves? Es la continuación del sueño.↓
+Como es un sueño, puedo contestar lo que quiera. ¿Qué contesto…·…·?↓
+{OPC}Me gustaría
+No me gustaría
+@14400a
+“Me gustaría…·…·”··<d713><5a> Al oírme, Yasuaki sonrió, contento. Y…·…·
+--
+
+@144030
+“¿Reconoces esta piedra? Mira, la de las historias de todos.·Estas seis piedras eran una muñeca.·Mientras oía las historias, he estado pensando cómo devolverlas a su forma original”·· Yasuaki tiene los ojos brillantes, como un niño.
+--
+Pero ¿dónde se enteraría de que las piedras eran una muñeca?
+--
+<8a2c><4b43>“Y se me ha ocurrido un método.·Para esto necesito tu ayuda, {N}…·…·.·Tranquila, no es difícil”·· En la mano de Yasuaki brilla un cuchillo.<8801>↓
+
+Y al instante, la hoja me rajó la garganta<92><8865><691808004000400001><5b1808004000401070><7701><7709>…·…·
+--
+<9320><9404>Las seis piedras se van tiñendo de rojo…·…·. En el fondo de mi consciencia, que se aleja, oía una risa aguda.↓
+<691808000018180001><5b1808000018181070><7701><7709><7a><6a00000030><5c00000018><5a><4e12>“No funciona…·…·…·…·”···…·…·En el cuarto oscuro, murmuró Yasuaki.↓
+En el tatami solo había piedras teñidas de rojo.
+--
+“Creía que la sangre de una chica joven funcionaría…·…·.·¿Falta más? Bueno, probaré cosas.·A ver, ahora la sangre de Yoshio.·Y si no, todavía queda mucha sangre…·…·”·· Mientras sale tambaleándose del cuarto, en su mano las piedras hacían clac, clac…·…·
+--
+
+@144236
+“·…·…·…·…·No me gustaría”·· Contesté bajito.↓
+<d713><5a>“No digas eso, que te voy a coger manía”·· Dijo Yasuaki, y sonrió.↓
+Así que yo…·…·↓
+
+“Vale, me puedo convertir en muñeca…·…·”·· contesté otra vez.
+--
+
+@14428e
+“¿Qué, {N}?·
+¿Qué te parece
+esta muñeca?”··{OPC}Me da algo de miedo
+Monísima
+Rarísima
+@1442b7
+“A mí me da un poco de miedo…·…·”···…·…·Es que parece que se va a mover.↓
+No sé por qué. Solo me da esa sensación…·…·↓
+Por eso igual da más grima.
+--
+
+@1442f7
+“Ya…·…·”·· Murmuró el tío Tetsuo…·…·↓
+Y empezó a hablar despacio.
+--
+<880e>“Pues… a mí esta muñeca no me parece una muñeca sin más.·Me da que antes fue una persona.·{N}, no pongas esa cara y escúchame.·Tengo mis motivos…·…·”··<4c6900> ¿En qué monte fue…·…·?
+--
+Yo iba de monte en monte buscando un paraje secreto del que oí hablar, «la aldea de piedra».↓
+Bueno, para ir al grano, no lo encontré…·…·↓
+<e71643><8803>En el viaje, en una posada donde dormí, tenían expuesta una muñeca de piedra igualita a esta. A ver…·…·
+--
+Un poco más grande, y en conjunto más robusta. Se veía antiquísima, ¿eh?↓
+
+¿No será esta la aldea de piedra…·…·?·
+·…·…·Me hice ilusiones yo solo.↓
+Sin dejar ni el equipaje, le pregunté al dueño de la posada.
+--
+“Esta muñeca de piedra parece tener un poder misterioso…·…·”·· así.↓
+Que no miento, ¿eh? Odio las mentiras. De verdad, a esa muñeca la rodeaba una presencia rara.
+--
+Pero la respuesta del dueño me decepcionó mucho.↓
+Y a la vez me dio otra ilusión.<9f38><be403018><7715><e2> La muñeca de la posada era, dicen, el primer dueño de la posada, transformado.
+--
+Por lo visto, empezó sin un duro, labró la tierra, se hizo su casa y, trabajando a tope, se hizo rico en una sola generación.↓
+Pero…·…·. De tanto trabajar se puso malo y cayó enfermo.↓
+Y era una enfermedad rarísima…·…·
+--
+Que el cuerpo se te vuelve piedra. Desde las puntas de manos y pies se va endureciendo y al final todo el cuerpo queda duro como una estatua.↓
+<a10618><c0><e4>·…·…·He viajado por todo el mundo, pero una enfermedad así no la había oído nunca.
+--
+Pero piénsalo. Aunque al morir una persona normal se ponga dura como una piedra…↓
+la muñeca de la posada no era mucho más grande que esta.↓
+Por tamaño, imposible. Así que pensé…·…·
+--
+¿No será lo mismo que las cabezas reducidas…·…·? Una cabeza humana se encoge hasta el tamaño de este puño.↓
+¿Haciendo igual, no encogerían también brazos y piernas…·…·?·
+¿No pediría el primer dueño, preocupado por la posada tras su muerte, que hicieran con él una persona reducida, en vez de solo la cabeza?
+--
+Para proteger la posada…·…·. Pero, bueno, dicen que esa posada ya no existe…·…·↓
+·…·…·Por lo visto, por la herencia, los seis hermanos se pelearon.↓
+Al final dividieron toda la herencia en seis partes iguales. Desde entonces no se ha vuelto a saber de esa muñeca de piedra.
+--
+Bueno, todo son cosas que me contaron. No le deis mucha importancia.↓
+Como {N} dijo antes eso de «si alguien se ha quedado con ganas…·…·», la he contado de propina.↓
+<8a30><4c0900> Se acabó la historia extra del tío Tetsuo.
+--
+Si los de la posada dividieron la herencia a partes iguales, ¿también dividirían la muñeca de piedra?↓
+
+Igual…·…·. Aaah…·…·. Ya me ha entrado sueño.↓
+Ya lo pensaré mañana…·…·
+--
+“Bueno, ya es muy tarde.·¿Lo dejamos y nos vamos a dormir?”·· Y, como si esperaran esas palabras, todos asintieron fuerte.↓
+Claro, ellos también tenían sueño. Todos vuelven a sus cuartos…·…·
+--
+<4c0612>Cuando salí del cuarto cerrado, solo quedaba Yasuaki.↓
+Parece que mira su piedra fijamente, pensando.↓
+Para no molestarle, salí del cuarto cerrado sin hacer ruido.
+--
+<8825><4c1f00>Al volver a mi cuarto y meterme en el futón, me quedé dormida al momento…·…·↓
+Y soñé.<9f35><be503020><7715><a2><8803> Un sueño en que el cuerpo se me iba enfriando…·…·↓
+Perdía la sensibilidad de manos y pies…·…·…·…·
+--
+Poco a poco todo el cuerpo, como congelado, frío, duro, pesado…·…·↓
+¿Cuándo acabará este sueño…·…·…·…·?
+--
+
+@14488b
+¡Monísima!·
+¡¡Lo más!!·
+¿Cómo decirlo…·…·?↓
+Unos colores misteriosos. Una silueta como de dogu y una talla finísima, como vetas de madera. Me encantó a primera vista.
+--
+
+@1448d4
+¡Rarísima!·
+Esos colores de mal gusto…·…·. Esa forma deforme…·…·↓
+Pero tiene su gracia…·…·. No te cansas de mirarla.
+--
+

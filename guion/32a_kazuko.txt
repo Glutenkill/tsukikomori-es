@@ -1,0 +1,492 @@
+@118370
+<d708>Espera un momento. Estoy pensando.·…·…·Ay, sí, al final hay que contarlo.↓
+<d606>{N}. Escúchame bien, que es importante.·Te voy a contar la historia de mi suegra…·…· de tu abuela.
+--
+Cómo pasa el tiempo; ya es el sexto aniversario.↓
+La abuela, de joven, era guapísima, dicen.·Y de pequeña, una monada.↓
+La familia {A} siempre tuvo muchas tierras, así que era lo que se dice una señorita bien.
+--
+Esto pasó cuando la abuela fue al santuario a los tres años.{OPC}¿El Shichi-go-san?
+¿La fiesta de las muñecas?
+@118435
+<5a>Eso es.
+@11843b
+Oye, ¿no parece el Shichi-go-san una costumbre antiquísima?··
+Pues en realidad empezó hacia la época Edo.↓
+Para marcar cómo crecen los niños, las niñas van al santuario a los tres y a los siete años, y los niños a los cinco y a los siete.
+--
+En esta casa, ¿adónde se iba?·<8a50><8837><4c5300> Aquí cerca hay una escalinata de piedra. Y arriba, un santuario y una capillita.↓
+La abuela, muy arreglada, fue a ese santuario por el Shichi-go-san.
+--
+Y se encontró con una niña que subía y bajaba la escalinata del santuario.↓
+Cuando la abuela pasó temprano, y también decenas de minutos después, al volver a casa…·La niña seguía subiendo y bajando la escalinata.
+--
+<d8>¿Qué crees, {N}? ¿Qué edad tendría esa niña?·
+{OPC}Unos siete años
+Unos cinco años
+Unos tres años
+@118567
+¿Unos siete? Pues no.↓
+
+@118575
+Tenía la misma edad que la abuela…·…·, unos tres años.↓
+La abuela pensó: ¿esa niña no va al santuario por el Shichi-go-san?↓
+La niña llevaba ropa humilde y unos zapatos rojos, dicen.
+--
+Y a la mañana siguiente.·La abuela estaba en el porche y pasó esa niña.↓
+Con sus zapatos rojos, iba hacia la escalinata.·Le picó la curiosidad y fue a ver.
+--
+<4d53>La niña volvía a subir y bajar la escalinata.↓
+Esa escalinata tiene trece escalones.·Los zapatos rojos sobre la piedra tosca se le quedaron grabados, decía.↓
+A la abuela le intrigaba la niña y empezó a asomarse a menudo a la escalinata.
+--
+La niña subía y bajaba la escalinata cada día, más o menos a la misma hora.↓
+Hasta que un día la abuela la vio acurrucada en un escalón y le habló.↓
+Creyó que se encontraba mal y se asomó, y la niña estaba llorando.
+--
+La abuela le preguntó a la niña de los zapatos rojos por qué venía siempre al santuario.↓
+La niña dijo que era para pedir un deseo.·Que si dejas en la capilla una tablilla con el deseo escrito y subes y bajas la escalinata, se cumple.
+--
+“¿Solo con subir y bajar escalones se cumple?”·· Eso preguntó la abuela, dicen.↓
+Seguro que lo preguntó toda emocionada, muerta de curiosidad.
+--
+Resulta que la niña de los zapatos rojos pedía que su madre, que estaba enferma, se pusiera buena.↓
+<8a0c><d8>Así que oírlo dicho así no le sentaría nada bien.
+--
+Además, el deseo exigía subir y bajar los trece escalones cien veces al día.↓
+Y, haciéndolo un mes seguido, se cumplía el deseo.{OPC}¿No es muchísimo?
+¿Eso es verdad?
+@1187b6
+Pues claro. Y encima, quien lo intentaba era una niña de tres años.↓
+Sin saberlo, la abuela siguió así.
+--
+
+@1187e4
+<880e><4d53>“Yo también quiero pedir un deseo. ¿Dónde se deja la tablilla?”·· La niña de los zapatos rojos no quiso llevarla enseguida.↓
+¿Sabes por qué?·Las tablillas se vendían en el santuario; normalmente se compraban y además había que pagar para ofrecerlas.
+--
+Pero la niña no tenía dinero, así que en un rincón del sitio de las tablillas colgaba a escondidas una hecha por ella.↓
+Y eso no se atrevía a decirlo.↓
+<d8>Al ver la cara de la niña de los zapatos rojos, la abuela pensó…
+--
+que de cerca tenía una cara muy triste.·Y no es que no fuera mona, ¿eh?↓
+Tenía unos ojazos y una carita muy mona.·Pero no sonreía nada; siempre tenía cara de pena.
+--
+A la abuela le fastidiaba que la niña no le enseñara cómo pedir el deseo.·Se lo preguntó una y otra vez.↓
+Pero la niña no se lo enseñó nunca.·Hasta que un día la abuela la siguió a escondidas.
+--
+Y descubrió dónde estaban las tablillas.·<4d2d>Sí, en la capilla de lo alto de la escalinata.↓
+Y cuando la niña se fue, miró a escondidas. Entre muchas tablillas de madera había un papelito con forma rara.
+--
+Era la tablilla que había hecho la niña.·La abuela fue a mirarla y se le cayó al suelo.↓
+Y encima le entró miedo y salió corriendo.·<8a18><9f53><d330><e2><d5>Al día siguiente, la abuela se lo contó a la niña.
+--
+Que había un papelito raro, ¿qué sería?↓
+Ella solita se delató: que la había seguido y que había tirado la tablilla.↓
+Cosas de una niña de tres años. Es lo normal.
+--
+<4a2d>Fueron las dos y la tablilla de papel seguía en el suelo.·La niña de los zapatos rojos la recogió deprisa y la volvió a dejar en su sitio.↓
+<8808>Ahí la abuela se enteró por fin de todo.·Que no tenía dinero y se la hizo ella. Que su madre estaba enferma.
+--
+La abuela le pidió perdón con toda el alma.·Pero la niña se fue llorando.↓
+<d8>Así que la abuela le pidió a los de casa que le compraran dos tablillas.·Para pedir el deseo juntas la próxima vez que la viera.
+--
+<8a1e><8837><d330><4d53><d5>…·…·La niña de los zapatos rojos volvió al santuario a la mañana siguiente. Con los ojos rojísimos de llorar.↓
+La abuela le dio la tablilla y le pidió perdón, y ella contestó:·“Sí, pidamos el deseo las dos”.
+--
+La abuela quería escribir que la madre de la niña se pusiera buena. Pero la niña le dijo que no hacía falta.↓
+¿Y qué deseo crees que pidió la abuela?·
+{OPC}Lo de la madre de la niña
+Su propio deseo
+@118b81
+¿Eso crees…·…·?··
+Pues lo siento, pero no sé lo que puso.↓
+
+@118b99
+Igual la tablilla sigue en esa capilla; mirándola se sabría.
+--
+El caso es que la abuela y la niña dejaron las tablillas.·Y las dos fueron a bajar la escalinata.
+--
+…·…·Y entonces.↓
+<8a0c><8909><d310><9f36><be602018><7715><a2><d5>La niña de los zapatos rojos intentó empujar a la abuela escalinata abajo.·Sin entender nada, la abuela se resistió.↓
+<890e>Y en el forcejeo, al revés, fue ella quien empujó a la niña escalinata abajo.
+--
+<880f>Con un grito tremendo, la niña rodó escalones abajo.↓
+<92>Oye, los llantos y los gritos de los niños son tremendos, ¿eh?·Hasta un bebé llora como diciendo: ¿cómo sale esa voz de un cuerpo tan pequeño…·…·?
+--
+Agudísimo, de los que se te meten en el oído.·Retumbó ese grito y la niña de los zapatos rojos quedó tirada abajo, sin moverse.↓
+<8b0c><8843><7a><d8><c0>Se hizo el silencio.··Y justo delante de la abuela, el zapatito rojo que se le había salido del pie…·…·
+--
+La abuela salió corriendo.·Y al llegar a casa no se lo contó a nadie, dicen.↓
+Le entró un miedo terrible.·Y dejó de ir al santuario una temporada.
+--
+Pero el santuario estaba al lado de casa.·Vivía con el miedo de que llegaran rumores de la niña o de que alguien le pidiera cuentas.·<8a1e><8839><4d53> Y a los tres días o así…
+--
+no pudo más y se asomó a la escalinata.
+@118d97
+{OPC}Qué miedo si la niña sube y baja
+Que la pille el sacerdote
+Qué miedo, quiero a Yasuaki
+No, en realidad quiero a Yoshio
+@118dcf
+Huy, eso sería lo de menos. Porque querría decir que se había salvado.·Si fuera el fantasma de la niña subiendo y bajando, igual sí daría miedo.
+--
+
+@118dfa
+Bueno, eso no pasó. Como es normal, la niña de los zapatos rojos ya no estaba.↓
+Si aquella vez solo se desmayó, o si murió…·No lo supo.
+--
+Eso sí: en la escalinata había, solo, un par de zapatos rojos sucios…·…·.·<8a0c><8814><4c0606> Hasta aquí la historia de la abuela.·Yo me enteré ya casada.
+--
+La noche que llevé a Yoshio al Shichi-go-san, la abuela me lo fue contando a trocitos.↓
+Que, si nacía niña, no sabía qué hacer.·Porque le daba la sensación de que el día del Shichi-go-san volvería a aparecer la niña de los zapatos rojos.
+--
+La capilla de los deseos sigue en pie.·Todavía, alguna vez, se ve a alguien subiendo y bajando la escalinata.
+--
+…·…·Y, {N}, después de oír esto, me colé a escondidas en la capilla.↓
+Dentro de la capillita colgaban tablillas con deseos a montones. Daba un miedo…
+--
+Nunca sabes lo que piensa la gente, ¿eh?·Las tablillas, como contándolo, se mecían con deseos de todo tipo grabados.↓
+Tablillas de madera cuadradas, pequeñas como la palma de la mano, ennegrecidas.
+--
+Me daba miedo, pero las fui mirando una a una.·Y entonces…·…· había una tablilla que ponía esto.↓
+<4c0097>«Devolvedme a mi mamá»
+--
+
+@118fc8
+…·…·Lo supe al instante. Esa la escribió la niña de los zapatos rojos.·Seguro que es la que escribió con la tablilla que compró la abuela, cuando pidieron el deseo juntas.
+--
+Vaya, que fue muy mala suerte.·Porque justo después de que la abuela tirara la tablilla hecha a mano, se murió la madre de la niña.
+--
+<4c0606>Yo creo…·…· que fue casualidad.↓
+Porque la madre ya estaba enferma, ¿no?·No había remedio, digo yo.
+--
+Luego busqué también la tablilla de la abuela. Pero no supe cuál era. ¿Qué deseo pediría la abuela, eh?
+--
+Y, {N}, ahora viene lo importante.↓
+A la abuela le pesaba mucho lo de la niña de los zapatos rojos.·Y a las niñas de su sangre les hacía hacer una visita especial al santuario por el Shichi-go-san.
+--
+…·…·¿Verdad, Yasuaki? Tu madre y tu hermana hicieron esa visita a los tres años.
+--
+Mira, {N}. Tú también tendrías que haberla hecho.↓
+<d708>Pero tu familia no se creyó esta historia, parece.
+--
+Y a ti no te hicieron hacer la visita especial.↓
+¿Será cosa de la gente de ciudad?·¿Que estas historias no se las toman en serio?
+--
+<8a1e><d606>Pero, ¿y tú, {N}?·
+¿Quieres hacer esa visita, aunque sea ahora?·<8908>{OPC}Sí quiero
+No quiero
+@11917f
+<8b0c><5a>Vaya…·…·.·Pues, verás, tus padres no te la hicieron hacer por otro motivo más.↓
+<8840>Esa visita es bastante cruel.·Yo tampoco querría hacerte pasar por esto.
+--
+Perdóname.·Ten valor y prepárate.↓
+¿Vale? Primero…·…·
+--
+
+@1191e8
+<d708><5a>Pues mira.·En la fiesta de las muñecas igual también iban al santuario.·Pero de lo que quiero hablar es del Shichi-go-san.
+--
+
+@119215
+Casi.
+@11921c
+Anda, lo has acertado.
+@119226
+Quién sabe.·Creer o no creer depende de cada uno.↓
+Por cierto, la abuela se lo creyó al instante y dijo esto.
+--
+
+@11924f
+Quién sabe.↓
+Lo normal sería no atreverse, o cortarse. Pero era una niña de tres años.·No se daba cuenta.↓
+…·…·¿Qué pasaría en realidad?
+--
+Pues no lo sé.·
+@119291
+Hombre, ya.·Que te digan «te vi empujar a esa niña» y te tachen de asesina…·…·.·Sí, da miedo.↓
+Si pasa eso, igual cambia el destino y tú no habrías nacido, {N}.
+--
+
+@1192d9
+<8a0c>“¿Eh? ¿Qué, {N}? ¿Me lo repites?”·· La tía Kazuko no lo oyó. Será que lo dije muy bajito.
+--
+Ahora lo digo fuerte.
+@11930b
+<4c0614>“¡Eh, {N}! ¿Qué te pasa, de repente?”·· Gritó Yasuaki.↓
+<4b08>“Oye, {N}. Que esto va en serio”·· La tía Kazuko pone morros.
+--
+Ay, madre, ¿qué hago? Estaba pensando en otra cosa en mitad de la historia. ¿Parecerá que me burlo?
+--
+“Perdón, es que yo…·…·”··<d706><5a> “Da igual, sigo”·· La tía Kazuko siguió, como si no quisiera desviarse ni un poquito.↓
+…·…·La abuela se asomó a la escalinata.·<8803><4c5300> Y allí no había nada. Ni la niña de los zapatos rojos.
+--
+Así que la abuela decidió subir la escalinata. Para echar un vistazo a la capilla.↓
+Mirando los escalones, fue subiendo despacio, pisando bien cada uno.
+--
+<d8>Y justo al llegar arriba,·de repente, algo la empujó.↓
+Perdió el equilibrio y se cayó, pero se agarró como pudo y se quedó a mitad de la escalinata.
+--
+<8a1e><8843><4d53>Miró deprisa alrededor, pero no había nadie.↓
+Y mientras subía, tampoco había nadie alrededor…·…·↓
+La abuela, desde entonces, no volvió a acercarse a esa escalinata.
+--
+Y se lo contó a sus padres, pero en el barrio no se habló de ninguna niña tirada en la escalinata.↓
+Le dijeron que la niña estaría bien.·Bueno, por si acaso, hicieron una purificación.
+--
+<8a1e><8814><4c0606>Tú también ten cuidado, {N}.·Te dije que mi historia era importante. Al volver a casa, no vayas por la escalinata.↓
+Aunque la niña de los zapatos rojos no muriera, es un sitio con mala fama.
+--
+…·…·Bueno.·Mi historia acaba aquí.↓
+Pero, {N}, no me esperaba que me soltaras eso ahí, de repente.↓
+Seguro que a todos les ha interesado más eso que la historia de miedo, ¿no?
+--
+<4c0900>“Eh, pues…·…·”·· Bajé la mirada.·Ay, no, ¿qué hago? No puedo mirar a Yasuaki.
+--
+“Tía Kazuko, lo de antes era broma, mujer.·Nadie se declara así, ¿verdad, {N}?”↓
+Ay, Yasuaki me ha echado un cable.·Pero no me ha arreglado nada.
+--
+¿Que nadie se declara así?··
+Buaaa, qué disgusto.↓
+“{N}, mira que eres tonta. Esa broma no hace gracia a nadie”·· Yoshio me señala con la barbilla.
+--
+“Calla, déjame en paz”·“Yo también me doy miedo, enamorado de {N}”↓
+“¡Yoshio! ¡Ya
+basta!”·Yoshio salió del cuarto diciendo «chincha, rabiña».
+--
+<4c0606>“Este niño, de verdad”·· Suspira la tía Kazuko.↓
+“Ay, pues está bien que tenga tanta energía”·· Se ríe la tía Masami.
+--
+<8a0c><da><8882>
+@1196ad
+En pleno buen ambiente, de repente se oyó un grito.↓
+<92>“¡¿Yoshio?!”·· La tía Kazuko se levantó al instante.·¿Era la voz de Yoshio?··
+Fuimos todos corriendo hacia el grito.
+--
+<8800><be404040><7715><4d34>“¡¡Ah!!”·· Yoshio se había caído por la escalera y estaba inerte.·El cuello y los brazos, torcidos de forma antinatural.↓
+No, no puede ser…·…·!·
+<4e0e>“¡¡Apartaos!!”·· La tía Masami corre hacia él.
+--
+<d711><5a>“…·…·Tiene el cuello roto.·Así ya no…·…·”↓
+<4b06>“¡¡Yoshio!!”·· La tía Kazuko corrió y lo abrazó.↓
+“¡¡Yoshio!! ¡¡Yoshio!!”·· Lo sacude una y otra vez. Yoshio tenía los ojos abiertos y los brazos colgando. Las pupilas, totalmente dilatadas.
+--
+<8a1e><da><c0>“¡¡Aaaaah!!”·· La tía Kazuko abrazó fuerte a Yoshio y se echó a llorar.·Cómo iba a acabar así…·…·
+--
+<4e06>“Si {N} no hubiera dicho aquello…·…·”·· ¿Eh?··
+Tía Kazu…·…·↓
+El aire se congeló. Nadie dijo nada.↓
+La tía Kazuko se levantó en silencio.·En ese instante, sus ojos brillaron de forma rara.
+--
+¿Qué es esto?·<8804><be502020><7715><d360><5036><a2><d5> Me recorre un escalofrío.↓
+…·…·Claro. Ah, así era. Lo de la abuela empujando a la niña escalinata abajo.↓
+Seguro que se sintió así.
+--
+Yo me burlé en mitad de la historia…·…·.·La tía Kazuko vino derecha hacia mí.↓
+¿Qué hago? No puedo mirarla a los ojos.↓
+“Ahora te toca a ti, {N}”··…·…·…·…·¡¿?!
+--
+¿T-tía Kazuko…·…·?··
+Sin entender qué querían decir esas palabras, me quedé allí plantada…·…·
+--
+
+@1198c7
+<8a0c>“¿Eh? ¿Qué has dicho, {N}?”·· Me lo pregunta la tía Kazuko.↓
+Como no lo dije muy fuerte, no lo oiría.
+--
+Venga, lo repito.
+@119901
+<8a0c><8813><4c0604>“¿Qué dices, {N}? ¿Qué te pasa?”·· Yoshio, quién sabe por qué, está colorado.↓
+¡¡Ay!!·
+¿Pero qué estoy diciendo?·No, no, tengo que escuchar en serio a la tía Kazuko.
+--
+<4b08>“Ay, perdón, perdón, he dicho una tontería”·· La tía Kazuko se queda pensando.↓
+Y, mirándome de reojo, suelta esto.
+--
+<d706><5a>“Muy bien. Doy mi permiso para que os caséis”·· ¡¡Alto ahí!!·
+¡¿Cómo hemos llegado a esto?!··
+Ay, madre, ¿qué hago?↓
+¡Ya sé!·
+De momento, toca huir.
+--
+“Ay, voy un momento al baño…·…·”··<dd04><4c1400><5a> Diciendo cualquier cosa, me escapé del cuarto.↓
+“¡{N}!”··<4e05> ¡Uf!··
+¡¡Yoshio me persigue!!↓
+
+¡¡Ugh!!·
+Me abraza de repente.
+--
+“Si tanto insistes, salgo contigo”·· ¿Qué?·
+¿Qué está diciendo?·
+¡¿Pero qué es estoooo?!↓
+
+<da>Esa noche me libré de Yoshio. Y al día siguiente, a primera hora, me volví a casa.
+--
+Pero…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·.↓
+<8a1e><8838><d360><be402020><7715><4d37><d5>“{N}, ¿qué miras?”··“Ah, Yoshio”↓
+“Es la foto del sexto aniversario de la abuela, ¿no?·Qué recuerdos.·Lo nuestro empezó entonces, ¿eh?”··“…·…·Sí”
+--
+“Pero aquella declaración me dejó de piedra. Que me gritaras que en realidad me querías…”·“Que no grité”↓
+…·…·Han pasado diez años.·Y resulta que salgo con Yoshio, que ha crecido y está guapísimo.↓
+¿Esto es un final feliz?
+--
+Estaba escuchando historias de miedo y ¿cómo he acabado así…·…·?·Bueno, no le daré más vueltas.↓
+Yasuaki, al que tanto admiraba entonces, ya pasa de los cuarenta. Y en cambio Yoshio…·…·.·Mmm, los más jóvenes molan.↓
+Cerré el álbum y me besé con Yoshio…·…·
+--
+<d8><c0>Bueno, si sigues así, se acaba la partida. ¿Seguro que quieres?·
+{OPC}Con Yoshio no necesito nada más
+Nada de acabar la partida
+@119b9f
+…·…·Sí. Con Yoshio no necesito nada más.·Y la tía Kazuko nos da su bendición.↓
+Pensando en nuestro futuro nidito de amor, me quedé en los brazos de Yoshio…·…·
+--
+
+@119bda
+No es momento de besos. Eso, tengo que recordar qué pasó con las historias de miedo.↓
+Hay que seguir.·A ver…↓
+“{N}, ¿por qué apartas la cara?”··…·…·…·…·Bah, qué más dan las historias de miedo.
+--
+Mimitos, mimitos, mimitos, mimitos, mimitos, mimitos, mimitos.·Decidí quedarme para siempre haciéndome mimitos con Yoshio…·…·
+--
+
+@119c4a
+<d708>{N}, ¿lo dices así, tan a la ligera?↓
+
+Piénsalo bien.·¿No vas a hacer la visita?·
+{OPC}No hace falta
+Sí, la haré
+@119c79
+<8b0c><d606>“De acuerdo.·Perdóname, {N}. Por contarte algo tan feo.·Olvídalo”·· Dijo la tía Kazuko, cabizbaja.
+--
+<4c0900>“Ya es tardísimo. ¿Y si nos vamos a dormir?”·· La tía Masami suelta un suspiro.↓
+“Sí, yo también me retiro”·· El tío Tetsuo se levanta.↓
+Dejamos las historias de miedo y nos fuimos a dormir.
+--
+“…·…·{N}, no le des muchas vueltas”·· Yasuaki me da una palmadita en el hombro. Cada uno se fue a su cuarto.↓
+Yo duermo con la tía Masami y con Yukari.<d8> Apagamos la luz y nos metemos en el futón.
+--
+…·…·No puedo dormir.·Tenía sed y fui a la cocina a beber agua.↓
+Noto el cuerpo pesado.·En el pasillo, al volver, me mareo y me apoyo en la pared.↓
+Me fijo y del salón de antes sale luz.·¿Quién habrá?·
+Me acerqué despacio.
+--
+“…·…·Hacerle eso a {N}…”·· ¿Eh? ¿Hablan de mí?·
+Esta voz es…·…·¿Yasuaki?↓
+
+<884c><cf04><5006><52><bbc02001><bdd020><cac3><5502e00003><5163><53><5a><5502b80000><5112><53><5a><7801><7802><9301><e9><7a><ca03>“Pero alguien tiene que ser el sacrificio”·· Es la tía Kazuko.
+--
+“¿El sacrificio? ¿Encerrarla en la capilla y clavarle tablillas por todo el cuerpo? Es demasiado cruel”↓
+“Yo tampoco quiero hacerlo.·Pero si muere esa niña, se le puede echar la culpa a la maldición de la niña de los zapatos rojos, ¿no?·Hay testigos.·Todos han oído la historia en el salón”
+--
+¿Qué?·
+¿Qué es esto?··
+¿No me querrán matar…·…·?
+--
+“Aun así, qué horror.·Invitar a {N} a la visita y matarla aprovechando la oscuridad”··“…·…·No lo digas así.·De todos modos, si esto sigue así, {N} no tiene salvación.
+--
+La abuela iba cada año, el día del Shichi-go-san, a rezar a esa capilla.↓
+Yasuaki, tu madre y tu hermana también lo hacen.·Llevan la sangre de la abuela.·Al menos eso hay que hacerlo”↓
+Hubo un rato de silencio.
+--
+“Pero…·…·tía Kazuko, ni siquiera se sabe si la niña de los zapatos rojos murió, ¿no?·Igual alguien la ayudó al caer por la escalinata.↓
+La abuela cargaba con la culpa del accidente; entiendo que siguiera yendo, pero…·…·.··¿Tenemos que atarnos nosotros también a eso?”
+--
+“¡Yasuaki! ¿Tú también dices eso? Eres igual que los padres de {N}”··“Tía Kazuko, cálmese”
+--
+“¡Cómo me voy a calmar!·Yasuaki, si esto sigue así, cuando tengas una hija vivirás aterrado por la maldición de la niña de los zapatos rojos.·Alguien tiene que ser el sacrificio.↓
+Y es que últimamente Yoshio también está en peligro.·No sé por qué, pero tiene accidentes cada dos por tres”
+--
+
+@11a02f
+¿Qué le pasa? La tía Kazuko tiene la mirada perdida.↓
+Esto es mentira.·Es rarísimo.↓
+“Yoshio no ha hecho la visita, ¿no?·Pero…·…· entonces yo también estoy en peligro”
+--
+“Eso. Todos estamos en peligro. Alguien tiene que ser el sacrificio”·· Tía Kazuko…·…· ¿qué te pasa?
+--
+“Un sacrificio. Hace falta un sacrificio. Yasuaki, ¿piensas seguir con este miedo siempre?·Mientras vayas a rezar a esa capilla, igual vale.·¿Pero y si derriban la capilla? ¿Qué haces? ¿Eh, {N}?”
+--
+<8a0c><cac3><7901><7902><7a><b6><9403><9404><ca03>¿Eh?·
+¿Qué ha sido ese tono?↓
+“Ya lo sé. Que llevas un rato escuchando a escondidas”·· La puerta se abrió despacio.
+--
+<8805><cf04><dd04><5014><52><bbc02001><bdd020><cac3><5502e00003><5163><53><5a><5502b80000><5112><53><5a><7801><7802><9301><e9><7a><ca03>“Yasuaki, sujeta a {N}”··“¡N…·…·”·· ¡¡Ay, qué daño!!·
+Me agarraron del brazo y me retorcí.↓
+“Yasuaki, estrangula a {N}”··“…·…·…·…·”·· Yasuaki parecía dudar.
+--
+“Tía Kazuko, déjelo ya.·Que le hagan una purificación y listo”↓
+“¡Eso no sirve! Ya he llamado a no sé cuántos exorcistas.·¡Así no hay manera!”·· La tía Kazuko tenía la mirada de una poseída.
+--
+“Yasuaki, he oído una revelación. La niña de los zapatos rojos se me apareció en sueños.·Que sacrifique a alguien de la familia. Que si no, no descansará en paz…·…·”
+--
+“¡Lo que dice no tiene ni pies ni cabeza! Tía Kazuko, si la niña de los zapatos rojos murió al caer por la escalinata, ¡tenía tres años! ¡No puede hacer caso de lo que diga una niña
+así!”··“¡¡Suéltame, Yasuaki!!”
+--
+
+@11a285
+<cac3><7901><7902><7a><b6><9403><9404><ca03><be602020><7715><4d34>¡Ah…·…·!·
+A los pies de la tía Kazuko se ve algo rojo.·¿Pero por qué…·…·?↓
+
+@11a2c4
+Me golpearon con algo contundente y todo se volvió negro.·Luego, una sensación de flotar.↓
+Por un instante me pareció verme en la capilla, con tablillas clavadas…·…·
+--
+
+@11a309
+“¿Que Yoshio ha tenido accidentes?”··“¡Sí! ¡Haciendo el tonto en la pizarra, se le metió una tiza en la boca!”↓
+“…·…·¿Una t-tiza?”··“¡Y hay más! ¡Cuando el profe lo castigó de pie, se le cayó el cubo que sujetaba y se puso perdido de agua!!”··“Un cubo, vaya…·…·”
+--
+“¡Yasuaki! ¡Tú también estás en peligro! ¡¡Que no has hecho la visita!!”↓
+“Hombre…·…· si el peligro es ese, pues vale”··“Ay, ¿sí?”↓
+“…·…·…·…·”··“…·…·…·…·”·· Los dos se quedaron callados.
+--
+“…·…·…·…·”··“…·…·…·…·”·· Y siguen callados.↓
+Igual esperan que alguien les suelte una pulla.·Pero claro…·…·
+--
+Yo me siento en peligro. No está la cosa para pullas…·…·.·<8a0c><cac3><7901><7902><7a><b6><9403><9404><ca03> Les di la espalda para irme de allí.
+--
+“…·…·…·…·Espera, {N}”↓
+¡¿Eh?! ¿Esta voz es de Yasuaki…·…·?··
+De repente me agarraron del cuello por detrás.↓
+<8800><be602020><7715><4d34>“Estabas oyéndonos, ¿verdad?·Por eso te defendí y bromeé, para que te confiaras”·· ¿Q-qué…·…·?
+--
+Me ahogo. Que alguien me ayude…·…·↓
+¿De verdad van a sacrificarme?··
+Aunque se rompa la maldición de la niña de los zapatos rojos, yo no descansaré en paz.·Os perseguiré, seguro.
+--
+Yasuaki, y yo que te quería…·…·.·Hasta el instante de morir, me daban vueltas en la cabeza palabras de maldición…·…·
+--
+
+@11a4e6
+<8a0c><8903>“Ah, el móvil…·…·”·· ¡¡Bien!!·
+¡Me ha salvado el cielo!↓
+
+Están despistados. ¡¡A huir!!↓
+
+<8b02><8904>“Sí, dígame, soy Yasuaki”··…·…·…·…·¿Eh?
+--
+“Ah, sí, ¿qué? ¿Que hay que repetir esa escena?·Qué remedio. Vale, vale, entendido. Pues voy ahora mismo”··…·…·¿Q-qué?
+--
+“Tía Kazuko, perdone un momento”··“Ay, ¿qué pasa?”↓
+“Ha surgido un problema en el trabajo…·…·”··“Ah, bueno, pues qué remedio”·· Están teniendo una conversación increíble.
+--
+“…·…·…·…·Esto…”··“Ay, ¿qué, {N}?”↓
+“Pues… ¿cómo es que acaba así la cosa?”··“¿Cómo que cómo? Si Yasuaki se va al trabajo, no lo vamos a retener”··“…·…·…·…·”↓
+“¿A que te creías que iba a decir eso?”
+--
+<cac3><7901><7902><7a><b6><9403><9404><ca03><8909>
+@11a5fb
+La tía Kazuko le dio a Yasuaki con un adorno con todas sus fuerzas.↓
+<8804><4e06>“Ya lo dije: hace falta un sacrificio.·{N}, qué suerte. El sacrificio es Yasuaki, así que ya estás a salvo”··“¿Q-qué…·…·?”
+--
+“Venga, a la capilla. A clavarle tablillas a Yasuaki, jajajajá…·…·”·· A los pies de la tía Kazuko flotó, borroso, un zapatito rojo.↓
+<9f34><be603060><7715><e2>“Devolvedme a mi mamá.·Me dolió. Me caí por la escalinata.·Devolvedme a mi mamá”·· La tía Kazuko repetía «devolvedme a mi mamá» como un conjuro.
+--
+…·…·La niña de los zapatos rojos murió de verdad.·La tía Kazuko está totalmente poseída.↓
+“Claro, cuantos más sacrificios, mejor. Venga, {N}…·…·!”··<da><8909> De repente me golpearon la cabeza.
+--
+Se me nubla la vista.·Y·yo también fui presa de la niña de los zapatos rojos…·…·
+--
+

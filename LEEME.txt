@@ -1,11 +1,11 @@
-TSUKIKOMORI (Super Famicom, 1996) - Traducción al español - Beta 7
+TSUKIKOMORI (Super Famicom, 1996) - Traducción al español - v1.0
 Traducción: Glutenkill
 Juego original: Pandora Box / Banpresto
 
 CÓMO APLICARLA
   Parche BPS (Floating IPS, beat, o el parcheador de tu emulador).
   ROM base: Tsukikomori (Japan).sfc, 4 MB, sin cabecera, CRC32 41ADF18F
-  Resultado: 8 MB (ExHiROM), CRC32 6C36A8D9
+  Resultado: 8 MB (ExHiROM), CRC32 4258E02C
 
 EMULADORES
   Probada en snes9x (libretro), snes9x2010 y snes9x2005.
@@ -15,14 +15,14 @@ EMULADORES
 
 QUÉ ESTÁ TRADUCIDO
   - Prólogo, menús, ajustes, guardado, carga, borrado, elección de narrador.
-  - Las cinco primeras historias de la noche con los seis narradores
-    (segmentos 1 a 30),
+  - Las seis historias de la noche con los seis narradores
+    (segmentos 1 a 36) y todos los desenlaces (37 a 48),
     con todas sus ramas: Yasuaki, Kazuko, Tetsuo, Yukari, Masami y Yoshio.
   - Logotipo del título y créditos finales completos.
   - Teclado latino para el nombre (hasta 8 letras).
 
 QUÉ FALTA
-  - El resto de historias (segmentos 31 a 48). Salen en japonés, en horizontal.
+  - Nada. Si encuentras una errata, avísame.
 
 PARA SEGUIR (carpeta del proyecto)
   rom/jp.sfc            poner aquí la ROM japonesa

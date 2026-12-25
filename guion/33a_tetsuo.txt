@@ -1,0 +1,663 @@
+@11a8ef
+¡¡Por fin me toca!!↓
+
+Madre mía, ¿cómo puede ser? Que todos tengáis esas piedras tan raras.↓
+¡Estoy emocionadísimo!··
+Bueno, pues no queda otra que contar aquella historia.
+--
+¡¡Con esto os vais a quedar de piedra!!·
+Seguro que más que yo ahora.↓
+
+@11a956
+Uf, me sudan las manos. Cuántas historias sabéis todos.↓
+Pero la mía también es tremenda.·<d717>{N}, ¿a que se te salen los ojos de las órbitas?·
+¡Juajajá…·…·!
+--
+<d616>No, no es momento de reírse.
+@11a9ae
+Esta historia da muchísimo miedo.↓
+He corrido aventuras por muchos sitios, pero algo así no lo había vivido nunca.
+--
+Ay, qué mal rato recordarlo. Resulta que a mí me juzgaron una vez.↓
+<d718>Eh, {N}, no me mires así. Que era inocente.
+--
+A ver, adivina.·¿Dónde le pasó al tío algo tan horrible?{OPC}En algún sitio de Japón
+En Occidente
+En Oriente
+No lo sé
+@11aa40
+<d617>¡Juajajá! El tío es aventurero.↓
+Viajo por todo el mundo. Lo que te puede pasar en Japón es una tontería.↓
+<d716>Venga, te lo cuento.·A mí me juzgó la tribu Nbanba, en la selva.
+--
+Menudo apuro. Me libré por los pelos de acabar cocido en un caldero.·<d617>¡Juajajajá…·…·!
+@11aaba
+{OPC}Vale, ya está
+Qué pasada, cuenta
+@11aacc
+<d718>¡¡{N}!!·
+¡¡Con esto no te has enterado de nada!!··
+¡¡Que mi historia da un miedo terrible!!↓
+
+¡¡Tienes que escucharla!!·
+¡¡Que estaba deseando contarla!!··
+<d616>Uf, uf…·…· ¿vale, {N}?
+--
+
+@11ab1e
+Pues sigo.·…·…·Fue cuando tenía diecinueve años.↓
+Me entusiasmó un especial de la tele. Y me fui a una selva virgen a buscar un dinosaurio legendario.{OPC}Vale, ya está
+¡Genial! Sigue
+Me está entrando sueño
+@11ab81
+<d718>¡¡{N}!!·
+¡¡Que no, que ahora viene lo bueno!!·
+¡¡Que la historia del tío es tremenda!!↓
+
+¿La tribu Nbanba de la selva, eh?··
+¡¡Eso no se oye todos los días!!↓
+
+<d617>Ah, ya sé, te da miedo. Por eso no quieres oírla.
+--
+Juajá…·…· esta noche te voy a asustar de lo lindo, {N}.↓
+<d716><5a>¿Preparada?·
+¿Sí, verdad?·
+Pues allá voy.
+--
+<8a1e>
+@11ac08
+<880b>Lo primero, buscar patrocinadores.·En la selva te apañas solo, pero el avión hay que pagarlo.↓
+Un aventurero se debe a la gente que espera ansiosa sus crónicas.
+--
+Llamas a amigos y a conocidos de amigos y pides ayuda a gente a la que le interesen las historias y fotos del dinosaurio legendario.·Aquella vez lo pagó la redacción de una revista de misterios.↓
+Luego me empollé en la biblioteca todo sobre dinosaurios.
+--
+Aún hoy hay muchos registros de que se ha visto algo parecido a un dinosaurio vivo.↓
+Los junté y me centré en una selva concreta.↓
+Iba a estar dos semanas. Sin acompañantes.
+--
+Fui en avión al país de la selva y allí conseguí un coche.<4c4600> Hasta el borde de la selva fui en coche, pero luego, a pie.↓
+Me adentré solo en lo más profundo de la selva.
+--
+La comida, de allí mismo.·¿Sabes que allí crecen plátanos salvajes a montones? Quemas las hojas y cocinas.↓
+Exprimes leche de coco y cueces fruta con ella.
+--
+¿A las chicas no os gusta eso?·
+<4c0617>Juajá, ¿quieres que te lleve un día?·
+{OPC}¡Sí, sí, quiero ir!
+No digas tonterías
+@11adf9
+Juajajajá…·…·. Normal. La selva está llena de peligros.↓
+No es sitio para ir de paseo.
+--
+Pero si de verdad quieres ir, {N}, tranquila. Yo te protejo, seguro.↓
+Cuando te apetezca, me avisas, ¡juajajajá…·…·!·<d716><5a> Uy, no es momento de reírse. Sigo.
+--
+<8a1e>
+@11ae72
+<8837><4c4800>Acampé en el lago donde dicen que se vio el dinosaurio legendario. Monté la tienda en un sitio escondido y vigilé el lago.↓
+{N}, los lagos de allí son impresionantes. Enormes, como el mar.
+--
+Y el agua tiene color de cemento disuelto.↓
+Dentro hay cocodrilos y pirañas. Se comen a los animales que van a beber, se comen a los peces; siempre a la gresca.
+--
+Con tanto chapoteo, el agua se pone turbia.↓
+Aunque viva un dinosaurio, si no saca la cabeza del agua no te enteras. Yo esperé ese momento sin parar.
+--
+Decidí dormir cinco horas al día.·Dos al mediodía, dos de noche y una al amanecer, repartidas.↓
+Si duermes mucho de golpe, vigilas peor.·Claro, mientras dormía dejaba una videocámara puesta.
+--
+Los tres primeros días, nada.↓
+<5502b80000><4e6d><5a>Pero hacia el cuarto vi una sombra como de dinosaurio de cuello largo. Por la otra orilla del lago.↓
+Fui para allá enseguida.·Dejé la cámara automática grabando en esta orilla y me llevé una de mano.
+--
+Pero, según avanzaba, me di cuenta de que la sombra no se movía.↓
+¿Qué será eso?·Pensándolo, me acerqué.↓
+<8a08><8909><da>Y entonces, {N},·¡algo me inmovilizó por detrás!
+--
+¡Me dieron un golpe en la cabeza con todas sus fuerzas!··
+Qué dolor, de verdad.·Enseguida lo vi todo negro.↓
+<8834><be503020><b7806000><7715><cbcc><b000><af07><4f3736><5a>Al despertar, me rodeaba un montón de gente.·Llevaban colgadas al cuello cosas como cabezas reducidas.
+--
+<a10618><c0><e4>¡¿Lista, {N}?! ¡¡Por fin sale la tribu Nbanba!!··
+Por cierto, {N}, ¿sabes qué gente son los Nbanba?·
+{OPC}Lo sé
+No lo sé
+Me da vergüenza decirlo
+Ojalá no saberlo nunca
+@11b13a
+Pues te lo explico.
+@11b145
+<a13736><be503020><7715><e4>El «Nba» de Nbanba es una palabra que significa «cabeza».↓
+Cuando ganan un combate, hacen cabezas reducidas de los enemigos y se las cuelgan. Quien tiene más es el más valiente e importante.
+--
+Delante tenía a un hombre con un montón de cabezas reducidas colgando.↓
+¿Sabes, {N}?·Una cabeza humana, si le quitas el cráneo y la secas, se queda tan pequeña que te cabe en la mano.
+--
+Y un hombre con un montón de eso colgando, ahí al lado.<da><c0> El tío no pudo evitar gritar.{OPC}¿«Aaah»?
+¿«Socorro»?
+¿«Me he enamorado»?
+¿«Pedorreta»?
+@11b22d
+{N}, ¿me escuchas en serio?·
+No digo esas cosas raras.↓
+Quise gritar «¡aaah!» y
+
+@11b251
+“¡¡Nbaaa!!”·· eso me salió.·Y de repente se heló el ambiente.
+--
+Gritar «Nba», la palabra para «cabeza», era la señal para empezar un duelo.↓
+Los Nbanba se miraron unos a otros.
+--
+Y, señalándome, se pusieron a armar jaleo.↓
+<8a3c><5b0808181800180001><7701><4e6d><7a>Me fijé y delante había una torre alta, con forma de cuello de jirafa.·Lo que yo creía un dinosaurio era esa torre.↓
+Los Nbanba, señalando la torre y a mí, siguieron discutiendo.
+--
+Al principio no entendía qué decían. Pero parecía que querían llevarme a la torre.↓
+Pensé que dentro habría alguien importante. Querían ir a consultarle.
+--
+Me llevaron a la torre.·<8806><5b0808180018180001><7701><d9><7a><5c00000018><be502020><7715><4d36> Ojo, {N}. Lo de aquí también fue tremendo…·…·↓
+Dentro de la torre había un sitio envuelto en cortinas…·…· no, en varios velos.
+--
+Uno de los Nbanba entró y parecía murmurar algo.·Estaría consultando.↓
+Yo, fuera de los velos, esperaba la ocasión de escapar. Pero me sujetaban fuerte por los cuatro lados; no podía moverme.
+--
+Al rato volvió el que entró, me señaló y dijo algo.↓
+Al oírlo, los demás lanzaron gritos de guerra y me llevaron a otro sitio.·Me metieron en algo parecido a una celda.
+--
+Pensando en lo que me esperaba, no vivía.↓
+Y al día siguiente me juzgaron.·<8a0c><a10618><c0><e4>¿Qué, {N}? ¿A que da miedo?·
+{OPC}Da miedo
+No da miedo
+Qué raro
+Qué triste
+@11b4b0
+<d717><5a>¡Juajajajá…·…·! Eso lo dices ahora.↓
+Lo digo yo, pero es una historia de sudar tinta.
+--
+
+@11b4e1
+<8802><a13600><be502018><7715><e2>El día del juicio, sin entender nada, me ataron las manos.↓
+Y los Nbanba me volvieron a llevar a la torre con forma de cuello de jirafa.↓
+Delante del sitio de los velos que vi el día antes, habían preparado tres cosas.
+--
+Una, un caldero enorme de agua hirviendo.·La segunda, un cuchillo largo y un tajo.·La tercera, un cuenco con sangre de algo.
+--
+Los Nbanba primero discutieron.·Y luego se volvieron hacia mí y, con una sonrisa fea, se pusieron a soltar parrafadas.↓
+Por lo visto, me decían que eligiera una de las tres cosas.
+--
+¿Qué?·
+Si te pasara a ti, {N}, ¿cuál elegirías?·
+{OPC}El caldero hirviendo
+El cuchillo y el tajo
+El cuenco de sangre
+Ninguna
+@11b604
+Eso no vale.<4e36> Imagínatelo.↓
+Los Nbanba te miran fijo, haciendo sonar las cabezas reducidas. Con unos ojos que dicen: si no eliges, te matamos ya.
+--
+Mira, si eliges una cualquiera, se ponen a preparar algo. Y aprovechas para escapar.↓
+¿Venga, cuál eliges?·
+{OPC}El caldero hirviendo
+El cuchillo y el tajo
+El cuenco de sangre
+@11b6a0
+<da><c0>¡¡Lo sabía!!··
+Yo hice lo mismo. Parecía lo que menos dolía.↓
+El caldero, cocido. El cuchillo y el tajo, cabeza reducida: te imaginas el destino.↓
+El cuenco de sangre no parecía tan terrible.
+--
+Pero me equivoqué.<8a0c>
+@11b703
+<8834>Los Nbanba me hicieron beber la sangre de golpe.↓
+En el mundo hay sitios donde la sangre de animal es comida.·Yo había bebido mucha sangre de oveja y eso, así que no tendría que importarme…·…·. Pero aquello no lo aguanté.
+--
+Tenía algo mezclado…·…· olía fatal.↓
+Me atraganté al instante. Y escupí la sangre al suelo.↓
+…·…·En la sangre escupida se veía algo pastoso, como trozos de carne. Con forma de sesos de algo.
+--
+Los Nbanba lo vieron y sonrieron satisfechos. Parece que era un ritual de purificación.↓
+<9f36><be502018><7715><e2>Y luego me hicieron gestos de «¿y ahora qué?».
+--
+Menudo apuro. No bastaba con lo del cuenco. ¿Y qué crees que elegí?·
+{OPC}El caldero hirviendo
+El cuchillo y el tajo
+@11b846
+Anda, {N}, qué intuición.·Elegí el caldero hirviendo.↓
+
+@11b868
+<a10059><c0><e3>Y los Nbanba se pusieron a mirarme de arriba abajo, relamiéndose.
+--
+Parecía que me iban a guisar y comer.↓
+Me apresuré a decir: “¡¡Perdón!! ¡¡Mejor el cuchillo y el tajo!!”··¡Pero no me entendían!
+--
+Uf, aquella vez sí que pasé miedo. Intenté explicarlo con gestos, pero cuanto más nervioso, peor.↓
+Mientras tanto, los Nbanba empezaron a bailar un baile rarísimo.
+--
+Señalé como un loco el cuchillo y el tajo.·…·…·Y por fin me entendieron. Los Nbanba, a regañadientes, empezaron el ritual del cuchillo y el tajo.↓
+
+@11b94a
+<8a1e><890e><a13436><be403030><7715><e4>Un Nbanba con muchas cabezas reducidas cogió el cuchillo largo.
+--
+Y unos cuantos me agarraron fuerte las manos. Al principio me hice el sumiso y me acerqué al cuchillo y al tajo.↓
+El del cuchillo me recitaba algo como un conjuro.
+--
+Y bajó el cuchillo.·<8b0c><884d><da>“¡¡Aaaaah!!”·· Los que gritaron fueron los Nbanba de alrededor.↓
+Esquivé el cuchillo por un pelo y me moví para que cortara la cuerda de las manos.
+--
+“¡¡Nbabaaa!!”·· Los Nbanba se lanzaron contra mí gritando.↓
+Pero con el cuerpo libre, ya era mío. Le quité el cuchillo y corrí hacia los velos colgados en el centro.
+--
+Dentro de los velos estaba el jefe de los Nbanba.·Estaba seguro.↓
+Pensaba tomarlo de rehén y escapar.“¡¡Nbaaa!!”·· Siguiendo la costumbre Nbanba, entré en los velos gritando.
+--
+<e2>Pero dentro no había nadie.·¡Vaya!·
+¿Hoy no está el jefe?↓
+
+Los Nbanba venían pisándome los talones. Entraron enseguida con lanzas.
+--
+Acorralado. ¡¡Ya no hay escapatoria!!··
+Cuando ya desesperaba, los Nbanba lanzaron de repente un grito de guerra.↓
+“¡¡Nbaaa!!”·· Todos miraban detrás de mí.·Me volví y…·…·
+--
+<8a0c><8801><59a80401><a10020><5a><c0><e3>Sobre un pedestal lujoso había una piedra de forma rara. Por lo visto, era algo importante para ellos. Sería su ídolo.↓
+<92><8803>No había tiempo para dudar. Cogí la piedra y le puse el cuchillo encima.
+--
+Acerté. Los Nbanba se pusieron nerviosísimos de repente.↓
+Sin darles la espalda, salí despacio de los velos.↓
+Claro, sin olvidar amenazarles de vez en cuando.
+--
+<4c4600>Juajajá, qué gracia. Yo decía «¡Nbaaa!» y ellos se encogían.↓
+Y así, salvando el pellejo, volví al lago donde acampaba.
+--
+…·…·El dinosaurio legendario que dicen que se vio en aquel país no era un ser vivo. Era el templo de los Nbanba.
+--
+Recogí todo enseguida.·Y volví antes de lo previsto.↓
+<8a1e><8816><4c0618>…·…·Uf, uf, ¿a que daba miedo?·{OPC}Fingir miedo
+Reírse
+@11bc99
+<d716>¿Cómo? ¿No te ha dado miedo?··
+Ah, claro, se me olvidaba.↓
+El ídolo de los Nbanba…·…· la piedra, vaya. Después de escapar del juicio, la dejé en el lago donde acampaba, o eso creía.
+--
+Pero…·…· no sé cómo, al deshacer el equipaje en casa, se me cayó de la mochila.↓
+Y no solo eso. Desde entonces, la piedra me sigue a todas partes.
+--
+<d618>No te lo crees, ¿eh?·
+Que no miento.·Prueba de ello: aquí también estará.↓
+En mi equipaje… o en el bolsillo. La piedra siempre, siempre, acaba cerca de mí sin que me dé cuenta.
+--
+
+@11bd69
+{N}, ¿quieres mirar en mi bolsillo?·
+{OPC}Mirar
+No mirar
+@11bd82
+<d716><5a>Vaya, qué sorpresa. Creía que te daría miedo mirar, {N}.↓
+Pero ¿de verdad te lo enseño?·La verdad es que ahora mismo está en mi bolsillo. Lo noto duro.
+--
+Ojalá no os traiga desgracias por enseñarla.·…·…·Mira, esta.·<59a80401><4c0020><5a> Qué grima, ¿eh?↓
+Parece un dogu japonés, ¿no?·¿La tallarían los Nbanba?
+--
+¿O la conseguirían de otro sitio…·…·? No lo sé. De los dogu hay teorías de todo tipo, que si representan extraterrestres… Pero esta piedra…·…·. ¿Qué será?
+--
+Igual hasta las costumbres siniestras de los Nbanba vienen de esta piedra.↓
+<4c0616>Toma, {N}, ¿quieres tocarla?·
+{OPC}Quiero tocarla
+Ni hablar
+Rompamos esa piedra
+@11be96
+“Anda, ¿de verdad la tocas? Qué valiente eres, {N}”·· El tío Tetsuo me puso la piedra en la mano.↓
+<8a1e><884c><59a80401><4c0020><5a>Está tibia. Será el calor del tío.
+--
+“…·…·¿Qué? ¿No notas que está como tibia?·¿No tendrá algo dentro, un espíritu?”↓
+Ay, el tío Tetsuo. Si está tibia es por su calor.↓
+“Pues…·…·”·· Contesto a medias y dejo la piedra en el suelo.
+--
+…·…·Ah. ¿Eh?·
+¿La piedra se ha movido sola…·…·?↓
+“¡Déjame verla!”·
+@11bf51
+<4c060a>Yukari coge la piedra.
+--
+¿Qué será?·Tengo un mal presentimiento.↓
+<4b16>“¿Y ahora qué hacemos?”·· El tío Tetsuo mira a todos.
+--
+Es verdad. Ya han contado todos su historia.·Bueno, ¿y ahora qué…·…·?
+--
+
+@11bfa4
+<d616>No, no. Mira, no lo puedo decir muy alto…·…·↓
+¡A mí me juzgó la tribu Nbanba, en la selva!·
+¡Ay, solo de recordarlo se me pone la piel de gallina!·
+¡Por un pelo no acabo cocido en un caldero!
+--
+Uy, ¿he hablado muy alto?·
+<d717>¡Juajajajá…·…·!<d617>
+@11c016
+<d616>Claro. Lo normal es imaginar un lío en un país cercano.↓
+<d718>Pero no. ¡A mí me juzgó nada menos que la tribu Nbanba, en la selva!
+--
+¿Qué, {N}? ¿A que te mueres de ganas de saber más?<d617>¡Juajajajá…·…·!
+@11c07e
+<d616>Vaya. Bueno, es imposible acertarlo.↓
+Atenta, {N}.·No te desmayes.<d718> ¡A mí me juzgó la tribu Nbanba, en la selva!
+--
+¡¡Te lo juro!!·
+¿Qué? ¿Te has quedado de piedra?··
+<d617>¡Juajajajá…·…·!
+@11c0e5
+<d717>¡Juajajajá…·…·!·
+Vaya, vaya, ¿quieres oírla? Qué niña más buena eres, {N}. Me alegro.↓
+<d616>…·…·No, no es momento de alegrarse. Que esta historia da muchísimo miedo.
+--
+
+@11c12d
+<d717>¡¡Juajajajá!!·
+¿Te gustan estas historias, {N}?↓
+
+¿Igual quieres ser aventurera de mayor?·
+Ay, qué bien nos entendemos.<d616><5a> Pues te cuento con detalle lo de ser aventurero.
+--
+<8a1e>
+@11c17d
+¡No es momento de dormir!·
+¡Si te lo pierdes, te arrepentirás toda la vida!↓
+
+¿Lo entiendes, verdad?·
+Lo entiendes.·…·…·¡Entiéndelo!·
+Que el tío quiere contar esta historia.
+--
+¡Que estaba deseando que me tocara!·
+Y vosotros no os durmáis.↓
+Por favor, ¿eh? Pues sigo.
+--
+<8a1e>
+@11c1e6
+¡Vaya, vaya!·
+{N}, tienes espíritu aventurero. Muy bien, muy bien.↓
+Pues un día vamos juntos. ¡Prometido!
+--
+Ay, qué buen día. Me dan ganas de cantar. Lalalaaa.↓
+<d716><5a>…·…·…·…·Uf, perdona, me he emocionado. Venga, sigo.
+--
+<8a1e>
+@11c258
+<d716><5a>¿Ah, sí?·
+Si es la primera vez que te lo cuento, {N}.↓
+Bueno, pues lo explico para quien no lo sepa.
+--
+
+@11c28b
+<d716><5a>Eh, ¿no lo estarás malinterpretando?·
+Nbanba no es ninguna palabra vergonzosa.↓
+Hoy estás un poco rara, {N}. Mira, el tío te lo explica bien.
+--
+
+@11c2c9
+<d716><5a>¿Ah, sí?·
+¿Por lo que asusta el nombre?↓
+
+Pero si no hablo de los Nbanba, no avanza la historia. Perdona, escúchala hasta el final.
+--
+
+@11c2fb
+Algo así. Pero me equivoqué un poco.·Quise gritar «¡aaah!» y
+
+@11c31d
+{N}, cuando te llevas un susto de verdad, no te salen palabras tan bien dichas.↓
+Como mucho, un «¡aaah!».·Pero yo ni eso pude.
+--
+Quise gritar «¡aaah!» y
+
+@11c35f
+{N}, ¿de dónde sacas eso?·
+Me parece que te estás quedando conmigo.↓
+Mira, que esto es una historia de miedo. Escúchala en serio, ¿vale?
+--
+Quise gritar «¡aaah!». Pero me entró el pánico. Y sin querer,·
+
+@11c3b9
+¡¡Lo sabía!!·
+Qué miedica eres, {N}. Qué mona, qué mona.↓
+Pero el miedo de verdad viene ahora. Igual no te gusta, pero escucha bien.
+--
+
+@11c3eb
+<d716><5a>¿Cómo? ¿Por qué?·
+¿Te da igual lo que le pase al tío, {N}?↓
+
+Snif, qué pena. Pero bueno, qué le vamos a hacer. Las crónicas de aventuras siempre hacen gracia.·¡¡Venga, pues por ti lo cuento todo!!
+--
+
+@11c445
+<d716><5a>¿Cómo que triste?·
+¿Por qué?··
+¿Es aburrida la historia del tío?·
+Qué disgusto…·…·↓
+Bueno, escúchala hasta el final. Pongo todo mi empeño, ¿vale?
+--
+
+@11c483
+<a10619><c0><e4>{N}, ¿por qué eliges justo lo más peligroso?·
+¿Quieres acabar cocida?↓
+
+Bueno, yo hice lo mismo.·¡¡Elegir a propósito el destino peligroso y vencerlo!!·
+Eso es ser un hombre.
+--
+<d718>¿Igual lo dijiste por eso, {N}?↓
+
+Mmm, si es así, qué pasada. Tú entiendes la hombría.<d617> Me has pillado. ¡Juajajajá!
+--
+<d716><5a>No, no es para reírse. Lo que vino después fue tremendo.↓
+<4c0059>Los Nbanba primero echaron al caldero algo como verduras.↓
+Hervía y olía bien. Pensé: aquí me cuecen, seguro.
+--
+Busqué la ocasión de escapar.↓
+“Nbaba, nbaba”·· Y los Nbanba, hablando en su idioma, se pusieron a bailar alrededor del fuego.{OPC}Empujarlos al caldero
+Escapar a escondidas
+Bailar yo también
+@11c5d1
+<d9>No, eso no me atreví. Lo que quería era escapar.↓
+Primero había que confundirlos.·Así que me puse a bailar retorciéndome.
+--
+
+@11c60c
+<8a0c><be502020><7715><4d36>Los Nbanba se quedaron un rato pasmados.↓
+Normal. Que baile el que van a cocer es rarísimo.↓
+Mientras los Nbanba fruncían el ceño, fui avanzando disimulando hasta la salida.
+--
+“¡¡Nbaba, nbaaa!!”··<883a><9f46><c0><e2> Al cruzar la salida, los Nbanba por fin se enteraron y vinieron corriendo detrás.↓
+Yo también corrí a tope. Con las manos atadas costaba mucho. Me iba la vida, así que a muerte.
+--
+Huyendo, pisé unas cuantas cabezas reducidas. Es que las tenían por el suelo, secándose. Serían una tribu muy guerrera.
+--
+{N}, ¿sabes que las cabezas reducidas son bastante blanditas? Como pasas. ¿Lo sabías?·
+Cómo lo vas a saber.
+--
+“¡¡Nbabaaa!!”·· Los Nbanba me perseguían furiosos.↓
+Y no solo eso. Me tiraban lanzas a diestro y siniestro.
+--
+Pensé que esta vez sí me pillaban.·Pero no me rendí hasta el final. Rendirse es perder.↓
+<4c0018>¿Lo entiendes, {N}? ¡¡Rendirse es perder!!·
+¡¡Yo aguanté!!·
+Yo…·…·uf, uf, uf.
+--
+Ay, me ahogo.·Perdona, ¿quieres saber cómo sigue?·
+Espera un momento. Cof, cof.··Ya, ya estoy bien.↓
+Perdona. ¡¡Pues, {N}!!
+--
+¡¡Al final me acorralaron contra un precipicio!!··
+“Nba, nba”·· Los Nbanba se acercaban poco a poco, sonriendo.·Creerían que ya tenían mi cabeza.↓
+Ya no podía huir a ningún sitio.
+--
+Con las manos atadas, si me tiraba por el precipicio, al otro barrio de cabeza.<8a1e> ¡¡Así que me la jugué!!·
+{OPC}¿Peleaste?
+¿Volviste a bailar?
+@11c871
+<8802><a13800><be502030><7715><e2>¡¡No!!·
+¡Volví a bailar!↓
+
+“¿N-nba?”·· Los Nbanba ladeaban la cabeza.↓
+Pensé en escapar sin más. Pero no podía repetir el truco.
+--
+¡¡Así que los descoloqué aún más y me mordí el brazo!!·
+Hasta hacerme sangre.↓
+“¡¿Nba?!”·· Los Nbanba se echaron atrás aún más. Justo lo que quería.
+--
+Seguí bailando más fuerte y haciendo cosas rarísimas. Los Nbanba retrocedieron.↓
+¡¡Ahora!!·
+<9f46><c0><e2>Aparté de un empujón a los Nbanba y eché a correr.·…·…·Y no sé cuánto corrí.
+--
+Ya de noche cerrada, llegué al lago donde acampaba.↓
+<8a1e><d8><5502b80000><dd03><4f486d><5a>Respiré, me tomé un café y repasé todo lo que había pasado.↓
+Mirando los árboles mecidos por el viento y el lago, no podía quitarme de la cabeza que había sido un sueño.
+--
+Bueno, sueño no podía ser. Al otro lado del lago seguía viéndose el cuello de jirafa…·…· la torre con pinta de dinosaurio legendario.↓
+<da><d330><4d48><d5>Al día siguiente, la torre había desaparecido. Por lo visto, según el tiempo y la niebla, se ve o no se ve.
+--
+Me fui de la selva antes de lo previsto.↓
+<8816><4c0616>A la revista de misterios le mandé un informe de todo. Que, la verdad, no se lo creyeron.
+--
+En el artículo salía bien grande la foto de la torre. «¡¡Por fin, en exclusiva!! ¡¡Este es el dinosaurio legendario!!»·
+<d717>Ese era el titular.↓
+Jajaja, qué gracia, ¿eh?
+--
+<d616>…·…·¿Anda?··
+Si estaba contando una historia de miedo. No tiene que hacer gracia.·<d717>¡Juajajá, perdona!
+--
+Bueno, qué más da.↓
+Cuando los Nbanba atacaron al tío, ¿a que daba miedo?··
+¿A que sudabas tinta?··
+Yo estoy empapado de sudor.↓
+{N}, las aventuras son lo mejor. Bueno, a veces hay peligro.
+--
+<d616><5a>Y aquí acaba mi historia.·Bueno, gente, ¿y ahora qué hacemos…·…·?
+--
+
+@11cb3d
+<d9>¡¡Eso, eso es!!·
+Solo quedaba escapar a escondidas.↓
+Así que lo primero era descolocarlos. ¿Sabes qué táctica usé?↓
+
+…·…·Me puse a bailar como un loco.
+--
+
+@11cb85
+<d9>Juajajajá…·…·. Así que tú bailarías, {N}. Seguro que estarías monísima.·Pues yo también bailé, ¿sabes?
+--
+
+@11cbaa
+<d9>Uf, lo has adivinado. Pensé que bailando otra vez me escaparía.↓
+¡¡Pero no funcionó!!·
+¡¡El mismo truco no cuela dos veces! ¡No se sorprendieron nada!!··
+Me desesperé.
+--
+Los Nbanba me volvieron a atrapar. Y me llevaron otra vez al templo.↓
+<8822><be204060><7715><4f326d>¡¡Y resulta que el templo estaba ardiendo!!·
+Sería por dejar el caldero solo.
+--
+“¡Nba…·…·!”·· Los Nbanba se echaron atrás.↓
+¡Era mi oportunidad!·
+Eché a correr a toda pastilla.·…·…·Hacia dentro del templo.↓
+¡¡Sí, me equivoqué de dirección!!·
+Con las prisas…·…·
+--
+El ser humano es complicado. En situaciones límite, el cuerpo no te obedece.↓
+Quise volver corriendo y los Nbanba me miraban en corro.↓
+Sin salida. No podía volver.
+--
+Me decidí y fui hacia el templo en llamas. Los Nbanba de detrás no me siguieron dentro.↓
+<a13400><be505030><7715><e2>Pero al entrar, enseguida vi la sombra de otro Nbanba. Era el jefe de los Nbanba, el que estaba tras los velos.
+--
+¡No queda más que pelear!·
+Me puse en guardia.↓
+“¡¡Nbaaa!!”·· El jefe me lanzó la lanza. La esquivé. Y el jefe perdió el equilibrio y se cayó.·¡¡Ahora!!
+--
+Aproveché para escapar.·¡¡Y entonces!!·
+¡¡Se vino abajo una columna del templo!!·
+Por los pelos.·Casi me aplasta.
+--
+<d8><c0>Con un estruendo, cayó la columna.<8a0c><9019> Y a la vez, el alarido del jefe<91>…·…·!·
+
+@11cde4
+<92><8802>Por casualidad, la columna le había dado al jefe en el cuello.↓
+La columna le cortó la cabeza al jefe y la cabeza rodó.<4e4d><b000><9314><de01><514d><e3><5a>…·…·La cogí.
+--
+Era la del jefe de los Nbanba. Pensé que saliendo con ella, nadie se atrevería a tocarme.↓
+Qué grima. La cabeza se había quedado rígida, con la cara del momento de morir.
+--
+“¡Nba…·…·!”·· Los Nbanba de fuera, al ver la cabeza del jefe, soltaron un grito corto y se callaron.↓
+Ya nadie intentó tocarme. Pasé despacio entre los Nbanba.
+--
+<8a1e><8816><4c0616>Y así me fui de allí…·…·. Llegué al lago donde acampaba.↓
+A lo lejos se veía el templo de los Nbanba viniéndose abajo. ¿Qué habrá sido de ellos?
+--
+¿Tendrán un nuevo jefe y seguirán guerreando? No lo sé.↓
+Solo sé una cosa: en ese lago ya no se volverá a hablar del dinosaurio legendario.↓
+Madre mía, menos mal que volví vivo.
+--
+Si puedo contar historias de miedo, es porque sigo vivo.↓
+Bueno, mi historia acaba aquí.·¿Y ahora qué hacemos? Ya os estará entrando sueño, ¿no…·…·?
+--
+
+@11cf80
+¡¡Has acertado de lleno!!·
+Señalé el cuchillo largo y el tajo.
+@11cf9d
+<d716><5a>¡¡Ay!!·
+Ha merecido la pena contarlo con tantas ganas. Si os ha gustado, mi historia acaba aquí.↓
+Bueno, ¿y ahora qué?··
+¿Nos vamos a dormir…·…·?
+--
+
+@11cfe1
+<d716><5a>Bueno, no te la puedo enseñar.·Ah, no te lo crees, ¿eh?↓
+Si no la enseño no es por farol. Es que enseñar esta piedra es peligroso. Está maldita.
+--
+Seguro. Pero no me puedo deshacer de ella. Por mucho que la tire, siempre vuelve a mí.↓
+Bueno, mi historia acaba aquí.·¿Y ahora qué? Ya os estará entrando sueño, ¿no?
+--
+¿Qué hora será?·
+Ya debe de ser tardísimo…·…·
+--
+
+@11d086
+<d716><5a>Vaya, qué pena. Enseñándola, mi historia habría sido perfecta.↓
+El ídolo de los Nbanba tiene una pinta siniestra de verdad.·Bueno, si no quieres verlo, no pasa nada. No te obligo.
+--
+¿Y ahora qué?·Aaah, me está entrando sueño. ¿Nos vamos a dormir…·…·?
+--
+
+@11d0f1
+“Claro, qué grima tocar esta piedra. Pues la guardo”·· El tío Tetsuo fue a meterse la piedra en el bolsillo.↓
+“¡¡Ah!!”··<8a1e><884c><59a80401><4c0020><5a> La piedra se le cayó de la mano.
+--
+“…·…·…·…·”·· El tío se ha puesto pálido.↓
+“Otra vez. Esta piedra se ha vuelto a mover. Lo habéis visto, ¿no? ¡Se me ha caído sola de la mano!”··“¿En serio? Déjame verla”··
+@11d181
+“¿Cómo, {N}? Es broma, ¿no?”·· El tío Tetsuo, nervioso.↓
+No es ninguna broma.·“Creo que no debe tener una piedra tan peligrosa”↓
+<d719><5a>“…·…·Mmm, ya. Vale.·Pues ¿vienes un momento
+conmigo?”
+--
+El tío Tetsuo se quedó pensando y luego se levantó.↓
+“¿Adónde?”··“Tú ven”↓
+<8a1e><d9>¿Qué será? Por si acaso, le seguí.↓
+“Eh, ¿adónde vais?”·· Saludé a la tía Kazuko con la cabeza y salí del cuarto.
+--
+<dd04><4c1416><5a>El tío Tetsuo avanzaba despacio por el pasillo.↓
+“¿Hasta dónde vamos? …·…·Ah”·· La cocina.
+--
+<8800><dd03><503d><a2><d718><7a><5a>“{N}, qué problema. Querer romper esta piedra. ¡Si es un dios importantísimo!”··…·…·¿Tío Tetsuo?·
+¿Qué le pasa?·
+Tiene la mirada rara.↓
+El tío Tetsuo sacó un cuchillo de cocina del fregadero.
+--
+“Siempre he querido probarlo. ¿De verdad una cabeza humana, secándola, se queda pequeña?”··
+@11d2c6
+“Tío Tets… ¡agh!”↓
+¿Fue el poder de la piedra? El tío Tetsuo me atacó una y otra vez al cuello.↓
+¿Cómo ha podido pasar esto…·…·?·Me desplomé sin fuerzas en el suelo ensangrentado…·…·
+--
+

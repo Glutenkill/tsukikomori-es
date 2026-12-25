@@ -1,0 +1,2668 @@
+@10b99e
+El último soy yo, ¿no? Pues tendré que contar una de las buenas.↓
+Hará unos tres años.<8903> Anda, el teléfono. Esperad un momento.
+--
+<8904>«¿Diga? Sanada.·Ah, eres tú.·¿Qué pasa?·¿Eh, que ha desaparecido alguien del equipo en el rodaje?··…·…·…·…·Ya,·…·…·…·…·ya, entendido.·Si sabes algo más, llámame; si hace falta, voy para allá enseguida.··…·…·…·…·Vale.·Hasta luego»↓
+
+<8904><d713>Perdonad, parece que ha habido un problema en el trabajo.
+--
+Lo de productor no es fácil, ¿eh? Ah, sigo con la historia.↓
+<d612>Eso… fue hace tres años. Pasó esto en el rodaje de una serie que produje yo.
+--
+El tigre muere y deja su piel; la persona muere y deja una herencia. Esta casa, igual…·…·↓
+Es típico que en las cosas quede algo de lo que sentía un muerto. Pero hubo quien se obsesionó con algo sin forma: un guion…·…·↓
+¿Te acuerdas de cuando murió Fuyura Odake, aquel gran escritor?
+--
+No solo lo valoraba la crítica, también era muy popular, así que enseguida salió el proyecto de adaptarlo a la tele.↓
+Además, a él le encantaba que adaptaran sus obras.
+--
+Salió muchísimo en los medios; ¿lo sabías, {N}?{OPC}Sí
+No
+@10bb52
+<d713>Anda, qué buena memoria. Si ibas a primaria.↓
+¿Y te acuerdas de qué obra de Fuyura Odake se iba a adaptar?{OPC}La póstuma
+Su obra maestra
+La primera
+@10bb9c
+Eso. ¿Lo sabías?<d612> Bueno, era la novela tan esperada.↓
+Pero la obra póstuma de Fuyura Odake estaba sin terminar. Murió de un fallo cardíaco mientras la escribía.↓
+Así que hubo mucho lío con el guion.
+--
+Al final, un guionista escribió el final.↓
+Pero claro, era continuar la obra de un maestro. Hubo quejas por todas partes: que mejor sin terminar que acabada por un cualquiera.↓
+Pero el guionista también tenía su orgullo.
+--
+Se empeñó en escribirlo. Y en tres meses lo terminó; salvo algunos fieles de Fuyura Odake, todos quedaron convencidos.↓
+Para la tele, tendría más tirón que lo que pensaba escribir el autor.
+--
+Aunque fuera un homenaje, manda la audiencia. La novela pasaba en una mansión occidental de la era Meiji.↓
+Enseguida eligieron la mansión del rodaje y empezamos.↓
+Y el equipo y los actores fueron al lugar.
+--
+El trabajo empezaba al día siguiente, así que el día de llegar nos quedamos en un hotel.
+--
+
+@10bd26
+<8a1e><5a><4c4900>Esa noche vinieron algunos del equipo a mi habitación y acabamos de copas.↓
+<880e><4edf>“Yasuaki, ¿tomamos algo?”·· Abrí la puerta y estaban el guionista, Hanada, el ayudante de dirección, Yoshikawa, y el protagonista, Kawaguchi.↓
+“Hombre, Kawaguchi, pasa”·· Contesté y los hice pasar.
+--
+Dejaron en la mesa el whisky y el picoteo que traían y se sentaron en sillas y en la cama.↓
+<4bd8>“Por fin empezamos mañana”·· Me dijo Yoshikawa, el ayudante.↓
+“Bueno, mañana solo es preparar, no se rueda”·· Él, tan charlatán, siguió.
+--
+“Pero Kawaguchi también es rarito.·Querer ver la mansión antes de que la toquen para el rodaje”·· Yoshikawa le pasó la pelota a Kawaguchi.↓
+<4bdf>“Jaja, ya sabes que me encantan los fenómenos raros”·· Rondaba los treinta, un actor de nivel medio, con buen puesto y popularidad, y por lo campechano caía bien al equipo.
+--
+Hoy también lo habría arrastrado Yoshikawa por eso.↓
+“Pero ¿es verdad que en esa mansión hubo un asesinato?”·· Yoshikawa, con cara de preocupación, miró a Kawaguchi.↓
+“Bueno, rumores”·· Contestó Kawaguchi sin mojarse.
+--
+<4bd8>“¿De qué tienes miedo, Yoshikawa?·¿Tanto te asusta?”·· Me burlé de él, que estaba temblando.↓
+“Qué morro.·Si usted también dijo que daba mal rollo”·· Yoshikawa era miedica, todo lo contrario que Kawaguchi.
+--
+Pero, por la edad parecida, se llevaban bastante bien. Seguimos un rato bebiendo y diciendo tonterías.↓
+Y sin darnos cuenta volvimos a la mansión.↓
+<4bd9>“No sabía que hubiera una mansión así por aquí”·· El que volvió al tema fue Hanada.
+--
+<4bd8>“Solo la vi de pasada, pero da mal rollo hasta de día”·· Asintió Yoshikawa.↓
+<4bdf>“La mansión es de la era Meiji y tiene su historia”·· Habló Kawaguchi.
+--
+Lo de los fenómenos raros era solo afición; como actor no le daba problemas.↓
+“La verdad es que se la recomendé yo a Yasuaki.·Por mi cuenta no había forma de entrar.·Jajaja”·· Siguió Kawaguchi.
+--
+“Ya está, Yasuaki, ¿por qué no vamos ahora a la mansión?”·· Dijo Kawaguchi con una sonrisa de oreja a oreja.↓
+“¡Oye, que es de noche!”·· Pensé que era broma y le seguí el rollo.↓
+<4bd8>“Ni hablar…·…·”·· Pero Yoshikawa, mirando a todos, no quería.
+--
+<4bdf>“Qué cobarde, Yasuaki; dejemos aquí a Yoshikawa”·· A Kawaguchi le brillaban los ojos.↓
+“Por cierto, Iiyama no viene.·Él también quería ir a ver la mansión”·· Kawaguchi ya estaba decidido.↓
+“¿Viene Iiyama?”·· Le pregunté a Kawaguchi.
+--
+Iiyama era el de maquillaje de efectos especiales, un tío alegre y bromista.↓
+“Sí, antes le invité y dijo que vendría luego”·· Contestó Kawaguchi.↓
+<4bd9>“Se habrá dormido”·· Metió baza Hanada.
+--
+“Sí, en el autobús se le veía mal”·· Me acordé de Iiyama pálido en el autobús del rodaje.↓
+<4bdf>Pero a Kawaguchi Iiyama le daba igual y volvió al tema.
+--
+“Vamos, Yasuaki, si usted tiene la llave”·· Kawaguchi, medio levantado, ya estaba decidido del todo.↓
+<4bd8>“Déjelo, Kawaguchi.·Que mañana madrugamos”·· Yoshikawa seguía sin querer.
+--
+<4bdf>“¡Yo no madrugo!”·· Los próximos días eran de preparación; Kawaguchi, como actor, no tenía nada que hacer.↓
+Y seguían con el tira y afloja.↓
+<4bd8>“Y además no hay linternas”·· Replicó Yoshikawa.
+--
+<4bdf>“En el autobús había unas cuantas”·· Kawaguchi hablaba como si lo tuviera todo mirado.↓
+Y me rendí a la insistencia de Kawaguchi.↓
+“Venga, vamos”·· Lo solté, resignado.
+--
+“¡Bien!”·· Kawaguchi, cosa rara en él, saltaba como un crío.↓
+Y nos levantamos y salimos del cuarto.↓
+“Paso por el cuarto de Iiyama.·Espérenme en el vestíbulo”·· Dijo Kawaguchi y fue al cuarto de Iiyama.
+--
+Los demás fuimos al vestíbulo.<8a78><4c8800> Bajé, me senté en un sofá y esperé a Kawaguchi, distraído.↓
+A mi lado, Hanada también. Y miré a Yoshikawa.↓
+Estaba junto a una columna del vestíbulo, preocupado.
+--
+Y cuando empezaba a impacientarme, volvió Kawaguchi.↓
+<4edf>“Le llamé desde fuera, pero no salió.·Estará dormido”·· Dijo Kawaguchi, llegando al sofá.↓
+“Pues vamos nosotros”·· Dije, todos asintieron y salimos.
+--
+<4bd9>“¿Vamos andando?”·· Me preguntó Hanada.↓
+“Sí, andando son unos quince minutos”·· Le contesté, mirándole.
+--
+<4bdf>“Pues traigo las linternas”·· Kawaguchi fue con Yoshikawa al autobús y trajo una linterna para cada uno.↓
+Las repartieron.<da><8844><d1><dd06><4d41><5a><4d86> Pero el camino a la mansión estaba iluminado por la luna; no hacía falta encender la linterna.
+--
+Era luna llena y no había ni una nube.↓
+“Kawaguchi, cuéntanos algo más de la mansión”·· Le dije.
+--
+“Ah, vale.·Pero no sé mucho.·Lo que sé es que en la era Meiji vivía allí una familia noble, antiguos señores feudales.·Pasó algo y desde entonces no se usa”·· Dijo, mirando al cielo.
+--
+El camino empezó a subir empinado. Arriba de la cuesta estaba la mansión.
+--
+
+@10c501
+<4c00df>“Pero, como eran chismes de la nobleza, el gobierno Meiji lo manipuló y no se sabe bien qué pasó.↓
+
+Y hay otro motivo por el que recomendé la mansión.
+--
+Después de que me dieran el papel, oí que Odake, el autor, vino varias veces a documentarse mientras escribía.↓
+
+Así que creo que aquí habrá alguna pista del final que no escribió”·· Me volví hacia Kawaguchi.
+--
+“¿O sea que la novela está basada en esta mansión?”·· Le pregunté, un poco emocionado.↓
+“No, muerto Odake no se sabe, pero creo que algo hay”·· Contestó Kawaguchi como en un murmullo.
+--
+<4bd9>Hanada parecía pensar en el final que había escrito él.↓
+Mientras hablábamos, la cuesta llegaba a su fin.
+--
+
+@10c63d
+Seguimos charlando. Y la cuesta llegaba a su fin.
+--
+
+@10c654
+<883b><dd03><4c5900><5a><931e><8a3c><8844>Apareció la mansión de lo alto de la cuesta.↓
+“Así que es esa…·…·”·· Murmuró Hanada. La mansión parecía un murciélago gigante con las alas abiertas.↓
+Firme como el amo de la oscuridad, con la luna detrás a su servicio.
+--
+<8917><931e><8842><931e><8a3c><8844>Abrí con la llave y empujé la verja. Entramos. Delante, Kawaguchi y yo; detrás, Yoshikawa; y el último, Hanada.↓
+De la verja a la entrada había unos cien metros. Cada uno encendió su linterna.
+--
+Las linternas iluminaron la fachada. Las paredes cubiertas de hiedra, las ventanas enterradas en ella.↓
+Llegamos a la puerta. Y abrí con la llave.<8917><931e><881b><931e><d8> Dentro estaba negro; por las ventanas entraba algo de luna entre la hiedra.
+--
+Las linternas alumbraban la casa. Nada más entrar había como un vestíbulo.↓
+En ese vestíbulo había un pasillo a la izquierda, puertas delante y a la derecha, y una escalera.↓
+(Bueno, empieza nuestra expedición)
+--
+
+@10c7e9
+<4c6e00>{OPC}Subir al primer piso
+<02040e0a>Puerta de la derecha
+<e0>Pasillo de la izquierda
+Abrir la puerta de enfrente
+@10c816
+<902c><91><9305>Subimos la escalera.
+--
+<8a96>
+@10c82a
+<4c6f00>{OPC}<02400c08>Izquierda, primera
+<e0><02800c09>Izquierda, del medio
+<e0><02010d07>Izquierda, del fondo
+<e0><02020d08>Derecha, primera
+<e0><02040d07>Derecha, del fondo
+<e0>Bajar a la planta baja
+@10c877
+Decidimos ir al pasillo de la izquierda.
+--
+
+@10c884
+<4c7700>{OPC}<02100d07>Cuarto de la izquierda
+<e0><02080d07>Cuarto de la derecha
+<e0>Volver al vestíbulo
+@10c8a9
+<4a76>Fuimos a la puerta de la derecha.↓
+“Anda… ninguna llave abre esta…·…·”·· En el manojo no había ninguna que sirviera.↓
+“Si no se abre, vamos a otra”·· Murmuró Kawaguchi detrás.↓
+Todos asintieron y nos fuimos de esa puerta.
+--
+
+@10c900
+<9026><91>Abrimos la puerta de enfrente.
+--
+
+@10c912
+<4c7800>{OPC}<02200d0a>Izquierda, primera
+<e0><02400d09>Izquierda, del fondo
+<e0><02800d07>Cuarto de la derecha
+<e0>Escalera al sótano
+Volver al vestíbulo
+@10c950
+Bajamos la escalera al sótano.
+--
+
+@10c95f
+<d8>“Da mal rollo…·…·”·· Dijo Hanada mirando alrededor.
+--
+
+@10c980
+<4c7900>{OPC}<02010e0a>Sótano izquierdo
+<e0><02020e0a>Sótano derecho
+<e0>Volver a la planta baja
+@10c9ab
+Ah, no ves mucho de suspense ni series de miedo, ¿no?↓
+Pues son bastante entretenidas; échales un ojo. Bueno, sigo.↓
+La obra póstuma de Fuyura Odake estaba sin terminar. Murió de un fallo cardíaco mientras la escribía.
+--
+Pero era una obra muy esperada y la que más daba que hablar, así que se decidió adaptar la póstuma.↓
+Pero estaba sin terminar. Así que hubo mucho lío con el guion.↓
+Al final, un guionista escribió el final.
+--
+Pero claro, era continuar la obra de un maestro. Hubo quejas por todas partes: que mejor sin terminar que acabada por un cualquiera.↓
+Pero el guionista también tenía su orgullo. Se empeñó en escribirlo.
+--
+Y en tres meses lo terminó, y quedó bastante bien.↓
+Salvo algunos fieles de Fuyura Odake, todos quedaron convencidos.↓
+Para el público, tendría más tirón que lo que pensaba escribir el autor. Aunque fuera un homenaje, manda la audiencia.
+--
+La novela pasaba en una mansión occidental de la era Meiji. Enseguida eligieron la mansión y empezamos a rodar.↓
+Y el equipo y los actores fueron al lugar. El trabajo empezaba al día siguiente, así que el día de llegar nos quedamos en un hotel.
+--
+
+@10cb92
+<d612>Eso, la que decían que era su obra maestra. Con ella cambió su estilo.↓
+Hasta entonces sus obras no destacaban mucho. Con esa entró en el grupo de autores a seguir.
+--
+Para adaptarla, hablé con gente que lo conocía.↓
+Dicen que hasta él mismo cambió de aire por completo. Antes era del montón, ni fu ni fa.↓
+Como un joven escritor agobiado porque no le salía nada bueno.
+--
+Pero mientras escribía esa obra empezó a desprender algo raro, dicen.↓
+Bueno, para escribir algo así había que apretarse tanto, se pensaba.↓
+Así que entonces nadie le dio importancia.
+--
+Y desde entonces ese aire raro no se le fue nunca.↓
+Lo que publicó después siguió siendo muy valorado. Pero nunca se dejó ver en público.↓
+Publicó muchas obras y acabó quitándose la vida.
+--
+No está claro por qué. La versión más aceptada es que se exigió demasiado por su obra.↓
+Sus obras trataban de la psicología anormal. A veces se clasificaban como suspense, otras como thriller o novela de terror.
+--
+Pero, aun siendo anormal, se acercaba mucho a la psicología humana.↓
+Los críticos vanguardistas lo veían como literatura seria.↓
+Por cierto, {N}, ¿te interesa la psicología anormal?{OPC}Sí
+No
+@10cdb0
+<d713>Anda, no me lo esperaba. Pues sus obras te las recomiendo.↓
+Igual ya las has leído, jaja.
+--
+
+@10cddb
+<d612>Bueno, vuelvo a lo de antes. Acabados los preparativos en la cadena, empezamos el rodaje.↓
+La novela pasaba en una mansión occidental de la era Meiji. Enseguida eligieron la mansión y empezamos a rodar.↓
+Y el equipo y los actores fueron al lugar.
+--
+El trabajo empezaba al día siguiente, así que el día de llegar nos quedamos en un hotel.
+--
+
+@10ce5c
+<d713>Ya. Es lo normal. Pero un día echa un vistazo a sus obras. Están bastante bien.
+--
+
+@10ce85
+<d612>Eso, su primera obra. Era de suspense y tenía una fuerza que no parecía ficción.↓
+Los fans del suspense de entonces se aterrorizaron con ella y la recibieron con los brazos abiertos.↓
+Las obras que fue sacando gustaron mucho más allá de sus fans.
+--
+Yo entonces leía mucho suspense. Me metí en la tele por las ganas de adaptar aquella novela.↓
+Y por fin tuve la oportunidad.
+--
+{N}, ¿tú lees novelas de Odake?{OPC}¡Me encantan!
+Alguna
+No mucho
+@10cf64
+<d713>¿De verdad?·
+¿Qué lees?↓
+Cuando acaben todas las historias, hablamos de suspense, jaja.{OPC}Vale
+Ahora mismo
+@10cf9b
+Vale, pues qué ganas. Entonces acabo rápido esta historia.
+--
+<d612>
+@10cfbe
+Esa obra… es dura para los miedicas.↓
+Los retratos psicológicos tan afilados y las escenas tan detalladas no tienen ni una fisura.↓
+Nada suena falso. Ojo, no es que el lector simpatice con el asesino.
+--
+Es que, leyendo, el lector pasa sin notarlo de su estado normal al del asesino.↓
+Decían que era como una hipnosis. Con ese contenido, decidir la adaptación fue fácil, pero cómo hacerla costó muchísimo.
+--
+La mayoría opinaba que solo quedaba disimular con imágenes espectaculares.↓
+Yo también. Pero lo espectacular tiene un límite.↓
+Mostrar más de lo que su texto proyectaba en la mente era casi imposible.
+--
+Pero había que hacerla. Lo preparé todo lo mejor que pude y empezamos.↓
+La novela pasaba en una mansión occidental de la era Meiji. Enseguida eligieron la mansión y fuimos a rodar.↓
+Y el equipo y los actores fueron al lugar.
+--
+El trabajo empezaba al día siguiente, así que el día de llegar nos quedamos en un hotel.
+--
+
+@10d16a
+Ah, lees lo que está de moda o lo que tiene éxito, ¿no?
+--
+
+@10d184
+Vaya, qué pena.
+--
+
+@10d18d
+<d713>Jaja, ¿tanto te gusta? Pero primero oigamos las historias de todos.
+--
+<d612>
+@10d1b2
+<9026><91><4a70><930f><8827><931e><8840>Entramos en el primer cuarto. Estaba sucio, pero los muebles estaban bien colocados.↓
+Encima de la cómoda había una muñeca antigua. Las cortinas, sucias y hechas jirones, serían antes de flores preciosas.↓
+Y había una cama y una mesa; la mesa parecía de niño.
+--
+“¿Un cuarto de niño?”·· Murmuró Kawaguchi tranquilo. La ventana de este cuarto apenas tenía hiedra.↓
+Por la ventana entraba la luz de la luna, clarísima.(¿Anda, una muñeca?)↓
+
+Delante de la ventana había una mecedora. En ella estaba sentada una muñeca grande, como la dueña del cuarto.
+--
+De lejos parecía un niño de verdad. Pero con la luz de la luna se veía enseguida que era una muñeca.↓
+Pensar que llevaba cien años sentada ahí me impresionó. Fui hacia el fondo.↓
+Los demás vinieron detrás. Llegué a la ventana y miré el jardín.
+--
+En el jardín había un laberinto de setos. Estaba algo descuidado, pero no parecía llevar casi cien años sin cuidar.↓
+Me volví y miré la cómoda. Allí había muñecas antiguas bien colocadas.
+--
+La luna iluminaba las muñecas en fila.<8a78>(Anda, ¿y eso de al lado…·…·?)↓
+
+Junto a las muñecas occidentales había una muñeca japonesa.(¿Qué será…·…·?)·
+Me extrañó.
+--
+(Claro, es la era Meiji. Lo raro eran las muñecas occidentales…·…·)↓
+
+Me convencí y miré el cuarto. Los demás empezaron a curiosear cada uno lo suyo. Kawaguchi abría la cómoda.
+--
+“Ropa de niño”·· Detrás de él se escondía Yoshikawa.↓
+Que Yoshikawa, bastante más grande que Kawaguchi, se escondiera daba un poco de risa.↓
+Fui a donde la alfombra estaba algo ennegrecida.
+--
+“No será sangre, ¿no?”·· Parecía una mancha de sangre.<d8>{OPC}Volver a mirar la muñeca japonesa
+Ir a la muñeca de la mecedora
+Ir a las muñecas occidentales
+Mirar bien la mancha
+@10d4a3
+Fui a la muñeca japonesa. Entre los demás muebles, desentonaba, y eso me picaba.↓
+La muñeca no tenía ni una mota de polvo.(¿Por qué será…·…·?)↓
+
+Qué raro.(Parece que se va a mover…·…·)
+--
+Mirándola fijamente, me dio esa sensación. No era especialmente realista.↓
+Tenía algo vivo, que no tiene una muñeca normal.(¿Eh…·…·?)·
+<890f>De repente se movió una sombra.
+--
+Con los ojos clavados en la muñeca, el cuerpo se me quedó paralizado.↓
+(Ah… será la luz de la linterna de alguien…·…·)↓
+
+Por fin entendí lo de la sombra.
+--
+Me convencí y me calmé.<8b1e><4d70> Me volví y les dije a todos:↓
+“Vamos yendo”·· Todos asintieron y fueron a la puerta. Salimos del cuarto.
+--
+
+@10d5dd
+Fui a la mecedora y miré la muñeca de tamaño real. Algo sucia, pero muy bien cuidada.↓
+“Vamos yendo”·· Les dije a todos.<4d76> Fui hacia la puerta y se juntaron.↓
+<8910>Sin darme cuenta, la puerta se había cerrado.
+--
+La cerraría el último en entrar. Cogí el pomo y lo giré.↓
+(¿Eh…·…·?)·
+No giraba. Estaba cerrada con llave.↓
+Las puertas de la mansión tienen cerradura también por dentro.<8b1e>(¿Pero qué…·…·?)
+--
+Saqué el manojo corriendo para abrir.<8917> Cogí el pomo, lo giré y la puerta se abrió sin más.↓
+(Se ha abierto…·…·)·
+Me quedé como si me hubieran tomado el pelo.
+--
+<4c70df>“Yasuaki, ¿qué pasa…·…·?”·· Preguntó Kawaguchi, asomándose.↓
+“N-nada…·…·”·· Extrañado, salí del cuarto. Y los demás detrás.
+--
+
+@10d718
+Miré las muñecas de encima de la cómoda. Tiradas aquí, pero parecían valer lo suyo.↓
+Cogí una. La ropa estaba muy bien cosida.
+--
+Se notaba que la habían hecho con mimo. Dejé la muñeca y fui a volverme hacia la puerta.↓
+<8910>(¿Eh…·…·?)·
+Estaban todas sentadas y una se había puesto de pie.
+--
+(No… serán imaginaciones… estaría de pie desde el principio)↓
+
+Me lo dije y fui hacia la puerta.↓
+<8b1e><4d70>“Vamos yendo”·· Les dije a todos andando.↓
+Y todos se juntaron en la puerta.
+--
+Salimos del cuarto.
+--
+
+@10d81b
+Me arrodillé junto a la mancha y volví a mirar la alfombra.↓
+“¿Será sangre de verdad…·…·?”·· Pensando eso, oí la voz de Hanada.↓
+<4ed9>“Eso negro es sangre, sin duda”·· Hanada, mirando la alfombra, contestó.
+--
+“Ocupa bastante”·· Le dije, mirándole desde abajo.↓
+“Sí, si era un niño, igual se murió…·…·”·· Dijo, con una sonrisa.
+--
+“No pongas esa cara.·Es broma, broma”·· Hanada se rio.↓
+(Claro. Aunque muriera, fue hace cien años…·…·)·
+<4c7000>Me levanté y les dije:↓
+“Vamos al siguiente cuarto”·· Y fui hacia la puerta.
+--
+Salimos del cuarto.
+--
+
+@10d937
+<58680c01><5401700001><9026><91><4a70><930f><8827><5a>Al abrir la puerta, olía un poco dulce.(¿Cuarto de mujer…·…·?)↓
+
+Entré. Y los demás entraron y se repartieron por el cuarto.↓
+<4ed8>Yoshikawa seguía a Kawaguchi muerto de miedo.
+--
+“Kawaguchi, ande más despacio”·· Nadie lo diría viéndole trabajar.↓
+<4bdf>“Qué pesado, suéltame”·· Kawaguchi andaba aún más deprisa.↓
+Yo miraba el número, sonriendo.
+--
+“Yasuaki, ¡hay joyas!”·· Gritó Kawaguchi, abriendo una cajita de encima de la cómoda.↓
+Fui deprisa.↓
+“Es verdad.·Pero ¿serán auténticas…·…·?”·· Le pregunté a Kawaguchi, mirándole a la cara.
+--
+“Yo de esto no entiendo mucho…·…·”·· Dijo Kawaguchi, ladeando la cabeza.↓
+“Pero si son auténticas, ¿por qué llevan tanto tiempo abandonadas?”·· Dije yo, ladeando también la cabeza.
+--
+“Bueno, mañana lo consulto”··<d9> Lo dije pensando que ojalá no acabara en la policía y retrasara el rodaje.↓
+Y ellos echaron a andar buscando algo. Me quedé allí solo.↓
+Miré el cuarto: Hanada buscaba algo en el tocador.
+--
+(Hanada y un tocador… no pegan nada…·…·)↓
+
+Pensé, sonriendo.↓
+<4e00>“¿Será la que vivía en este cuarto?”·· Kawaguchi miraba un cuadro colgado en la pared.
+--
+Detrás, Yoshikawa, pegado como siempre.<d9>(Con esas joyas, la dueña del cuarto sería la señora de la casa…·…·)↓
+
+Pensaba eso.<887e>(¡Ah…·…·!)·
+Kawaguchi pulsó una cuerda de broma.↓
+Habían encontrado un koto en un rincón.
+--
+Volví en mí.↓
+“Un koto… no pega en una mansión occidental”··<8a3c> Pensé, mirando otra vez el koto.↓
+Era un koto lacado en rojo intenso.(Un koto rojo… qué raro… nunca había visto uno así…·…·)↓
+
+Me quedé embobado mirándolo.
+--
+Qué cuarto tan raro. Volví a mirar alrededor.<d8>{OPC}Mirar el tocador
+Mirar el cuadro
+Las joyas
+Ir al koto
+@10dc3b
+Fui con Hanada.↓
+<4ed9>“Hanada, no le pega nada, jaja”·· Hanada también sonrió.↓
+“Es que igual me sirve para el guion, jajaja”·· Avergonzado, pegaba todavía menos.
+--
+“Bueno, la dueña del cuarto coleccionaba perfumes, parece”·· Señaló los cajones del tocador.↓
+Era verdad: estaban llenos de frasquitos antiguos. Y dentro, líquidos de colores.
+--
+(¿El perfume no se evapora en frasquitos así…·…·?)↓
+
+Me costaba creer que aquí no viviera nadie en cien años.↓
+Por curiosidad cogí uno, lo abrí y lo olí.
+--
+“¿Qué…·…·? Huele raro.·¿Seguro que es perfume…·…·?”·· El líquido del frasco apestaba.↓
+Lo aparté de la nariz y lo cerré.↓
+“¿El perfume se estropea…·…·?”·· Le pregunté a Hanada, mirándole.
+--
+“Déjame…·…·”·· Hanada me cogió el frasquito, lo abrió y lo acercó a la nariz.↓
+Y puso cara de extrañeza.↓
+“Yasuaki.·Igual esto es veneno…·…·”·· Me miró fijamente.
+--
+“¿Veneno…·…·? ¿Se sabe por el olor?”··<8910> Miré el frasquito que tenía Hanada.↓
+(¿Cómo sabe Hanada a qué huele el veneno…·…·?)·
+Me entró esa duda.↓
+Hanada pareció notarlo y dijo:
+--
+<8b1e>“Es que una vez investigué sobre venenos… para un guion”·· Sonaba a excusa, pero seguramente era verdad.
+--
+“Bueno, mañana lo investigamos…·…·”·· Quise dejar el tema ahí.↓
+“Sí, tampoco estoy muy seguro…·…·”·· Hubo un pequeño silencio entre los dos.
+--
+<58680c01><5401700001><4c7000><5a>“Yasuaki, vamos yendo”·· Gritó Kawaguchi desde la puerta.↓
+“Hanada, vamos…·…·”·· Fuimos hacia Kawaguchi y salimos del cuarto.
+--
+
+@10df22
+Me picaba saber cómo era quien vivía en este cuarto.(¿Qué dama viviría aquí?)↓
+
+Fui al cuadro que encontró Kawaguchi. El retrato de la dama colgaba un poco alto.
+--
+Era un retrato típico; la dama vestía kimono.↓
+La ropa era muy de la era Meiji.(Qué joven… no tendrá ni treinta…·…·)↓
+
+La dama del cuadro era una mujer joven y preciosa.
+--
+Más que la señora de la casa, podía pasar por la hija. Mientras la miraba, oí que me llamaban.↓
+<4ed9>“Yasuaki, ¿tanto te gusta esta dama? Jaja”·· Era Hanada.
+--
+“¿Así que te gustan así?”··<d9><8882> Mirábamos el cuadro cuando sonó de golpe un grito de Yoshikawa.↓
+Hanada fue corriendo. Yo, detrás.↓
+<58680c01><5401700001><4f70d8><5a> Al llegar, Yoshikawa estaba en el suelo, de culo.
+--
+“No, nada… perdón…·…·”·· Lo decía riéndose, cortado.↓
+<4bd9>“¿Qué pasa, Yoshikawa?”·· Le preguntó Hanada, preocupado.
+--
+“Perdón… de verdad, no es nada”·· No quería hablar del tema.↓
+<4bdf>“Yoshikawa, te has visto en el espejo y te has asustado, ¿no? Jaja”·· Se burló Kawaguchi.↓
+<4bd8>“¡Que no…·…·, no es eso!”·· Lo negó picado.
+--
+Parece que había acertado.<d9> Todos se rieron. Aguantándome la risa, dije:↓
+“Vamos yendo”·· Asintieron y fueron a la puerta. Salimos.
+--
+
+@10e183
+Me picaban las joyas.(¿Serán auténticas…·…·?)↓
+
+Cogí una y la puse a la luz de la luna que entraba entre la hiedra.↓
+(¿Una esmeralda?··…·…·)·
+La piedra daba un brillo verde.
+--
+Sin saber de joyas, no estaba seguro de que fuera esmeralda.↓
+Y menos si era auténtica o falsa.↓
+(Habrá que esperar a mañana…·…·)·
+Pensaba, con la joya en alto.
+--
+Y noté a alguien detrás.<4ed9> Me volví y era Hanada.↓
+“¿Es auténtica…·…·?”·· Preguntó, mirando la joya.
+--
+“No… no lo sé.·Pero si lo fuera, no la habrían dejado aquí, ¿no?”·· Le dije, buscando que me diera la razón.↓
+“Hum… he oído hablar de un diamante verde maldito…·…·”·· Dijo Hanada, entre broma y en serio.
+--
+<d9><58680c01><5401700001><8882><4d70><5a>De repente sonó un grito de Yoshikawa. Hanada y yo nos volvimos a la vez.↓
+“¿Qué pasa…·…·?”·· Le pregunté a Yoshikawa.↓
+Siendo un grito suyo, no había que alarmarse tanto.
+--
+<890e><4ed8>“Y-Yasuaki… en la pared… algo raro…·…·”·· Señaló la pared, aterrado.↓
+Miré la pared, pero no había nada.↓
+“Yoshikawa, no hay nada…·…·”·· Le dije. Seguía en el suelo, asustado.
+--
+<4bdf>“¿Qué había en la pared?”·· Le preguntó Kawaguchi, como enfadado.↓
+<4bd8>“Una sombra… de un monstruo verde…·…·”·· Yoshikawa seguía asustado.↓
+<da>(¿Una sombra verde… no será…·…·?)·
+Miré la joya que tenía en la mano.
+--
+Pero no tenía nada raro.<8b78> Volví a ponerla a la luz de la luna.↓
+En la pared se reflejaba la luz, pero no parecía un monstruo ni de lejos.↓
+(Imaginaciones…·…·)·
+<58680c01><5401700001><4d70><5a>Volví con Yoshikawa; ya se había levantado.
+--
+“Yoshikawa, imaginaciones tuyas.·Sería el reflejo de cuando puse la joya a la luz de la luna”·· Quise zanjarlo.↓
+Y dejé la joya en su sitio.
+--
+“Vamos al siguiente”·· Dije y fui hacia la puerta.↓
+Todos me siguieron. Y dejamos el cuarto.
+--
+
+@10e4d5
+Fui al koto. Allí estaba aquel koto bermellón, quieto, en silencio.↓
+(Pero ¿qué es este koto…·…·?)·
+Tenía un aire que ni me atrevía a tocarlo.↓
+Más que bermellón, parecía color sangre.
+--
+(¿Por qué este color…·…·?)·
+Mirándolo, parecía que me tragaba.↓
+Aparté la vista.<8873> Una cuerda se rompió de golpe. Se me agarrotaron las piernas y me quedé quieto.↓
+Como paralizado.
+--
+Sentí que aquel koto, siniestro y fascinante a la vez, me dominaba.↓
+<58680c01><5401700001><4f70df><5a>“Yasuaki… Yasuaki, ¿vamos yendo?”·· Gritaba Kawaguchi detrás.↓
+Volví en mí.↓
+“S-sí”··<d9> Contesté y fui hacia la puerta.
+--
+Todos esperaban ya en la puerta. Y dejamos el cuarto.
+--
+
+@10e604
+<9026><91><4a71><930f><8827>Entramos en el primer cuarto de la derecha.↓
+Parecía un despacho. Lo usaría el dueño de la casa.↓
+Las paredes, cubiertas de estanterías. Libros lujosos, con el título en letras doradas.
+--
+Muchos con títulos en inglés; serían importados de la época.↓
+De todo tipo de temas. Al frente estaban Kawaguchi y los demás. Abrían cajones, buscando algo.
+--
+<4edf>“¿Qué es esto…·…·? ¿Funcionará…·…·?”·· Yoshikawa, escondido detrás de Kawaguchi.↓
+Pero, por el morbo, miraba con miedo lo que le enseñaba Kawaguchi.↓
+Cuando acabaron, Kawaguchi fue a la estantería de la derecha.
+--
+Cogió un libro y lo miró con interés.↓
+“Todo etnología.·Y mucho de religiones primitivas”·· Murmuraba como un erudito.↓
+<d9>Busqué a Hanada. Estaba en la estantería de la izquierda.
+--
+Delante tenía libros de literatura.(Muy de Hanada…·…·)↓
+
+Me hizo gracia lo de cada uno.(Anda, ¿y Kawaguchi…·…·?)↓
+
+Kawaguchi había desaparecido. Lo busqué. Y entre Yoshikawa asomó Kawaguchi.
+--
+Miraba la estantería de enfrente.↓
+“¿Homúnculo…·…·?”·· Parecía un libro de alquimia. Al dueño le iban las cosas misteriosas.
+--
+(Pero todo parece valiosísimo… ¿por qué lo dejan así? En una biblioteca o un museo serían buenos documentos… ¿o no será para tanto…·…·?)↓
+
+Pensé eso, tan materialista.
+--
+Noté algo al lado y me volví…·…·.<4ed9>(¡Eh…·…·!)↓
+
+Era Hanada. Disimulando el susto, le dije:↓
+“Hanada… ¿qué pasa…·…·?”·· Pero no pude disimularlo.
+--
+“¿Qué pasa, Yasuaki?·¿Te he asustado? Jaja”·· Me reí para disimular.↓
+Me rehíce como pude y me hice el animado.↓
+“Qué libros hay en este cuarto”·· Hanada entró al trapo.
+--
+“Quiero volver mañana a verlos con calma.·¿Puedo, Yasuaki?”·· Parecía un niño delante de un juguete.
+--
+“Claro.·Este cuarto solo hay que limpiarlo; se usará casi tal cual”·· La verdad, yo también quería.↓
+<d9>Hanada me dio las gracias y volvió a la estantería. Los demás curioseaban a su aire.
+--
+<d8>“Bueno, yo también hago la inspección de mañana…·…·”··{OPC}Estantería de la izquierda
+Estantería de la derecha
+Estantería de enfrente
+Ir a la mesa
+@10e9c2
+Fui a ver la estantería de la derecha.(Impresionante…·…·)↓
+
+Volví a darme cuenta de cuántos libros había. Sin entender mucho, se notaba que no eran normales.↓
+Cogí uno.(Resucitar a los muertos…·…·)
+--
+<8910>Estaba en inglés y no entendía los detalles. Parecía una religión primitiva de una parte de Europa.↓
+(Europa no es solo cristianismo…·…·)·
+Volví a pensarlo.
+--
+<8b1e>Por el mapa del libro, sería de Europa del Este.↓
+(En los países socialistas igual no queda nada así… este libro puede ser importantísimo para la ciencia…·…·)
+--
+Lo pensé por encima y, sin querer, lo traté con más cuidado.<8882><4d00> Un grito de Yoshikawa.↓
+Me volví. Kawaguchi y Yoshikawa estaban junto a la ventana. Yoshikawa, en el suelo, miraba la ventana.↓
+“¿Qué pasa, Kawaguchi…·…·?”·· Fui corriendo y le pregunté.
+--
+Sería más rápido que preguntarle a Yoshikawa.↓
+<d8>“No sé… de repente Yoshikawa…·…·”·· Dijo Kawaguchi, mirando a Yoshikawa.↓
+La ventana estaba tapada de hiedra; apenas se veía fuera. Solo un poco entre las hojas.
+--
+<4ed8>“Yasuaki, en la ventana una cara… ¡había una cara!”·· Kawaguchi fue a la ventana.↓
+<4bdf>“No digas tonterías… que esto es el primer piso…·…·”·· Comprobó fuera, se volvió y lo dijo.<d9><887a> De repente ululó un búho.
+--
+Se hizo el silencio y todos se quedaron quietos. Hanada lo rompió.↓
+<4ed9>“…·…·Un búho, ¿no? Habrá confundido un búho, seguro…·…·”·· Dijo, con una media sonrisa.↓
+Todos se rieron.
+--
+<4bdf>“Yoshikawa, como estás cagado, todo te parece un monstruo, jaja”·· Se burló Kawaguchi.↓
+“Vamos yendo…·…·”··<4c7100> Dije.↓
+Y todos fueron despacio a la puerta. Dejamos el cuarto.
+--
+
+@10ecb2
+Todo títulos que no conocía, pero parecían novelas fantásticas y de terror.↓
+(Justo de lo que va la serie…·…·)·
+Pensándolo, cogí uno.↓
+<883b><931e>(…·…·…·…·)·
+Era el dibujo de una mujer preciosa con una cabeza cortada.
+--
+(Arte de decapitaciones…·…·)·
+Me acordé de que en la Edad Media europea hubo arte así.↓
+Una corriente que se inspiraba en escenas muy truculentas de la Biblia.↓
+Casi todos los libros de por aquí eran de ese arte.
+--
+(Le encantaba ese arte…·…·)·
+No me parece mal gusto.↓
+Pero el ambiente de la casa lo hacía aún más siniestro.↓
+<8882><4d00>Y de repente sonó el grito de un hombre. Me volví sin pensar.(¿Yoshikawa…·…·?)
+--
+Me dio un poco de pereza. Hanada fue corriendo hacia el grito.↓
+Yo también fui. Entre todos se veía a Yoshikawa de culo en el suelo. Me puse a su lado.
+--
+<d8>Delante de Yoshikawa había un cuadro del tamaño de un póster, más o menos.↓
+Era una mujer preciosa bebiendo elegante, con la cabeza cortada de un hombre al lado.
+--
+<4edf>“Bueno, la verdad es que da asco…·…·”·· Lo miró bien y lo comentó Kawaguchi, como si nada.↓
+<4bd9>“En la Edad Media europea había arte así”·· Metió baza Hanada.
+--
+<4bdf>“Qué arte más retorcido…·…·”·· Dijo Kawaguchi.↓
+“Vamos yendo”··<4c7100> Cuando todos se calmaron, lo propuse.↓
+Asintieron y fueron a la puerta. Salimos.
+--
+
+@10ef35
+Había libros de alquimia por todas partes.↓
+<4edf>“Yasuaki, ¿mañana puedo mirar estos libros con calma?”·· A Kawaguchi le interesaban mucho.↓
+“Supongo que sí”·· Me dio las gracias y volvió a dar vueltas con Yoshikawa buscando algo.
+--
+<d9>Al irse, cogí uno. También de alquimia.↓
+<8811>Estaba en holandés y no lo entendía bien. Pero por los dibujos, explicaba cómo crear vida artificial: el homúnculo.
+--
+Tenía marcas de pluma por todas partes. Iba muy en serio.↓
+<8b1e>(¿Pero en la era Meiji se creían de verdad lo de crear vida con alquimia…·…·?)↓
+
+Me desconcertó.<8821><931e><4d00> De repente sonó un cristal rompiéndose.
+--
+“Tonto, ¿qué haces?·Mira que eres torpe…·…·”·· Kawaguchi le gritaba a Yoshikawa.↓
+En el suelo había cristales. Parecían de un matraz.↓
+“¿Qué ha pasado…·…·?”·· Fui y les pregunté.
+--
+<4e00>“Perdón… a Yoshikawa se le ha caído un matraz de la mesa…·…·”·· Dijo Kawaguchi, como defendiéndole.↓
+Al final se llevaban bien.
+--
+“Bueno, por lo menos apartad los trozos grandes a un rincón”·· Les hice recoger.↓
+(Yo también tengo que guardar el libro…·…·)·
+<da>Me acordé del libro que tenía en la mano, fui a la estantería y lo devolví.
+--
+<8882>Un grito de Yoshikawa.(¿Y ahora qué…·…·?)·
+Miré hacia allí.↓
+Yoshikawa miraba la ventana, quieto.↓
+<4e00>“¿Qué pasa, Yoshikawa?”·· Kawaguchi fue, harto.
+--
+<4bd8>“Un gato… un gato raro…·…·”·· Le temblaba la voz.↓
+<4bdf>“¿Qué dices…·…·? Ni un gato sube por esta hiedra”·· Kawaguchi, harto.
+--
+<4bd8>“Pero, Kawaguchi… estaba, de verdad… créame…·…·”·· Le suplicaba.↓
+Pero Kawaguchi se dio media vuelta y me dijo:
+--
+<4bdf>“Yasuaki, ¿dejamos a Yoshikawa y nos vamos?”·· Miré a Hanada, que estaba cerca.↓
+<4c7100>“Hanada, ¿vamos
+yendo?”·· Le hablé; estaba enfrascado en un libro.
+--
+Sin levantar la vista, contestó en las nubes.↓
+<4ed9>“Mm… sí…·…·”·· No se movía. Fui hacia la puerta.↓
+Y Yoshikawa le metió prisa, asustado.
+--
+<4bd8>“Hanada, salgamos ya de este cuarto…·…·”·· Hanada cerró el libro con pena y miró hacia aquí.↓
+<4bd9>“Perdón, perdón, ya voy…·…·”·· Y vino deprisa.
+--
+“Yasuaki, mañana cuento contigo”·· Me dijo sonriendo.↓
+“Sí, te acompaño”·· Dije, y salí del cuarto.
+--
+
+@10f397
+Las estanterías, mañana con calma; fui a la mesa. Había útiles de escritura, un abrecartas…↓
+(¿Y esto…·…·?)·
+Parecía una cabeza humana. Pero pequeñísima.↓
+(¿Una cabeza reducida…? No, será un adorno…·…·)·
+Me convencí.
+--
+Había huesos de animales y calaveras humanas.(¿Qué clase de persona era el dueño…·…·?)↓
+
+Me desconcertó.<8882><4d00> Un grito de Yoshikawa.↓
+“¿Qué pasa…·…·?”·· Fui con Yoshikawa. Allí estaba Hanada.
+--
+Miraba la pared.↓
+“¿Qué pasa…·…·?”·· Le pregunté a Hanada.↓
+<4ed9>“Eso”·· Señaló la pared.↓
+Miré hacia donde señalaba.
+--
+Había una cabeza de león disecada.↓
+<4bdf>“Yoshikawa, no grites por una cabeza disecada”·· Le riñó Kawaguchi.↓
+Y Hanada, para acabar, metió baza.↓
+<4bd9>“Vamos yendo”·· Les propuso a todos.
+--
+“Sí”··<d9> Estuve de acuerdo y fui hacia la puerta.↓
+Los demás detrás. Y dejamos el cuarto.
+--
+
+@10f537
+<4a76>Busqué la llave. Pero en el manojo no había ninguna para esta puerta.↓
+(¿Por qué no está… si tenían que estar todas…·…·?)·
+Me desconcerté.
+--
+<4edf>“¿Qué pasa, Yasuaki?”·· Kawaguchi se asomó por detrás a mirar mis manos.↓
+“No está la llave de este cuarto…·…·”·· Dije mirando a todos.↓
+<d9>Se miraron. Preocupados.
+--
+En una situación así, eso aumenta el miedo. Y Yoshikawa dijo animado:↓
+<4ed8>“Vamos al siguiente…·…·”·· Haciéndose el animado.<d9>{OPC}Rendirse
+Buscar la llave otra vez
+@10f625
+“Bueno, no vamos a romper la puerta…·…·”·· Dije sin dirigirme a nadie.↓
+Asintieron y nos fuimos de la puerta.
+--
+
+@10f653
+Volví a buscar la llave. Pero no estaba.↓
+“Pues no está…·…·”·· Nos fuimos de la puerta.
+--
+
+@10f67f
+<9026><91><4a72><930f><8827>Era el comedor. Una mesa larga con cuatro sillas a cada lado.↓
+En la pared derecha, una chimenea; en la izquierda, un reloj grande.<d8><8908> Kawaguchi y los demás se pusieron a curiosear.
+--
+“Qué reloj de pared…·…·”·· Hanada, tan callado, lo miraba en voz alta.↓
+Era impresionante.(¿Anda, por qué funciona…·…·?)↓
+
+Me extrañó. Era de los que van con pesas.
+--
+No aguantan tanto tiempo andando.<8882><4f00d8> Un grito de Yoshikawa.↓
+Miré y Yoshikawa corría de un lado a otro.↓
+“¡Pare!·¡Pare ya!”·· Kawaguchi, con una máscara que había en la pared, lo perseguía.
+--
+<d9>“Oye, Kawaguchi.·Asusta a Yoshikawa si quieres, pero no rompas la máscara, jaja”·· Le paré.↓
+No sé lo que valen, pero en esta casa hay cosas caras por todas partes.
+--
+(Pero no parece que no viva nadie desde hace más de cien años…·…·)↓
+
+Miré el cuarto.<d8><8908> Adornos caros y un reloj de pared que andaba de forma siniestra.↓
+Parecía que algún poder extraño los protegía.
+--
+(Pero si fueran caros de verdad, no los dejarían cien años…·…·)↓
+
+En cien años, nadie es tan bueno como para dejar algo de valor.↓
+Me lo dije y deseché el mal presentimiento.<5b1818187800780001><8b78><7701><7a> De repente entró luz en el cuarto.
+--
+Fui recuperando la vista. Y miré de dónde venía la luz.↓
+Las cortinas estaban abiertas. Y en la luz había una silueta.
+--
+<5b1818180030300001><7701><7a><5c00000018><4f00df>“Perdón.·No pensaba que la luna diera tanta luz…·…·”·· La silueta era Kawaguchi.↓
+Poco a poco me acostumbré y pude ver a Kawaguchi.
+--
+Yoshikawa, aunque le hacían rabiar, iba pegado a él como una lapa.↓
+<d9><8908>Miré el cuarto y Hanada también miraba la ventana. Seguía con el reloj.
+--
+Hanada se acostumbró a la luz y se calmó.<d8>{OPC}Mirar la chimenea
+Mirar la máscara
+Mirar el reloj
+Mirar el jardín
+@10f9c0
+Fui a la chimenea. Allí estaba Kawaguchi, mirando dentro.↓
+<4e00>“Yasuaki, al fondo hay restos de algo quemado…·…·”·· Al llegar, sacó la cabeza y dijo eso.
+--
+“¿Qué pasa, Kawaguchi? Qué cara pones…·…·”·· Le pregunté por qué ponía esa cara de desconfianza.↓
+“Es que hay restos de algo como huesos de animal…·…·.·Eso no se quema en una chimenea, ¿no…·…·?”·· Era verdad.
+--
+Lo normal es leña.↓
+“Se habrá colado una rata o algo…·…·”·· Lo dije para quitarme el mal presentimiento.↓
+“Pero eran huesos bastante grandes…·…·”·· Ladeó aún más la cabeza. Nos quedamos atascados.
+--
+Entonces Yoshikawa puso fin a nuestro silencio.↓
+<4c72d8>“Yasuaki, vamos yendo”·· Me volví: Yoshikawa temblaba en la puerta.↓
+“Sí, vale”·· Le contesté.
+--
+<4bdf>“Kawaguchi, mañana lo miramos”·· Le dije, mirándole.↓
+“Vale”·· Contestó riéndose. Y fuimos hacia la puerta.
+--
+<4bd8>“¿Ha pasado algo?”·· Preguntó Yoshikawa, preocupado.↓
+Al llegar, le contesté:↓
+“No, nada importante… venga, vamos”·· Y salimos todos del comedor.
+--
+<8b78>
+@10fbae
+Fui a la pared donde colgaban las máscaras. Miré una.↓
+Estaba tallada en madera.(¿De dónde será esta artesanía…·…·?)↓
+
+Pensé. Parecía madera tropical, de lauán o así.
+--
+Pero no supe de dónde era. Las máscaras tenían cada una una expresión distinta, como un catálogo de caras.↓
+(¿Serán de África…·…·?)·
+Eran bastante grandes; parecían escudos.
+--
+Cogí una y miré por detrás.(No tiene asa…·…·)↓
+
+Satisfecho, la devolví. Por un momento me pareció que le brillaban los ojos.↓
+(¿Eh…·…·?)·
+Pero al instante el brillo desapareció.
+--
+(¿Habrán sido imaginaciones…·…·?)·
+Miré las otras máscaras, pero nada raro.↓
+(Sería un reflejo de la luna o algo…·…·)·
+Pensé, para convencerme.
+--
+<4f00d8>“¡Yasuaki! Vamos yendo”·· Gritaba Yoshikawa en la puerta.↓
+Estaban todos en la puerta.↓
+“Sí, ya voy”·· Contesté y fui hacia allí.↓
+Y dejamos el cuarto.
+--
+<8b78>
+@10fd4a
+Fui al reloj de pared. Hanada seguía allí.↓
+<4ed9>“Hanada, ¿tanto le gusta?”·· Le dije a la espalda.
+--
+“Yasuaki, es un reloj magnífico.·Y nunca había visto uno tan grande”·· Hanada me miró un momento y volvió a mirar el reloj.↓
+“Pero, Hanada, ¿por qué funciona?”·· Le solté mi duda, mirando también el reloj.
+--
+“Pues… aunque no viva nadie, si llevara cien años abandonado no estaría tan limpio.·Vendrá un guarda o algo de vez en cuando…·…·”·· Sin interés, contestó vagamente.↓
+<8875><9323><8a3c><8908>De repente sonó el reloj. Se me disparó el corazón.
+--
+Las agujas marcaban las diez. Miré a Hanada. Miraba el reloj tranquilo, como si nada.↓
+Para disimular que el ruido me había asustado, le hablé.↓
+“Menudo ruido…·…·”·· Pero me salió una tontería.
+--
+Y de repente me preocupó que me vieran y miré alrededor, pero cada uno estaba con lo suyo, sin hacer caso del reloj.↓
+“Qué sonido tan bonito…·…·”·· Contestó Hanada al rato, saboreándolo.↓
+Me dio vergüenza haberme asustado.
+--
+Un rato miramos el reloj los dos. Mirándolo bien, era precioso.↓
+(Normal que le guste a Hanada…·…·)·
+Pensé.↓
+No se sabía si era japonés de la época o importado.
+--
+Era de esos.(¿Anda…·…·?)·
+Me di cuenta de algo raro.↓
+En la esfera, en las doce, no había número: había una marca rara.↓
+Fui a preguntarlo.↓
+“Hanada…·…·”·· Ahí se cortó.
+--
+<4c00df>“Yasuaki, ¿vamos yendo?”·· Me interrumpió Kawaguchi llamándome.↓
+“Sí”·· Contesté.↓
+<4c00d9>“Hanada…·…·”·· Intenté seguir con la pregunta, pero tampoco salió.
+--
+“Sí, vamos yendo…·…·”··<4c7200> Contestó Hanada y fue hacia la puerta.↓
+Me tragué la pregunta y le seguí. Y dejé el comedor.
+--
+<8b78>
+@11007b
+Fui a la ventana. Hanada también vino. Por la ventana entraba una luz clarísima.↓
+(Qué clara es la luz de la luna…·…·)·
+Será por vivir en la ciudad, llena de neones; no me había dado cuenta.
+--
+Me puse junto a Hanada y miré el jardín. Tenía césped.↓
+Tan cuidado que no parecía abandonado cien años.↓
+(Alguien lo cuida…·…·)·
+Pensé que mañana tenía que averiguar muchas cosas de la mansión.
+--
+En la terraza había una mesa y sillas. Y a los lados, estatuas como de diosas griegas.↓
+Sin darme cuenta, Hanada estaba detrás.
+--
+<4ed9>“Yasuaki, si mañana hace bueno, ¿tomamos té allí?”·· Dijo Hanada, sonriendo.↓
+<8884><d418><7909><7a><7809><7a><d5><8908><5a>(¿Un gato…·…·?)·
+Me volví hacia Hanada. También se había asustado; miraba el jardín con la cara rígida.
+--
+“Hanada… Hanada”·· Se volvió despacio.↓
+“Vaya susto… jajajaja”·· Forzando la cara, sonrió cortado.↓
+Entonces me llamaron por detrás.
+--
+<4c72d8>“Yasuaki, vamos yendo”·· Era Yoshikawa.↓
+“Sí”·· Contesté y me volví hacia Hanada.↓
+<4c00d9>“Hanada, vamos”·· Y sin esperar respuesta fui a la puerta.
+--
+<4c7200>“Sí…·…·”·· Oí a Hanada detrás. Y fue hacia la puerta.↓
+En la puerta ya estaban los otros dos. Y salimos del comedor.
+--
+<8b78>
+@1102cf
+<4a76>La puerta no se abría.↓
+“No hay llave para esta…·…·”·· Murmuré.↓
+<4ed9>“Bueno, da igual…·…·.·Vamos”·· Dijo Hanada detrás.↓
+Y todos, empujados por esas palabras, nos fuimos de la puerta.
+--
+
+@11031e
+<9026><91><4a73><930f><8827>Parecía un cuarto de criados. Tres camas en fila contra la pared.↓
+“Solo para dormir, vamos”·· Dijo Kawaguchi, aburrido.
+--
+Dieron vueltas por el cuarto, pero no parecía haber nada interesante.↓
+Yo tampoco vi nada que me llamara, así que me quedé en la puerta mirándolos.↓
+“¿Vamos yendo?”·· Les dije, sin nada que hacer.
+--
+<4ed9>“Sí”·· Dijo Hanada y vino hacia aquí.↓
+<d9>Y los demás vinieron detrás de él. Dejamos el cuarto.
+--
+
+@1103e9
+<58680c01><5401700001><9026><91><4a73><930f><8827><5a>Parecía un cuarto de criados. Dos camas en fila contra la pared.↓
+<4edf>“Qué cuarto más soso”·· Murmuró Kawaguchi.<d9> Dieron vueltas por el cuarto, pero no parecía haber nada interesante.
+--
+Yoshikawa, aquí, andaba muy valiente. Yo tampoco vi nada que me llamara, así que me quedé en la puerta mirándolos.↓
+“¿Vamos yendo?”·· Les dije, sin nada que hacer.
+--
+<4e00>“Sí”·· Kawaguchi saltó, como si lo estuviera esperando.↓
+<d9>Yoshikawa puso mala cara, pero Kawaguchi tiró de él y vinieron.↓
+Hanada también vino detrás. Dejamos el cuarto.
+--
+
+@1104f9
+<dd03><9026><91><4a5e><930f><8827><5a>Parecía un cuarto de criados. Una cama contra la pared y una mesita.↓
+<4edf>“Será del jefe de los criados o algo así”·· Dijo Kawaguchi, aburrido.
+--
+<d9>Dieron vueltas por el cuarto, pero no parecía haber nada interesante.↓
+Yo tampoco vi nada que me llamara, así que me quedé en la puerta mirándolos.↓
+<4ed9>“¿Vamos yendo?”·· Dijo Hanada, que deambulaba sin nada que hacer.
+--
+“Sí”·· Dije, y miré a todos.↓
+<d9>Todos vinieron. Dejamos el cuarto.
+--
+
+@1105d3
+<58680c01><5401700001><9026><91><4a71><930f><8827><5a>Entramos en el cuarto del fondo a la izquierda.↓
+Parecía el del dueño. Cama, cómoda y una mesa imponente.↓
+Fui hasta el centro. Mezclaba lo japonés y lo occidental: entre muebles occidentales, una armadura y espadas japonesas.↓
+(Dijeron que eran nobles, antiguos señores feudales…·…·)
+--
+Volví a pensar en el dueño de la mansión.(Por cierto, no he preguntado por la historia de la casa… mañana lo miro…·…·)↓
+
+Pensé, por encima.↓
+<4c00d9>“¿Y esto…·…·?”·· Se oyó a Hanada. Miraba un rollo colgado en la pared.
+--
+“Es un fantasma…·…·.·Qué mal gusto…·…·”·· Lo decía, pero lo miraba con atención.↓
+Desde aquí no se veía bien, pero era un fantasma. Kawaguchi y Yoshikawa miraban la armadura y las espadas.↓
+Y Kawaguchi cogió una espada y la desenvainó.
+--
+<4bdf>“Oye, esta es de verdad…·…·”·· La luz de la luna que entraba entre la hiedra daba en la hoja, con un brillo apagado.↓
+(Mal asunto; eso es tenencia ilícita de armas…·…·)·
+<d9>Sonreí con amargura. Y busqué a Hanada.
+--
+Hanada había dejado el rollo y abría los cajones de un mueble.↓
+<4ed9>“Esto es una pistola… ¡y de verdad…·…·!”·· Hanada, tan callado, gritó emocionado.↓
+“Yasuaki, esto es un problema, ¿no…·…·?”·· Murmuró Hanada, sonriendo con apuro.
+--
+Me desconcerté. Él la toqueteaba como buscando una prueba de que era falsa.↓
+<931e><8857>Y de repente sonó un disparo. Hanada se quedó pasmado.↓
+Todos se quedaron quietos mirando a Hanada.
+--
+Por fin reaccionó y habló.↓
+“T-tenía balas…·…·”·· Lo dijo algo asustado.↓
+El cuarto olía a pólvora.
+--
+Y Hanada, como justificando el disparo, siguió toqueteándola.↓
+La examinó y abrió el tambor.↓
+“Son balas de plata… ¿pensaban matar a Drácula…·…·?”·· Estaba muy alterado.
+--
+Todos escuchaban a Hanada. Me acerqué.↓
+“…·…·Parece de verdad…·…·”·· Murmuré, mirando la bala.
+--
+“De momento, lo pensamos al volver al hotel”·· Hanada asintió en silencio y la guardó en el cajón.↓
+Guardada la pistola, se puso a andar por el cuarto, inquieto.<d9>{OPC}Mirar otros cajones
+Ir al rollo colgado
+Las espadas
+@110978
+(¿Qué significa esto…·…·?)·
+Me preocupaba la pistola.↓
+Abrí los demás cajones. No había nada más que fuera un problema.↓
+(Mm…·…·)·
+<890e>En el último cajón había un crucifijo de unos treinta centímetros.
+--
+(Después de las balas de plata, un crucifijo… ya tenemos el atrezo completo…·…·)↓
+
+Cerré el cajón. Qué situación más fea.<8b1e> Y mientras peleaba con el mal presentimiento, oí a Kawaguchi.
+--
+<58680c01><5401700001><4f00df><5a>“¡Yasuaki, vamos yendo!”·· La voz retumbó en el cuarto.↓
+“Sí…·…·”·· Con ganas de quedarme, fui a la puerta. Y salimos.
+--
+
+@110a97
+Me preocupaba la pistola. Pero, como para olvidarla, fui al rollo.↓
+Y lo miré.(¿Será de la época Edo…·…·?)↓
+
+El fantasma del rollo vestía kimono.
+--
+(Bueno, en la era Meiji no todos iban a la occidental…·…·)↓
+
+Volví a mirarlo.(Qué mujer tan guapa…·…·)·
+Sin fondo, una mujer preciosa mirando por encima del hombro.
+--
+Era a tinta y no se sabía el color del kimono, pero parecía la mortaja blanca.↓
+(¿Anda… por qué esta mujer es un fantasma…·…·?)·
+Lo pensé.↓
+El rollo parecía solo el retrato de una mujer. Pero Hanada y yo pensamos nada más verlo que era un fantasma.
+--
+(¿Qué querrá decir esto?)·
+Miré fijamente el dibujo buscando por qué me pareció un fantasma.↓
+Era verdad que en la belleza había algo de tristeza, algo siniestro.↓
+(¿Qué historia tendrá este rollo…·…·?)
+--
+Mirándolo, pensaba eso.<8840> Y sopló un aire tibio.↓
+<931e>(…·…·…·…·)·
+Tragué saliva.↓
+<931e><58680c01><5401700001><4f00d8><5a>“Kawaguchi, qué frío”·· Se quejaba Yoshikawa. Me volví y la ventana estaba abierta.
+--
+<4bdf>“Perdón, perdón”·· Kawaguchi se disculpó riendo y cerró la ventana.↓
+(¿Frío…? Pero el aire era tibio…·…·)·
+<8a78><d9>Miré el rollo.↓
+El aire paró y el rollo se balanceaba un poco.
+--
+<4ed9>“Yasuaki, ¿vamos yendo?”·· Se oyó a Hanada.↓
+“Sí…·…·”·· Contesté y fui a la puerta. Y salimos.
+--
+
+@110cf8
+Me preocupaba la pistola. Pero igual las espadas.↓
+(Son el mismo problema que la pistola…·…·)·
+Fui y Kawaguchi seguía allí.↓
+A él también le preocuparían.
+--
+“Kawaguchi, ¿son espadas de verdad…·…·?”·· Le pregunté, mirándole.↓
+<4edf>“De verdad… Yasuaki… vaya sitio le he recomendado”·· Dijo Kawaguchi, apurado.
+--
+“Qué va…·…·.·La culpa es mía por no mirarlo bien”·· Lo negué, sonriendo.↓
+“Pero, Kawaguchi, ¿qué es esta casa…·…·?”·· Le miré a la cara.
+--
+“No sé mucho.·Solo que por aquí es famosa como casa encantada”·· Dijo sin ánimo.
+--
+“Bueno, al volver al hotel avisamos a la policía.·Serán cosas antiguas que se quedaron aquí…·…·”·· Kawaguchi sonrió un poco y me dio la razón.↓
+“Claro, si son de entonces, nada raro”··<d9> Yo también cogí una espada.
+--
+<8910>La desenvainé y la hoja brilló apagada con la luna. Siniestra y bonita a la vez.↓
+“¿Las espadas japonesas se quedan así de bonitas sin cuidarlas?”·· Me extrañó tanta belleza.
+--
+<8b1e><4e00>“No sé… supongo que sí…·…·”·· Dijo Kawaguchi, ladeando la cabeza.↓
+<d9>Envainé la espada y la dejé en su sitio. Y miré la armadura.↓
+Estaba muy bien conservada.
+--
+Tenía tanta presencia que parecía que había alguien dentro. Nos quedamos un rato mirándola.↓
+Al rato, Kawaguchi habló.
+--
+<4e00>“Yasuaki, ¿vamos yendo?·La presencia de esta armadura me aplasta”·· Dijo y apartó la vista.↓
+“Vamos…·…·”··<58680c01><5401700001><4c7100><5a> Dije y fui hacia la puerta.↓
+(Jaja, muy de actor…·…·)
+--
+Sonreí por dentro.↓
+“Venga, vamos yendo”·· Dije andando. Y todos fueron a la puerta. Salimos del cuarto.
+--
+
+@11100a
+<4a76>Quisimos entrar en el sótano. Pero ninguna llave servía.↓
+“Parece que no hay llave para esta…·…·”·· Me volví y miré a todos. “Dejémoslo”
+--
+Lo dijo Kawaguchi y los demás, empujados, nos fuimos de la puerta.
+--
+
+@111067
+<4a76>Busqué la llave. Pero ninguna servía.↓
+“¿No hay llave?”·· Dijo Kawaguchi, mirando mis manos.↓
+“No…·…·”·· Contesté, buscando más.
+--
+“Parece que no hay llave para esta…·…·”·· Negué con la cabeza y miré a todos.↓
+“Pues vamos a otra”·· Dijo Kawaguchi y se fue de la puerta. Fuimos detrás.
+--
+
+@1110eb
+<d478><d378><5709><a16e00><c0><4d00><5a><d5>Entramos en todos los cuartos de la casa que se podía.↓
+“V-vámonos ya”·· Nos metió prisa Yoshikawa.↓
+“Sí”·· Contesté y miré a todos.↓
+Nadie se opuso.
+--
+Decidimos irnos. Cogí el pomo de la entrada.↓
+<4a76>(¿Eh…·…·?)·
+La puerta no se abría, como pegada con cola.↓
+Miré la cerradura. Era de las que también se cierran con llave por dentro.(Qué raro…·…·)
+--
+Me extrañó.(Igual en la era Meiji eran así)↓
+
+Me convencí. Miré el manojo.↓
+(Era esta, ¿no…·…·?)·
+Abrí.
+--
+<8917>Cogí el pomo. Pero la puerta no se abría de ninguna manera.↓
+<4c6ed8>“¿Qué pasa, Yasuaki?”·· Dijo Yoshikawa, asomándose por detrás.↓
+“Que no se abre la puerta…·…·”·· Contesté, desconcertado.
+--
+“Déjeme a mí”·· Yoshikawa apartó a todos y llegó hasta mí.↓
+Me quitó el manojo y fue metiendo las llaves una a una.↓
+“No se abre, ¿por qué no se abre…·…·?”·· Probó todas y no se abrió.
+--
+“¿Vamos a tener que quedarnos aquí hasta mañana…·…·?”·· Yoshikawa estaba a punto de llorar.↓
+<da>(La llave de la entrada era un poco más grande que las demás…·…·)↓
+
+Me di cuenta de que faltaba esa llave.
+--
+Del aro del manojo había desaparecido solo esa.↓
+“Falta la llave”·· Murmuré.↓
+<4f0000>“¿Se le habrá caído en algún sitio…·…·?”·· Se quejó Yoshikawa. Pero no podía ser.
+--
+<da><8811>El aro de metal no tenía juntura. No se podía soltar una sola llave.↓
+(¿Qué significa esto…·…·?)·
+Me desconcerté. Volví a mirar el manojo.
+--
+En el aro había un trocito de metal, como de donde estaba la llave.↓
+(¿Estaría aquí la llave de la entrada…·…·?)·
+Me convencí.↓
+“Bueno, voy a buscarla”·· Dije y eché a andar.
+--
+<8a1e><4f00df>“Voy con usted”·· Se ofreció Kawaguchi.↓
+<4bd9>“Yo también ayudo”·· Y también Hanada.↓
+El único que no se ofreció fue Yoshikawa.
+--
+“¿Vamos todos? Si hay otra salida, salimos por ahí…·…·”·· Les propuse.↓
+Todos menos Yoshikawa asintieron.
+--
+<4bdf>“Yoshikawa, ¿no vienes…·…·?”·· Le soltó Kawaguchi.↓
+<4bd8>“No quiero esperar solo…·…·.·Voy…·…·.·Yo también voy”·· Y fuimos hacia dentro. Y en ese momento…
+--
+<da><8861><935a>Justo detrás de nosotros cayó la lámpara de araña.↓
+<8882><4f0000>Yoshikawa gritó y se abrazó a Kawaguchi. Todos miramos pasmados la lámpara destrozada en el suelo.↓
+<4bdf>“¿Qué es eso…·…·?”·· Murmuró Kawaguchi mirando el techo.
+--
+<da>Miramos todos el techo a la vez.<890e> Algo se movía en el techo.↓
+Las linternas lo iluminaron a la vez.↓
+“Murciélagos…·…·”·· Murmuró Hanada.↓
+En el techo se movían muchísimos murciélagos.
+--
+Daba mal rollo.<8b78> Pero, aliviados, bajamos las linternas.↓
+Con lo que había pasado en esta casa, no íbamos a asustarnos por unos murciélagos.
+--
+<4f00d8>“Yasuaki, eso… ¿qué es eso…·…·?”·· Mientras todos se calmaban, Yoshikawa seguía con la linterna en el techo, alborotando.↓
+Por lo visto, a Yoshikawa los murciélagos no le tranquilizaban.↓
+Todos miramos hacia su linterna.
+--
+<da>Allí había como una silueta. Todos la iluminamos.↓
+<883b><4f00df>“Iiyama…·…·”·· Murmuró Kawaguchi. La silueta era Iiyama, el de efectos especiales, el que iba a venir.↓
+Todos la miramos pasmados.
+--
+“¿Por qué está Iiyama ahí…·…·?”·· Dijo Kawaguchi con un hilo de voz.↓
+Y corrió debajo de Iiyama y miró arriba. Todos fuimos detrás y miramos.↓
+No se veía bien cómo estaba suspendido.
+--
+“¡Eh! ¡Iiyama!”·· Gritó Kawaguchi, pero no contestó.↓
+<4bd9>“¿Qué le pasa a Iiyama…·…·?”·· Preguntó Hanada, extrañado.↓
+Pero no supe qué contestar.
+--
+<4bdf>“¡S-sangre!·…·…·”·· De repente gritó Kawaguchi.↓
+Miraba el suelo. Seguimos su mirada.
+@11175c
+Allí había un líquido espeso.↓
+Hanada fue y lo tocó con el dedo.
+--
+<4ed9>“Sangre…·…·”·· Se acercó el dedo a la cara y lo murmuró.↓
+<4bd8>“¿Qué significa esto…·…·?”·· Confirmada la sangre, Yoshikawa empezó a lamentarse detrás.↓
+Y Kawaguchi, a la vez, gritó:
+--
+<4c6edf>“¡Iiyama!·…·…·¡Iiyama!”·· Pero Iiyama no contestó. Le enfoqué con la linterna.↓
+<a13400><be402020><7715><4d00>Iiyama estaba atado con cadenas. Y del cuello le goteaba sangre.
+--
+<4ed9>“¿Qué significa esto…·…·?”·· Murmuró Hanada.↓
+Se hizo el silencio.↓
+<4bdf>“La verdad… Iiyama… vino antes que nosotros para asustarnos”·· Dijo Kawaguchi con un hilo de voz.
+--
+“¿Por qué…·…·? ¿Por qué ha pasado esto…·…·?”·· Kawaguchi también estaría metido en la broma.↓
+<4bd9>“Hay que salir de la casa y llamar a la policía…·…·”·· Todos asintieron a la propuesta de Hanada.
+--
+“¿Le habrán matado…·…·?”·· Dije, alterado.↓
+<4bd8>“¿El asesino sigue en la casa…·…·?”·· Murmuró Yoshikawa, aterrado.↓
+El caso es que fuimos a buscar la llave.
+--
+<8a78>
+@11191b
+<a16e00><c0><4d00>{OPC}Subir al primer piso
+Pasillo de la izquierda
+Abrir la puerta de enfrente
+@11193e
+<902c><91><9305>Subimos la escalera.
+--
+<8a96>
+@111952
+<a16f00><c0><4d00>{OPC}<02100e08>Izquierda, primera
+<e0><02200e09>Izquierda, del medio
+<e0><02400e07>Izquierda, del fondo
+<e0><02800e08>Derecha, primera
+<e0>Bajar a la planta baja
+@111998
+Fuimos al pasillo de la izquierda.
+--
+
+@1119a7
+<a17700><c0><4d00>{OPC}<02010f07>Cuarto de la derecha
+<e0>Volver al vestíbulo
+@1119c5
+<9026><91>Abrimos la puerta de enfrente.
+--
+
+@1119d7
+<a17800><c0><4d00>{OPC}<02020f0a>Izquierda, primera
+<e0><02040f09>Izquierda, del fondo
+<e0><02080f07>Cuarto de la derecha
+<e0>Escalera al sótano
+Volver al vestíbulo
+@111a1a
+<a17900><c0><4d00>{OPC}<02100f0a>Sótano izquierdo
+<e0><02200f0a>Sótano derecho
+<e0>Volver a la planta baja
+@111a4a
+<4a79>En la escalera y el rellano del sótano no estaba la llave. Volvimos.
+--
+
+@111a6a
+<9026><91><4a70><930f><8827>Entramos en el cuarto del niño. No parecía que nadie hubiera entrado después de nosotros.↓
+Todos alumbraban el suelo con las linternas. Yo también me puse a buscar la llave.
+--
+<d8>
+@111ab0
+Fui a la muñeca japonesa de antes. Seguía allí, elegante, como antes.↓
+Miré el suelo.(No está…·…·)·
+En el suelo no había nada.↓
+Me arrodillé y busqué por el suelo. Por todo el cuarto, los demás miraban el suelo.
+--
+<931e><8880>Y de repente sonó un shamisen. Noté que todos, a gatas, se paraban.↓
+(¿Qué es este shamisen…·…·?)·
+Me recorrió un escalofrío.↓
+<931e><be402020><7715><4d38>(¡Eh…·…·!)·
+La muñeca japonesa entró en mi vista.
+--
+Bailaba al son del shamisen, como una persona. Me levanté de un salto.↓
+“¿Q-qué es esto…·…·?”··<8882><933c><8880> Sin darme cuenta, todos estaban detrás.↓
+El grito de antes era de Yoshikawa.
+--
+<4edf>“Yasuaki…·…·”·· Murmuró Kawaguchi, desconcertado.↓
+Pero no siguió.↓
+<4bd8>“Yasuaki, salgamos ya de la casa”·· Dijo Yoshikawa con la voz temblando.
+--
+<4bd9>“S-sí…·…·”·· Hanada le dio la razón y me metió prisa.↓
+“S-sí…·…·”·· Solo me salió eso y fui a la puerta.
+--
+<4bdf>“Yasuaki… ¿qué era eso…·…·?”·· Preguntó Kawaguchi, pero no contesté.↓
+Y salimos del cuarto.
+--
+<8a78>
+@111c88
+Fui a la muñeca grande de la mecedora de antes.↓
+“¿Eh…·…·?”·· En la mecedora no estaba la muñeca.↓
+(¿Alguien…·…·?)·
+Pensé y miré alrededor. Todos alumbraban el suelo buscando la llave.
+--
+(¿La habrá movido alguien después de que yo la viera…·…·?)·
+Volví a mirar, pero la muñeca no estaba en ningún sitio.↓
+<8882><4d00>Me volví hacia el grito.(Yoshikawa…·…·)·
+Todos miraban también a un rincón.↓
+“¿Qué pasa…·…·?”·· Fui corriendo.
+--
+Al llegar, estaban todos.↓
+<4ed9>“¿Qué pasa…·…·?”·· Me preguntó Hanada.↓
+“No lo sé…·…·”·· Miré a Yoshikawa. Miraba un rincón, señalándolo.↓
+Miré hacia donde señalaba.<a13800><be402020><7715><b13860><b21060><4d00>(¡Eh…·…·!)
+--
+La muñeca de la mecedora andaba. En el cuarto sonaba algo como una canción infantil.↓
+<4e00>“La m-muñeca… está cantando…·…·”·· Dijo Hanada como pudo.↓
+<d9>Todos seguían a la muñeca con la mirada.
+--
+“¿Qué es esto…·…·?”·· Murmuré.↓
+<4edf>“¡La m-muñeca!”·· Gritó Kawaguchi. La muñeca siguió andando recto y desapareció en la pared.↓
+<a170d8><c0><4f0000>“¡Yasuaki! Salgamos de aquí ya…·…·”·· Gritó Yoshikawa, aterrado.
+--
+Y dejamos el cuarto.
+--
+<8a78><8b78>
+@111e7a
+Fui a las muñecas occidentales de antes. Seguían en fila, igual que antes.↓
+“Juguemos…·…·”·· Se oyó la voz de una niña. Me volví, pero todos alumbraban el suelo buscando la llave.(¿Imaginaciones…·…·?)
+--
+Volví a mirar las muñecas.<931e><be402020><7715><4d38> No estaban.↓
+(¿D-dónde se han ido…·…·?)·
+Miré alrededor.↓
+Todos seguían buscando la llave. Me quedé pasmado.
+--
+“Juguemos… juguemos…·…·”·· Otra vez la voz de la niña. Me miré los pies.↓
+<931e><8804>Allí estaban las muñecas. Un montón de muñecas mirándome.↓
+Y todas murmuraban «juguemos».↓
+“Juguemos, juguemos”·· Retrocedí.
+--
+Y el miedo me atravesó. Como sacudiéndome las muñecas, fui a la puerta.↓
+Llegué a la puerta y me volví. Las muñecas venían hacia mí con pasos torpes.↓
+“Juguemos… juguemos…·…·”·· Se me quedó el cuerpo rígido de miedo.
+--
+<4edf>“Yasuaki… ¿qué pasa?”·· Kawaguchi y Yoshikawa vinieron corriendo.↓
+Ni les oía. Siguieron mi mirada.↓
+<a0d8><a3><8882><933c><8804>Un grito de Yoshikawa. Ellos también habían visto las muñecas.
+--
+Hanada también vino corriendo.↓
+<4bd9>“¿Qué pasa…·…·?”·· Me preguntó Hanada. Señalé las muñecas.↓
+“¿Q-qué…·…·…·…·?”·· Dijo Hanada y tragó saliva.
+--
+<4bd8>“Y-Yasuaki, salgamos ya de esta casa…·…·…·…·”·· Murmuró Yoshikawa, a punto de llorar.↓
+Y salimos huyendo del cuarto.
+--
+<8a78>
+@1120cf
+Fui a la mancha del suelo de antes. Hanada también estaba allí; le preocupaba.↓
+(Esa sangre es antigua… no puede ser de Iiyama)·
+Deseché el mal presentimiento.↓
+“Hanada…·…·”·· Le hablé; miraba el suelo.
+--
+<4ed9>“…·…·…·…·”·· Hanada miraba el suelo, pasmado.↓
+Como si no me oyera.↓
+“Hana…·…·”·· Iba a llamarle otra vez.
+--
+“Yasuaki…·…·”·· Me cortó.↓
+Y siguió:↓
+“La sangre no está seca… como si acabaran de derramarla…·…·”·· No entendí lo que decía.
+--
+“¿Q-qué quiere decir…·…·?”··<a13400><be402020><7715><8804><4d00> Miré la sangre del suelo.↓
+No era la mancha seca de antes.↓
+“Esto es…·…·”·· La miré pasmado.↓
+(Después de que viniéramos, aquí Iiyama…·…·)
+--
+La sangre seguía hasta una puerta a la izquierda. Fui a la puerta.↓
+(¿Había una puerta aquí…·…·?)·
+Estaba cerrada con llave.↓
+Intenté abrir, pero ninguna llave servía.
+--
+Hanada estaba a mi lado sin darme cuenta.↓
+<4e00>“Yasuaki…·…·”·· Le miré a la cara.↓
+“…·…·…·…·”··<da><c0> Salí corriendo y di la vuelta para ver el otro lado de la puerta.↓
+“Una pared…·…·”·· Allí no podía haber ninguna puerta.
+--
+Ese cuarto era el del extremo; al otro lado de la puerta estaba el hueco del vestíbulo de la entrada.↓
+Miré hacia el vestíbulo.↓
+“Iiyama…·…·”·· Más allá de donde tenía que estar la puerta, colgaba Iiyama. Me volví hacia todos.
+--
+Todos, pálidos, miraban a Iiyama.↓
+<4ed8>“¡Ya está! ¡Salgamos ya de esta casa!”·· Gritó Yoshikawa y todos reaccionaron.
+--
+<8a78>
+@112363
+<58680c01><5401700001><9026><91><4a70><930f><8827><5a>Volvimos al cuarto de la dama. Estaba en silencio; no parecía escenario de algo tan raro.↓
+Todos se repartieron buscando la llave.(Hay que encontrar la llave ya…·…·)
+--
+<d8>
+@1123d0
+Fui al tocador de antes. Y busqué a gatas.↓
+Pero allí no había nada parecido a una llave.(¿No será en este cuarto…·…·?)↓
+
+Me rendí y me levanté.<be402020><7715><883c><4d36> En el espejo se reflejaba alguien sufriendo.
+--
+(¿Q-qué es esto…·…·?)·
+Se me quedó el cuerpo rígido.«V-veneno… me ha echado… ve…·…·»↓
+
+La persona del espejo murmuraba algo.(¿Veneno… qué veneno…·…·?)·
+Miré los cajones del tocador.
+--
+(¿Veneno… no será…·…·?)·
+Volví a mirar el espejo.↓
+Allí se reflejaban muchas, muchísimas siluetas retorciéndose de veneno. Las miré pasmado.↓
+(¿Qué es esto…·…·?)·
+<883d>Y de repente alguien me dio en el hombro.
+--
+Se me quedó el cuerpo rígido. Me volví despacio.↓
+<a100d9><c0><4e00>“Hanada…·…·…·…·”·· Era Hanada.↓
+“¿Qué pasa, Yasuaki…·…·?”·· Como explicándoselo, miré el espejo.
+--
+Y Hanada, siguiendo mi cara, miró el espejo.<8a1e><d9> En el espejo no había nada.↓
+Agarré el tocador. Las siluetas que había hacía un momento ya no estaban.↓
+Hanada miraba el tocador por detrás.
+--
+“¿Qué pasa?·Yasuaki…·…·”·· Me aparté del tocador.↓
+Hanada seguía mirando el tocador fijamente. Y, viendo que el espejo no reflejaba nada, abrió el cajón.
+--
+En el cajón, como antes, estaban los frasquitos de perfume con veneno en fila.↓
+<4e00>“Yasuaki… ¿qué te pasa?”·· Hanada se volvió y me miró.↓
+Estaría pálido.
+--
+Como buscando la causa de mi miedo, abrió los otros cajones.↓
+Y sacó un cuadernito, como una agenda. Lo abrió.↓
+“¿Q-qué es esto…·…·?”·· Se quedó rígido.
+--
+Solo le temblaban los labios. Reaccioné.↓
+“Hanada…·…·”·· Y Hanada me pasó despacio el cuadernito.↓
+<d9><7715><8800><4d00>Allí había una lista de gente envenenada. El tipo de veneno, lo que tardaron en morir…·…·
+--
+He oído que entre la nobleza europea hubo gente aficionada a los venenos.↓
+(Las siluetas del espejo de antes…·…·)·
+Me quedé de piedra…·…·↓
+<931e><58680c01><5401700001><a170df><c0><4f0000><5a>“Yasuaki… Yasuaki… ¿ha encontrado la llave?”·· Gritó Kawaguchi detrás.
+--
+Hanada y yo volvimos a movernos.↓
+“S-sí… no, perdona…·…·”·· Solo pude contestar eso.↓
+“Pues vamos ya al siguiente cuarto”··<d9> Hanada y yo fuimos despacio hacia ellos.
+--
+Y salimos del cuarto.
+--
+<8a78>
+@112794
+Fui al cuadro de antes. Busqué con la linterna el cuadro hundido en la sombra.↓
+<be402020><7715><4d34>La linterna lo iluminó. Pero en la boca de la bella del cuadro goteaba sangre.↓
+<8804>(¿Q-qué es esto…·…·?)·
+Me quedé de piedra.(¿No será sangre de Iiyama…·…·?)
+--
+Lo pensé por intuición. Pero no entendía por qué había sangre en el cuadro.↓
+Me pasaron mil ideas por la cabeza. Pero el sentido común no daba respuesta.↓
+Mientras estaba allí plantado, vinieron corriendo Kawaguchi y Yoshikawa.
+--
+<4edf>“Yasuaki… ¿qué pasa?·Hay que encontrar la llave…·…·”·· Siguieron mi mirada al cuadro.↓
+<a0d8><a3><8882><933c><8804>Yoshikawa soltó un grito ahogado. E intentó decir algo.
+--
+“S-sangre…·…·”·· No le salía.↓
+
+“Igual es sangre de Iiyama…·…·”·· Dije, sin apartar la vista del cuadro.↓
+<d9>Hanada también vino. Y al ver el cuadro se quedó sin voz. El tiempo pasaba sin más.
+--
+“Salgamos ya de la casa y avisemos a la policía”·· Me volví y se lo dije.↓
+Reaccionaron y fueron a la puerta. Y dejamos el cuarto.
+--
+<8a78>
+@112949
+Fui adonde estaban las joyas. Si se cayó la llave en este cuarto, sería ahí.↓
+Me arrodillé y miré el suelo palmo a palmo. Por todo el cuarto, los pies de los demás iban y venían. La llave no estaba.
+--
+Volví a alumbrar todo el suelo buscando la llave. Pero no la encontré.↓
+Me preocupaba la joya de antes. La saqué y volví a ponerla a la luz de la luna.<8882> Otro grito de Yoshikawa.
+--
+Miré la pared donde Yoshikawa dijo que se reflejaba un monstruo.<be402020><7715><8804><4d38> Allí se reflejaba un demonio.↓
+(¿Un demonio…·…·?)·
+Lo miré pasmado.↓
+Todos miraban la pared sin voz. El tiempo pasaba sin más.<d8><c0> De repente se oscureció el cuarto.
+--
+(¿Qué pasa…·…·?)·
+La joya había perdido el brillo.↓
+(La luna…·…·)·
+La luz que entraba entre la hiedra había desaparecido.↓
+Se habría tapado la luna. Guardé deprisa la joya en la caja.
+--
+<58680c01><5401700001><4f70d8><5a>“Y-Yasuaki… lo que d-dije antes era v-verdad, ¿ve…·…·?”·· Murmuró Yoshikawa.↓
+“Salgamos ya de esta casa”·· Corrí a la puerta.<d9> Todos fueron a la puerta. Dejamos el cuarto.
+--
+<8a78>
+@112b1c
+Fui al koto.(Si está en el cuarto, será por aquí…·…·)↓
+
+Al llegar, alumbré el suelo.(No está… ¿dónde se habrá caído…·…·?)↓
+
+Me agobié. Pero por allí no estaba la llave.
+--
+<8873>(¿Otra cuerda rota…·…·?)·
+Miré hacia el koto.↓
+Pero el koto ya no estaba. Miré alrededor.↓
+Todos miraban el suelo por el cuarto. Pero el koto no estaba en ningún sitio.
+--
+(¿Dónde se ha ido…·…·?)·
+Volví a mirar donde estaba el koto.↓
+<931e><be402020><7715><4d38>Allí había una mujer tocando el koto lacado en rojo.<887e> No me lo creía.↓
+(¿Qué es esto…·…·?)·
+No podía moverme, como paralizado.
+--
+Parecía tocar el koto quieta, absorta.↓
+Pero la veía cada vez más grande.↓
+Y el koto sonaba cada vez más fuerte. Ya no tenía ganas de resistirme.
+--
+Notaba que se me iba apagando la cabeza.↓
+“…·…·Yasu… Yasuaki”··<8a78><931e><d8><c0> Volví en mí. El koto ya no sonaba.↓
+<4ed9>“Ha… na… da…·…·”·· Me sentía como recién despierto.
+--
+“Yasuaki, ¿qué te pasa…·…·?”·· Hanada parecía enfadado.↓
+“U-una mujer en kimono tocaba el koto…·…·”·· Miré donde estaba ella.(¿Eh…·…·?)
+--
+Pero allí solo había un koto apoyado.↓
+“Hanada… el koto sonaba…·…·”·· Hanada me miraba sin entender.↓
+“Una mujer tocaba el koto…·…·”·· Se lo supliqué.
+--
+“…·…·Yasuaki, busquemos la llave y salgamos…·…·”·· Lo dijo como calmando a un niño y fue a la puerta.↓
+<58680c01><5401700001><4c7000><5a>Todos le siguieron.(Seguro que…·…·)·
+Pensaba, siguiendo a Hanada.↓
+Me convencí y salí del cuarto detrás de todos.
+--
+
+@112df5
+<9026><91><4a71><930f><8827>Entramos en el despacho. Dentro, o me lo parecía, se respiraba más pesado que antes.↓
+(Hay que encontrar la llave ya…·…·)
+--
+<d8>
+@112e34
+Fui por donde había andado antes. Y llegué a donde estaba el libro de religión.↓
+(No está… ¿aquí no…·…·?)·
+Alumbré todo el suelo, pero no apareció la llave.
+--
+Me arrodillé y busqué a gatas. Pero por mucho que busqué, no estaba.↓
+Me rondaba la idea de que la llave no se había caído: había desaparecido por otra cosa.↓
+En el manojo no hay forma de que se suelte una llave.
+--
+(Seguro que todos lo intuyen; por eso no me echan la culpa…·…·)↓
+
+Pensaba eso. Mirando el suelo, me daban vueltas mil ideas.↓
+Y entonces vi las puntas de los pies de alguien justo delante.
+--
+<be402020><7715><8804><4d36>(¿Q-quién es…·…·?)·
+Por un momento dudé en levantar la vista.
+--
+Porque me recorrió un escalofrío helado. Pero no podía quedarme mirando sus pies.↓
+Levanté la vista.<a10075><c0><4e00> Había alguien que no conocía.(¿El que mató a Iiyama…·…·?)
+--
+Me caí de culo y retrocedí así. No podía apartar la vista de él.↓
+Sentía que si apartaba la vista, me mataba.<8815><933c><8804> Empezó a reírse de forma siniestra.↓
+(¿Qué es esto…·…·?)·
+Pensé.
+--
+Pero no daba con la respuesta. Parecía un noble europeo.↓
+Parecía tener cara tranquila. Y no tenía cara de occidental.↓
+Noté que se me iba un poco la tensión.
+--
+Echó a andar despacio y desapareció en la oscuridad.<d478><5709><d9><5a><8819> Mientras respiraba, oí gritar a Hanada.↓
+Más que gritar, casi chillaba.<4d71> Me levanté, miré alrededor y busqué a Hanada.↓
+Hanada miraba la pared, pasmado.
+--
+Kawaguchi había ido corriendo a su lado. Yo también fui.↓
+Y al llegar, habló despacio.↓
+<4c00d9>“Una mujer rara… ha desaparecido en la pared…·…·”·· Kawaguchi no entendía nada.↓
+Pero con esas pocas palabras supe lo que había visto.
+--
+(Para Hanada, una mujer… ¿qué está pasando…·…·?)·
+<d9><8882><4d00> Ahora Yoshikawa.↓
+Estaba aterrado, solo, lejos de esa pared.↓
+<4c00d8>“U-u-una niña…·…·”·· Señalaba otra pared, temblando.↓
+<d9>(Ahora una niña…·…·)·
+Lo pensé, vagamente.
+--
+(Un hombre, una mujer y una niña…·…·…·…· ¿no serán los que vivían en esta casa…·…·?)↓
+
+Lo deduje. Para entonces ya estaba bastante tranquilo.↓
+<4f0000>“Yasuaki, salgamos… salgamos ya de aquí…·…·”·· Me suplicó Yoshikawa, como llorando.
+--
+“Sí, salgamos del cuarto”·· Y salimos.
+--
+
+@113227
+Fui a la estantería de antes. Me arrodillé y busqué a gatas.↓
+Alumbré todo el suelo, pero la luz no hizo aparecer la llave.↓
+(¿Aquí no está…·…·?)
+--
+Empecé a rendirme. Pero volví a alumbrar el suelo.↓
+Por el cuarto iban y venían las luces. La llave no aparecía.↓
+Me levanté. Y miré donde estaba el libro que cogí antes.
+--
+“¿Anda…·…·?”·· Cerca del libro había un trocito de metal.↓
+<883b>“¡La l-llave…·…·!”·· La cogí. Todos, al oírme, vinieron corriendo.
+--
+<4ed8>“Yasuaki… ¿la ha encontrado?”·· Yoshikawa, sin aliento, preguntó contento.↓
+(No…·…·)·
+Pero yo pensaba eso por dentro.↓
+“¿Qué pasa… Yasuaki…·…·?”·· Murmuró Yoshikawa, preocupado.
+--
+“Esta no es la llave de la entrada…·…·”·· Todos suspiraron, hundidos.↓
+<4c71d9>“Aquí no parece estar…·…·”·· Dijo Hanada, y todos, como obedeciendo, fueron a la puerta.
+--
+
+@1133ad
+Fui a la estantería de enfrente.↓
+“Si se cayó en este cuarto, sería por aquí…·…·”·· Alumbré todo el suelo delante de la estantería.↓
+Pero la luz no hizo aparecer la llave.(¿No se cayó en este cuarto…·…·?)
+--
+Me arrodillé. Y busqué a gatas.↓
+(No está…·…·)·
+De punta a punta, la llave no salió en la luz.↓
+(Pues no…·…·)·
+Me volví para buscar una última vez y me quedé de piedra.
+--
+Había una sombra como de pájaro.(¿Qué es…·…·?)↓
+
+Hundido en la sombra, solo le brillaban los ojos.(¿Se habrá colado un búho…·…·?)↓
+
+Esperé a ver qué pasaba. Pero la sombra no se movía.
+--
+<be402020><7715><8804><4d36>De repente la luz de alguien dio en el animal. No era un pájaro.↓
+Igual ni siquiera era un animal. Se me quedó el cuerpo rígido.↓
+(¿U-un monstruo…·…·?)·
+<8859><933c><8804>Me recorrió un escalofrío.
+--
+“Yasuaki, ¿qué pasa?”·· La voz de Kawaguchi.↓
+Las linternas de todos se dirigieron a mí y se cruzaron. Y cuando la luz iba a volver a mostrar al animal…↓
+<d8><c0><887f>el animal salió volando.(Un pájaro…·…·…·…·)
+--
+Todos vinieron corriendo.↓
+<4edf>“¿Se había colado un pájaro…·…·?”·· Murmuró Kawaguchi, mirando arriba.↓
+El monstruo seguía volando en la oscuridad. Solo se oía el aleteo.
+--
+Todos miraban el techo.↓
+<4bd9>“¿Un búho o algo…·…·?”·· Murmuró Hanada, sin entender.↓
+<4bdf>“Será eso… los pájaros normales duermen”·· Dijo Kawaguchi, como si diera igual.
+--
+(No… no… eso era un monstruo…·…·)·
+Pensé por dentro.↓
+<8a78>Y el aleteo se fue apagando, como fundiéndose en la oscuridad.↓
+“En este cuarto no parece estar la llave”·· Dijo Kawaguchi, mirando a todos.
+--
+<4bd9>“Sí, salgamos”·· Dijo Hanada y fue a la puerta.↓
+<4c7100>Todos le siguieron. Y dejamos el cuarto.
+--
+
+@1136ae
+Fui a la mesa de antes. Di vueltas alrededor alumbrando el suelo.↓
+(No está… ¿debajo de la mesa…·…·?)·
+Me arrodillé y alumbré debajo, a gatas. Pero la llave no estaba.
+--
+(No está… ¿no es este cuarto…·…·?)·
+Me rendí y miré la mesa, de rodillas.↓
+Solo estaban los adornos siniestros de antes.↓
+<8815><4d29>(¡Eh…·…·…·…·!)·
+La calavera de adorno de la mesa se rio.
+--
+No podía moverme, como paralizado.<8815> La risa de la calavera me retumbaba en la cabeza con eco.↓
+Pero, como hipnotizado, no tenía miedo.↓
+Y los huesos de animal empezaron a brillar raro.
+--
+<9f37><be402020><7715><4d00>(Qué bonito…·…·)·
+Me quedé embobado con aquella luz.↓
+“…·…·san… …·…·saaki… Yasuaki”··<931e> Volví en mí.↓
+Me volví y allí estaba Kawaguchi. Me sacudía el hombro.
+--
+<a171df><c0><4f0000>“¿Qué le pasa…·…·?”·· Kawaguchi me miraba preocupado.↓
+(La calavera…·…·)·
+<da>Me giré de golpe, como un resorte, y miré la mesa.↓
+Pero allí solo había una calavera de adorno.
+--
+“No… es verdad que…·…·…·…· nada…·…·”·· Me levanté.↓
+<4f0000>“Yasuaki, aquí no parece estar la llave”·· Murmuró Kawaguchi, con pena.↓
+“Busquemos en otro sitio”·· Y fue a la puerta.<d9> Todos fueron a la puerta.
+--
+Dejamos el cuarto.
+--
+
+@1138e3
+<9026><91><4a72><930f><8827>Fuimos al comedor. Estaba en silencio.{OPC}Buscar la llave
+Escapar por la terraza
+@113915
+Cada uno fue a buscar por su lado.
+--
+<d8>
+@113925
+Fui a la chimenea de antes. Alumbré todo el suelo.↓
+(No está…·…·…·…·, mm)·
+Noté a alguien detrás y me volví.↓
+<931e><4edf>“Kawaguchi… no me asustes…·…·”·· Allí estaba Kawaguchi.
+--
+“Perdón.·Es que la chimenea me intrigaba…·…·”·· Dijo y se metió en la chimenea.↓
+“Oye, oye, que no se te ha caído a ti; dentro no está”·· Volví a alumbrar el suelo de alrededor.
+--
+“No, es que los huesos de antes me intrigan”·· Kawaguchi miraba más a fondo que antes.↓
+Pensé por dentro, riéndome, que hay que tener valor para hacer eso en esta situación.↓
+“No hay nada…·…·”·· Murmuró desde dentro de la chimenea.
+--
+Y fue saliendo hacia atrás.↓
+“¡Ay!”·· Kawaguchi se dio con el culo en el lateral de la chimenea.↓
+<d9><882d>Del golpe, se soltó un ladrillo de encima de la chimenea. Él salió de la chimenea sin más.
+--
+“No rompas la chimenea…·…·”·· Me hizo un poco de gracia. Al apartarse él, se cayó otro ladrillo.↓
+<890e>Y los ladrillos fueron cayendo uno tras otro. Kawaguchi y yo retrocedimos deprisa.↓
+Sin darnos cuenta, todos estaban a nuestro alrededor.
+--
+Todos esperamos a ver qué pasaba.(¿Qué pasa, por un golpecito…·…·?)↓
+
+Se cayeron todos los ladrillos de alrededor de la chimenea. Enseguida no quedó ni uno.↓
+Se levantó una nube de polvo. Y poco a poco se fue despejando.
+--
+<be402020><7715><8882><4d29><933c><8804>El grito de Yoshikawa retumbó en el cuarto. Detrás de los ladrillos caídos había un montón de momias empotradas.↓
+(¿Qué…·…·?)·
+Nos quedamos de piedra.↓
+Más que momias empotradas, parecía que eran cadáveres momificados con el calor de la chimenea.
+--
+<4edf>“¿Qué es esto…·…·?”·· Murmuró Kawaguchi.↓
+<4bd8>“No, no; salgamos ya de aquí”·· Gritó Yoshikawa, a punto de llorar.↓
+“Pensemos en cómo salir de la casa”··<a17200><c0><4d00> Fui a la puerta. Todos detrás.
+--
+Y salimos del cuarto.
+--
+<8a78>
+@113c3a
+Fui a la pared de las máscaras. Si se cayó aquí, tenía que ser ahí.↓
+Alumbré el suelo. Pero por mucho que moví la linterna, la luz no dio con la llave.(¿Anda…·…·?)
+--
+En el suelo había algo derramado, como un líquido.(¿Qué será…·…·?)↓
+
+El líquido goteaba resbalando por la pared. Con la linterna no se veía bien el color, pero parecía muy oscuro. Levanté más la vista.
+--
+El líquido salía de las máscaras. De los ojos, como lágrimas.↓
+Lo toqué.<883b><be402020><7715><4d34><933c><8804> Era sangre. Me miré los pies y ya me rodeaba los zapatos. Retrocedí.
+--
+La sangre manaba como un manantial. Cubría el suelo a ojos vista; parecía que no iba a parar nunca.↓
+Los demás también se fueron dando cuenta.↓
+“Yasuaki, ¿qué es esto…·…·?”·· No supe qué contestar.
+--
+<9f72><c0><4d00>Retrocedí hasta la puerta y salí del cuarto de un salto.↓
+Todos salieron detrás, como perseguidos. Cerré la puerta de golpe.
+--
+<8a78>
+@113ddc
+<8908>Fui al reloj. Alumbré el suelo de alrededor.↓
+(No está…·…·)·
+Por muchas veces que pasé la luz, no había llave.↓
+(¿No será este cuarto…·…·?)·
+Pensando eso, estiré la espalda.
+--
+<8875><9323><8a3c><8908>Y en ese momento sonó el reloj. Del susto, el corazón se me disparó.↓
+Miré el reloj. Las agujas estaban juntas en las doce.↓
+Y, aliviado, bajé la vista.
+--
+<8824><5b1818180600060001><7701><7a><5b181818000c0c0001><7701><7a><5c00000018><930f><8a1e><8908>En el cristal del reloj me vi reflejado.(Ah, soy yo…·…·)↓
+
+<be402020><7715><4d38>Respiré, pero de repente el reloj empezó a moverse a lo loco. Y mi reflejo en el cristal se fue volviendo un viejo a toda velocidad.↓
+<d8><c0><8819>Del terror, grité y salí del cuarto.
+--
+Y me acurruqué en el suelo, con la cabeza entre las manos.↓
+<4edf>“Yasuaki, ¿qué pasa…·…·?”·· Kawaguchi salió del cuarto y vino corriendo.↓
+Los demás también se juntaron.
+--
+“Yasuaki…·…·”·· Kawaguchi también se arrodilló y me preguntó.↓
+“La c-cara…·…·”·· Bajé las manos de la cabeza y lo murmuré.
+--
+<4bd9>“¿La cara…? ¿Qué le pasa a tu cara?·No digas que te asusta lo guapo que eres, jaja”·· Hanada se echó a reír.↓
+“¿Eh…·…·?”·· Me pasé la mano por la cara. Al tacto, como siempre.
+--
+<4c72d8>“Yasuaki, no nos tome el pelo”·· Murmuró Yoshikawa, aliviado.↓
+(¿Una ilusión…·…·?)·
+Por fin recuperé la calma.
+--
+<4bd9>“Por cierto, Yasuaki, ¿y la llave…·…·?”·· Me preguntó Hanada, acordándose.↓
+“N-no estaba…·…·”·· Contesté, disimulando lo de antes.↓
+“Bueno, pues salgamos del cuarto”
+--
+
+@114074
+Fui a la ventana.(Si se cayó en este cuarto, sería por aquí…·…·)↓
+
+Recorrí el suelo con la linterna, pero no había llave.↓
+Abrí la cortina.<883b>(¿Qué es eso…·…·?)·
+En la terraza había muchísimos gatos negros.
+--
+Y seguían llegando más y más. Miré fijamente la manada.↓
+Los demás se dieron cuenta y vinieron.↓
+<4edf>“Yasuaki, ¿qué es eso…·…·?”·· Me miró Kawaguchi, pero cómo iba a saberlo.↓
+<d9>Todos se quedaron quietos, como si se parara el tiempo.
+--
+<8811>Al rato, la manada empezó a moverse despacio. Retrocedimos.↓
+(Tranquilos… la puerta está cerrada…·…·)·
+Pero no podía quitarme el miedo.↓
+(Si son gatos callejeros…·…·)
+--
+Me lo dije. Todos se pararon contra la mesa.↓
+Los gatos daban vueltas al otro lado de la puerta.(Tranquilos…·…·)↓
+
+Fui a salir del cuarto, hacia la puerta.
+--
+“Aquí no parece estar.·Otro…·…·…·…·”·· Lo iba diciendo al andar.↓
+<8a1e><be402020><7715><4d38><8800>La ventana empezó a temblar y traquetear. Y de repente, con un ruido fuerte, la puerta se abrió sola.(¿Eh… por qué…·…·?)
+--
+Como a cámara lenta. Los gatos fueron entrando uno tras otro.↓
+Y se pusieron a nuestro alrededor, mirándonos como a una presa.↓
+(¿Qué es esto…·…·?)·
+Retrocedimos hacia la puerta. Llegamos.
+--
+Cogí el pomo con la mano a la espalda.↓
+“Abro la puerta”·· Sin quitar ojo a los gatos, asintieron.↓
+Abrí y salí.<d8><c0><8a1e> Fueron saliendo todos. Comprobé que estaban todos fuera y cerré.(¿Qué eran esos gatos…·…·?)
+--
+No parecían gatos normales.
+--
+
+@114308
+(La terraza… igual podemos salir por ahí)·
+Lo pensé.↓
+“¿Se abrirá la terraza…·…·?”·· Murmuré.↓
+<4ed8>“¡Eso… eso es!·Salgamos por ahí”·· Gritó Yoshikawa, contento.
+--
+Y, como otra persona, fue rápido a la terraza. Todos detrás.↓
+Yoshikawa abrió la cortina y buscó el cierre.<da> Era una puerta doble, con un pestillo sencillo.
+--
+Con los nervios, Yoshikawa abría torpemente.↓
+<8917><931e><8843>La puerta se abrió sola, como absorbida.<4d74> Salimos como arrastrados por el viento.↓
+Fuera hacía fresco y no soplaba nada. Corrimos hacia fuera de la finca.
+--
+La luna estaba de un rojo turbio. Y se veía más grande que nunca.↓
+(Qué luna más fea…·…·)·
+<8a78>Pensaba eso, corriendo entre los setos del jardín.↓
+<4ed9>“Qué jardín más grande…·…·”·· Murmuró Hanada, sin aliento.
+--
+Justo lo que pensaba yo. Me paré.↓
+Y me volví a mirar la casa.<da>(La parte de atrás…·…·)↓
+
+Intenté recordar cómo era el terreno por aquí.
+--
+<4f00df>“Yasuaki… ¿qué pasa?”·· Kawaguchi dejó de correr y volvió.↓
+Con él, Yoshikawa.↓
+“¿No nos estaremos equivocando de dirección…·…·?”·· Se miraron.
+--
+“Es verdad que, con lo que hemos corrido, ya tendríamos que haber llegado a la tapia”·· Kawaguchi tenía la misma duda.
+--
+<4bd8>“¡Da igual por dónde! Alejémonos ya de esa casa”·· Insistió Yoshikawa, a punto de llorar.<da>{OPC}Ir hasta delante de la entrada
+Primero, alejarse de la casa
+@11457f
+“Por si acaso, vayamos hasta donde se vea la entrada de frente”·· Le dije a Hanada, mirándole.
+--
+<4f00d9>“Sí, hasta aquí ya no hay prisa.·Como dice Yasuaki, vamos hacia la entrada”·· Hanada me apoyó.↓
+Vi que todos asentían y corrí hacia la entrada.<d9> Pero no llegábamos nunca a la entrada.
+--
+(¿Qué significa esto…·…·?)·
+Pensé por dentro. Todos iban cada vez más lentos.↓
+<8800><4ed8>“¡¿Qué está pasando?!”·· Gritó Yoshikawa y dejó de correr.↓
+Era lo que pensábamos todos.
+--
+Y todos pararon.↓
+“Desde el cuarto del niño se veía un laberinto de setos…·…·.·¿No nos habremos metido en él…·…·?”·· Les dije.
+--
+“¡Pero es un simple laberinto de setos!”·· Gritó Kawaguchi, enfadado.↓
+Se puso tenso el ambiente.↓
+<4bd9>“Setos así se pueden atravesar, ¿no?”·· Dijo Hanada, para calmarnos.
+--
+<4bdf>“¡Eso! Atravesando los setos en línea recta, salimos del laberinto”·· Soltó Kawaguchi, metiéndose.↓
+Otra vez el ambiente pesado.
+--
+<4bd9>“Pues, como dice Kawaguchi, ¿atravesamos los setos?”·· Concluyó Hanada.↓
+Para no tensar más el ambiente, estuve de acuerdo.
+--
+<4bdf>“Pues avancemos de espaldas a la casa”·· Dijo Kawaguchi y se metió en el seto.↓
+<da>Fuimos detrás. El seto era menos espeso de lo que creía; se pasaba fácil.
+--
+Al rato salí del seto y miré alrededor.<4d00> Era un sitio rodeado de setos, igual que donde entramos.↓
+(Pero nos hemos alejado de la casa, seguro…·…·)·
+Me sentí aliviado. Y fui con Kawaguchi.
+--
+“Kawaguchi, ahora voy yo delante, jaja”·· Le hablé animado, pero Kawaguchi miraba al frente, pasmado.↓
+<4e00>“Kawaguchi…·…·”·· Parecía una estatua.↓
+Seguí su mirada.<8a1e><dd03><a15900><a2><8824><5a> Allí se veía la casa.
+--
+(Hemos avanzado de espaldas a la casa, seguro…·…·)·
+Los demás también se dieron cuenta y miraban la casa.↓
+Comprendimos que estábamos en un lugar que no era normal.
+--
+<d33c><b009><a10612><d4b4><d3b4><4f0000>“Lo de después no lo recuerdo bien”·· Dijo Yasuaki y se calló.↓
+(¿Qué le pasa…·…·?)·
+Me preocupé.<8811><cf4e> Yasuaki tenía un aspecto raro, como sin presencia, casi transparente.
+--
+“Nos metimos en un sitio terrible”·· En el silencio, habló Yasuaki.↓
+“Ojalá hubiera podido volver con vosotros…·…·”··<d478><5709><d9> Dijo eso y Yasuaki se fue desvaneciendo.(¡Yasuaki…·…·…·…·!)
+--
+
+@1149a7
+<4f00d9>“Sí, alrededor había caminos; alejándonos de la casa saldremos a uno.·Y con lo que ha pasado en esa casa, mejor perderse…·…·”·· Recordaba lo que pasó en la casa.
+--
+<4bd8>“¡Eso! ¡No quiero volver allí!”·· Gritó Yoshikawa, llorando.↓
+<4bd9>“Sí, alejémonos de la casa”·· Me apoyó Hanada.<d9> Volvimos a correr.
+--
+Pero no había forma de salir de los setos.↓
+<4edf>“¡¿Qué está pasando?!”·· Gritó Kawaguchi, que iba delante, y se paró.↓
+Todos, sin aliento, pararon.
+--
+“Yasuaki, mejor haber ido hacia la entrada, ¿no?”·· Insistió Kawaguchi.↓
+“Pero volver a esa casa es peligroso, ¿no?”··<d9> Miré a Hanada esperando su opinión.
+--
+Pero Hanada, con cara de no saber qué hacer, no abría la boca.↓
+Miré alrededor. Y me di cuenta de que Yoshikawa no estaba.↓
+“¿Y Yoshikawa…? ¿Dónde está Yoshikawa…·…·?”·· Pregunté, mirando a todos.
+--
+<8843><4e00>“¿Anda, y Yoshikawa…? ¡Yoshikawa! ¡Yoshikawa!”·· Kawaguchi se puso a buscarlo corriendo.↓
+Pero nadie contestó. Kawaguchi volvió sobre sus pasos a buscarlo.↓
+<da><d1><dd06><4d41><5a><4d86>Su voz resonaba en el cielo de la noche. El tiempo pasaba sin más.
+--
+“Kawaguchi no vuelve…·…·”·· Murmuró Hanada.↓
+<4c74d9>“¿Se habrá perdido…·…·?”·· Y se levantó a dar vueltas.
+--
+“¿Voy a ver?”·· Dije y fui a echar a andar.↓
+“Oye, que te vas a perder tú también”·· Me frenó Hanada.↓
+“Pues voy contigo”··<8a78> Y volvimos por el laberinto.
+--
+<da>Andando otra vez, era un laberinto de verdad. En cada cruce rompíamos ramas del seto como marca.↓
+<4e00>“No están…·…·”·· Dijo Hanada al rato.
+--
+“Pero así nos perderemos de verdad”·· Murmuré, convencido.↓
+<d9><8882>Sonó un grito.↓
+<4e00>“¿No es Yoshikawa?”·· Hanada echó a correr. Al llegar a una esquina del seto, se quedó quieto como una estatua.
+--
+Fui con él.
+@114cdc
+Yoshikawa estaba tirado. Se veía a la primera que estaba muerto.↓
+La ropa hecha jirones, sangre en la boca. Y la piel azulada, como sin sangre. Nos quedamos de piedra.
+--
+“¿P-p-p-por qué Yoshikawa…·…·?”·· Murmuré temblando.↓
+“Vamos.·Aquí es peligroso”·· Dije y eché a andar.↓
+<d8>“Hanada, ¿qué es esto…·…·?”··<4e00> Le dije a Hanada.
+--
+<8a78>“No lo sé… igual Kawaguchi también está en peligro”·· Seguimos las marcas.↓
+Pero tuve que pararme. Las marcas señalaban hacia dentro del seto.↓
+“¿Qué pasa, Yasuaki?”·· Hanada miró la marca.↓
+“Esto es…·…·”·· Me desconcerté.
+--
+“Hanada, ¿qué significa esto?”·· Le solté la duda.↓
+Estaba pálido, con la desesperación en la cara. Miré alrededor.↓
+<8807><a13600><be402020><7715><4d00><933c><8804>Los setos se movían. Las ramas, como si estuvieran vivas.
+--
+“Hanada… las ramas…·…·”·· Hanada también miró.↓
+De espaldas a la casa, corrimos a ciegas.(¿Qué está pasando…·…·?)↓
+
+No entendía nada.
+--
+“¡Ah!”·· Era Hanada. Me volví y se había caído.↓
+Tenía las ramas enredadas en el pie.↓
+“¡Hanada!”·· Nos paramos los dos.
+--
+Las ramas se le enroscaban a Hanada como si tuvieran voluntad.↓
+Intenté arrancarlas como loco. Pero venían más y más, y al final cubrieron a Hanada.
+--
+La cara de Hanada se fue poniendo azul a ojos vista. Como si el seto le chupara la sangre.↓
+Al rato Hanada dejó de moverse. Supe que estaba muerto.↓
+Miré a mis pies y las ramas empezaban a moverse buscando la siguiente presa. Eché a correr.
+--
+(¿Cómo… cómo salgo de aquí?)·
+Lo pensaba corriendo.↓
+Pero no sabía cómo salir de aquel infierno.↓
+<d8><c0>“Yasuaki…·…·”·· La voz de Kawaguchi. Me volví hacia la voz.↓
+<4edf>Y Kawaguchi, con una media sonrisa, habló.
+--
+“Por fin se ha quedado solo, Yasuaki”·· Dijo y sonrió.↓
+Me quedé sin palabras.↓
+“¿Q-qué quieres decir…·…·?”·· La sonrisa de Kawaguchi se volvía cada vez más siniestra.
+--
+<7715><4d00>“Jeje, soy el guía de esta casa”·· Su cara ya no era humana.↓
+“No será que me recomendaste esta mansión para…·…·”·· Me arrepentí.↓
+“¿Por qué… Kawaguchi… por qué…·…·?”·· No entendía nada.
+--
+“Jejeje, jajajajajaja, cuando vine antes, casi me comen los monstruos que viven en esta casa”·· Empezó a hablar, como triunfante.↓
+“A cambio de ser el guía de la casa, me perdonaron la vida”·· El que tenía delante era un monstruo, tal cual.
+--
+“No hacen falta dos guías.·Tú serás comida para los monstruos”·· Pensé cómo sobrevivir.↓
+(Voy a sobrevivir…·…·)·
+Y, decidido, me lancé sobre Kawaguchi.↓
+Kawaguchi cayó y me puse encima, sujetándolo.
+--
+Cogí una piedra que había cerca y le di en la cabeza.<a13400><c0><be406040><7715><890a><4d00> Se revolvía, se resistía.↓
+Pero al rato dejó de moverse.(¿E-está muerto…·…·?)↓
+
+Volví en mí.(He sobrevivido…·…·)
+--
+Esa noche, todos los que fueron a la casa, salvo yo, murieron. Y yo conseguí sobrevivir.↓
+Sin saber que el terror de verdad empezaba entonces…·…·
+--
+<8a1e><a10612><c0><d478><d378><b009><b10a78><4f0000><5a><d5>Y aquí acaba la historia. ¿Qué, os ha dado miedo?·
+¿Eh? ¿El guía…·…·?↓
+<d713>Jaja, ¿te lo has creído? Es inventado. Pero la casa existe de verdad.↓
+¿Vamos un día? Jaja, es broma, Tetsuo. Pero que tú te asustes…·…·
+--
+La aventura está bien, pero no solo en montes y mares. En cualquier sitio de lo más normal hay peligros.
+--
+<5a><4c0900>“Yasuaki, pues un día nos lleva”·· Dijo el tío Tetsuo, picado.↓
+“¡Pues yo también voy!”·· Yukari levanta la mano, encantada.↓
+“Ah, y yo…·…·”·· Levanté la mano sin querer.
+--
+<4c0600>“Pues mañana vamos todos.·Está a una hora de aquí”·· Nadie se opuso.↓
+Y la historia de Yasuaki terminó ahí.
+--
+<8a78><da>Como contar siete historias de miedo en una noche trae mala suerte, no tuve que contar la mía.↓
+(Menos mal. Si no sé ninguna)·
+Me alivió no tener que contar nada.↓
+Y esa noche nos fuimos a dormir.
+--
+Era tardísimo, así que me dormí enseguida.<4d03> Y al día siguiente, repartidos en varios coches, fuimos a la mansión.↓
+Claro, yo en el coche de Yasuaki.↓
+“Yasuaki, ¿puedo ir contigo?”·· Fui con Yasuaki y se lo dije.
+--
+<4e00>“Claro, {N}, sube”·· Dijo Yasuaki, sonriendo con dulzura.↓
+<4b02>“Yo también voy en este coche”·· Yoshio se metió en el coche de Yasuaki sin más.
+--
+“¡Yoshio, Yasuaki no te ha dicho que sí!”·· Le grité a Yoshio.↓
+<4b13>“Da igual, {N}.·Venga, parece que ya estamos todos.·Vamos saliendo”··<a11c00><a2><881e> Yasuaki arrancó.
+--
+Los otros cuatro iban en el coche del tío Tetsuo. Era como un todoterreno.↓
+<8a78>Llevábamos casi una hora de coche cuando apareció la mansión.↓
+“{N}, es esa”·· Murmuró Yasuaki.
+--
+<4a59>Y unos diez minutos después llegamos a la verja de la mansión.↓
+“Venga, {N}, vamos”·· Bajamos todos y nos pusimos delante de la verja.↓
+Yasuaki abrió con la llave. Y fue hacia la entrada. Fuimos detrás.
+--
+Y Yasuaki abrió la puerta de la entrada.<8917><4a6e> Entramos todos.↓
+Dentro hacía fresco y el aire pesaba un poco. Iba pegada a Yasuaki.↓
+Y fuimos recorriendo los cuartos, escuchando a Yasuaki.
+--
+Cuando vimos toda la casa, salimos al jardín.<9f75><a2><8838> En el jardín daba un sol calentito.↓
+“Ay, qué miedo.·Esto parece otro mundo”·· Salí de la casa casi de un salto.
+--
+<4e06>“{N}, comamos aquí”·· Propuso la tía Kazuko, mirando a todos.↓
+Y empezó a sacar la comida en la mesa de la terraza.(Muy de la tía Kazuko. Si nadie ha dicho que sí…)
+--
+Todos se juntaron, arrastrados por la tía Kazuko.↓
+Empezamos a comer.↓
+<4b17>“Yasuaki, si aquí no pasa nada, ¡juajajajá!”·· El tío Tetsuo se ríe a carcajadas con la boca llena.
+--
+Parece que le salen cosas disparadas de la boca.<d9> Y reparten café a todos.↓
+Me tomé el café.(Qué gusto de sol. Me está entrando sueño…)
+--
+<5b1818187800780050><7701><7a><931e><9403><5b181818003c3c0050><8a78><7701><7a><5c00000018><4d86>Cuando desperté, todo estaba oscuro y el cielo lleno de estrellas. Me había dormido apoyada en la mesa de la terraza.↓
+(¿Anda… qué me ha pasado…?)·
+Me levanté y miré alrededor.↓
+<dd03><4a75><5a>Todo en silencio; no había nadie.
+--
+“¡Yasuaki!·…·…·¡¿Hay alguien?!”·· No contestó nadie. Cogí la puerta de la terraza.↓
+Pero no se abría. Me desconcerté.↓
+“¡¿Dónde estáis todos?!”·· La voz se perdía en el cielo de la noche.
+--
+Corrí para ir a la entrada.<a10057><a3><883b> Pero al echar a correr, me cortó el paso un gato.↓
+(¿Q-qué es este gato…?)·
+Se me paralizaron las piernas. Un montón de ojos me miraban fijamente.
+--
+Había gatos a montones, como cerrándome el paso.↓
+<d9><880f>Corrí como loca. Y cuando reaccioné, estaba metida en los setos.↓
+(¿D-dónde estoy…?)·
+La mansión se veía bastante lejos. Me entró miedo.
+--
+(¿E-estos setos no son los de la historia de Yasuaki…?)↓
+
+Ya no podía andar. Del miedo, no me movía. Me dejé caer allí.↓
+<8824>Entre los setos se vio una silueta.(¿Q-quién…?)
+--
+Buscando una gota de esperanza, obligué a moverse a mis piernas rígidas y fui hacia la silueta.↓
+Al otro lado del seto la silueta fue apareciendo poco a poco.<be406040><7715><8804><4d36>(¡T-t-t-tía Masami…!)↓
+
+La tía Masami estaba tirada, pálida.
+--
+Igualita que la muerte del equipo de la historia de Yasuaki.↓
+“¡Nooooo!”·· Corrí como loca.<882d><931e><8804> Al rato tropecé con algo y me caí.↓
+(¿No será que… me atacan los setos…?)·
+Me volví con miedo.
+--
+<880f><933c><8804>Había tropezado con Yoshio. Todavía tenía alguna rama enroscada.↓
+Obligué a mi cuerpo rígido a levantarse y seguí.↓
+<8819><933c><8804>(¡T-tío Tetsuo… él sí…!)·
+Pensando eso, corrí hacia el grito.
+--
+Pero cuando llegué, estaba tirado en el suelo.(Tío…)↓
+
+Pensé que se acababa. Me arrodillé allí.<9f86><c0><4d00> En el cielo brillaban preciosas las estrellas.↓
+Bajé la vista. Al otro lado del seto se veía a la tía Kazuko tirada.
+--
+Ya ni me asustaba.(Entonces, Yasuaki…)·
+Me convencí de que la historia de Yasuaki era verdad.↓
+<d8>“{N}…”·· La voz de Yasuaki. Me volví.↓
+<4e13>“Bueno, solo quedas tú”·· Yasuaki sonrió con tristeza.
+--
+“Si hubieras dormido allí hasta la mañana, igual te salvabas. Qué pena…”··<5034><7715><d712><4d00> Dijo eso y puso cara de miedo.↓
+Y se fue acercando poco a poco.(¿Me va a matar Yasuaki…?)↓
+
+Lo pensé como si le pasara a otra.
+--
+<d613>“{N}, mañana pienso traer aquí a tus padres y a todos, jajajajá”·· Se paró delante de mí y lo soltó.↓
+(¿A mamá y los demás…?)·
+Volví en mí.
+--
+“¿P-por qué…?”·· Cogí el cuchillo que había junto al tío Tetsuo y me levanté.↓
+Lo puse por delante y corrí hacia Yasuaki.
+@115b04
+(¿Eh…?)·
+Yasuaki se dejó clavar sin resistirse.
+--
+(¿Por qué…·…·?)·
+Y murió sin decir nada.↓
+(¿Qué…?)·
+No entendía nada.↓
+Pero de repente lo comprendí, como quien recuerda algo olvidado. Me había convertido en la guía.
+--
+Y entendí por qué Yasuaki se dejó clavar sin decir nada.↓
+(Así que era eso… Yasuaki, eres un tramposo…)
+--
+
+@115b86
+<9026><91><4a73><930f><8827>Entramos en el cuarto del servicio. Cada uno buscó por su lado.↓
+Fui a la ventana. Y alumbré el suelo.↓
+(En este cuarto no anduve mucho…·…·)·
+Pasé la linterna por el suelo sin mucho cuidado.
+--
+(¿Qué es esto…·…·?)·
+En el suelo había manchas raras aquí y allá.↓
+Las miré pasmado.↓
+<4edf>“Yasuaki, no está…·…·”·· Kawaguchi me miraba decepcionado.
+--
+“Vaya…·…·”·· Contesté y fui a la puerta.↓
+Y dejamos el cuarto.
+--
+
+@115c48
+<58680c01><5401700001><9026><91><4a73><930f><8827><5a>Entramos en el cuarto del servicio. Cada uno buscó por su lado.↓
+Fui a la ventana. Y alumbré el suelo.(En este cuarto no anduve mucho…·…·)↓
+
+Pasé la linterna por el suelo sin mucho cuidado.
+--
+En el suelo había manchas raras aquí y allá. Las miré pasmado.↓
+<4edf>“Yasuaki, no está…·…·”·· Kawaguchi me miraba decepcionado.
+--
+“Vaya…·…·”·· Contesté y fui a la puerta.↓
+Y dejamos el cuarto.
+--
+
+@115d0d
+<dd03><9026><91><4a5e><930f><8827><5a>Entramos en el cuarto del servicio. Cada uno buscó por su lado.↓
+Fui a la ventana. Y alumbré el suelo.(En este cuarto no anduve mucho…·…·)↓
+
+Pasé la linterna por el suelo sin mucho cuidado.(¿Qué es esto…·…·?)
+--
+En el suelo había manchas raras aquí y allá. Las miré pasmado.↓
+<4edf>“Yasuaki, no está…·…·”·· Kawaguchi me miraba decepcionado.↓
+“Vaya…·…·”·· Contesté y fui a la puerta.
+--
+Y dejamos el cuarto.
+--
+
+@115dd2
+<58680c01><5401700001><9026><91><4a71><930f><8827><5a>Entramos en el cuarto del dueño de la casa.
+--
+<d8>
+@115dff
+Fui al mueble que había mirado antes.(La pistola…·…·)↓
+
+Me intrigaba la pistola. Abrí el cajón.(¿Eh…·…·?)↓
+
+La pistola de antes ya no estaba.<8800>(¿Dónde se ha ido…·…·?)
+--
+Busqué en los otros cajones. No estaba en ninguno. Y tampoco el crucifijo.↓
+(¿Qué significa esto…·…·?)·
+Me arrodillé y busqué alumbrando el suelo.↓
+(Primero hay que encontrar la llave…·…·)·
+Pero la llave no aparecía.
+--
+Alumbré la rendija entre los muebles.↓
+“¿Anda…·…·?”·· Había algo encajado, como una libreta.↓
+La saqué con lo que tenía a mano. Más que caída por descuido, parecía escondida.
+--
+La abrí y me quedé de piedra.<be402020><7715><4d38> Era el registro de la lucha del dueño contra un monstruo que lo acechaba.↓
+(¿Qué es esto…·…·?)·
+Igual era solo un cuento. Pero no me lo parecía.(¿Anda…·…·?)
+--
+Entre las hojas había una llave.↓
+<58680c01><5401700001><a171df><c0><4f0000><5a>“¡Yasuaki! ¿Ha encontrado la llave…·…·?”·· Gritó Kawaguchi desde la puerta.↓
+“No… no está”·· Contesté y me levanté.
+--
+Y fui a la puerta, donde estaban todos.↓
+“Nosotros tampoco”·· Informó Kawaguchi.↓
+Y dejamos el cuarto.
+--
+<8a78>
+@115ff3
+Al entrar, fui al rollo colgado.↓
+Si se me cayó la llave, sería ahí.
+--
+Fui alumbrando el suelo hasta allí. Llegué al rollo, pero no encontré la llave.↓
+(¿No será este cuarto…·…·?)·
+Me rendí y levanté la vista.
+--
+Los demás también se pararon; tampoco habían tenido suerte.(Pues no es este cuarto…·…·)↓
+
+<8840>Y mientras lo pensaba, corrió un aire tibio. Me intrigó el rollo y me volví.(No está…·…·)
+--
+La bella fantasma del rollo había desaparecido.<8a1e><be402020><7715><4d38><8800>(¿Q-qué…·…·?)↓
+
+Noté un frío en la espalda y me volví. Allí estaba la bella.↓
+Estaba de pie como un espejismo.
+--
+Como una imagen proyectada en el aire. Me deslicé de lado entre ella y la pared.↓
+“¡Es un monstruo, rápido!”·· Se volvieron, lo entendieron y corrieron atropellándose a la salida. Y salimos del cuarto.
+--
+<a100df><c0><4e00>“Yasuaki, eso era…·…·”·· Preguntó Kawaguchi, pálido.↓
+“No lo sé…·…·”·· Solo contesté eso.
+--
+<8a78>
+@116194
+Fui a la katana que vi al venir antes. La luna había bajado y su luz daba en la katana, brillando preciosa.↓
+(¿Eh… antes estaba en la vaina)·
+<8811>No me lo creía.↓
+(Después de mí, ¿alguien…? No, después de mí aquí no vino nadie…·…·)
+--
+Miré la katana pasmado.(¿Hay alguien más en la casa…·…·?)↓
+
+La katana, ajena a mi desconcierto, seguía brillando de forma rara.(¿Q-qué… qué es…·…·?)↓
+
+De la hoja goteaba sangre.(¿La acaban de usar…·…·?)
+--
+Pero la sangre seguía corriendo; no parecía sangre pegada de usarla.↓
+<8a1e><be402020><7715><4d34>Y la espada se elevó en el aire, como agarrada por una mano invisible.↓
+Pasmado, llevé despacio la vista a la empuñadura. Había una mano agarrándola.
+--
+Seguí la mano con la vista y allí había una armadura.↓
+<8804>Presentí el horror. Y retrocedí despacio. Fui viendo más y más, hasta ver la armadura entera.↓
+(¡La a-armadura está de pie…·…·!)·
+La armadura estaba de pie, como una persona.
+--
+La armadura echó a andar despacio hacia mí. No era una simple armadura, seguro.↓
+“¡T-todos, corred!”·· Eché a correr. Me vieron, lo entendieron y corrieron a la puerta. Y salimos del cuarto.
+--
+Cuando salieron todos, cerré con llave deprisa.↓
+<a100df><c0><4e00>“Yasuaki, ¿qué era eso…·…·?”·· Preguntó Kawaguchi, blanco como el papel.↓
+Pero solo pude negar con la cabeza.
+--
+<8a78>
+@1163d3
+<4a76>(¿Anda? ¿Y si es la llave de antes…·…·?)·
+Saqué la llave de antes. Y la metí en la cerradura.
+--
+
+@116402
+<8917><d8><931e>Se abrió. Cogí el pomo y abrí la puerta.<9026><91><932d><8827> Dentro estaba negro; no se veía nada.↓
+“Y-Yasuaki… en este cuarto antes no se podía entrar…·…·”·· Dijo Yoshikawa con voz temblorosa.↓
+Entré. Todos detrás.
+--
+Las linternas alumbraron el cuarto.<be402020><7715><8824><4d36><933c><8804>(¿Qué es esto…·…·?)↓
+
+Me quedé helado. Era una cámara de tortura.
+--
+“¿Qué es esta casa…·…·?”·· Lo que había allí no cabía en una casa normal.↓
+Las linternas fueron mostrando uno a uno los aparatos del cuarto.
+--
+Y mi linterna mostró algo terrible.
+@1164f6
+(¡Hay un m-muerto…·…·!)↓
+
+Había una persona muerta. Alrededor, un charco de sangre. Sangre como recién salida de alguien.
+--
+<4c00d8>“¡Y-Y-Yasuaki, s-salgamos ya!”·· Gritó Yoshikawa con la voz rota.↓
+Y, forzando las piernas como paralizadas, salimos del cuarto.
+--
+<8a78>
+@116568
+La llave no entraba.(¿No es de aquí…·…·?)↓
+
+Me dio pena y, a la vez, alivio.↓
+<4edf>“Yasuaki, ¿qué pasa?”·· Me preguntó Kawaguchi.↓
+“Nada…·…·”·· Dije y me aparté de la puerta.
+--
+
+@1165b6
+<4a76>(¿Anda? ¿Y si es la llave de antes…·…·?)·
+Saqué la llave de antes.
+--
+
+@1165da
+<8917>Se abrió.↓
+<4edf>“¿No faltaba la llave de aquí…·…·?”·· Me preguntó Kawaguchi, desconcertado.↓
+“No, estaba dentro de una libreta que encontré antes”·· Le dije, volviéndome.
+--
+<9026><91><932d><8827>Y entré como si nada. Todos detrás.↓
+Hasta Yoshikawa me siguió sin decir nada.<da> Dentro estaba negro.↓
+Las linternas se cruzaban por el cuarto. No había ni un mueble.
+--
+<887f>Y cuando la luz dio en un rincón del techo, de repente revolotearon murciélagos.↓
+Salieron por la puerta y se fueron del cuarto.↓
+<8a3c><4ed8>“¿Q-qué…? Ah, m-murciélagos…·…·”·· Soltó Yoshikawa, aliviado.
+--
+<d9>Volví a mirar el cuarto. Y mi linterna pilló algo en el suelo.↓
+“¿Qué es…·…·?”·· Todos se fijaron en lo del suelo.↓
+Las luces se fueron juntando en ello.
+--
+“Un a-ataúd…·…·”·· No parecía mi voz.↓
+<4e00>“S-salgamos ya de esta casa”·· Yoshikawa estaba muerto de miedo.↓
+“Sí”··<d9> Dije y me volví. Pero los demás seguían mirando el ataúd.
+--
+<be402020><7715><901b><91><4d36>Sonó como una puerta abriéndose. Me volví. La tapa del ataúd se había movido un poco.↓
+Y volvió a sonar.<901b><91> Metí prisa a todos y salimos.↓
+Comprobé que estaban fuera y cerré con llave. Al otro lado se oían ruidos. Nos alejamos de la puerta.
+--
+
+@116808
+La llave no entraba.(¿No es de aquí…·…·?)↓
+
+Me dio pena y, a la vez, alivio.↓
+<4edf>“Yasuaki, ¿qué pasa?”·· Me preguntó Kawaguchi.“Nada…·…·”
+--
+Dije y me aparté de la puerta.
+--
+
+@116859
+Volvimos al vestíbulo.↓
+“Como sea, aunque haya que romper una ventana, salgamos”·· Les dije.↓
+<4ed9>“Sí, pero entrar en los cuartos es peligroso”·· Dijo Hanada, sin inmutarse.↓
+Tenía razón; todos se quedaron callados pensando.
+--
+<a0df><a3><883e>“Kawaguchi, ¿por qué esta casa…·…·?”·· Preguntó Hanada, mirando a Kawaguchi.↓
+“Pues, nada más darme el papel, leí en una revista o algo que Fuyura Odake había visitado esta casa.↓
+
+Y me intrigó mucho.
+--
+Investigué y no se podía entrar a título personal, así que se lo pedí a Yasuaki”·· Dijo Kawaguchi y se calló.↓
+<d9>“Bueno, eso pensémoslo al salir de la casa”·· Propuse. Todos asintieron en silencio.
+--
+Desde que terminó de hablar, Kawaguchi no levantaba la cabeza.↓
+Parecía sentirse culpable.(Pero lo que importa es cómo salir de aquí…·…·)·
+<8a78>Estaba desconcertado.
+--
+<cd00><a3><8831>“Jajajajajá, jajajajajá”<ce><935a><8800> De repente Kawaguchi se echó a reír.↓
+Todos le miraban pasmados.“Hanada, jaja, no lo entendía.·No había forma de aceptar la parte que añadió usted.
+--
+Leí la novela una y otra vez para preparar el papel.↓
+
+Pero cuanto más me metía en el personaje, menos aceptaba la última escena”·· Sonreía.↓
+Lleno de la alegría de quien lo ha resuelto todo.
+--
+“El protagonista hizo esto”··<da> Se nos apagaron las linternas. Y él subió al primer piso.
+--
+“Señores, mátense entre ustedes.·Y al último le dejaré salir vivo de esta casa, jeje, jajajajá”·· Hablaba con el mismo tono del protagonista de la novela.↓
+<8819><933c><890a><931e><8800>Sonó un golpe fuerte.(Kawaguchi…·…·)·
+Intuí que Kawaguchi había saltado desde el rellano del primer piso.
+--
+<4ed9>“Así que era eso… era eso…·…·, jajajajajá”·· Murmuró Hanada con voz alegre, como quitándose un peso de encima.↓
+<8a78><a10612><d478><d378><b009><4f0000><5a><d5>Y aquí acaba mi historia. Luego cambiamos parte del equipo y del reparto, pero la serie se terminó sin problemas.
+--
+Sobre todo, la última escena gustó mucho. ¿Eh? ¿Lo de ahora?↓
+
+<d713><5a>Pues inventado, claro. Jaja, como dieron tanto bombo a la serie, pensé que no estaría mal una historia paralela así.
+--
+<6ef0><5710><d9><5a><d5><880e>Terminó la historia de Yasuaki. Habló tan metido que no pudimos ni abrir la boca.↓
+(Claro, una casa encantada así no puede existir de verdad)·
+Lo pensé.
+--
+(Pero si fuera verdad, Yasuaki habría sobrevivido matando a todos, jiji)↓
+
+Miré a Yasuaki. El tío Tetsuo le habla muy serio.
+--
+<4e16>“Yasuaki, antes, al verte cambiarte, tenías el cuerpo lleno de cicatrices”·· Yasuaki le contestó con una sonrisa amable.↓
+<4b13>“Tetsuo, no espíes a la gente cambiándose, jaja.·Bueno, cosas del club en la universidad”·· El tío Tetsuo asiente con fuerza, escuchándole.
+--
+(Pero Yasuaki en la universidad no estaba en un club de cine…·…·?)↓
+
+Me acordé de que Yasuaki lo había dicho alguna vez.↓
+(Bueno, ya se lo preguntaré, jiji)
+--
+
+@116cf2
+Buscamos en todos los cuartos explorados, pero la llave no apareció.↓
+<4ed9>“Yasuaki, con todo lo que ha pasado, no creo que la llave de la entrada desapareciera por casualidad”·· Dijo Hanada, serio.↓
+Todos pensarían igual, porque nadie dijo nada.
+--
+<883e>“Yasuaki, recorriendo la casa he pensado una cosa”·· Tenía cara de darle vueltas a algo.↓
+“Me parece que el interior de la casa de la novela de Fuyura Odake es idéntico a esto…·…·”·· Todos miraron a Hanada.↓
+Me acordé. Ahora que lo decía, era así.
+--
+“Con esa obra cambió de estilo…·…·.·Y al escribir el guion investigué: nació cerca de aquí.↓
+
+Al principio creí que usted eligió este sitio a propósito.·Pero parece que no…·…·”·· Hanada me miró.
+--
+“N-no lo sabía…·…·”·· Era la primera vez que lo oía.↓
+<4bdf>Desconcertado, miré a Kawaguchi.↓
+“Kawaguchi, ¿cómo conocías tú esta casa?”·· Kawaguchi me miró.
+--
+“Me enteré por casualidad, buscando material para el papel cuando me dieron la serie.·No tenía ni idea de que Fuyura Odake nació aquí…·…·”·· Dijo, apurado.
+--
+(Fuyura Odake… ¿nos ha traído aquí su espíritu o algo…·…·?)↓
+
+Me imaginé algo así de fantasioso. Pero con lo que había pasado, no podía descartarlo.↓
+(¿Qué está pasando…·…·?)
+--
+Mientras lo pensaba callado, Hanada habló de golpe.↓
+<8a78><4bd9>“La casa donde transcurre la novela tenía pasadizos, ¿no?”·· Dijo Hanada, sin más.↓
+(Es verdad, la novela tenía pasadizos…·…·)·
+Miré a Hanada.
+--
+“Estaban en…·…·”·· Kawaguchi también se acordó.↓
+<4bdf>“En la chimenea del comedor, en el suelo del cuarto del servicio…·…·”·· Lo dijo, me miró y sonrió.↓
+“¡Eso!”·· Grité sin querer.
+--
+<4bd8>“Pero en el pasadizo no saldrán monstruos, ¿no?”·· Murmuró Yoshikawa, inquieto.↓
+<4bdf>“Mejor eso que quedarse temblando sin entender nada”·· Le soltó Kawaguchi.↓
+Yoshikawa, arrollado, ya no se opuso.
+--
+“Pues busquemos el pasadizo del servicio”·· Dijo Kawaguchi y fue hacia la puerta del centro del vestíbulo. Todos detrás.
+--
+<d9>“Había tres cuartos del servicio. ¿Recuerda cuál era?”·· Le pregunté a Hanada andando.↓
+“En la novela eso no quedaba claro”·· Murmuró, inquieto.
+--
+Y abrimos la puerta y entramos.
+--
+<9026><91><932d><8827>
+@1170d2
+<4c7800>{OPC}<0280110a>Izquierda, primero
+<e0><02011209>Izquierda, del fondo
+<e0>Derecha, primero
+@1170fc
+<9026><91><4a73><930f><8827>Entramos en el primer cuarto. Tenía tres camas.↓
+Todos se repartieron y miraron el suelo. Yo también me arrodillé a mirar.↓
+(Nada raro…·…·)
+--
+Al otro lado, movían las camas y miraban debajo. Pero sin resultado.↓
+<4edf>“Yasuaki, ¿qué tal?”·· Me preguntó Kawaguchi. Negué con la cabeza.↓
+“Pues miremos el siguiente cuarto”·· Salimos del cuarto.
+--
+
+@1171ae
+<58680c01><5401700001><9026><91><4a73><930f><8827><5a>Entramos en el cuarto del fondo. Tenía dos camas.↓
+Todos se repartieron y miraron el suelo. Yo también me arrodillé, pero no había nada raro.↓
+Al otro lado, movían las camas y miraban debajo.
+--
+Pero sin resultado.↓
+<4edf>“Yasuaki, ¿qué tal?”·· Me preguntó Kawaguchi. Negué con la cabeza.↓
+“Pues miremos el siguiente cuarto”·· Salimos del cuarto.
+--
+
+@117269
+<dd03><9026><91><4a5e><930f><8827><5a>Entramos en el cuarto de la derecha. Parecía el del jefe del servicio.↓
+Todos se repartieron. Kawaguchi se puso a mover la cama.↓
+Fui al escritorio. Miré debajo, pero no había ningún mecanismo.
+--
+(¿Y si era pura ficción…·…·?)·
+Empecé a dudar del pasadizo.↓
+<4edf>“¡Yasuaki! ¿Hay algo?”·· Gritó Kawaguchi desde la cama.↓
+<4bd8>“¡Si no hay ningún pasadizo!”·· Gritó Yoshikawa, a punto de llorar.
+--
+Y fue a la puerta dando pisotones.<c801><6640><5706><d9><890a><5a> Con un estruendo, Yoshikawa desapareció.↓
+Fuimos corriendo. Donde estaba Yoshikawa había un agujero cuadrado.
+--
+<4c00df>“¡Es el pasadizo!”·· Gritó Kawaguchi, contento, como olvidando a Yoshikawa.↓
+<d9>“¡Yoshikawa! ¡¿Estás bien?!”·· Grité al fondo del agujero.↓
+“¡¿Q-qué es esto…? ¡Rápido, sacadme de aquí!”·· Yoshikawa estaba bien.
+--
+<4e00>“¡Yoshikawa! ¡¿Es el pasadizo?!”·· Gritó Kawaguchi, como si Yoshikawa le diera igual.↓
+“Está oscuro, ¡qué sé yo…!·¡Primero sacadme!”·· Pidió ayuda Yoshikawa con voz débil.
+--
+“Tienes la linterna encendida a tus pies, ¡mira alrededor con
+ella!”·· Gritó Kawaguchi, como sin oír los ruegos de Yoshikawa.↓
+Yoshikawa se rindió, cogió la linterna y alumbró alrededor, temblando.
+--
+<d9><8882>Al alumbrar alrededor, de pronto retumbó el grito de Yoshikawa.↓
+“¡Yoshikawa! ¡¿Qué pasa?!”·· Grité. Su linterna volvió a rodar por el suelo.↓
+“M-m-m…·…·”·· Soltaba cosas sin sentido.
+--
+<4ed9>“Yasuaki, hace rato que me fijo: ¿eso no es una escalera…·…·?”·· Dijo Hanada tranquilo, como siempre.↓
+“Ah…·…·, sí”·· Todos miraron la escalera. Kawaguchi la vio, fue y empezó a bajar.
+--
+<d9>(Diga lo que diga, Kawaguchi…·…·, jaja)·
+Sonreí un poco.↓
+Y fuimos bajando todos. Al llegar abajo, Kawaguchi calmaba a Yoshikawa.↓
+<be402020><7715><883e><4d38>Y a nuestro alrededor había muchas momias. No me sorprendió.
+--
+Me lo esperaba más o menos, por la novela.(Pero si la novela era real, ¿quién mató de verdad…·…·?)↓
+
+Me desconcerté.↓
+“Busquemos la salida”·· Asintieron y avanzamos por el pasadizo, yo delante.
+--
+El pasadizo era casi como en la novela. Y salió a un sitio algo más amplio.↓
+<d8><c0>(Este sitio no sale en la novela…·…·)·
+Miré alrededor.↓
+Había un escritorio viejo. Fui hacia él.
+--
+El escritorio estaba lleno de polvo; llevaba mucho tiempo sin usarse.↓
+Encima había material de escribir y una agenda.(¿Un calendario…·…·?)↓
+
+El calendario era de hacía unos diez años. Tenía marcas aquí y allá.
+--
+“Yasuaki, salgamos ya”·· Gritó Yoshikawa detrás.↓
+Cogí la agenda por si acaso y fui con ellos. Y seguimos por el pasadizo.↓
+El pasadizo, que parecía no acabar nunca, por fin mostró la salida. Yoshikawa, contento, echó a correr.
+--
+Y todos detrás.↓
+<4d1b>“¡Bien!”·· Gritamos todos de alegría. Era justo al lado del hotel donde dormíamos.↓
+Y miré el reloj: no había pasado ni una hora desde que salimos del hotel.
+--
+<8a1e><a10612><d478><d378><b009><b10a78><4f0000><5a><d5>Y aquí acaba mi historia. ¿Eh? ¿La agenda?·
+La agenda la escribió Fuyura Odake.↓
+Era casi como la novela, y hasta enganchaba más. Eran sus memorias, o más bien un diario de observación.
+--
+Para escribir la novela con la que cambió de estilo, hizo en esa casa lo mismo que en la novela, como experimento.↓
+Más que «como la novela», es que aquello no era una novela: pasó de verdad.↓
+Con esa experiencia creó sus obras siguientes. ¿Qué fue de la mansión?
+--
+Pues al día siguiente fui y no estaban ni el cuadro, ni el rollo, ni la katana. Era una mansión abandonada y punto.↓
+Así que el rodaje se acabó como estaba previsto y se emitió. ¿Qué fue lo de aquella noche?↓
+Aún hoy no lo sé. Fue una noche rara…·…·
+--
+<8a78><6ef0><5710><d9><5a><d5>Terminó la historia de Yasuaki.↓
+<4e16>“Por cierto, Yasuaki, ¿qué fue de lo de hacer una serie con un guion tuyo?”·· Preguntó a voces el tío Tetsuo, acordándose.
+--
+<4b14>“Ah, eso… está un poco atascado…”·· Contestó Yasuaki, con mala cara.↓
+“¿Eh? Yasuaki.·¿De qué va
+?”·· Dije sin querer.
+--
+“Pues de suspense…·.·Pero no entiendo la mente del asesino”··<8804><d713> Dijo Yasuaki, se volvió hacia mí y sonrió de forma un poco siniestra.↓
+“¿De qué va, Yasuaki?”·· Retumbó la voz del tío Tetsuo, casi gritando.
+--
+“Pues… unos parientes se reúnen en una casa antigua y cuentan historias de miedo…·…”·· La historia de Yasuaki siguió.↓
+Y era justo lo que yo había vivido hoy. Detrás de él se ve una luz apagada.(¿Ahora… nosotros…?)
+--
+
+@1179c0
+Al final, la llave no apareció.↓
+<880e><4edf>“¡Cómo podía alguien vivir en una casa tan llena de cerraduras!”·· Despotricó Kawaguchi.↓
+<4bd8>“¿Al final aquí vivían monstruos…·…·?”·· Murmuró Yoshikawa, a punto de llorar.
+--
+“Por cierto, ¿el protagonista de la novela no tenía la manía de esconder llaves encima de la puerta de su cuarto…·…·?”·· Dije, sin dirigirme a nadie.↓
+<4bd9>“Es verdad, había un pasaje así…·…·”·· Hanada también se acordó.
+--
+“Creo que es ese cuarto del primer piso que no se abría…·…·; igual solo está la llave de su cuarto, pero voy a mirar”·· Dije y fui hacia la escalera.
+--
+<4bdf>“No, voy con usted”·· Kawaguchi me siguió.↓
+Y fueron subiendo todos la escalera.
+--
+<4bd8>“¡E-espera, y-yo también voy!”·· Yoshikawa, que dudaba, al quedarse solo gritó eso y subió la escalera.↓
+<8a1e><4c7600>Y llegamos al cuarto cerrado del primer piso. Estiré la mano y palpé el marco de encima de la puerta.(¡A-aquí está…·…·!)
+--
+Había una llave. La cogí.↓
+“Hay una llave…·…·”·· Se juntaron y miraron mi mano.↓
+En la mano tenía una llave. Seguramente, la de ese cuarto cerrado.↓
+La metí en la cerradura.<8917> Se abrió.
+--
+Todos tenían cara rara. Seguramente decepcionados de que no fuera la de la entrada.↓
+Entré en el cuarto sin más.<58680c01><5401700001><9026><91><4a71><930f><8827><5a> Dentro había una cama, un escritorio y una estantería. Fui más adentro.
+--
+A diferencia de antes, ahora íbamos todos juntos, en piña.↓
+(No es que me agarren, pero noto la espalda pesada…·…·, jaja)↓
+
+Me hizo un poco de gracia.(¿Anda…·…·?)·
+Al llegar al escritorio, vi encima algo que me llamó la atención.
+--
+(E-esa foto…·…·)·
+Me paré.(¡Uoooooh…·…·!)↓
+
+Todos se me echaron encima por detrás.↓
+<4edf>“Perdón”·· Se disculpó Kawaguchi, justo detrás.↓
+“Oye, Yoshikawa”·· Detrás de Kawaguchi iba Yoshikawa, parece.
+--
+<d9>Y, como en un teléfono escacharrado, la queja llegó hasta Hanada, el último.↓
+(No estamos para esto…·…·)·
+Pensándolo, cogí la foto.↓
+<d8><883e>Salían un caballero, una dama y dos niños, niño y niña.
+--
+(Esta es la familia de esta casa…·…·)·
+Todos se juntaron a mirar la foto.↓
+“Yasuaki, esto es…·…·”·· Dijo Hanada, mirando la foto.↓
+“Seguramente los que vivían aquí…·…·”·· Contesté y miré a Hanada.
+--
+“Este niño, ¿no se parece a Fuyura Odake…·…·?”·· Dijo Hanada, mirándome.↓
+“Es verdad…·…·.·Pero esta foto tiene que ser de la era Meiji”·· Abrí el cajón del escritorio.↓
+Dentro había un cuadernito, como una agenda.
+--
+Y justo al cogerlo,<8827><933c> se oyó la puerta abrirse de golpe.↓
+Me volví a mirar la puerta.<8804><4e75> Había un caballero vestido como un noble medieval.
+--
+“No está bien revolver el cuarto de Fuyura…·…·”·· Se acercaba con una sonrisa siniestra.↓
+Era el caballero de la foto. Llevaba una katana en la mano.
+--
+(La del cuarto del dueño… entonces ese cuarto…·…·)↓
+
+Y sacó la espada de la vaina y la levantó.
+--
+Nos quedamos de piedra. Él se acercaba paso a paso.↓
+Nuestro miedo llegaba al límite. Y el primero en llegar fue Yoshikawa.↓
+Yoshikawa retrocedió hasta el fondo del cuarto.
+--
+Con eso, el miedo de todos se disparó. Y fueron detrás de Yoshikawa.↓
+Él siguió avanzando.<d9> Ya no teníamos escapatoria.
+--
+“¡P-para ya!”·· Y cuando estábamos a punto de quedar al alcance de su espada, Yoshikawa abrió la cortina para saltar por la ventana.↓
+<8a1e>Fuera, sin darnos cuenta, había amanecido. El sol de la mañana iluminó el cuarto.<5b1818187800780001><7701><7a><8819><9305><8a60> El sol le dio a aquel hombre.
+--
+Y desapareció como derretido por el sol. Se acabó la noche de terror.
+--
+<5b181818003c3c0001><7701><7a><5c00000018><880a><4f0612>Y aquí acaba mi historia. Fue algo rarísimo. Luego miré aquella agenda.↓
+Era como un diario. Pero, curiosamente, de los diez a los dieciséis años estaba fechado en era Meiji, y desde los diecisiete, en era Showa.
+--
+Por lo que decía, casi seguro que lo escribió Fuyura Odake.↓
+Y su nombre, que yo creía un seudónimo, parece que era el real.↓
+Pero por mucho que busqué en el registro civil actual, no está. Solo hay rastro de él en la era Meiji.
+--
+¿Eh? ¿El hombre aquel?·
+No lo sé. Luego fui con la policía a la casa y en el sótano había dos ataúdes vacíos.↓
+Y marcas de que hasta hacía muy poco había ataúdes. Qué significa, no lo sé.
+--
+Igual eran los ataúdes donde dormían la dama y la niña. ¿Fuyura Odake nació en la era Meiji y durmió décadas en un ataúd?↓
+¿Y luego despertó y empezó a escribir? Sigue siendo un misterio.
+--
+Lo único que me inquieta es que todos los de aquella noche han muerto de forma extraña.↓
+Igual la dama y la niña revivieron de esos ataúdes desaparecidos.↓
+Y fueron uno tras otro…·…·…·…·…·. No, serán imaginaciones mías. Y aquí acaba mi historia
+--
+<8a78><6ef0><5710><d9><5a><d5>Yasuaki dijo eso y se calló.↓
+<4a08>“Yasuaki, tienes visita”·· En ese momento, una tía de la familia abre la puerta del cuarto.↓
+<4c0612>Yasuaki se levanta sin contestar y va a la entrada.<d9><8819> Desde la entrada retumba un grito de Yasuaki.
+--
+El tío Tetsuo se levanta deprisa y va a la entrada. Yo voy detrás.↓
+<9f34><be406040><7715><8804><4d00>Al llegar el tío y yo a la entrada, Yasuaki está tirado, cubierto de sangre.↓
+Y detrás de Yasuaki hay una dama con una especie de capa negra, y una niña.(¡Las de la historia de antes…·…·…·…·!)
+--
+Se acercan despacio hacia nosotros. Comprendí nuestro destino.
+--
+

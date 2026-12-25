@@ -1,0 +1,285 @@
+@13b7b0
+“Tetsuo, oyendo esto, ¿no te acuerdas de nada…·…·…·…·?”·· Murmuró Yasuaki, algo cabizbajo.↓
+Parece asustado.
+--
+<4b16>“¿Eh? ¿De qué, Yasuaki?”·· Le preguntó el tío Tetsuo, aún con la sonrisa en la cara.↓
+<4b12>“De las mariposas y la mansión que ha contado Masami…·…·…·…·”·· Lo soltó Yasuaki algo enfadado. Me puse un poco nerviosa.
+--
+“Masami, con quién te fuiste a encontrar…·…·…·…·”·· Siguió Yasuaki, mirando a la tía Masami casi con dureza.↓
+Tiene los ojos húmedos y la cara tensa.↓
+“Ya, ninguno de los dos os acordáis…·…·…·…·”·· Su gesto se relajó un poco y bajó otra vez la cabeza.
+--
+“Bueno, mejor que lo hayáis olvidado…·…·…·…·, dejemos esta historia…·…·…·…·”·· A Yasuaki le volvió la sonrisa.↓
+<8a1e><4c0900>Quise quitar el mal rollo.
+--
+“¿A quién le toca? ¿Cuento yo una?·Tengo una historia de miedo buenísima”·· Pero nadie reacciona a lo que digo.↓
+<4c060e>“Yasuaki, ¿qué pasa con las mariposas y la mansión?”·· La tía Masami mira a Yasuaki enfadada.
+--
+<4b12>“No, perdona…·…·…·…·.·Olvídalo”·· Yasuaki lo negó con la mano.↓
+<4b0e>“Me ha picado la curiosidad”·· La tía Masami sigue enfadada.↓
+“¡Yasuaki!”·· La tía Masami, cosa rara en ella, gritó.
+--
+<4b16>“Venga, Masami, si Yasuaki dice que es mejor no acordarse…”·· El tío Tetsuo calmó a la tía Masami.↓
+Pero ella, con cara de miedo, le devolvió la mirada. Y el tío Tetsuo se achantó un poco.
+--
+“Y-Yasuaki…·…·…·…·”·· El tío Tetsuo mira a Yasuaki pidiendo ayuda.↓
+<4b12>“·…·…·Vale…·…·…·…·.·Bueno, oyendo esto, igual los tres no podemos escapar de aquello…·…·…·…·”·· Viendo pelearse al tío Tetsuo y la tía Masami, Yasuaki murmuró resignado.
+--
+Pensé:{OPC}(¿Qué les pasó de niños?)
+(Mejor no oírlo)
+@13ba51
+<8832><4c1c00>Mientras pensaba eso, Yasuaki empezó a contar lo que los otros dos habían olvidado…·…·…·…·↓
+Fue justo hace veinte años, en verano. Tetsuo, Masami y yo vinimos aquí de visita con nuestros padres.↓
+Masami tenía seis años, Tetsuo ocho y yo trece.
+--
+Los tres nos escapamos de esta casa tan seria, donde estaban los padres, y fuimos al campo.↓
+“¡Tetsuo, vamos al monte a jugar!”·· Le grité a Tetsuo, que no quería.
+--
+“Tetsuo, así no vas a gustar a las chicas”·· Fue Masami la que propuso escaparse.↓
+Y tú, como dándole una patada en el culo, se lo soltaste a Tetsuo.↓
+“Pero, Masami, si hago eso, mi madre…·…·…·…·”·· Murmuró Tetsuo, cabizbajo.
+--
+“Ay, Tetsuo, eres un niño de mamá, no te aguanto.·Oye, Yasuaki, vamos los dos solos”·· Dijo Masami, me cogió de la mano y echó a andar.↓
+“¡Eh, Tetsuo! Venga, ven”·· Tetsuo vino detrás, a regañadientes.
+--
+Nos escapamos de casa y nos alejamos corriendo a tope. Y al llegar donde ya no se veía la casa, por fin paramos.↓
+“Yasuaki, ¿adónde vamos?”
+--
+“Mmm, de momento vamos hacia el monte”·· Fuimos al monte, con Masami delante.↓
+Tetsuo seguía mirando atrás de vez en cuando, pendiente de sus padres.↓
+Yo hice como que no veía a Tetsuo y seguí a Masami.
+--
+Y cuando llegamos al pie del monte…↓
+“Oye, Yasuaki, allí se ve un castillo”·· Gritó Masami, señalando.↓
+“Yasuaki, vamos allí”··“Vale, vamos”·· Los tres echamos a andar hacia el castillo.
+--
+<8a1e><4c0616>“Espere un momento, Yasuaki.·¿Tan cobarde era yo?”·· Interrumpió el tío Tetsuo, algo tenso.↓
+<4b12>“Bueno, que seas como eres ahora igual empezó con esto.·Entonces eras un empollón esmirriado”
+--
+<4b0e>“Yasuaki”·· Ahora interrumpió la tía Masami.↓
+“¿Tan traviesa era yo?”
+--
+<4b13>“Pues sí; después de esto no te vi en un tiempo, y la siguiente vez ya eras tan seria como ahora.·Las chicas cambian en un momento, jaja”
+--
+Yasuaki miró a la tía Masami y se rio, divertido. Yo también me sorprendí.{OPC}(¿El tío, empollón? Jiji)
+(¿Masami, traviesa? Jiji)
+@13bdd0
+Miré a los tres, uno a uno.↓
+“Bueno, igual os acordáis según lo oís; escuchad hasta el final”·· Dijo Yasuaki, y siguió.↓
+<a11900><a2><883f>Y llegamos a la verja de la mansión. Estaba bien cerrada.
+--
+Masami trepó a la verja y miró dentro.↓
+“Yasuaki, es un castillo”·· Masami, siempre tan traviesa, sonrió contenta al mirar dentro.↓
+(Qué mona, Masami…·…·…·…·)·
+Eso pensé, de niño. Y quise que entrara en la mansión.
+--
+<4a59>Dimos la vuelta hasta la entrada de atrás. Tardamos bastante en rodear la casa.↓
+La verja de atrás estaba abierta. Entramos.
+@13bec9
+En los parterres del jardín de atrás había flores preciosas.↓
+Y encima revoloteaban un montón de mariposas.
+--
+Masami corría contenta alrededor del parterre. Entonces sentí de verdad que Masami, siempre tan traviesa, era una niña.↓
+Pero en ese momento apareció alguien en el jardín.<8a24><da><b4><4d59> Una señora mayor, elegante.
+--
+“Vaya, niños…·…·…·…·”·· Pareció sorprenderse un poco, pero nos sonrió.↓
+“¿De dónde venís?”·· Se acercó despacio, se agachó y se lo preguntó a Masami.
+--
+“Bonitas, ¿verdad, nena?”·· Y mirando el parterre, murmuró eso.↓
+
+@13bfa7
+“Aquí hay muchas mariposas preciosas.·¿Quieres venir a verlas?”·· Se levantó y fue a irse llevando a Masami de la mano.↓
+Me pareció que se llevaban a Masami.
+--
+“¡Masami!”·· Al gritar, Masami se volvió con cara algo inquieta.
+--
+
+@13c004
+“Venid vosotros también.·Hay una tarta riquísima”·· Se volvió y sonrió.↓
+Dudamos un poco, pero la seguimos tímidamente.<da><b4><8853> Enseguida llegamos delante de la mansión.↓
+Era un paisaje aún más bonito que el jardín de atrás. Corrimos por aquel jardín de flores.
+--
+Y al rato se oyó la voz de la señora.↓
+<4d75>“¡Niños! ¡Ya está la tarta!”·· Masami fue corriendo, contenta, con la señora.↓
+“¡Qué buena pinta!”·· Se subió a la silla y gritó.
+--
+“Venga, comed”·· Comimos la tarta encantados.↓
+Hacía buen día, con un sol calentito. Me entró un sueño exagerado.↓
+Ahora que lo pienso, llevaría somnífero o algo.<8a60><d340><d8><d5><4d09> Yasuaki contó hasta ahí y paró un poco.
+--
+Todos escuchan muy serios. Seguramente también recuerdan las mariposas carnívoras de la tía Masami.↓
+Y la señora de la historia de Yasuaki es la misma de la historia de la tía Masami. Me dio un mal presentimiento.
+--
+{OPC}(¿Los comen las mariposas?)
+(¿Los matan por el secreto?)
+(¿Cómo escaparían?)
+(¿Le pasó algo a Masami?)
+@13c1c7
+Pensaba esas cosas. Y Yasuaki siguió contando.↓
+<d340><d8><d5><8837>Al despertar, estaba en un cuarto en penumbra.(¿Dónde…·…·…·…·?)↓
+
+No podía mover el cuerpo.(¿Qué es esto…·…·…·…·?)·
+Y moví la cabeza para mirar alrededor.
+--
+A mi lado estaba Tetsuo. Estabas con las manos atadas a la espalda, amarrado a un hierro empotrado en la pared.↓
+Así me di cuenta de cómo estaba yo.(¿Y Masami…·…·…·…·?)·
+Por allí no estaba Masami.↓
+“¡Eh, Tetsuo!”·· Grité.
+--
+“Mmm…·…·…·…·”·· Tetsuo aún estaba medio dormido.↓
+“¡Tetsuo! ¡Tetsuo!”·· Le gritaba como desahogándome con él.↓
+“Mmm, ¿Yasuaki?”·· Se iba despertando poco a poco.
+--
+“¡Masami no está! Hay que buscarla”·· Moví el cuerpo intentando soltar la cuerda.↓
+Pero la cuerda no se soltaba ni por asomo.↓
+“Yasuaki…·…·…·…·, ¿qué pasa…·…·…·…·?”·· Murmuró Tetsuo, asustado.<be503030><7715><880f><4d38><931e><8876>(¡Masami!·)
+--
+No le hice caso a Tetsuo.↓
+“¡Tetsuo, apártate un poco!”·· Y tú, con cara de miedo, te apartaste.↓
+Detrás de tu cuerpo se veía el hierro donde estaba atada la cuerda. Me moví y le di una patada.
+--
+En la pared del hierro salieron grietas finas. No era hormigón; parecía algo como yeso.↓
+Le di más fuerte. Y el hierro se soltó.
+--
+“¡Tetsuo! ¡Ahora suelta el mío!”·· Aparté el cuerpo de la pared lo que pude y se lo pedí.↓
+Tetsuo le dio patadas a la base del hierro una y otra vez. Y al rato se soltó.↓
+Probé de todo para desatar la cuerda, pero nada.
+--
+“¡Yasuaki, aquí hay un cuchillo!”·· Tetsuo lo trajo con las manos a la espalda.↓
+Cortamos las cuerdas con el cuchillo y fuimos corriendo a la puerta.<9f78><c0><e2> Abrimos.↓
+“Tetsuo, por ahí”·· Corrí a la izquierda.
+--
+Los gritos de Masami resonaban a ratos. Siguiéndolos, Tetsuo y yo corrimos.↓
+“¡Aquí!”·· Abrí una puerta de la mansión.<d8> De dentro venía un olor raro que no había olido nunca.↓
+El cuarto, en penumbra, no se veía bien.
+--
+Entramos los dos.↓
+“¡Masami! ¡Masami!”·· Grité.↓
+“Yasuaki, Yasuaki”·· Se oyó la voz de Masami. Mis ojos se fueron acostumbrando.↓
+En el cuarto se oía algo, un frufrú.↓
+“¡Es Masami!”·· Se vio una silueta que parecía Masami.
+--
+Fuimos corriendo.
+@13c53a
+La silueta no era Masami.<92><8876> El olor del cuarto seguramente venía de ese cadáver.↓
+“¡Yasuaki!”·· A nosotros, pasmados, nos llegó la voz de Masami.↓
+Disimulando el susto, corrí hacia la voz de Masami.
+--
+“¡Tetsuo! ¡Vamos!”·· Tetsuo me sigue lloriqueando.↓
+“¡Masami!”·· Masami estaba atada contra la pared, como nosotros.↓
+Alrededor se retorcían larvas de mariposa. Tetsuo cortó la cuerda con el cuchillo.
+--
+“Yasuaki”·· Masami se agarró a mí llorando.↓
+“Venga, huyamos ya”·· Dije, cogí a Masami de la mano y fui a la puerta.↓
+Pero al llegar a la puerta…<da><b4><4e75> al otro lado apareció aquella señora.
+--
+En su cara había una sonrisa siniestra.↓
+“Niños, no estorbéis.·Que esa niña tiene que hacerme un favor”·· Y sacó algo como un machete.
+--
+“Los que no sois esa niña no me servís; os tendréis que morir”·· La cara se le deformó con una risa siniestra.↓
+Levanta el machete bien alto. Y corta el aire. Retrocedemos y lo esquivamos.↓
+Y una y otra vez el machete cortó el aire, hasta acorralarnos contra la pared.
+--
+Cuando ya creía que se acababa,<8a1e><d9> Tetsuo se lanzó contra la señora con el cuchillo.
+--
+
+@13c70c
+Y ella soltó el machete, se sujetó la barriga y cayó. Cogí con cada mano a Masami y a Tetsuo y corrí.↓
+“¡Tetsuo! ¡Vamos!”·· Corrí sin mirar atrás.↓
+Y volvimos hasta esta casa.
+--
+<e70612><8803>Qué fue luego de aquella señora, no lo sé. Pero por la historia de Masami, no sería una herida grave.↓
+Lo que quería hacer en aquella mansión, por lo de antes, más o menos se adivina.↓
+Bueno, eso es todo lo que tengo.
+--
+
+@13c7b0
+“Venid vosotros también.·Hay una tarta riquísima”·· Se volvió y sonrió.↓
+Me dio un mal presentimiento.<da><b4><8872> Fui hacia Masami, la cogí de la mano y la aparté de la señora.↓
+“No tengáis miedo”·· Dijo ella, sonriendo con dulzura.
+--
+Y se acercó despacio. Retrocedimos.↓
+Pero un cobertizo nos cortaba la retirada.↓
+“Señora, perdón.·Nos vamos enseguida”·· Se disculpó Tetsuo, asustado, detrás de mí.
+--
+<4e75>“No tengáis miedo, tranquilos”·· Diciendo eso, se acercaba más.↓
+Nos pegamos a la puerta del cobertizo, apoyados. Según se acercaba, empujábamos la puerta cada vez más fuerte.↓
+Noté que su sonrisa no era amable.
+--
+Ya empujábamos la puerta con mucha fuerza.
+@13c8d6
+Nos apoyamos tanto en la puerta que se soltó.↓
+Y por ahí salieron mariposas a montones.<d9><b4> Los tres caímos dentro.
+--
+<8807>Las mariposas del cobertizo salieron todas; dentro no parecía quedar ni una.↓
+Pero oí un frufrú por el suelo.<880f> Retumbó el grito de Masami.<92> Me volví.
+@13c95d
+Allí había un cadáver podrido con bichos encima.
+--
+“Y-Yasuaki…·…·…·…·”·· Murmuró Tetsuo.↓
+“¡Huid!”·· Dije, y tiré de la mano de Masami.↓
+Los tres nos levantamos y huimos corriendo.<a10600><b4><5112><a4> Eso es todo lo de aquella vez.↓
+Qué fue aquello, no lo sé.
+--
+Pero, con lo que ha contado Masami…·…·…·…·.<da><8811> Yasuaki se calló.↓
+En el cuarto todos se callaron; nadie decía nada. Y ese silencio duró un rato.
+--
+
+@13ca0c
+Miré a los tres, uno a uno.↓
+“Bueno, igual os acordáis según lo oís; escuchad hasta el final”·· Dijo Yasuaki, y siguió.↓
+<a11900><a2><883f>Y llegamos a la verja de la mansión. Estaba bien cerrada.
+--
+“Yasuaki, déjalo.·Nos reñirán los que viven aquí”·· Suplicó Tetsuo, inquieto.↓
+“Tetsuo, qué miedica.·Yasuaki, entremos”·· Dudé un poco.↓
+Pero viendo la sonrisa inocente de Masami, me entraron ganas de dejarla entrar.
+--
+“Vamos a la entrada de atrás”·· Dije, y eché a andar pegado a la tapia.↓
+“Tetsuo, vamos”·· Se lo dije andando. Masami iba delante, encantada.↓
+Tetsuo echó a andar a regañadientes.<d8> La casa era tan grande que no llegábamos a la entrada de atrás.
+--
+Pero tras andar un rato, Masami gritó:↓
+“¡Yasuaki, hay una puerta!”··<4d59> Llegamos a la entrada de atrás.↓
+Estaba abierta de par en par. Masami entró casi corriendo.↓
+La seguí. Tetsuo dudó un poco.
+--
+Pero, para no quedarse solo, según avanzábamos entró de un salto.↓
+<8a3c>Al contrario que la parte de delante, estaba todo desangelado. Masami se quedó plantada, aburrida.
+--
+“Masami, vamos a ver la parte de delante”··<8833> Dije, como consolándola, y eché a andar.↓
+Y los tres, juntitos, fuimos hacia la entrada principal.↓
+<4a67>“Yasuaki, ¿qué es eso?”··<8835> Parecía un cobertizo. A Masami le picó la curiosidad y corrió.
+--
+Pero la puerta tenía llave y no se abría. Nos quedamos mirando el cobertizo delante de la puerta.↓
+Dentro sonaba un frufrú raro. Masami me apretaba el brazo y Tetsuo se escondía detrás de mí.
+--
+Y entonces, de repente, sonó una voz detrás.↓
+<4a59>“Niños, ¿por dónde habéis
+entrado?”··<b11178> Me volví con miedo.↓
+Había una señora mayor, de aspecto elegante. Tragué saliva.
+--
+“¡No sea tan tacaña!”·· Le soltó Masami, de repente.↓
+Poniendo morros, como si la riñeran sin motivo.↓
+Pero la señora le habló con dulzura.
+--
+“Jeje, no estoy enfadada, nena”··<4a67> Y la señora se acercó despacio hasta Masami y se agachó.↓
+“Nena, ¿quieres ver lo que hay en el cobertizo?”·· Sonrió con dulzura.
+--
+Masami no supo qué contestar. Y la señora, apartándonos, se puso delante de la puerta.↓
+“Venga, nena, adelante”·· Abrió la puerta.<881b><d370><d8><d5> Dentro estaba oscuro, no se veía bien. La señora vino hacia nosotros.
+--
+Y, empujándonos por la espalda, nos llevó al cobertizo. Llegamos a la puerta.↓
+Pero seguía oscuro y no se veía.(¿Qué es…·…·…·…·?)↓
+
+Los ojos se fueron acostumbrando. Y empezó a verse algo.
+@13ce32
+Retumbó el grito de Masami.
+--
+Me quedé de piedra, pasmado. Un montón de larvas de mariposa sobre un cadáver podrido.↓
+Retrocedimos poco a poco. Y huimos corriendo a casa.<a10600><b4><5112><a4><8811> Esto es lo que nos pasó a los tres hace veinte años. Yasuaki nos miró a todos.
+--
+(¿O sea que hace veinte años ya se encontraron con aquella señora?·)↓
+
+Todos parecen pensar en ese extraño reencuentro. Entre nosotros hubo un largo silencio.
+--
+

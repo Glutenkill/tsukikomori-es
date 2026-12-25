@@ -6,13 +6,13 @@
 **La noche del séptimo aniversario, alguien propone contar historias de miedo.**<br>
 **Dicen que, si lo haces, el muerto vuelve.**
 
-![Estado](https://img.shields.io/badge/estado-beta_7-orange)
+![Estado](https://img.shields.io/badge/estado-v1.0_completa-brightgreen)
 ![Plataforma](https://img.shields.io/badge/plataforma-Super_Famicom-8A2BE2)
 ![Idioma](https://img.shields.io/badge/idioma-espa%C3%B1ol-red)
-![Guion](https://img.shields.io/badge/guion-68%25-yellow)
+![Guion](https://img.shields.io/badge/guion-100%25-brightgreen)
 ![Parche](https://img.shields.io/badge/parche-BPS-blue)
 
-**⬇️ [Descargar el parche (beta 7)](tsukikomori-es-beta7.bps)**
+**⬇️ [Descargar el parche (v1.0)](tsukikomori-es-v1.0.bps)**
 
 ![Título y créditos](capturas/titulo-y-creditos.png)
 
@@ -41,15 +41,14 @@ Esta traducción está hecha **directamente desde el japonés**.
 | Elección de narrador | ✅ |
 | Teclado para el nombre | ✅ |
 | Primera historia de la noche, con los seis narradores y todas sus ramas | ✅ |
-| Segunda a quinta historia de la noche, con los seis narradores y todas sus ramas | ✅ |
-| Sexta historia | ⏳ |
-| Desenlaces | ⏳ |
+| Segunda a sexta historia de la noche, con los seis narradores y todas sus ramas | ✅ |
+| Desenlaces | ✅ |
 | Logotipo del título | ✅ |
 | Créditos finales | ✅ |
 
-> ⚠️ **Es una beta.** Se juega en español desde el prólogo hasta el final de la quinta historia, elijas a quien elijas. A partir de ahí, el texto sigue en japonés.
+> ✅ **Versión completa.** Todo el juego se juega en español: prólogo, las seis historias con cualquier narrador y todos los desenlaces.
 
-El guion completo ronda los **890.000 caracteres japoneses**: más de mil páginas de libro en español. Esta beta cubre alrededor del **68 %**.
+El guion completo ronda los **890.000 caracteres japoneses**: más de mil páginas de libro en español. Está traducido **entero**.
 
 ## 🔧 Qué hay bajo el capó
 
@@ -72,11 +71,11 @@ El original se lee **en vertical y de derecha a izquierda**. Para que funcionara
 | **CRC32** | `41ADF18F` |
 | **SHA-1** | `da07af2af6f9d57fc65861703e18dbf61937e962` |
 
-**2.** Descarga [`tsukikomori-es-beta7.bps`](tsukikomori-es-beta7.bps).
+**2.** Descarga [`tsukikomori-es-v1.0.bps`](tsukikomori-es-v1.0.bps).
 
 **3.** Aplícalo con Floating IPS u otro programa compatible con BPS.
 
-**4.** Comprueba el resultado: 8 MB y CRC32 `6C36A8D9`.
+**4.** Comprueba el resultado: 8 MB y CRC32 `4258E02C`.
 
 **5.** Apaga la luz y juega. 🌑
 

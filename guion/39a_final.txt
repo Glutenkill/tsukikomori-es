@@ -1,0 +1,412 @@
+@138267
+¿Qué hora será…·…·?·
+Hasta que lo dijo el tío Tetsuo ni lo había pensado, pero ya debe de ser tardísimo.↓
+Y no parece que vaya a pasar nada…·…·. ¿Lo dejamos ya, como propone el tío Tetsuo?·
+¿O…·…·?
+--
+¿Al final tengo que contar yo también una historia de miedo…·…·?·
+{OPC}Dejarlo ya
+Contar una historia
+@1382d9
+Voy a contar una historia. Todos me miran callados, pero se les nota que esperan algo.↓
+·…·…·Me da esa sensación. La verdad es que…·…·, mientras oía las historias de todos, me acordé de una buenísima.
+--
+Que da mucho más miedo que la de Yoshio. ¡Venga!↓
+
+Voy a meterles a todos un miedo que flipen.↓
+“Pues, para acabar, escuchad mi historia…·…·”···…·…·¡Y justo al empezar!
+--
+<4c0602>“¡¿Quééé?! ¿Todavía más? ¡Yo ya paso!”·· Protestó Yoshio.↓
+¡Grr! ¡Qué crío!·
+¡Con lo que me ha costado decidirme a contarla!
+--
+<4b0e>“Es verdad, ya hemos oído bastantes historias de miedo”···…·…·¡¿Cómo?!↓
+
+¿Todos queréis dejarlo ya?
+--
+<4b16>“Uy, que mañana madrugo para subir al monte de aquí.·Bueno, yo me retiro”··<d9> Dijo el tío Tetsuo, y salió del cuarto tan tranquilo.↓
+·…·…·Jo, qué morro.
+--
+<4e0a>“Pues yo también me voy a dormir”··<4b0e>“{N}, tú también deberías descansar ya…·…·.·Dormir poco es el peor enemigo de la belleza”↓
+<4b06>“Ay, es verdad.·A dormir ya.·¡Venga, Yoshio! Tú también, a la cama”··<d9>·…·…·Jo.↓
+Con lo buena que era mi historia.
+--
+Pero no voy a llamarlos a todos otra vez…·…·. Además…·…·↓
+A mí también me ha entrado sueño.<4e12> Como está Yasuaki me aguanto, pero se me escapa un bostezo…·…·↓
+Bah, ya la contaré otro día…·…·…·…·
+--
+<8825><e508><d713><5a><7a>
+@1384f2
+<882c>Al salir del cuarto, Yasuaki↓
+
+“Al final era una superstición.·Eso de que si cuentas historias de miedo la noche del aniversario resucitan los muertos…·…·, jaja”···…·…·murmuraba, sin dirigirse a nadie.↓
+Ahora que lo pienso, algo así dijo…·…·. Pero da igual.
+--
+Que no pasara nada es lo que de verdad quería yo…·…·↓
+<8a1e><4c1f00>Con el sueño que tenía…·…·, y al meterme en el futón no hay forma de dormirme.↓
+¿Será que hoy han pasado tantas cosas que estoy nerviosa?
+--
+Pero, como dijo la tía Masami, dormir poco es malo para la belleza y, además, si me quedo dormida, Yasuaki se reirá de mí.↓
+¡Hay que dormir ya…·…·!·
+¿Había algún truco bueno…·…·?↓
+{OPC}Cerrar los ojos
+Contar ovejas
+Abrir el libro de inglés
+@1385fd
+Claro, contar ovejas.
+--
+
+@13860f
+<d8><8908>Una oveja…·…·. Dos ovejas…·…·. Tres ovejas…·…·↓
+Cuatro ovejas…·…·. Cinco ovejas…·…·. Seis ovejas…·…·. Ovejas…·…·…·…·
+--
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¿Cuánto rato habrá pasado?↓
+Ya iba por veintiocho mil novecientas cincuenta y seis ovejas.<8b18> Estuve contando ovejas sin parar, pero ni así me dormí.
+--
+<be502018><7715><5037><a2><b12878>¡De repente me doy cuenta de que fuera de la puerta de papel ya hay luz…·…·!·
+¡Buaaa, al final no he pegado ojooo!!↓
+
+Miro el espejo del rincón y…·…·. ¡¡Kyaaaaah!!↓
+
+Pelo enmarañado…·…·. Párpados hinchados…·…·
+--
+Ojeras negras…·…·. En el espejo se veía mi cara hecha un desastre…·…·…·…·↓
+¿Las historias de miedo…·…·. eran esto…·…·…·…·?!
+--
+
+@13875b
+Lo dejo ya. Estoy cansada. Y todos tienen cara de haber oído bastantes historias de miedo…·…·↓
+“Bueno, ya es muy tarde.·¿Lo dejamos y nos vamos a dormir?”·· Y, como si esperara esas palabras, el tío Tetsuo soltó una carcajada.
+--
+<4c0617>“¡Juajajá! {N}, al final tenías sueño”··<4b0b>“Hace siglos que pasó la hora de dormir de los niños”··<4c0900>·…·…·Jo, el tío Tetsuo y Yukari siempre tratándome como a una niña.↓
+Pero como medio tienen razón, no puedo replicar.
+--
+<4c0604>“¿Qué, ya a dormir?”·· El único con morros es Yoshio.↓
+“¡Jo! ¡Qué rollo! ¡Si yo no tengo nada de sueño!”·· ¿Qué dice?↓
+¡Si el que no para de bostezar es Yoshio!
+--
+<4b0a>“Yo tampoco tengo mucho sueño…·…·”··<4b0e>“Ay, yo estoy de acuerdo con {N}.·Dormir poco es el peor enemigo de la belleza.·Enseguida se nota en la piel.·Lo ideal son diez horas al día, dicen…·…·”·· Muy de la tía Masami.
+--
+Dicho por la tía Masami, enfermera y tan guapa, es de lo más convincente.↓
+<4b06>·…·…·Al final,↓
+
+“¡Ay, madre! ¡Pues a dormir ya! ¡Venga, vosotros también, a la cama!”·· con esa frase de la tía Kazuko se acabó la reunión.
+--
+<4c0900>·…·…·Al final, la que manda en esta casa es la tía Kazuko.↓
+Todos vuelven a sus cuartos…·…·. Los últimos en salir del cuarto cerrado fuimos Yasuaki y yo.
+--
+<8825><4c0813>
+@138975
+Lo de toda la vida, pero lo mejor es cerrar los ojos y estarse quieta.↓
+Cierro los ojos…·…·…·…·.<d8> Relajo el cuerpo y la mente…·…·…·…·↓
+·…·…·Sí, va bien. Así me dormiré…·…·
+--
+<b20864>·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¿Cuánto rato habrá pasado?↓
+Me parece que he soñado muchas cosas…·…·.·…·…·…·…· No me acuerdo bien.
+--
+·…·…·Pero si estoy pensando esto, es que estoy despierta.↓
+Solo que no abro los ojos. ¿Qué hago…·…·?↓
+Tengo sed y quiero ir a beber agua…·…·. Pero me da pereza levantarme…·…·
+--
+Mmmm, ¿qué hago…·…·?·
+{OPC}Ir a beber agua
+Volver a dormirme
+Incorporarme a ver
+@138a8c
+No hay manera, qué sed. Qué remedio, voy a beber agua…·…·
+--
+
+@138aaf
+<8b18><dd04><4d14><5a><882c>Salí del futón y fui por el pasillo, donde entraba la luz de la luna.↓
+En la casa, en silencio total, solo resuena el crujido del pasillo, cric…·…·, cric…·…·↓
+¿Me habré quedado sola…·…·?·
+Hasta me da esa sensación.
+--
+Normalmente ni se me ocurriría…·…·. Pero qué curioso: en noches de luna así, las fantasías de niña parecen de verdad.↓
+¿De verdad están todos dormidos?·
+No se oye ni una respiración, pero en esta casa tan grande no estaré sola, ¿no?
+--
+<8835>·…·…·Me da mal rollo.{OPC}Mirar otros cuartos
+Gritar para despertarlos
+Ir a beber, sin más
+@138bae
+·…·…·…·…·…·…·. Iré a beber agua, sin más.
+--
+
+@138bc8
+La cocina está a dos pasos…·…·. Ya está.<dd03><4a3d><5a> El agua de aquí está fría y riquísima.↓
+¡Que la eligieron entre las mejores aguas de no sé qué! presumía Yoshio…·…·↓
+Ponía una cara como si fuera mérito suyo…·…·. Pero lo entiendo.
+--
+Es un agua limpísima. Fría y rica. Tan clara que en un vaso de cristal parece un espejo…·…·↓
+Ahora mismo se refleja mi cara.
+--
+
+@138c71
+<d8>Y detrás de mi cara, ¿otra persona…·…·?
+<9024>Me volví y vi un cuchillo de cocina brillando…·…·<91><9330>↓
+
+
+@138cab
+Al instante, la hoja me había rajado el cuello. Qué calor…·…·↓
+Eso sentí. ¿Quién es esta persona?·
+¿Por qué me pasa esto…·…·?
+--
+<691808002000200001><5b1808002000201070><7701><7709><8865>En mis ojos, que se nublaban, se reflejó la cara de un hombre que no había visto nunca.↓
+Pero enseguida se me tiñó la vista de rojo…·…·. Y mi cuerpo se desplomó allí mismo…·…·…·…·
+--
+<9403><691808000018180001><5b1808000018181070><7701><7709><7a><6a00000030><5c00000018><5a><dd03><4d3d><5a>El hombre comprobó que {N} ya no respiraba y limpió la sangre del arma con el bajo del pijama de {N}.
+--
+<4c0075>“No me lo tomes a mal.·La culpa es tuya, por levantarte a estas horas.·Con esta luna, cuesta despistar a la policía.·Y yo que creía que tenía un buen escondite hasta el amanecer…·…·”·· {N} no lo sabía…·…·
+--
+Que un asesino en serie, que había sido detenido, aprovechó un descuido de la policía para volver a fugarse…·…·↓
+“Qué remedio, otra vez al monte…·…·”·· Escupió eso el hombre y salió corriendo fuera.
+--
+<d9><d330><cf44><d1><5041><5401000600><52><5a><5086><52><5b0000000030301050><7701><9301><e9><7a>Cuando se fue el hombre, solo la luz de la luna iluminaba fría el cuerpo de {N}…·…·
+--
+<d5><5a>
+@138ea7
+Mmmm. Qué pereza…·…·. Bah, me vuelvo a dormir.↓
+Dormida, se me olvida la sed.·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·No hay manera.
+--
+Qué sed más horrible. Qué remedio, voy a beber agua…·…·
+--
+
+@138f03
+Mmmm. De momento me incorporo. Si voy a beber o no, ya lo pensaré.↓
+<8b0c>·…·…·¡Y al ir a levantarme!·
+¡Clinc!↓
+
+¡¿N-no puedo moverme…·…·?!·
+<8800>¿Qué me pasa?
+--
+Solo lo he oído de oídas, pero ¡¿esto es una parálisis del sueño?!·
+¿Al final no había que contar historias de miedo?↓
+
+¿O fue usar el cuarto cerrado?·
+·…·…·Me ahogo.↓
+Abro los ojos con miedo y…·…·
+--
+<be503020><7715><4d36>En el cuarto oscuro se veía algo como una sombra moviéndose.↓
+“Después de tantas historias de miedo, que no pase nada no vale, ¿no?”···…·…·¿Esta voz?
+--
+“Eso.·Así se fastidia el guion”··“Es verdad.·Toda historia necesita una heroína trágica”··<8876>·…·…·¡Un momento!↓
+
+¿Qué vais a hacer?
+--
+“Qué suerte, {N}, serás una leyenda de los {A} y se contará para siempre”↓
+“Eso, junto con la leyenda del cuarto cerrado”
+--
+“En el cole lo voy a contar fijo.·«Una pariente mía, {N}, la noche que contaron historias de miedo en el cuarto cerrado, se murió de repente…·…·», así”··<d8><c0>·…·…·¿Pero qué os pasa?↓
+
+Yasuaki, ¿por qué me estrangulas sonriendo?
+--
+Y todos…·…·. ¿Por qué no me ayuda nadie?↓
+
+¿Tanto me odiabais…·…·?·
+“Que descanses para siempre, nuestra querida {N}…·…·”
+--
+
+@13910f
+Solo un poquito…·…·. ¿Puedo echar un vistazo, solo un poquito…·…·?↓
+Es que me da mucho mal rollo…·…·. Solo hay una puerta corredera de por medio y al otro lado no se nota a nadie.↓
+Y además tengo un mal presentimiento…·…·
+--
+·…·…·Ojalá no sea nada. Venga, abro solo un poquito…·…·…·…·↓
+En este cuarto, creo, duerme Yukari…·…·↓
+<8825><4a1f>“¡Ih…·…·!!”<9024> Al abrir la puerta, solté un grito que no llegó a salir.
+--
+Sobre el tatami, iluminada por la luna, Yukari estaba tumbada boca arriba, sangrando del cuello.<91><933c><8818> Bajo la luna, su cara estaba blanca como el papel…·…·. En el cuarto había otra silueta.↓
+En la penumbra del rincón, dos ojos me miraban fijo.
+--
+<4e10>¡Esos ojos centelleantes eran de la tía Masami!↓
+
+“Ay, me has pillado…·…·”·· La tía Masami, sin limpiarse la sangre de la boca, dijo eso y sonrió.↓
+Los dientes blancos, bajo los labios rojos, brillan con la luz de la luna…·…·
+--
+“¿Tú también quieres, {N}? Para la sed, no hay nada como esto”·· ¡¿Que me beba la sangre de Yukari?!↓
+
+{OPC}Beber
+No beber
+@1392b0
+“¡No, no bebo!”·· Me negué en redondo. No puedo hacer algo de vampiro.↓
+Y entonces…·…·?↓
+
+<da>“¿Ah, no? ¿Entonces me puedo quedar yo tu sangre, {N}?”·· Sonó una voz al oído.
+--
+<4e06>Me volví y allí estaba la tía Kazuko.↓
+“¡¿T-tía Kazuko…·…·?!”··“Me lo ha dicho Masami.·Que para conservarse joven, la mejor medicina es la sangre de una chica joven…·…·”··<a13400><be503030><7715><e2> La tía Kazuko me sujetó por detrás y, abriendo mucho la boca, me mordió el cuello fino…·…·
+--
+Un pinchazo…·…·. Y del cuello empezó a salir un líquido calentito.↓
+<d330><7901>Notando ese tacto pegajoso, se me fue la consciencia…·…·↓
+<7a><d5>“Al final, para la belleza, no hay nada como esto”·· La tía Masami y la tía Kazuko, riéndose…·…·
+--
+Y detrás de las dos, una sombra negra…·…·. Fue lo último que vi…·…·…·…·
+--
+
+@139409
+“Tía Masami, yo también…·…·”···…·…·Al ir a decirlo,↓
+<8a3c>“Ay, perdona.·A Yukari ya… no le queda ni una gota”·· Dijo la tía Masami con una sonrisa malvada.↓
+¡¡No puede ser…·…·!!·
+¡Si estoy seca!
+--
+Yo iba a aguantarme con agua, y la que me ha recordado el sabor de la sangre es la tía Masami.↓
+Y ahora…·…·, ahora…·…·. ¡¿Qué hago con esta sed?!
+--
+<d8>“¿Te cuento al menos qué tal sabía?·Pues verás, la sangre del grupo B no me acaba de gustar.·Pero hoy en día hay tantas enfermedades peligrosas…·.·La sangre de desconocidos no se puede beber, qué peligro.·Y la de las transfusiones del hospital es como comida congelada, sin gracia…·…·”
+--
+En el tono tranquilo de la tía Masami se nota que me está provocando.↓
+Yo aguantaba como podía algo ardiente que me subía.↓
+“La sangre de Yukari estaba riquísima…·…·.·Es lo que quieres decir, ¿no?”
+--
+“Ay, qué lista eres, {N}.·Exacto, la he disfrutado muchísimo.·Jujuju, una sangre rica depende más de la salud que del grupo.·Yukari era joven, sana, activa y, sobre todo, no fumaba…·…·…·…·”
+--
+Dicho eso, la tía Masami se lamió la sangre roja que le quedaba en la boca.↓
+Al ver ese movimiento de lengua, oí algo romperse en el fondo de mi cabeza…·…·
+--
+“No te lo perdono…·…·”<8800><5034><be503030><7715><a2><d70e>“¿Eh…·…·?”<7a>“Me has hecho enfadar en noche de luna.·Oye, tía Masami…·…·.·Me brillan los ojos, ¿verdad? No es por la luna.·¿Lo entiendes?”·· La tía Masami me mira sin creérselo.↓
+Según me acerco, se le abren mucho los ojos y…·…·
+--
+y se quedó quieta…·…·…·…·↓
+<da><c0>“Uf, la sangre del grupo A es amarga, no me gusta…·…·”·· Me limpié con el brazo la sangre aún caliente de la tía Masami de la comisura y murmuré sin dirigirme a nadie. La culpa es de la tía Masami.
+--
+Por beber sangre sin ser una vampira de verdad…·…·. Por un momento creí que era de los nuestros… qué pena.↓
+·…·…·Bueno, a despertar a mamá antes de que se levanten los demás. Con lo fresca que está la sangre.↓
+Si me la quedo para mí sola, se enfada. ¡A los padres hay que cuidarlos!
+--
+
+@139772
+Hay que despertarlos a todos. Igual me riñen, pero es que la inquietud me aplasta.↓
+Cojo aire y… ¡a la de tres!↓
+
+“¡¡Todos!! ¡¡Despertad, despertad, despertaaad!!”·· Grité con todas mis fuerzas.
+--
+·…·…·…·…·Uf, uf. Con un grito así, se despiertan seguro.↓
+<b20896>·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¿?↓
+
+·…·…·…·…·…·…·…·…·…·…·…·…·…·Qué raro.
+--
+No se levanta nadie. ¿Habrá pasado algo?↓
+
+<8b0c>¿Grito otra vez…·…·?·
+{OPC}Gritar otra vez
+Mirar otros cuartos
+Ir a beber, sin más
+@139844
+¡Venga!·
+Ahora, más fuerte todavía.↓
+Cojo aire bien hondooo.·
+¡¡A la de treees!!↓
+
+“¡¡Todos!! ¡¡Des-per-taaad!!”·· Ugh, me pita la cabeza.
+--
+Y eso que es mi voz…·…·. Pero así, seguro. Todos…·…·…·…·↓
+Ah…·…·.<b12514><9304><8c> Se oye abrirse una puerta corredera. Se han levantado, menos mal…·…·
+--
+<4e12>“¡¿Esa voz era
+tuya, {N}?!”·· Claro, el primero en venir corriendo es Yasuaki.↓
+<4b08>“¿Ha pasado algo? Aaaah…·…·”·· Bostezando, aparece la tía Kazuko.
+--
+<4b02>“¡¿Qué pasa, si no hay nada raro?!·
+¡Ya sé, {N}, te da miedo ir sola al váter!”·· Grr, qué dice el Yoshio.
+--
+<4b12>“¿Es verdad,
+{N}?”··“¿Eh? ¡N-no! Es que yo solo…·…·”··“¿Solo…·…·?”
+--
+<da>¿Qué hago?·
+Si digo que me daba miedo no notar a nadie, Yoshio se reirá otra vez.↓
+{OPC}Decir la verdad
+Inventarme algo
+@1399bb
+“Es que me parecía que me había quedado sola en esta casa y me dio miedo…·…·”·· Lo dudé, pero…·…·↓
+A Yasuaki, que me mira preocupado, no podía mentirle.
+--
+<dd04><4d14><5a>
+@1399ff
+Todos pusieron cara de alucinar.↓
+<4e0a>“¡Siempre tan cría! Déjate de tonterías y a dormir”·· Remata Yukari, borde.↓
+“Vaaale, bebo agua y me acuesto…·…·”··<d9> Contesté obediente y fui a la cocina cabizbaja.
+--
+
+@139a68
+·…·…·…·…·…·…·. Bebo agua y vuelvo al cuarto, sin más.
+--
+
+@139a82
+<dd04><4d14><5a>“¡A-acabo de ver una silueta
+fuera!”·· Me inventé algo.↓
+“¡Seguro que es un ladrón! Tenía una cara de malo malísimo.·Y además, además…·…·”
+--
+<4e0a>“Ahora que lo dices…·…·, en las noticias dijeron que un atracador o un asesino se había escondido por los montes de aquí…·…·”·· Anda, qué bien lo dice Yukari.↓
+“¡Seguro que es él! ¡Fijo!”···…·…·Con esto, ya está.
+--
+Así Yoshio no se ríe de mí…·…·.·…·…·Duró poco.↓
+<4b12>“¿Lo de las noticias de Fumitaka Nashitake, el atracador y asesino en serie? A ese lo detuvieron hace rato.·Me acaba de avisar uno de informativos”···…·…·¡¿Qué?!·
+P-pero…·…·
+--
+<4b0e>“{N}, ¿conoces el cuento del pastor mentiroso? ¿Lo que pasa si mientes…·…·?”···…·…·Sí, ya lo sé.
+--
+<d9>
+@139bc5
+¡Ya sé!·
+Me duermo con el libro de inglés abierto.↓
+En clase de inglés, abro el libro y a los tres minutos estoy frita.↓
+¡Soy un genio!·
+El libro de inglés…·…·…·…·
+--
+·…·…·¡Ay, que esta no es mi casa y no tengo el libro de inglés!↓
+¡¡Zas!!·
+·…·…·…·…·¿Qué hago?·
+{OPC}Cerrar los ojos
+Contar ovejas
+@139c5e
+Pues a contar ovejas…·…·
+--
+
+@139c72
+·…·…·Bueno, dejemos eso. Ya he bebido; a volver al cuarto y a dormir.↓
+<d8><884c>Al ir a salir de la cocina…·…·, vi a alguien acurrucado en un rincón.
+--
+“Uh…·…·, uuuh…·…·”·· Se sujeta la cabeza y gime de dolor.↓
+Ay, alguien que ha bebido.·…·…·¿No será papá…·…·?↓
+
+·…·…·…·…·…·…·Que no.
+--
+Me intrigaba, así que me acerqué despacio.·…·…·No, no es papá.↓
+·…·…·¿Entonces quién?·
+Hay muchos parientes que ni recuerdo…·…·↓
+“Esto… ¿está bien…·…·?”·· Al decirlo…·…·↓
+<8a0c>“¡Quieto! ¡Policía!!”·· se oyó.
+--
+<dd03><4f3de3><5a>En la puerta trasera de la cocina había un hombre con una placa negra.↓
+“¡Fumitaka Nashitake! ¡Quedas detenido en flagrante por robo, homicidio y allanamiento!”··<da><881c> El policía fue derecho al que estaba acurrucado a mi lado y le puso las esposas, clic.
+--
+Y el detenido, a los agentes que esperaban fuera…·…·. Rarísimo de fácil.↓
+Ni pizca de miedo. En las series, aquí habría acción.↓
+Ah, pero el detenido parecía encontrarse mal…·…·
+--
+Hasta me dio tiempo a pensar eso.<e4><8853> Pero ese policía…·…·↓
+Me suena de algo. Una cara y una voz conocidas…·…·. ¡Ah, si es…·…·!!
+--
+“¡¿Tío Kazuhiro?!”··“Hombre, cuánto tiempo, y me has reconocido.·Tú eres… {N}.·¿A que sí?”·· Qué sorpresa.↓
+Así que el tío Kazuhiro no es que «no viniera» al funeral, sino que «no pudo venir» por trabajo.↓
+¿Cuántos años hacía?
+--
+Y quién iba a decir que es policía…·…·↓
+“Oye, {N}.·Gracias por la ayuda”··“¿Eh?”
+--
+“El que acabamos de detener llevaba tiempo burlando el cerco policial.·Me extrañó que cayera tan fácil, y es que le pitaban los oídos y no podía moverse”···…·…·…·…·Un momento, ¿eso…?
+--
+“Antes gritaste muy fuerte, ¿no? Por lo visto, le dolieron los oídos y se quedó paralizado.·Menudo grito.·¡Si lo oímos hasta los que vigilábamos el monte de detrás…·…·!”···…·…·¿A-ah, sí?·
+Qué vergüenza…·…·
+--
+“Bueno, aún tengo papeleo…·…·.·Ya vendré otro día”·· Dijo eso y el tío Kazuhiro se fue.↓
+<8a50><da>Pero con un grito así, ¿no se despierta nadie…·…·?↓
+¿Qué oídos tienen todos?
+--
+¿O…·…·…·…· están sin poder moverse, como el detenido…·…·?↓
+
+Me da miedo averiguarlo…·…·. Bah, mañana por la mañana ya se les habrá olvidado.↓
+A volver al cuarto y a dormir. Buenas noches…·…·…·…·
+--
+

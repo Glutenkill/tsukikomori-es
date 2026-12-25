@@ -1,0 +1,1356 @@
+@11d54f
+Por fin me toca a mí. Vamos a ver, ¿qué tienen de historia de miedo vuestros cuentos?↓
+
+¡Todo rarezas, no dan nada de miedo!·
+Así no resucita ningún muerto.↓
+<d70b>Aunque parece que hay quien lo prefiere así…·…·. ¿Verdad, {N}?
+--
+¿Eh? ¿Que no?·
+Hazte la valiente. Bueno, da igual.
+--
+
+@11d5c9
+<d70b>¿Por fin me toca?·
+Cuando acabe yo, solo quedarás tú, {N}…·…·, ¿no?↓
+Qué nervios. ¿Qué pasará…·…·?
+--
+
+@11d602
+<d60a>Bueno, empiezo. En esta época hay un montón de bodas, bautizos y funerales.↓
+Hoy es el sexto aniversario de la abuela, ¿no? Pues yo hace nada estuve en un banquete de boda.
+--
+¿De quién? No me lo preguntes…·…·.{OPC}¿Tuya, Yukari…?
+¿De alguien que te gustaba?
+¿De un desconocido…?
+@11d691
+Qué lista. Exacto. Era el banquete de alguien a quien no conocía de nada.
+--
+
+@11d6ac
+¿Que por qué?·
+Por curro, claro.·…·…·Y no trabajaba en el salón ni en el hotel, ¿eh?↓
+Hacer de recepcionista, ayudar a vestir a la novia…·…·. ¡Eso es solo currar como una mula!↓
+
+Lo mío era un curro mucho más divertido.
+--
+¿A que no adivinas?·
+{OPC}Sacerdotisa
+Cámara de vídeo
+Falsa invitada
+@11d724
+Muy bien.
+@11d72b
+Lo que se llama un gancho. En los programas de humor de la tele se usan un montón.↓
+Yasuaki lo sabrá, ¿no?·
+Gente que se mezcla con el público y se ríe o aplaude.↓
+Vamos, una forma de animar el programa.
+--
+Eso sí, de gancho en la tele te tienen esperando siglos y pagan una miseria, así que casi nunca lo hago.↓
+En cambio, de gancho en bodas es un chollazo.↓
+«Es que no tengo amigos y queda fatal…·…·»·
+o
+--
+«Es que en el encuentro de presentación dije que fui a una universidad privada de prestigio…·…·»·
+por eso nos llaman a los ganchos.↓
+A mí me suelen poner de «compañera de clase de la novia de buena familia».<d70b>·…·…·Y eso que de señorita no tengo nada.
+--
+Como es una celebración, pagan bien, comes de lujo y, si te animas, hasta karaoke.↓
+¿A que es ganar dinero sin dar golpe?·
+Y para mí, que me estoy preparando para casarme, es todo un aprendizaje.
+--
+¿Qué, {N}, a que ya te apetece?·
+{OPC}Sí
+No
+@11d8bf
+Eso, eso, la sinceridad ante todo. A ver…·…·. Pues la próxima vez te aviso.↓
+¡Tranquila! En una boda, que haya una o dos caras desconocidas no pasa nada.
+--
+En el funeral de la abuela de hoy, ¿no había no una ni dos, sino un montón de parientes que no habías visto nunca?↓
+
+{OPC}Pues ahora que lo dices…
+Qué va…
+@11d944
+<5a>¿Ves? Así son las cosas. Y si quieres una «boda inolvidable», {N}, tienes que ver muchas bodas y aprender.
+--
+
+@11d97e
+<8a0c><da><8838><4d89>Últimamente hay cada vez más bodas y banquetes originales, así que no te aburres.↓
+Aun así, la última fue el banquete más raro que te puedas imaginar.↓
+Era domingo, día de buena suerte, con un sol buenísimo; un día de boda de postal.
+--
+Todos los salones estarían a tope de bodas. A mi agencia también le llovían encargos de ganchos para bodas y banquetes.↓
+Y a mí me mandaron a un banquete en un hotel de lujo recién construido en el paseo marítimo.
+--
+Un hotel de los mejores, de esos que solo usan los famosos de primerísima fila.↓
+Un sitio así solo lo puede pagar cierta gente, ¿no?↓
+Cuando llegué al hotel, en la recepción y el vestíbulo no había nadie.
+--
+Todo en silencio, con un ambiente tranquilo.↓
+Lo único que se veía era
+«Banquete Familias Kazama y Hashimoto»·
+un cartel con eso y una flecha.↓
+La familia de la novia era Hashimoto, creo, así que…·…·
+--
+Mira, el novio se apellida Kazama. Esa fue mi primera impresión, más o menos.↓
+La flecha llevaba al ascensor, y el ascensor iba directo al último piso.↓
+Al abrirse la puerta del ascensor, delante tenía la entrada de un gran salón y…·…·
+--
+A ver…·…·, creo que era el «Salón del Sapo Verrugoso».{OPC}¿Sapo? Qué risa
+Qué nombre más bonito
+Puaj, qué asco
+@11dbd4
+Ay, {N}, has puesto cara de asco. Ya sé, no te gustan los sapos. Bueno, es lo normal.
+--
+Normalmente, los salones de hotel tienen nombres de flores como «Orquídea» o «Crisantemo», o nombres de buen agüero como «Fénix» o «Grulla».↓
+Quién sabe en qué pensaban al ponerle ese nombre…·…·
+--
+<d8><4d6b><8a1e>
+@11dc5b
+<883f>Pero, aun con ese nombre tan raro, se notaba el hotel de lujo.↓
+¡Qué lujazo!·
+Un espacio enorme con techo de cúpula. Lámparas de araña brillando.↓
+En las paredes, solo cuadros de grandes maestros de esos que arrasan en las subastas.
+--
+En las ventanas había unas cortinas como el telón de un teatro de ópera.↓
+Al contrario que el exterior moderno y elegante del hotel, aquello parecía un castillo europeo.↓
+Eso, ese día yo era «amiga de la novia del colegio femenino F».
+--
+Por lo visto, la familia Kazama del novio era riquísima, y la novia, de familia de clase media, quería aparentar como fuera.↓
+Vamos, si alquilan entero un salón tan lujoso, serán una familia forradísima.
+--
+Se entiende que quieras aparentar aunque sea con el título…·…·.↓
+Uy, sigo con la historia.<d8><4ef2> En la entrada del salón había una recepción, y un hombre con máscara.↓
+Bueno, igual era una mujer.
+--
+Tenía la cara tapada con la máscara y no le oí la voz. Comprobó mi invitación y me dio un antifaz que solo tapaba los ojos.↓
+¿Que entre con esto puesto…·…·?↓
+
+¡Ah, claro!··
+Enseguida caí: era un baile de máscaras.
+--
+Y me puse el antifaz y entré en el «Salón del Sapo Verrugoso».↓
+<d9><4d6b>El salón era lujosísimo, como os he dicho.↓
+Todavía había poca gente; se respiraba un aire un poco vacío.↓
+Y no creía haber llegado tan pronto…·…·
+--
+Por lo visto, los que no habían llegado eran solo los invitados del novio.↓
+Las mesas de la familia, el setenta por ciento del salón, estaban vacías. ¿Los ricos se lo toman todo con calma…·…·?
+--
+<8a78><d8>·…·…·Pensando eso me senté en mi sitio, y de repente bajaron las luces del salón.↓
+Y entonces↓
+
+“Damos comienzo al banquete de boda de las familias Kazama y Hashimoto”·· sonó un aviso así.
+--
+¿Qué?, piensas, ¿no? Si el salón estaba vacío.↓
+<51f2><a3><886d><7a>Pero al acabar el aviso, en cuanto apareció en el escenario de delante uno con máscara que parecía el presentador, estalló una ovación.↓
+¿Pero de dónde…·…·?, y miré alrededor a toda prisa.
+--
+En las mesas que hacía un momento estaban vacías había gente.↓
+Estaba en penumbra, pero se veía un montón de gente con máscara.↓
+¿Cuándo había aparecido tanta gente…·…·?
+--
+Entre los aplausos, entre humo de hielo seco y contraluces brillantes, entraron los novios.↓
+<d9><be403020><7715><4d37>Una entrada de teatro: el centro del escenario subía y aparecían.↓
+Como la escena de una peli de ciencia ficción en que salen los extraterrestres.
+--
+Y no con efectos especiales modernos a tope, sino…·…·↓
+Igual es una falta de respeto, pero me recordó a una serie de efectos especiales para niños.↓
+Los novios, con la silueta recortada en el humo, parecían extraterrestres bajando por la escalerilla.
+--
+En cuanto se sentaron, se encendieron las luces.<8a78><9f6b><c0><a2><883f><7a><5a> Con luz, el salón era impresionante.↓
+Era un salón enorme y vacío, y todas las mesas estaban llenas de hombres y mujeres con máscara.↓
+Y los novios, que al entrar a contraluz no se les veía bien, con máscaras a juego…·…·
+--
+Era como viajar en el tiempo a la Europa medieval.↓
+¿Qué, {N}?·
+¿A que solo con esto ya es un banquete rarito?↓
+
+{OPC}Sí
+¿Tú crees…?
+@11e20a
+Me encanta lo sincera que eres, {N}.·…·…·Pero mira.↓
+Si fuera solo un baile de máscaras, no lo contaría ahora.
+--
+Eso sería solo una fiesta original.↓
+Lo rarísimo de verdad vino después…·…·
+--
+<8a78>
+@11e270
+En cualquier fiesta, cuando todos se sientan, hay unas palabras y luego «¡Salud!·», ¿no?↓
+Esa vez, después del brindis, empezó la presentación de la familia Kazama.↓
+El padre del novio…·…·. El abuelo del novio…·…·. El bisabuelo del novio…·…·
+--
+·…·…·Hasta ahí, normal, ¿no?↓
+
+Pero luego, el padre del bisabuelo, su padre, el padre de ese…·…·…·…·, y así sin parar, hasta antepasados de decenas de generaciones atrás.↓
+Más que presentar a la familia, era como si te enseñaran el árbol genealógico en carne y hueso.
+--
+A esas alturas, parece una broma de mal gusto. Si fuera verdad, ¿qué edad tendría esa gente?↓
+¿Eh?·
+{OPC}¡Qué broma más mala!
+¡Qué récord mundial!
+@11e3a1
+<d8><8837>Ya, tú también lo piensas, {N}. Pues resulta que no era ninguna broma.↓
+Uno de los invitados del novio lo dijo en su discurso…·…·↓
+En la familia Kazama, de toda la vida, solo nace un hijo varón.
+--
+A cambio, cada uno vive muchísimo. Ahora que lo decía, de la familia del novio solo había hombres; ni una mujer.↓
+Por lo visto, la sangre longeva pasa de padre a hijo, fina pero larga.
+--
+Y aunque las máscaras no dejaban verles la cara, no sé, parecían todos jóvenes.
+--
+<4d6b><5a>
+@11e47f
+Viejos de más de doscientos años crujiendo cáscaras de bogavante y zampándose muslos de pollo.↓
+Yo me preocupé hasta por cómo tendrían el estómago…·…·, fíjate.↓
+Será cosa de los Kazama, pero el novio también tenía un gusto y un apetito fuera de lo normal.
+--
+¡Se zampó enterita una tarta nupcial de más de dos metros!↓
+
+En los salones de boda normales, por dentro la tarta está casi vacía: un eje de plástico con nata por encima, dicen.
+--
+Si no, con las vibraciones y el calor de los focos no aguanta.↓
+Pero aquello era un hotel de lujo.·La tarta que se zampó el novio era una maravilla hecha por el chef estrella del hotel.
+--
+Hombre…·…· buena estaría, pero.·Solo de oírlo se te empalaga la boca.↓
+Pero el momento fue fatal.·…·…·Porque todavía no habían cortado la tarta.
+--
+Eso de «la primera tarea en común de los recién casados».↓
+La novia, que sonreía, de repente se echó a llorar sobre la mesa. ¡Menudo lío!↓
+
+El salón, que estaba a tope, se quedó helado de golpe…·…·
+--
+El presentador, con reflejos, cambió el orden, y los novios salieron a cambiarse de traje.↓
+Por lo visto, adelantaron lo de encender las velas por las mesas y mientras tanto preparaban otra tarta.
+--
+La nueva tarta estuvo lista antes de lo esperado y, cuando ya se había calmado la cosa, fueron apagando despacio las luces del salón…·…·↓
+<8a78><d360><d8><d5><883f>Los novios volvieron a entrar con unas velas largas encendidas.
+--
+Esta vez sin plataforma; entraron normal, por la puerta de atrás.↓
+Claro, sin contraluz ni humo. Solo un foco los iluminaba.
+--
+Las llamas de las velas, encendiéndose una tras otra, daban un ambiente algo mágico y romántico…·…·↓
+¡¡Y de aquí al clímax…·…·!!·
+Todos estaban expectantes.↓
+¡Pero entonces!
+--
+<8a04>“¡Un momentooooo!”·· retumbó una voz, y la puerta por la que acababan de entrar los novios se abrió de par en par.↓
+<a2><8842>Todo el salón miró al mismo punto y se encendieron todas las luces. Allí había un joven de esmoquin negro.
+--
+<92>El único del salón sin máscara. Al ver su cara, la novia no pudo ocultar la sorpresa.↓
+Con los ojos como platos, miraba fijamente al joven.·…·…·Por cierto, {N}.↓
+
+Una boda, el novio y la novia, y este joven que aparece de repente…·…·
+--
+Con todo eso, ¿qué relación crees que tienen los tres?·
+{OPC}Ex de la novia
+Ex del novio
+Un desconocido
+@11e902
+Mm, el ex de la novia…·…·. Había una peli así, ¿no?↓
+Muy romántico, ¿eh?·
+Pero no, esta vez no.
+--
+<d8><4eaa>
+@11e946
+<880c>La novia gritó:↓
+“¡¡¿Señor Kazama…·…·?!!”··O sea, el joven que irrumpió era el novio de verdad.↓
+El heredero de los Kazama, Nozomu Kazama…·…· en persona.
+--
+El Nozomu Kazama de verdad, temblando de rabia, fue directo al novio falso de la vela.↓
+Y le arreó un puñetazo con todas sus fuerzas…·…·
+--
+“¡¡Tonto, tonto, tontoooo!! ¡¡Dijiste que me dejabas encender las velaaas!!”·· Y se puso a patalear como un crío.<4bf2> Entonces
+--
+“¡Qué remedio! ¡¡Han cambiado el programa!!”·· El falso, el del puñetazo, se levantó, se quitó la máscara y le contestó.↓
+Y la cara bajo la máscara…·…·.<4baa> ¡Era idéntica a la del Nozomu Kazama de verdad!
+--
+Bueno, igual el de verdad era él…·…·. Eran clavaditos.↓
+¿Eh? ¿Que si eran gemelos?·
+Bueno, puede parecerlo.↓
+Si se quedara ahí…·…·. Pero en el salón aparecieron más «Nozomu Kazama».
+--
+<4bb7>“¡¡Devuélveme mi tartaaa!!”↓
+“¡¡El ramo lo entrego yooo!!”↓
+“¡¡Yo canto esta canción de amooor!!”···…·…·Y venga «Nozomu Kazama» y más «Nozomu Kazama» entrando en tropel.
+--
+No estaba la cosa para pensar cuál era el Nozomu Kazama de verdad…·…·↓
+La pandilla de Nozomus, a montones, cada uno a su bola: ¡el salón, un caos total!
+--
+El ambiente tranquilo se esfumó y el banquete de lujo se convirtió en una guardería con niños traviesos dando saltos.↓
+Unos se tiraban a la nueva tarta nupcial.↓
+Otros jugaban al escondite bajo los vestidos de las invitadas.↓
+Otros hacían breakdance encima de las mesas.
+--
+Otros acaparaban el micro. ¡Y todos con la misma cara que el novio!↓
+
+Ni la novia sabía ya cuál era su marido de verdad.↓
+Más bien no estaba para eso…·…·. Porque aquello era más que pánico.
+--
+<4bf2>En estos casos siempre sale alguien que lo lía más, ¿eh?↓
+Echar leña al fuego y soplar…·…·. Esa vez también, entre los invitados que buscaban dónde refugiarse, hubo unos chalados que se lanzaron al caos.
+--
+¿Quiénes? Pues la familia Kazama, claro. Se metieron en el lío encantados.↓
+Quitándose las máscaras, diciendo que no aguantaban más con eso…·…·.<4bb8> Y sus caras, para colmo, eran todas idénticas al novio.
+--
+¿También es cosa de la familia…·…·?·
+¿El ADN era…·…·?↓
+
+Lo que se llama genes, ¿no? ¿O eran los cromosomas?↓
+
+Bueno, da igual. Eso no es lo mío.
+--
+·…·…·A ver. Podía ser herencia, pero eran tan idénticos que no se arreglaba con decir que eran antepasados.↓
+Y las arrugas y las barbas parecían de mentira…·…·. Como haciéndose los viejos a la fuerza.
+--
+Si lo de que eran antepasados de los Kazama era mentira…↓
+¿Qué serían? No puede haber tanta gente igualita a montones.↓
+Al menos no en un entorno normal…·…·
+--
+Si la hubiera…·…·
+@11ee31
+{OPC}Clones
+Androides
+Extraterrestres
+@11ee46
+<d9><4d86>¡¿Qué?!·
+¿Que eran extraterrestres?·
+·…·…·Vaya, tú también lo piensas, {N}.↓
+Pues…·…·…·…· sí. Los Kazama eran extraterrestres que vinieron a la Tierra a buscar novia.↓
+Eran de Sundararin…·…·…·…·.·…·…·No, no era eso.
+--
+Sun…·…·, ¿Sunbararin, era?·
+El caso es que eran extraterrestres venidos de muy lejos del universo.↓
+Su planeta…·…·. Por lo visto tiene una civilización avanzadísima.
+--
+Desde que empezaron a invadir el espacio, la población no para de bajar.↓
+Y como así peligraba el planeta, pusieron en marcha un plan para traer novias de otros planetas.↓
+Como estos «Kazama»…·…·
+--
+<8a78><d8><8810><4f060a>Pero, al final, la pareja se divorció nada más acabar el banquete.·…·…·O más bien…↓
+los Kazama desaparecieron todos a la vez. Normal, después de ese numerito.
+--
+Además…·…·, con luna de miel en el espacio y un piso en un planeta a no sé cuántos años luz, una novia tan apocada no lo habría aguantado.↓
+Con lo que les costó encontrar novia… pero vamos, el divorcio estaba cantado, ¿no?
+--
+
+@11effc
+Y luego me enteré de que aquel hotel todavía no estaba abierto entonces.↓
+Es más, aún no está terminado. Ya sabes, las grandes empresas se retiraron en bloque de las obras del paseo marítimo, que si la inestabilidad económica y no sé qué.
+--
+Por eso el hotel se quedó a medio hacer, abandonado.↓
+Como se le ven las vigas, lo llaman «el edificio fantasma».<d70b>·…·…·Pero, mira.↓
+Yo lo vi. Aquel día, la parte de arriba del hotel se separó y salió volando hacia el cielo…·…·
+--
+El «Salón del Sapo Verrugoso» del último piso era, tal cual, el interior de una nave… un ovni.↓
+¿Por dónde volará ahora aquel ovni que se fue?↓
+
+Seguro que sigue buscando novia.
+--
+¿Qué, {N}?··¿Por qué no te presentas?·
+{OPC}No estaría mal…
+¡Ni hablar!
+@11f153
+<d60a>“¡Ni hablar! ¡¡Ni loca!!”·· Grité sin querer.↓
+Es que Yukari dice cada barbaridad. Yukari no lo sabrá, pero yo tengo alguien que me gusta, ¿eh?
+--
+Yukari se sorprendió un momento de lo fuerte que grité.↓
+Pero enseguida volvió a sonreír como siempre y dijo esto.
+--
+<d70b>“Tú dirás eso, {N}…·…·.·Pero yo, no sé, entiendo cómo actúan.·Será porque aquel día… estuve mirando el ovni hasta que se fue.↓
+A veces me llegan sentimientos vagos de gente que no soy yo.·Creo que son de ellos.·Seguro que tenemos la mente sintonizada…·…·”
+--
+“Yukari, ¿eso quiere decir…·…·?”··“¿No lo pillas? Que puedo saber dónde están cuando quiera.·Cierro los ojos así y me concentro, ¿ves?”··<8a78><d60c> Dicho eso, Yukari cerró los ojos y respiró hondo.↓
+¿Qué va a pasar?
+--
+¿Y qué va a hacer sabiendo dónde están?·
+Todos miran callados a Yukari.↓
+Y de repente…·…·!↓
+
+<d70a><5a>“¡¡Ya vienen!!”·· gritó Yukari. Y al instante…·…·!↓
+
+<8812><691f1f1f2000200001><5b1f1f1f2000201070><7701><7709>Por la puerta de papel entró una luz cegadora.
+--
+<9310><9403><9404>¡No puedo abrir los ojos de lo que deslumbra!·
+¡¿Qué es esta luz…·…·?!
+--
+<8a78>
+@11f348
+<691f1f1f2000200001><5b1f1f1f2000201070><7701><7709><6a00000030><5c00000018><5a>Sin aguantar el brillo, cerré los ojos.↓
+No sé cuánto rato estuve así…·…·
+--
+“Jaja…·…·.·{N}, no te asustes tanto.·Ay, que caes en cualquier broma tonta”···…·…·Oí la voz de Yukari.↓
+Nada que ver con la tensión de antes; un tono alegre y animado.
+--
+Abrí los ojos con miedo y…·…·.<8810><ca33><af04><4d09><5a><ca03> No solo Yukari: todos se partían de risa.↓
+“¿Qué? ¿Qué pasa? ¿Qué ha pasado? ¿Y esa luz…·…·?”··“Bah.·Mira que dice eso todavía.·Qué remedio contigo, {N}”
+--
+“Qué boca tienes, Yoshio…·…·.·Jaja”··“Desde luego, a quién habrá salido…·…·”↓
+“{N}, no le des importancia.·Lo inocente que eres es tu encanto”·· ¿Tengo algo raro…·…·?
+--
+“Ser inocente tiene un límite.·Hoy en día ninguna niña cae en algo tan infantil”·· ¿A nadie le ha extrañado esa luz misteriosa…·…·?
+--
+“Ay, ay.·¡Qué vergüenza ajena!”··“{N}, esa luz era de un coche.·Habrá venido alguien.·Seguramente…·…·”·· Lo que me explicó Yasuaki con dulzura ya no me llegó a los oídos.
+--
+<8a1e>Porque justo al otro lado de esa puerta de papel está el monte de detrás, lleno de árboles; no hay camino para coches, ni casi para andar…·…·↓
+Pero nadie parece darse cuenta.↓
+<8826>“Ah, mira.·La puerta de la entrada.·Ha venido alguien”··<92> Es verdad…·…·, ha venido alguien. Pero ¿quién…·…·?
+--
+
+@11f5a9
+<d70b>“¿No será el de Yukari…·…·?”··<d60a><5a> Lo pregunté sin querer.↓
+Bueno, no creo que…·…·. Yukari también ha abierto mucho los ojos.↓
+¿Ves…·…·? Ha sido demasiado de repente.
+--
+Pero de la boca de Yukari salió…·…·↓
+
+“¡Qué pasada! ¡Lo has adivinado!”···…·…·eso.↓
+<da><4d09>“¿Te has casado, Yukari?”··“Ay, pues habrá que celebrarlo”
+--
+“Qué callado te lo tenías.·Sin decir nada…·…·”·· Yukari, sonriendo, levantó la mano izquierda.↓
+En el anular…·…·.<a137b5><be503018><7715><a4><8812> ¡¡Un anillo deslumbrante…·…·!!↓
+
+<7a>Un anillo de compromiso. Yukari quería que todos lo vieran.
+--
+“Precioso, ¿eh? Es una piedra rarísima y valiosísima, se llama sunbarita”·· Hasta la voz le baila…·…·↓
+Pero entiendo que quiera presumir. Qué piedra más grande.↓
+Y ese brillo misterioso que te embelesa…·…·
+--
+Con el mínimo movimiento de Yukari, cambia sutilmente de color.↓
+No soy la única embobada con ese brillo. La tía Kazuko, la tía Masami, y hasta Yasuaki y el tío Tetsuo tienen la mirada clavada en la mano izquierda de Yukari.
+--
+El único al que no le interesa nada es Yoshio…·…·. Bueno, para Yoshio es como dar margaritas a los cerdos.↓
+Aun así, la sunbarita…·…·. Qué piedra tan bonita.↓
+<8a0c><a10616><c0><a4><880e>Pensando eso, el tío Tetsuo, que miraba el anillo con mucho interés, abrió la boca muy serio.
+--
+<7a>“¡Esto no es sunbarita de verdad!”·· ¡¿Qué?!↓
+
+Se tensa el ambiente en un instante.↓
+<4b0a>“¡Mentira! ¡Esto es sunbarita de verdad!”·· La que replicó al momento fue Yukari. Normal.
+--
+Si te dicen que tu anillo de compromiso es falso, se enfada cualquiera.↓
+Pero lo seguro de sí que está el tío Tetsuo me da que pensar…·…·↓
+<a137b5><be503020><7715><e4>¿La piedra de Yukari es auténtica?
+--
+¿O es falsa, como dice el tío Tetsuo…·…·?·
+{OPC}Creo que es auténtica
+Creo que es falsa
+@11f892
+Yo creo que es auténtica…·…·. Porque, se mire como se mire, no creo que el tío Tetsuo sepa mucho de piedras preciosas.↓
+Seguro que ni distingue un pedrusco de un diamante.↓
+Será una de sus bromas de siempre…·…·
+--
+Seguro que enseguida se echa a reír con su «¡juajajajá!» de siempre…·…·↓
+Seguro que todos piensan igual.<8a1e><a10618><c0><a4><8816> Pero, defraudándonos, el tío Tetsuo empezó a hablar muy en serio…·…·
+--
+<7a>“Escuchad, que esto es importante.·Sobre todo para Yukari…·…·.·¿Verdad? Ese anillo de la mano izquierda, por lo visto te lo regalaron como anillo de compromiso, pero es más falso que un duro.·¡Venga! Os voy a enseñar lo que es la sunbarita de verdad”
+--
+<da><4d46>·…·…·¿En qué país fue? Me metí yo solo en una selva.↓
+En lo más profundo de esa selva, según una leyenda, floreció una civilización.↓
+Buscaba unas ruinas antiguas sin más guía que un viejo manuscrito con esa leyenda.
+--
+Árboles verdes y espesos…·…·. Flores de colores casi venenosos…·…·↓
+Cantos de pájaros que suenan de no sé dónde…·…·. Un aire bochornoso que se te pega…·…·. Ay, qué romanticismo.
+--
+<d8><4f060a>“Oye, oye.·¿Qué tiene que ver eso con la sunbarita de verdad?”·· Interrumpió Yukari, con cara de pocos amigos.↓
+Es verdad…·…·. Como dejemos hablar al tío Tetsuo, nos dan las tantas.
+--
+Y el tío Tetsuo puso cara de «¡vaya!» y soltó su carcajada de siempre.↓
+<4b17>“¡Juajajajá!·Perdón, perdón, hablábamos de la sunbarita…·…·”·· Uf, parece que nos libramos del «Coloquio toda la noche: la gran aventura de Tetsuo Yamazaki».<da><4d46> ¿Atentos?
+--
+{N}, Yukari, escuchad bien. La piedra sunbarita viene del corazón de esa selva.↓
+De hecho, el nombre sunbarita viene de la civilización perdida que dicen que hubo por allí: la civilización sunbarariana.
+--
+¿Qué? ¿A que no lo sabíais?·
+<a137b5><be503018><7715><e4>Pero la sunbarita es una piedra valiosísima, dicen.↓
+Casi nunca sale al mercado, una piedra legendaria, ¿no?·
+Dicen que cambia de color según las emociones de quien la lleva.
+--
+Ahora que lo pienso, el anillo de Yukari también cambiaba de color.↓
+Pero para que se reconozca como sunbarita de verdad, eso no basta.↓
+La sunbarita de verdad es la que tiene un genio encerrado dentro.<a10617><c0><e4> ¡Juajajajá…·…·!
+--
+Por vuestras caras, no os lo creéis. Pues está escrito en el manuscrito antiguo, ¿eh?↓
+La civilización sunbarariana era una gran civilización de magia.<d719> Mmm…·…·, ¡un gran legado de la historia!·
+Eso sí que es romanticismo.
+--
+·…·…·Y en la piedra con el genio encerrado se ve una estrella de seis puntas, como un círculo mágico.↓
+<d616><5a>El anillo de Yukari igual tiene las mismas propiedades que la sunbarita, pero no se ve ninguna estrella.↓
+Por eso dije que no era auténtica.
+--
+Qué sorpresa…·…·. Que el tío Tetsuo sepa tanto de piedras preciosas…·…·↓
+<8a1e><e60c><883e>Pero, entonces, ¿el anillo de Yukari es falso?↓
+
+<7a>Yukari aprieta fuerte la mano, temblando.
+--
+“¡Ya sé yo que en la sunbarita de verdad hay un genio encerrado!·¡Este anillo era auténtico cuando me lo regalaron! Pero…·…·, se me escapó el genio sin querer…·…·…·…·↓
+Cuando me dieron este anillo…·…·. Se veía la estrella de seis puntas, de verdad”
+--
+Me parecía tan curioso que lo miraba y lo miraba.↓
+Pero…·…·, hace nada. Ese día, por una vez, mi novio llegó tarde a la cita…·…·↓
+Y para matar el rato, me puse a mirar el anillo.
+--
+<da><cf44><be502020><7715><4f382f><d401><7801><7909><9301><e9><7a><d5>¡Y en el centro de la estrella se veía como una cara!↓
+
+Me quedé de piedra. Era un hombre. Con una sonrisa rarísimamente simpática…·…·
+--
+Quise verlo mejor y hasta saqué una lupa, pero la superficie de la piedra estaba empañada y no se veía bien.↓
+Así que, sin pensar…·…·…·…·. La froté con el pañuelo.↓
+Ahí la fastidié…·…·.<8a1e><d8><9404><be502018><7715><5037><a2><8812> El anillo se puso a brillar y…·…·
+--
+<7a>Y luego empezó a salir como un humo blanco.↓
+El humo se hinchó y se hinchó hasta tomar la forma de un hombre.↓
+<8a0c><512f><a3><880c><7a>Sonreía, claro. Y se arrodilló delante de mí:
+--
+“¿Me has llamado, ¿verdad? Mi dulce amor.·Me llamo Kazama.·No lo olvides, preciosa”···…·…·…·…·Me lo susurró con voz melosa.
+--
+<a1060a><c0><e4>¿Qué, {N}?·
+Si te dicen eso de repente, ¿qué haces?↓
+
+{OPC}Me da la risa
+Me derrito
+@12001f
+¿Cómo?·
+¡¿Que tú te derretirías con algo así?!↓
+
+Yo solo pensé: qué empalagoso…·…·. Lo normal, ¿no?↓
+
+Y encima el tío ya aparece de forma rara. Y con una ropa rarísima…·…·. ¿Quién será este?
+--
+·…·…·Si sospechas eso, no te vas a derretir, vamos.
+--
+
+@120094
+<a1382f><be503020><7715><e4>Lo miraba con desconfianza descarada, y Kazama siguió:↓
+“Me has llamado.·Venga, pide un deseo, mademoiselle”···…·…·Yo, callada.
+--
+“¡Oh, señorita! ¿No tienes ningún deseo?”···…·…·Y yo seguía sin contestar.↓
+·…·…·…·…·No sé cuánto rato estuvimos así. Yo sin decir ni pío, y Kazama, a punto de llorar, soltando frases y frases.
+--
+Ya estaba afónico y se le habían acabado las frases bonitas, creo.↓
+“Mi…·…·, a-amor…·…·…·…· cof, cof”···…·…·Así, más o menos.↓
+
+Parecía que le estaba haciendo bullying yo.
+--
+Así que…·…·, pensé decirle cualquier cosa para que volviera al anillo.↓
+¡Y entonces!↓
+
+“¡¡Lárgate a donde sea ya!!”·· ¡¡Oí un grito fuerte!!·
+Me volví, sorprendida, y…·…·
+--
+Allí estaba mi novio. El que me regaló el anillo.↓
+Él no tenía ni idea de que en la sunbarita había un genio encerrado.↓
+Y, celoso del Kazama que salió del anillo…·…·…·…·
+--
+Al oír el deseo de mi novio, Kazama, que estaba hecho polvo, puso de golpe cara de felicidad.↓
+Y…·…·↓
+
+“Como usted mande…·…·”·· y se fue con el viento a no sé dónde.
+--
+<8a1e><d418><e8><d9><e9>Cuando me di cuenta, la estrella de la sunbarita había desaparecido.↓
+Los celos tontos de mi novio liberaron al genio de la sunbarita…·…·↓
+<a1060c><c0><a4><8837><7a>“Ay, qué hombre más tonto”·· Dicho eso, Yukari apretó el puño.
+--
+Tampoco hace falta echarle tanto la culpa a tu marido…·…·. Hombre…·…·, es una pena que se escapara el genio, pero…·…·↓
+<d70a>“·…·…·Así que me divorcié nada más acabar la boda.·De ese…·…·”
+--
+¿Qué?·
+¿Ya os habéis divorciado?·
+¡¿Y justo después de la boda?!↓
+
+·…·…·…·…·…·…·Me deja sin palabras, pero…·…·. Muy de Yukari, también.
+--
+“Y…·…·, quiero volver a conseguir un genio.··Tranquilos, basta con crear uno nuevo y encerrarlo…·…·”
+--
+Me lo contaron por ahí. Para crear un genio de sunbarita hacen falta seis almas.↓
+Las seis almas forman la estrella de seis puntas y sirven de sello…·…·↓
+Una, dos, tres…·…·…·…·.<d60b><5a> Mira, justo seis personas…·…·
+--
+Yukari dijo eso y sonrió con malicia. La sunbarita del anillo de su anular brillaba roja, roja, como en llamas…·…·↓
+<8a1e><de03><a137b5><be602018><7715><a4><8812><7a><5a>Ahora que lo pienso…·…·, el tío Tetsuo dijo que la piedra cambia de color según las emociones de su dueño…·…·. El rojo…·…·…·…·
+--
+¿Qué emoción será el rojo?·
+Yukari no dice nada, pero el anillo parece mostrar lo que siente en el fondo…·…·↓
+El anillo brilla cada vez más…·…·.<8a0c><691f1f1f2000200001><5b1f1f1f2000201070><7701><7709><7a> ¡Q-qué brillo…·…·!·
+¡¿Qué es esta luz?!
+--
+“{N}, Tetsuo, Yasuaki, Masami, tía Kazuko, Yoshio…·…·.·Os llamo por vuestro nombre ahora que puedo.·Porque cuando seáis genios, todos os llamaréis Kazama…·…·”
+--
+
+@12054f
+<d70b><5a>¿A que sí? ¡Te da la risa, fijo!·
+Y encima el tío ya aparece de forma rara.↓
+Y con una ropa rarísima…·…·. ¿Quién será este?·
+·…·…·Si sospechas eso, no te vas a derretir, ¿eh?
+--
+
+@1205a7
+Igual es falsa…·…·. Se me pasó la idea por la cabeza.↓
+No es que me crea lo que dice el tío Tetsuo, pero…·…·↓
+Nunca había visto una piedra tan grande; parece de juguete.
+--
+·…·…·Pero eso no lo diría delante de Yukari ni loca.↓
+<8a1e><a10900><c0><e2>Los demás, quién sabe qué piensan, siguen callados…·…·↓
+·…·…·…·…·…·…·.·…·…·…·…·…·…·.·…·…·…·…·…·…·.
+--
+Hay un silencio pesado. ¿Hasta cuándo vamos a estar así?↓
+
+Y justo entonces…·…·!↓
+
+“¡Juajajajá!”·· ¡Una carcajada rompió el silencio!↓
+¡El único que se ríe así es el tío Tetsuo!
+--
+<d8><8816><4f0617>“Pero bueno, ¿qué os pasa, tan callados? A lo mejor no habéis visto nunca una sunbarita de verdad.·Qué remedio, pues os la enseño, como cosa especial”↓
+“¡¿Qué?!”···…·…·¿O sea que el tío Tetsuo también tiene una sunbarita?
+--
+Y yo que creía que nadie tenía menos que ver con piedras preciosas que el tío Tetsuo…·…·↓
+<d716>“¿Atentos? Mirad bien”·· Dicho eso, el tío Tetsuo se lleva la mano al bolsillo de atrás del pantalón. Y…·…·
+--
+<691f1f1f2000200001><5b1f1f1f2000201070><7701><7709>“¡¡Mirad, esta es la sunbarita de verdad!!”··<8a0c><7a> A la vez que la voz del tío Tetsuo, una luz intensísima lo envolvió todo.↓
+¡Q-qué brillo…·…·!·
+¡¿Qué es esta luz?!·
+¿Este es el brillo de la sunbarita de verdad…·…·?
+--
+“Bueno, ¿ya está?”··<691f1f1f0020200001><5b1f1f1f0020201070><7709><7701><7a><5c00000018><6a00000030> Dicho eso, la luz que llenaba el cuarto desapareció sin dejar rastro.↓
+Y en su lugar, en la mano del tío Tetsuo, algo como una linternita…·…·↓
+·…·…·Un momento. Tengo un mal presentimiento…·…·
+--
+<8816><d617>“¡Juajajajá!·¿Qué, a que ha sido una luz tremenda?·¡La linterna superpotente que usan los aventureros de todo el mundo, llamada nada menos que «Sunbarita»! ¡Juajajajá!”
+--
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¿Eh?↓
+
+¿La sunbarita de verdad del tío Tetsuo era una linterna?
+--
+“Juajajá…·…·…·…· Eh, ¿qué os pasa? ¿No os ha hecho gracia?”··{OPC}Me ha hecho gracia
+No tiene gracia
+@1208b0
+“No tiene gracia…·…·”·· Ni pizca. Al final era otra de sus bromas.↓
+<d719><5a>“¿No? Que esta linterna se llama Sunbarita de verdad…·…·”·· El tío Tetsuo refunfuña rascándose la cabeza, pero yo ya paso.
+--
+Todos, con lo tensos que estaban, parecen agotados de golpe…·…·↓
+<8a1e><4b0c>Y Yukari aprieta fuerte la mano, temblando.
+--
+
+@120948
+La sunbarita del anillo de su anular brillaba roja, roja, como en llamas…·…·↓
+<de03><a137b5><be503030><7715><a4><8812><5a>Ahora que lo pienso…·…·, alguien dijo que hay piedras que cambian de color según las emociones del dueño…·…·↓
+Amarillo, alegría. Morado, inquietud. Rosa, amor.
+--
+Azul, desánimo. El rojo…·…·…·…·.·…·…·Era el color de la rabia.↓
+Yukari no dice nada, pero el anillo parece mostrar lo que siente en el fondo…·…·↓
+Basta ver el brillo del anillo para saber que esa rabia no es normal.
+--
+El anillo brilla cada vez más…·…·.<8a0c><da><c0> ¡¡Crac!!↓
+
+Con un estruendo, la sunbarita se rompió. Por suerte, nadie parece herido…·…·↓
+¿Pero qué ha pasado?
+--
+<884c><4f060b>“Ay, se ha roto…·…·”·· Diciéndolo, Yukari se quita el anillo.↓
+Pero parece que sonríe…·…·↓
+“EJKOSUDWX…·…·”···…·…·…·…·¿Qué?↓
+
+“DCVZKAS…·…·”·· Lo dice bajito y no lo oigo bien…·…·
+--
+Yukari, sonriendo, murmura palabras sin sentido.↓
+¿Qué dice…·…·?·
+¿Le habrá afectado que se rompa el anillo?↓
+
+<d70d><5a>“¡¡GMKJOP!!”·· ¡En cuanto Yukari alzó la voz!
+--
+<691f1f1f2000200001><5b1f1f1f2000201070><7701><7709><9310>De repente entró una luz cegadora por la puerta de papel. ¡¿Qué es esta luz?!↓
+
+<9403><9404><af00><4d09><691f1f1f0020200001><5b1f1f1f0020201070><7701><7709><7a><6a00000030><5c00000018><5a>La luz se apagó enseguida. Esa luz…·…·↓
+<7a><5a><d5>Parece que era de un coche, pero…·…·
+--
+<d8><4f060b>La única que sonríe es Yukari…·…·↓
+Es verdad, ha venido alguien. Pero ¿quién…·…·?
+--
+
+@120c01
+<5a>“Me ha hecho gracia…·…·”·· Claro, el tío Tetsuo tiene que ser así.↓
+“¿Sí? Si a ti te gusta, {N}, yo encantado.·¡Juajajajá!”·· Eso, oyendo esa carcajada parece que todo se arregla con una broma.
+--
+Con lo tensa que estaba, ahora me entra la risa.↓
+<da><4d09>Y no solo a mí. Se oyen risas ahogadas por todas partes.↓
+·…·…·Pero, al final, ¿el anillo de Yukari era auténtico?
+--
+Miro a Yukari y…·…·.<8a1e><4f060c> Yukari aprieta fuerte la mano, temblando.
+--
+
+@120cde
+<d70b>¿Qué dices? Si me gusta alguien, será el que va a ser mi marido, ¿quién si no?↓
+
+Alguien que se case con otra no me gusta nada. El banquete era de unos que no conocía de nada.
+--
+<d60b>
+@120d2f
+Sacerdotisa…·…·. Ay, eso también molaría. Pero eso es en un santuario, ¿no?↓
+
+Lo mío era en un banquete de boda. ¿Qué curro era…·…·? Pues de falsa invitada.
+--
+
+@120d7d
+¿Cámara de vídeo…·…·?·
+Ni hablar. ¿No te dije que era un curro más divertido?↓
+
+De cámara no comes nada ni te diviertes.↓
+Lo mío era de falsa invitada.
+--
+
+@120dd0
+<d60a><5a>Vaya. Igual aún eres pequeña, {N}…·…·↓
+Qué pena. Como en primavera empiezas el instituto, quería enseñarte ya el mundo de los mayores…·…·↓
+Bueno, da igual. Al menos escucha la historia.
+--
+
+@120e26
+“Qué va…·…·”·· Iba a decir, y me quedé pensando.↓
+Repasando el día, es verdad que había algunos parientes que no conocía.↓
+Antes me intrigaban un montón…·…·. Hablando con todos se me había olvidado.
+--
+Y cambié la respuesta.↓
+“Pues ahora que lo dices…·…·”
+--
+
+@120e93
+<e509><8810><7a>“Jajajajá…·…·, jajajajajajajajá…·…·…·…·”·· ¡Qué risa! ¡Un sapo verrugoso!↓
+Me parto.↓
+“Jaja…·…·”·· Ay, me lloran los ojos de reírme. ¿A que vosotros también os reís?
+--
+¡Es que es un sapo verrugoso! ¡Sa-po-ve-rru-go-so!·
+¡Ay, no puedo!↓
+
+¡¡Solo de pensarlo, me parto…·…·!!↓
+
+“Jaja…·…·, jajajajajajajá, jajajajajá…·…·”·· Ay…·…·, ¿q-qué hago?·
+Me río tanto que no puedo respirar.
+--
+“Jajajajá…·…·”·· No hay forma de parar…·…·↓
+¡Ay! ¡Que me a-ahogo…·…·!!↓
+
+“{N}.·Una señorita no se ríe con la boca tan abierta”···…·…·¡N-no es eso, tía Masami!
+--
+“Ay, ¿y qué más da? Ya sabes, como dicen.·A ver…·…·, ¿cómo era?”↓
+“¿La edad en que te ríes hasta de una mosca…·…·?”···…·…·Hasta Yasuaki diciendo eso…·…·…·…·
+--
+“Si una mosca se cae, se le rompen las alas”·· Ay, el tío Tetsuo…·…·↓
+¡No es esa mosca!·
+·…·…·Uy, si me pongo yo a corregir, mal vamos.
+--
+“Jajajajajá”·· ¿Ves? Con ese chiste tonto ya no paro de reír.↓
+“Solo {N} se ríe con chistes así…·…·”··“Qué malo eres, Yoshio…·…·”·· ¡Que no es eso!↓
+
+¡No me río porque quiera!
+--
+¡¡Que me estoy muriendo de lo que me ahogo!!↓
+
+<8a0c><d8><4f060a>“Pero ojo, ¿eh? Que dicen que hay quien se muere de risa”···…·…·…·…·Hip.↓
+Por un momento me recorrió un escalofrío. Las palabras de Yukari se me clavaron en el alma.
+--
+¿Será por eso?·
+La risa, que no paraba, se cortó en seco.↓
+“¡Gracias, Yukari!”·· Ahora lloro de alegría.
+--
+“¿Qué te pasa, {N}? Primero te ríes de repente y ahora lloras…·…·.·
+¿No tendrás fiebre?”·· Da igual lo que me digan ahora…·…·↓
+Porque Yukari me ha salvado la vida.
+--
+“·…·…·Bueno, un poco rara estás, pero sigo con la historia”·· Sí, sí.↓
+Ya escucho lo que sea.
+--
+“A ver, ¿por dónde iba…·…·? Eso, el «Salón del Sapo Verrugoso»…·…·”··<a10900><a2><8810><7a>·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·Eso me pilló desprevenida.↓
+Y más justo cuando creía que me había salvado.
+--
+“Jajajajá…·…·, jajajajajajá…·…·”···…·…·¡¡A-así me muero de verdad!!↓
+
+¡Morir de risa, qué vergüenza, ni hablaaar!·
+Y sin embargo…·…·, sin embargo…·…·
+--
+“El Salón del Sapo Verrugoso…·…·.·Qué buen nombre, jaja”···…·…·…·…·…·…·Yasuaki.↓
+Rematarme así…·…·, qué cruel…·…·…·…·
+--
+
+@12125b
+<4c060a>¡Anda, qué sorpresa!·
+Así que te gustan los sapos verrugosos, {N}.↓
+Las ranas están de moda, ¿no? Entre las chicas de secundaria se lleva eso del «señor Sapo Verrugoso», ¿no?↓
+
+¿A que tú también estás enganchada?
+--
+Yo solo he oído el nombre…·…·. ¿De qué va el juego ese del señor Sapo Verrugoso?↓
+
+{OPC}Es de adivinar
+Es el señor Sapo
+No lo conozco
+@1212fa
+¿De adivinar?·
+·…·…·Ahora que lo dices, alguien me dijo que había una ouija con ranas…·…·↓
+Ah, era eso. Aun así, qué ignorantes son los críos de ahora.↓
+¿Usar un sapo verrugoso para adivinar? ¿Seguro que no pasa nada?
+--
+Como pareces muy enganchada, {N}, te doy un consejo. ¿Vale?
+--
+<8a1e>
+@121374
+<a13600><be502020><7715><a2><880e><7a>Los sapos…·…·. Sobre todo los sapos comunes y los verrugosos tienen un poder mágico especial.↓
+·…·…·Por eso se empezarían a usar para adivinar, digo yo.
+--
+Los sapos comunes y los verrugosos chupan la energía vital de personas y animales, o los atraen con magia y se los comen.↓
+Y además tienen veneno…·…·. En el caldero de las brujas no puede faltar un sapo. ¿No lo has visto en los cuentos?
+--
+Tú ten cuidado, {N}. Una adivinación que haces a la ligera equivale a la magia negra de una bruja.↓
+A las brujas…·…·, si las pillan, a la hoguera. En serio, ¿en qué pensaba el dueño del hotel al poner ese nombre…·…·?
+--
+¿O tendrá un sentido de hechizo…·…·?
+--
+<8a1e><d8><c0><4d6b>
+@1214b3
+“El señor Sapo es el señor Sapo”·· No pude contestar otra cosa.↓
+Es que no sé cómo explicarlo…·…·. El señor Sapo Verrugoso no es un juego difícil, pero las reglas y eso cambian según quién juegue…·…·
+--
+¿Se habrá enfadado Yukari…·…·?·
+Me mira fijamente, callada.↓
+Y, sin más…·…·
+<8a1e><d70c><5a>“Ya…·…·”·· suspiró. Tampoco hace falta desanimarse tanto…·…·
+--
+“Yuka…·…·”··“Qué tonta yo, pedirte a ti que lo explicaras…·…·”·· ¡Zas!·
+¡¿Hasta ahí?!↓
+
+“Qué remedio.·No sé de qué va el señor Sapo, pero al menos te doy un consejo”··“·…·…·Vale”
+--
+
+@1215c4
+“No conozco ese juego…·…·”·· Porque las ranas de peluche me dan igual, pero una de verdad no la toco.↓
+¿A que si tocas un sapo verrugoso se te pegan las verrugas?·
+Solo de imaginarlo me dan náuseas.
+--
+·…·…·¿Anda? ¿Y entonces por qué antes, al oír «Salón del Sapo Verrugoso», pensé que era bonito…·…·?↓
+
+Igual tengo algo raro…·…·
+--
+<8a1e><d70b><5a>“Ah, ¿no? Me quedo más tranquila.··…·…·Contigo, {N}, tranquila, pero aquí hay dos a los que les gustan más los sapos.·
+¡Yoshio y Tetsuo, escuchad bien!”
+--
+
+@1216af
+<4c060a>Vaya, {N}, que para ti esto es de lo más normal.
+--
+Desde luego, ¿a quién habrás salido, con lo que te gustan las rarezas…·…·?<8a1e>{OPC}A Yukari
+Al tío Tetsuo
+A Yasuaki
+A la tía Masami
+A la tía Kazuko
+A Yoshio
+A ese Kazama
+@121718
+“Seguro que a Yukari”·· contesté, y caí en algo.↓
+Yukari me miraba callada, fijamente,
+¿se habrá enfadado…·…·?↓
+
+·…·…·me entró la duda. Pero Yukari
+--
+<d70b><5a>“Vaya, {N}, que me admirabas”·· dice, sonriendo.↓
+Menos mal. No parece enfadada…·…·↓
+“Eso, lo rarísimo de verdad vino después…·…·”
+--
+<da><4d6b>
+@1217a9
+“Seguro que al tío Tetsuo…·…·”···…·…·iba a decir, y cerré la boca deprisa.↓
+Si digo eso, empieza otra vez el tío Tetsuo con sus rollos apasionados. ¡Eso hay que evitarlo!
+--
+“¿Qué? ¿Querías decir algo?”··“Nada…·…·”·· Yukari estaba deseando seguir contando.↓
+Porque
+“Bueno, atenta, ¿eh?·Lo rarísimo de verdad vino después”·· y se puso a hablar enseguida.
+--
+<da><4d6b>
+@121848
+“Seguro que a Yasuaki”·· contesté, rotunda.↓
+Y entonces↓
+
+<e613><8838><7a>“Oye, oye, {N}.
+¿Tan curioso soy yo? No me pega mucho, jaja”·· dijo Yasuaki con una sonrisa apurada.
+--
+Yo no quería ponerle en un apuro…·…·.{OPC}Insistir: «¡A Yasuaki!»
+Disculparme
+@1218d4
+“Perdón…·…·”·· Mejor pedir perdón.↓
+No lo dije con ninguna intención. Y Yasuaki volvió a sonreír como siempre:↓
+
+“Jaja, {N}.·No te preocupes tanto”
+--
+me perdonó. Qué adulto…·…·.<8a1e><4b0a>·…·…·Y mientras me derretía, Yukari, harta de esperar,↓
+
+“Oye, me da igual a quién hayas salido.·Sigo con la historia.·¿Vale?”·· dice.
+--
+Qué remedio; da pena romper este momento, pero la historia de Yukari también me intriga.↓
+“¿Vale? Atenta, ¿eh?·Lo rarísimo de verdad vino después…·…·”
+--
+<da><4d6b>
+@1219ad
+<4c0900>“¡Digan lo que digan, he salido a Yasuakiii!”·· Lo grité tan fuerte que hasta yo me sorprendí.↓
+No solo Yasuaki y Yukari: todos los demás me miraban con la boca abierta.
+--
+Me dio vergüenza. Pero ya no hay vuelta atrás.↓
+«¡He salido a Yasuaki!·»·
+·…·…·En esto no cedo por nada del mundo.↓
+<8a1e><4c060a>Pero, con la decisión tan grande que había tomado, Yukari
+--
+“Eso da igual.·Bueno, sigo con la historia”·· me suelta.↓
+Mi gran decisión, para nada. Sabiendo o no lo que siento…·…·↓
+“¿Vale? Atenta, ¿eh?·Lo rarísimo de verdad vino después…·…·”
+--
+Y Yukari se puso a hablar, contenta.
+--
+<da><4d6b>
+@121ac6
+<4c060e>“Seguro que a la tía Masami…·…·”···…·…·iba a decir, y cerré la boca deprisa.↓
+Es que la tía Masami había puesto cara de miedo…·…·↓
+<4b0a>“¿Qué pasa? {N}, te has callado de repente”·· Me pregunta Yukari, mirándome a la cara.
+--
+“No.·Nada…·…·”··“¿Sí? Pues sigo.·Lo rarísimo de verdad vino después…·…·”
+--
+<da><4d6b>
+@121b56
+“Seguro que a la tía Kazuko”·· contesté, segura.↓
+La tía Kazuko me ha mimado desde pequeña…·…·. Es casi como una segunda madre.
+--
+<4b07>“Ay, {N}, qué cosas más bonitas dices”·· La tía Kazuko también sonríe.↓
+
+@121bbd
+“Qué alivio.·Como antes hice algo tan peligroso como la sesión de espiritismo, temía que me hubieras cogido manía”·· E-es verdad…·…·
+--
+Por culpa de la tía Kazuko, acabo de pasar un miedo terrible…·…·↓
+Pensándolo, dudo un poco. ¿Y si ahora dice «¡otra sesión de espiritismo!»…·…·?↓
+Mejor cambiar de tema…·…·. ¡Eso, a seguir con la historia de Yukari!
+--
+
+@121c57
+<4b0a>“Yukari, pues sigue, por favor”··“OK.·Sigo.·Lo rarísimo de verdad vino después…·…·”
+--
+<da><4d6b>
+@121c94
+“A Yoshio…·…·…·…·”···…·…·iba a decir, y cerré la boca deprisa.↓
+<4c0900>“Ahora que lo dices, {N} es igualita a Yoshio”··“Sí, sí, se parecen mucho”···…·…·porque todos se pusieron a decir eso…·…·
+--
+¡¡Parecerme a Yoshio, ni hablar, ni muerta!!·
+Además, Yoshio nació después que yo, así que no es «me parezco a Yoshio», sino «¡Yoshio se parece a mí!·».↓
+Siempre copiándolo todo…·…·. Qué pesado.
+--
+Mejor cambiar de tema…·…·. ¡Eso, a seguir con la historia de Yukari!↓
+
+<4c060a>“Yukari, pues sigue, por favor”··“OK, sigo.·Lo rarísimo de verdad vino después…·…·”
+--
+<da><4d6b>
+@121da7
+“Seguro que a ese Kazama”·· contesté tal cual me vino a la cabeza.↓
+Pero…·…·. ¿Por qué se me ocurrió que me parezco a «ese Kazama»?↓
+
+Si no lo conozco…·…·
+--
+Igual es la señal de que va a pasar algo raro…·…·↓
+<4c0900>Todos, sorprendidos de que me saliera el nombre «Kazama», se quedan callados.↓
+Ese silencio da miedo…·…·. ¡Que alguien hable, por favor…·…·!
+--
+¡Eso, a seguir con la historia de Yukari!·
+<4c060a>Miré a Yukari suplicando. Y Yukari↓
+
+“¿Qué te pasa, {N}? No me mires con esos ojitos.·
+¿No estarás colada por mí?”
+--
+·…·…·me dice. Ay, no ha pillado nada.↓
+Habrá que decirlo claro…·…·↓
+“Yukari, sigue con la historia, por favor”
+--
+“¿Eh? Ah…·…·, la historia.·OK.·Sigo.·Lo rarísimo de verdad vino después…·…·”
+--
+<da><4d6b>
+@121f05
+<8837>Qué sincera eres, {N}. Pues sí.↓
+Los Kazama son la familia más longeva del mundo. Solo nace un hijo varón por generación, pero viven muchísimo, una barbaridad.
+--
+Ahora que lo decía, de la familia del novio solo había hombres; ni una mujer.↓
+Por lo visto, la sangre longeva pasa de padre a hijo, fina pero larga.↓
+Eso sí, no se ha hecho público, así que igual nadie lo había oído.
+--
+¿Que por qué no se hace público…·…·? Pues porque dicen que todo el mundo sueña alguna vez con ser inmortal, ¿no?↓
+
+Drácula, que vive eternamente joven chupando sangre…·…·↓
+El elixir, que dicen que da la inmortalidad.
+--
+El hongo de la oruga que buscaban los emperadores chinos.·…·…·Cosas así.↓
+En todas partes y épocas hay leyendas de inmortalidad.↓
+Aunque dicen que casi todo son supersticiones.
+--
+<9f38><be502018><7715><e2>Entre esas supersticiones, hay muchos rumores de que bebiendo la sangre de un inmortal te vuelves inmortal…·…·↓
+Para quien se crea esos rumores, la sangre y el cuerpo de los Kazama serían la medicina soñada.
+--
+Y no solo esa gente: también habrá bastantes que se acerquen por curiosidad o para investigar.↓
+Para evitar desgracias como que los miren raro, les tengan miedo o los persigan sin motivo, tenían que esconderse.
+--
+Solo se relacionan con los demás cuando se casa el hijo…·…·. Poder ir a ese banquete es una suerte enorme.↓
+Aun así, los Kazama no parecían inmortales del todo, pero algún secreto de longevidad tendrán, digo yo.
+--
+Porque estaban todos jovencísimos. Aunque las máscaras tapen la cara, se nota por los gestos y cómo se mueven.
+--
+<9f6b><c0><e2><5a>
+@1221da
+<4c060b>“Ay, {N}…·…·”·· Yukari me mira sonriendo con picardía.↓
+Yasuaki y la tía Kazuko también sonríen con apuro.·…·…·¿He dicho algo raro?
+--
+“{N}, si el joven fuera el ex del novio…·…·.·
+¿Qué querría decir?”···…·…·¡¿Eh?!↓
+
+Ay, he confundido a la novia con el novio. Qué vergüenza…·…·…·…·
+--
+“{N}, no te avergüences.·Tampoco es tan raro”·· ¡¿Ah, no…·…·?!↓
+
+No tenía ni idea…·…·.“Bueno, pero esta vez no es eso…·…·”
+--
+<4c00aa>
+@1222b0
+¿Un desconocido…·…·?·
+{N}…·…·. ¿No tienes una respuesta con más imaginación?↓
+
+Mira, estas situaciones salen mucho en pelis, series y novelas.↓
+Piénsalo otra vez bien.
+--
+El joven que irrumpe en el banquete, ¿qué relación tiene con los novios…·…·?·
+{OPC}Ex de la novia
+Ex del novio
+@122336
+“No estaría mal…·…·”·· Me lo pensé un poquito.↓
+Es que suena divertidísimo. La verdad es que nunca he visto un ovni.↓
+Igual hasta me dejan subir…·…·
+--
+Y encima son ricos, ¿no…·…·?↓
+
+·…·…·Ay, qué cosas, si ya me gusta Yasuaki. ¿Seré una infiel…·…·?↓
+Yukari, como si me leyera la mente, sonríe con malicia. Y…·…·
+--
+“Ya…·…·.·Si tú lo dices, {N}, los llamo”··“¡¿Qué?!”
+--
+“La verdad…·…·.·Yo, no sé, entiendo cómo actúan.↓
+Aquel día…·…·.·Será porque estuve mirando el ovni hasta que se fue.↓
+A veces me llegan sentimientos vagos de gente que no soy yo.↓
+Creo que son de ellos.·Seguro que tenemos la mente sintonizada…·…·”
+--
+“Yukari, ¿eso quiere decir…·…·?”··“¿No lo pillas? Que puedo saber dónde están cuando quiera.·Cierro los ojos así y me concentro, ¿ves?”··<8a1e><d60c> Dicho eso, Yukari cerró los ojos y respiró hondo.↓
+¿Qué va a pasar?
+--
+¿Y qué va a hacer sabiendo dónde están?··
+Todos miran callados a Yukari.↓
+Y de repente…·…·!↓
+
+<d70a><5a>“¡¡Ya vienen!!”·· gritó Yukari. Y al instante…·…·!↓
+
+<691f1f1f2000200001><5b1f1f1f2000201070><7701><7709><9310><9403><9404>Por la puerta de papel entró una luz cegadora.
+--
+¡No puedo abrir los ojos de lo que deslumbra!·
+¡¿Qué es esta luz…·…·?!↓
+
+Envuelta en esta luz, parece que se me van yendo las fuerzas.↓
+<691f1f1f0020200001><5b1f1f1f0020201070><be503020><7715><af00><4d37><8812><7701><7709><7a><6a00000030><5c00000018><5a>Pero esa flojera es de lo más agradable…·…·«MGDISAEIPKAFA…·…·»
+--
+¿Qué?·
+¿Ha dicho algo alguien?·
+¿De dónde sale esta voz…·…·?↓
+
+¿Será esto la mente de los extraterrestres de la que hablaba Yukari…·…·?
+--
+«¿ASDFREMXXK?·»·
+Es verdad, parece que me suena directamente en la cabeza.
+--
+Qué curioso. Cerré los ojos y escuché un rato esa voz misteriosa.↓
+«¿RKHGFDAZZO?·»·
+·…·…·Qué sonido más raro.↓
+«¿IELKFOPPDC?·»·
+·…·…·¿Qué dirá?↓
+
+<9f86><c0><e2>Abrí los ojos y…·…·. Mi cuerpo flotaba en el cielo nocturno, envuelto en luz blanca.
+--
+A mis pies, el monte negro de oscuridad y la casa grande, iluminada a medias por la luna…·…·↓
+Donde estaba yo hace un momento…·…·. Y, al mirar al cielo…·…·?↓
+
+<8a1e><e69b><884c>Encima de mí, un ovni plateado, brillante. Ahí van montones de «señores Kazama».
+--
+Qué ganas de conocerlos…·…·. Qué ganas de subir al ovni…·…·. Ya falta poco…·…·↓
+Poquito…·…·. ¡Ah, se ha abierto la escotilla! Dentro de la escotilla…·…·…·…·
+--
+“¡¡Kyaaaaaa!!”··
+@1227a7
+¡Me recibió en la escotilla un extraterrestre con la cara igualita a un ammonites verde…·…·!↓
+
+¡¿Este es el señor Kazama?!·
+¡No es como me lo contaron!
+--
+Ya pensaba: si llego a saberlo…·…·, cuando entre los ammonites vi una cara conocida.↓
+<d9><b4><4e0a>“¡¿Yukari…·…·?!”···…·…·¿Qué hace Yukari entre los ammonites?↓
+
+Y Yukari me miró y
+--
+<d70b><5a>“Hola, tú eras {N}, ¿no?”···…·…·sonrió con picardía.↓
+“¿Qué te pasa, Yukari?·
+«Tú eras {N}…·…·», qué raro”
+--
+“Jajajá, uy, perdón, perdón.·Ahora soy tu pariente Yukari…·…·”·· Yukari se ríe y se encoge de hombros exagerando.↓
+Y…·…·↓
+“¡Kya!”·· Yukari se metió los dedos en la piel del cuello y se arrancó la piel de la cara a tirones.
+--
+<4b2e>Bajo la piel de la cara de Yukari, la cara de un hombre desconocido…·…·. ¿Este es el señor Kazama…·…·?↓
+
+“Uy, esta cara también es prestada…·…·”·· El hombre también se arrancó la piel de la cara de golpe. Y debajo…·…·
+--
+
+@122932
+había una cabeza igualita a un ammonites verde, como los demás extraterrestres.↓
+“¡CKJIUDKHKJSAF! ¡Bienvenida, mi novia!”·· dijo el falso ammonites, temblándole los tentáculos finos como bigotes.
+--
+Y me agarró fuerte la mano, levantó el otro brazo y gritó:↓
+“¡¡HJOPPTRAS!! ¡¡Rumbo a nuestro planeta!!”·· Esa era la señal.↓
+<691f1f1f2000200001><5b1f1f1f2000201070><7701><7709>La escotilla del ovni se cerró sin ruido y volví a quedar envuelta en luz blanca.
+--
+<7a><5a><d5><b4><9404>La luz blanca cruza el espacio como una estrella fugaz. Es muy romántico y todo, pero…·…·↓
+Yo quería casarme con Yasuaki. ¡Yukari, tontaaa!↓
+
+·…·…·¿Anda?·
+Por cierto, ¿dónde está la Yukari de verdad…·…·?
+--
+Aunque piense, no hay forma de saberlo…·…·…·…·
+--
+
+@122a96
+“Pues eso.·Me presenté para novia”·· ¡¿Qué?!↓
+
+O sea, que le pidió matrimonio al señor Kazama. A uno que se acaba de divorciar.↓
+¿Y no decían que encima era extraterrestre?
+--
+Qué atrevida es Yukari…·…·. Todos parecen bastante sorprendidos.↓
+Miran a Yukari con la boca abierta. ¿Qué hago…·…·? Este silencio no hay quien lo aguante.
+--
+¡Hay que decir algo!·
+Pero ¿qué…·…·?·
+{OPC}¡Enhorabuena, Yukari!
+¡Qué bromista eres!
+@122b51
+“¡Enhorabuena por la boda, Yukari!”·· Lo dije lo más alegre que pude.↓
+Para animar el ambiente…·…·. Y Yukari sonrió y contestó:
+--
+<8a1e><d70b><5a>“Tonta, {N}.·Que te presentes para novia no quiere decir que te cases ya.·Y además, ¿qué dices sin saber qué ha contestado él?”·· Ah, claro…·…·↓
+Se me había olvidado algo tan importante.
+--
+·…·…·Pero si pienso en «¿y si la han rechazado…·…·?», me da corte preguntar.
+--
+
+@122c0a
+Mientras le daba vueltas, Yukari sonrió y levantó la mano izquierda.↓
+<a137b5><be502020><7715><a4><8812><7a>En el anular, ¡¡un anillo deslumbrante…·…·!!↓
+
+“Mira, precioso, ¿eh? Es el anillo de compromiso”·· ¿Qué piedra será…·…·?·
+Qué piedra más grande.
+--
+Y ese brillo misterioso que te embelesa…·…·. Con el mínimo movimiento de Yukari, cambia sutilmente de color.
+--
+<a1060a><c0><e4>“La verdad es que ahora viene la boda.·Ya tienen que venir a por mí…·…·.·Vendréis todos, ¿no?”·· D-de repente así…·…·↓
+Mientras no sabíamos qué hacer…·…·
+--
+“Es que ya los he llamado.·¡Mira, ya vienen!!”·· En ese instante…·…·!·
+<691f1f1f2000200001><5b1f1f1f2000201070><7701><7709><9310>Por la puerta de papel entró una luz cegadora.↓
+¡No puedo abrir los ojos de lo que deslumbra!·
+¡¿Qué es esta luz…·…·?!
+--
+<9403><9404><691f1f1f0020200001><5b1f1f1f0020201070><b000><af00><4f869b><7701><7709><884c><7a><5a><6a00000030><5c00000018>Al abrir la puerta de papel, había un enorme objeto plateado…·…·…·…·. ¿Un ovni…·…·?↓
+
+“Qué pasada, ¿es de verdad?”··“¿Sí? Sí, soy Sanada…·…·.·¿Puedes traer una cámara ya mismo? Sí, es una exclusiva bomba”·· Los raramente contentos son Yoshio y Yasuaki.
+--
+La tía Kazuko y el tío Tetsuo, algo acojonados…·…·↓
+“Y-yo… estas cosas tan lisas, pues…·…·…·…·”···…·…·dice.↓
+La tía Masami no muestra ningún interés ni ganas de ir.
+--
+¿Yo…·…·? Pues mitad curiosidad, mitad miedo.·Yukari, con el corazón a mil de ilusión.↓
+<a1370b><be403020><7715><e4>“¡Venga, todos, vamos! Rumbo al lejano universo.·¡¡Al planeta Sunbararia!!”···…·…·Ya lo organiza todo.
+--
+Seguro que en su cabeza ya suenan las campanas de boda.↓
+
+Por cierto…·…·…·…·. ¿Podremos volver a la Tierra, verdad?
+--
+
+@122f18
+“¡Ay, Yukari, qué bromista eres!”··“Oye, {N},
+¿no te lo crees?”··“¡¿Cómo?! ¿Entonces es verdad?”
+--
+<8a1e>
+@122f4b
+{OPC}Clones
+Androides
+Extraterrestres
+Técnica ninja
+@122f66
+<4c060b>Anda, {N}. Qué cosa más curiosa dices.↓
+Clones…·…·. En la ciencia ficción es un clásico.↓
+Dicen que con un solo pelo se hace una persona igualita…·…·
+--
+Hasta dónde ha llegado hoy la investigación de clonación, quitando a los investigadores, no lo sabe nadie.
+--
+<8a1e>
+@122feb
+<d70a><5a>Tanto investigadores sueltos como organismos públicos son muy reservados.↓
+Pero hace poco, mirando en la biblioteca un libro de recortes de periódicos antiguos, encontré un artículo interesante.↓
+De principios de la era Meiji, sobre un científico…·…·
+--
+Aquí tengo la fotocopia.<da><8803> Mira, el titular:
+«¿Dios o diablo? Nace un hombre artificial»↓
+
+¿Lo ves?·
+Y el nombre del científico que creó ese hombre artificial…·…·↓
+Ay, se ha cortado al fotocopiar. Perdón, perdón.
+--
+Así no se entiende nada. Creía que el nombre te iba a interesar, {N}…·…·↓
+Bueno, da igual.<4f060a> Al final, la pareja se divorció nada más acabar el banquete.↓
+Por lo visto, el motivo principal era que no había manera de distinguir al marido.
+--
+Con lo que les costó encontrar novia. Los Kazama desaparecieron de golpe, dejando un montón de misterios.↓
+Como si no hubieran existido nunca…·…·
+--
+<8a0c><691f1f1f2000200001><5b1f1f1f2000201070><7701><7709><9310>·…·…·…·…·Cuando Yukari contó hasta aquí, de repente entró una luz cegadora por la puerta de papel.
+--
+
+@1231a6
+¡¿Qué es esta luz?!·
+<9403><9404><691f1f1f0020200001><5b1f1f1f0020201070><af00><4d09><7701><7709><7a><5a><6a00000030><5c00000018>La luz se apagó enseguida.↓
+“¿Habrá venido alguien?”·· La tía Kazuko abre la puerta corredera y mira el pasillo.↓
+<8800>Esa luz…·…·. Parece que era de un coche, pero…·…·
+--
+<4c060b>La única que sonríe es Yukari…·…·↓
+“Ah, mira.·La puerta de la entrada.·Ha venido alguien”·· Es verdad, ha venido alguien. Pero ¿quién…·…·?
+--
+
+@123271
+<4c060c>¿Androides…·…·?·
+Mmm, casi. Yo creo que son clones.↓
+Eso de que con un solo pelo se hace una persona igualita. En ciencia ficción es un clásico.
+--
+Eso sí, hasta dónde ha llegado esa investigación lo sabrá poca gente.
+--
+<8a1e>
+@1232ef
+<4c0900>“¡Yukari! ¡Eso es una técnica ninja de clones! ¡¡Seguro!!”··<8a0c> Grité sin querer.↓
+Que aparezca un montón de gente con la misma cara solo puede ser la técnica de clones de los ninjas.↓
+Uno se hace dos, dos se hacen tres, tres se hacen…·…·, eso.
+--
+<8838>Seguro que los Kazama descienden de ninjas, viven escondidos en el monte y guardan un tesoro ancestral.↓
+Y solo los jóvenes en edad de casarse bajan del monte a buscar esposa.↓
+·…·…·…·…·Ay, qué bonito. Lo que más quería era casarme con Yasuaki, y luego, ser ninja.
+--
+¿Y luego…·…·, qué era?↓
+
+“Jaja, es verdad, a {N} le encantan los ninjas”↓
+“¡Qué paleta! Pareces una cría, {N}”·· ¡Grr, mira lo que dice Yoshio!·
+Se burla de los ninjas…·…·
+--
+¡¡A los tipos así hay que darles un buen escarmiento!!↓
+
+Y entonces…·…·
+<8a1e><9f38><be503020><7715><a2><880c><7a>«Jajajajajá…·…·»·
+me resonó en la cabeza una risa de lo más chulesca.↓
+·…·…·¡¿Quién?!·
+¿Quién es…·…·?
+--
+«Ah, ah, todavía no puedo revelar quién soy.·A ver…·…·, digamos que un chico guapo que pasaba por aquí»↓
+
+·…·…·…·…·…·…·¿Cómo?·
+¿Una broma de alguien?↓
+
+No se ve nada raro…·…·
+--
+«Eh, eh, ¿qué estás pensando? Que me he tomado la molestia de conectar contigo al notar tu admiración pura por los ninjas…·…·»↓
+
+¿Eh?·
+·…·…·¿O sea que es un ninja de verdad?·
+«Jajajajajá…·…·.·Exacto, señorita»·
+¡Kyaaaa!
+--
+¡Qué hago! ¡Uno de verdad, qué ilusiónnn!!·
+¿Esto también será telepatía, una especie de técnica ninja…·…·?↓
+
+«Me alegra que te alegres tanto.·Y, como dices, ese Yoshio es un caso.·¡Burlarse de los ninjas, imperdonable!·»
+--
+Eso, eso.«¡El ninja es el héroe de las pelis de época! ¡Un ídolo de todas las generaciones, de los abuelos frente a la tele a los nietos!↓
+¡Algún día encontraré el tesoro de mis antepasados y me haré una casa ninja en lo mejor del centro, con calefacción, aire, baño y armarios empotradoooos!!·»
+--
+Eso, es…·…·…·…·. ¿Eso…·…· es?·
+Bueno, da igual…·…·↓
+Parece que no hay que pensarlo mucho.«Eso, eso, no hay que pensarlo mucho.·¡Venga, ahora te voy a enseñar una gran técnica ninja! ¡Así hasta ese chaval acabará loco por los ninjas!·»
+--
+¡Qué pasada!·
+¡Ver una técnica ninja de verdad…·…·!↓
+
+¡Venga, enséñemela ya!·
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¿?
+--
+«·…·…·Mmm, hoy no es buen día.·Otro día»·
+·…·…·¡¿Cómo?! N-no puede ser.↓
+«Hasta ese día, tres veces al día, mirando al oeste, di: «El señor Kazama es tan guapo que me derrito».·En voz alta, ¿eh?·¿Vale?»
+--
+¿Cómo? ¿Por qué tengo que hacer eso?·
+«Jejeje…·…·.·Hazlo, aunque te parezca un timo. Ya verás qué cosa más increíble pasa»↓
+
+{OPC}Decirlo
+Ni loca lo digo
+@123783
+·…·…·¿Sí?·
+Pues un poquito…·…·, bajito, que me da vergüenza.↓
+“·…·…·El señor Kazama es tan guapo que me derrito…·…·…·…·”·· Ya está, lo he dicho bien.
+--
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¿?↓
+
+¿Qué pasa? ¡¿No pasa nada?!·
+«Ay, qué bien las niñas obedientes.·Hacía siglos que no veía una tan inocente»
+--
+¡Eh, espera!·
+¡¿Eso qué quiere decir?!·
+«Jejejejejé…·…·…·…·»↓
+
+·…·…·La voz rara se cortó de golpe, dejando solo la risa chulesca.↓
+¡Qué cara! ¡Me estaba tomando el pelo!
+--
+<8a1e><a1060a><c0><e4>“¡{N}, {N}! ·…·…·¿Estás bien? Estabas murmurando sola”↓
+“¿Eh? Estoy bien.·No te preocupes”·· Qué oído tiene Yukari…·…·…·…·↓
+Pero esa voz…·…·. Dijo llamarse Kazama, pero ¿será un ninja de verdad?
+--
+Me da que es un chanchullo…·…·↓
+“Bueno, si tú lo dices, {N}.·En fin, aquí acaba mi historia.·La siguiente…·…·”·· En ese momento…·…·…·…·!↓
+
+<691f1f1f2000200001><5b1f1f1f2000201070><7701><7709>De repente entró una luz cegadora por la puerta de papel.
+--
+<7a>
+@12391c
+¡Ni loca!·
+¡¡No pienso decir eso!!·
+El único que me parece guapo y me derrite es Yasuaki.↓
+«¿Sí? Pues vale «Yasuaki es tan guapo que me derrito».·¡Venga, grítalo fuerte!·»↓
+
+·…·…·¡¿Qué?!·
+Qué vergüenza.
+--
+·…·…·…·…·…·…·Pero ¿y si lo pruebo?·
+«¡Eso! ¡Venga, fuerte!·¡¡A la de tres!!·»
+--
+“¡¡Yasuaki es tan guapo que me derritooooo!!”··…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·Uf, uf.↓
+¿A-así estaba bien?
+--
+«OK, muy bien.·No está nada mal.·Con esto, seguro que pasa algo, ya ve-rás»↓
+
+·…·…·¿Qué va a pasar?·
+·…·…·Qué emoción. Y entonces…·…·!
+--
+<8a1e><a1060a><c0><e4>“¡{N}! ¡¿En qué piensas
+mientras hablo?!”·· Yukari me fulmina con una cara terrible.↓
+Los demás también parecen cortados…·…·. Solo Yasuaki sonríe con apuro…·…·…·…·
+--
+“¡Paso de todo! ¡¡Me voy a mi cuarto a dormir!!”··<d9><8827> Dicho eso, Yukari cerró de golpe la puerta corredera y se fue.↓
+·…·…·¿Ha sido culpa mía?·
+<880c>«¿Ves? ¿A que te lo dije? ¡Ha pasado algo! Jejejejejé…·…·»
+--
+La risa burlona me resonó en la cabeza sin parar, sin parar…·…·
+--
+

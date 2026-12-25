@@ -1,0 +1,1528 @@
+@123d32
+Por fin me toca, ¿verdad? {N}, ¿qué piensas de nosotras, las enfermeras?↓
+¿Ángeles con bata blanca, como suele decirse?·
+¿O seres misteriosos que acompañan la vida y la muerte?↓
+
+<d710>Jujuju…·…· pensarás que digo cosas poco científicas.
+--
+¿Te suena a broma?{OPC}Sí
+No
+@123da3
+¿Ah, sí? ¿De verdad?·
+·…·…·Jujuju, bueno, dejémoslo.↓
+<d60e>Por cierto, ¿te he hablado alguna vez del hospital donde trabajo?↓
+Es un hospital general junto a la carretera nacional, el más grande de la zona.
+--
+Oyendo eso, te imaginarás algo modernísimo, todo tecnología punta.↓
+Pues no es para tanto. Al final, por mucho que avancen la ciencia y la medicina, las personas no cambiamos tanto, ¿verdad?
+--
+En nuestro hospital todavía se cuentan cosas como los siete misterios.↓
+Por ejemplo, «el fantasma de solo piernas que anda de noche», o que hay «un duende de la casa con forma de hombre con bata».↓
+Uno de ellos es «la cama que llama a la muerte».
+--
+O sea, que el paciente al que le toca esa cama muere sin remedio…·…·↓
+Bueno, una historia de lo más típica.<d710> Ay, {N}, qué cara pones.↓
+¿No te habrás burlado de lo que he dicho?·
+{OPC}Me he burlado
+No me he burlado
+@123ef3
+¿Seguro? Me ha parecido que te reías, {N}.{OPC}No me he reído
+Un poquito…
+@123f16
+<d60e>Lo sabía. No está bien reírse.
+--
+
+@123f29
+<5a>Los rumores que corren de boca en boca tienen su motivo para correr. Antes también hubo una enfermera que se burlaba así de los rumores.↓
+<8a1e><da>Se llamaba Nonomura: cara seria y gafas. Tenía la manía de subirse las gafas con el dedo, dicen.↓
+Su muletilla era «eso no es científico».
+--
+Un día que ella tenía turno de noche, pasó algo.<dd04><e518><5a><8806> Justo delante del hospital hubo un choque en cadena.↓
+Hubo muchos heridos y los trajeron a nuestro hospital. Pero surgió un problema.
+--
+El nuestro es un hospital grande: tiene cientos de camas y puede con casi todo.↓
+Pero justo esa noche estaban casi todas las camas ocupadas.↓
+Para ingresar a todos los heridos, no había más remedio que usar «la cama que llama a la muerte».
+--
+Pero, por suerte o por desgracia, Nonomura era de lo más racional.↓
+“No podemos dejar a un paciente sin atender por una superstición tan poco científica.·¡Una cama que llama a la muerte, qué tontería!”·· Y llevaron a un herido a esa cama.↓
+<d8>Aquella noche fue una locura, dicen.
+--
+Quirófanos y consultas a pleno rendimiento. Cuando por fin se calmó la cosa, ya casi amanecía.↓
+Pero nuestro trabajo no termina nunca.<4d20> Hay que hacer la ronda para ver cómo están los pacientes.
+--
+No, eso no cuesta nada. Si no estás dispuesta a entregarte a los pacientes y a la medicina, no sirves para enfermera.↓
+Así que eso no importa. La enfermera de la ronda notó algo raro al rato.
+--
+Uno de los pacientes que trajeron estaba frío. Había muerto en silencio, sin que nadie se diera cuenta, como dormido.↓
+Era un herido leve; impensable que empeorara de golpe. Y al ir a llamar a una compañera, la enfermera se dio cuenta.
+--
+De que el muerto estaba en «la cama que llama a la muerte».↓
+<8a1e><d8>·…·…·Oficialmente no hubo revuelo. La familia creyó que murió por el accidente.↓
+Pero Nonomura no lo dejó ahí.
+--
+Nadie decía nada, pero las miradas de sus compañeras la acusaban. Como diciendo que, si no hubiera usado esa cama, el paciente no habría muerto…·…·↓
+Tan orgullosa como era, no lo soportó.
+--
+<e520><880e>“¡El paciente no murió por esa cama!”·· Por mucho que insistía, solo recibía miradas frías.↓
+Al final decidió pasar una noche en esa cama.↓
+Todas intentaron impedírselo, pero la terca de Nonomura no hizo caso.
+--
+“Voy a demostrar que no pasa nada”·· Dijo eso, entró en la habitación…·…· y ya no volvió a salir.↓
+Porque murió. Y la causa de su muerte fue algo extraña. ¿Que cómo?
+--
+<d8>Jujuju…·…· Pues te pongo una pregunta, {N}. ¿De qué crees que murió Nonomura, de estas tres?·
+{OPC}Ahogada
+Quemada
+Consumida
+@124354
+Así es.
+--
+
+@12435b
+<4d20>Consumirse y morir en una sola noche…·…·. Se mire como se mire, es rarísimo, ¿verdad?↓
+Todas creyeron que era la maldición de la cama. Desde entonces, no se volvió a usar.
+--
+Pero, por lo visto, no se atrevían a tirarla…·…· y la verdad es que sigue allí.↓
+Las enfermeras nos pasamos el aviso de esa cama de generación en generación.↓
+Aunque alguien no se lo crea, nadie quiere acabar como Nonomura.
+--
+<8a08>
+@1243fa
+<da>«La cama que llama a la muerte» iba a quedarse así para siempre.↓
+Sí, de no ser por aquel suceso…·…·. Fue una noche.↓
+<518b><a3><8803>Tengo una compañera, Sahara. Ella estaba de turno de noche.
+--
+Y desde fuera se oyó un choque tremendo. Al momento supo que era un accidente gordo, dicen.↓
+En la carretera nacional, justo delante, chocaron varios coches en cadena. Hubo muchos heridos graves.↓
+Sahara y las demás prepararon deprisa las habitaciones para los pacientes que iban a llegar.
+--
+Luego se repartieron el trabajo y asignaron habitaciones, empezando por los más graves.↓
+<d9><4d66>Al rato, en la sala de espera solo quedaban unos pocos. Pero entonces descubrieron algo muy serio.↓
+Quedaban cinco pacientes.
+--
+Y solo había cuatro camas libres. El que sobraba tendría que dormir en esa cama, ahora aislada en una habitación individual.↓
+La enfermera jefe se quedó plantada, sin saber qué hacer.
+--
+<4ee0>“¡¡Esto es una tomadura de pelo!! ¡¿Dejarme a mí para el final?! ¡Hay que tener valor!”·· De repente, uno se levantó.↓
+Un hombre corpulento, con bigote y mala mirada, llamado Tobe.
+--
+Era una herida leve; en una urgencia es normal que lo dejen para después, ¿verdad?↓
+Pero, sin calmarse, sacó un cigarro y se puso a fumar.↓
+Sahara le habló deprisa.
+--
+“En la sala de espera no se puede fumar”···…·…·Y él, molesto, tiró el cigarro al suelo y lo aplastó con la suela.↓
+¡Qué hombre más maleducado!·
+<4bd4>A su lado, una chica de pelo teñido de castaño, de unos dieciséis años, plantó los pies con zapatos en el sofá.
+--
+“Lo que sea, pero rapidito, ¿eh?·Que me muero de sueño.·Tú también, ¿no?”·· Le habló al chico de al lado, que sonreía apocado.↓
+<4bc4>Nervioso, pero mirando a Sahara y las demás desde abajo de una forma extrañamente pegajosa.
+--
+“J-jeje, yo no.·Con tener una enfermera de verdad al lado, me vale… jeje”↓
+“¡Puaj! ¡Este es un friki, en serio!·Qué asco”·· La chica puso una cara exagerada y tiró la lata vacía que tenía.
+--
+<4bd3>“¡Esto es una irresponsabilidad! ¡Pienso pedirle a un diputado amigo mío que denuncie este hospital!”·· Más allá, una señora de unos cuarenta chillaba con las venas marcadas en las sienes.
+--
+“¡Dejar a una herida tan delicada como yo en la sala de espera a estas horas!
+¡Como se lo diga a mi primo, que trabaja en el Ministerio de Sanidad, os vais a enterar!”··<4bc5> Y el último que quedaba murmuraba solo, mirando a la pared.
+--
+Al acercarse y escuchar, parecía repetir lo mismo.↓
+“Total… total, yo… total, yo qué más da…·…·…·…·”·· Un tono pegajoso que deprimía hasta al que lo oía.
+--
+De entre ellos había que meter a uno en esa cama.↓
+La enfermera jefe se volvió hacia Sahara.↓
+“Sahara, quiero tu opinión…·…·”··<4c008b> Hombre, a Sahara también la ponía en un apuro.
+--
+Porque eran todos muy peculiares. La de pelo castaño, una estudiante de instituto respondona: Oda.↓
+El chico algo siniestro que miraba a Sahara y las demás sonriendo: Ishii.↓
+El que murmuraba a la pared: Sato.
+--
+La señora histérica de las venas en las sienes se llamaba Himekawa.↓
+Y el bruto maleducado, Tobe. A uno de ellos había que llevarlo a «la cama que llama a la muerte»…·…·…·…·. Sahara se lo pensó mucho.
+--
+<8a1e><d9>¿A quién elegirías tú, {N}?
+--
+{OPC}Oda, la respondona
+Ishii, el raro
+Sato, el de la pared
+Himekawa, la histérica
+Tobe, el bruto
+@1249c7
+Tobe, ¿verdad?·…·…·…·…·…·…·…·…· Jujuju. Claro, ¿verdad?↓
+Sahara llegó a la misma conclusión.
+--
+
+@1249ed
+<518b><5066><a4><883e>“¿Y si le damos a Tobe esa habitación individual?”·· Al oír a Sahara, la enfermera jefe contuvo el aliento.↓
+“P-pero…·…·”··<4be0> “¡Una individual, perfecto! ¿O es que no me la merezco?”·· El vozarrón de Tobe cortó lo que iba a decir la jefa.
+--
+“Yo me quedo esa individual.·¡Que mañana madrugo y tengo que dormir ya!”·· Y las miraba con los ojos desorbitados, para asustarlas.↓
+<4b8b>“Jefa, acompañemos a Tobe”·· Dijo Sahara tranquila.
+--
+“·…·…·Sí.·Por favor”·· Esta vez la jefa no se opuso.↓
+<4c2000>Así que Sahara acompañó a Tobe a la habitación individual de esa cama.
+--
+<4ee0>“Vaya habitación más cutre.·Bueno, qué remedio.·¡Juajajá!”·· Tobe cerró de un portazo en la cara de Sahara, riéndose.↓
+<8a08><da>Claro, sin dar las gracias. Qué hombre más grosero.
+--
+Lo que le pase a alguien así da igual. ¿Verdad que sí?·
+{OPC}Sí
+No
+@124b88
+Ay, {N}. Si antes has dicho que tú meterías a Tobe
+en «la cama que llama a la muerte».
+--
+
+@124bad
+En el fondo piensas que un hombre así ya se puede morir. Aunque mientas, se nota…·…· jujuju.↓
+Por mucho que lo escondas, lo que sientes de verdad se te ve en los ojos.
+--
+
+@124beb
+<5068><518b><a4><880e>El caso es que Sahara volvió al control de enfermería. A los otros cuatro también los llevaron a sus camas, y al cabo de una hora o así…↓
+sonó el timbre de la habitación de Tobe. Sahara fue corriendo.
+--
+<4c20e0>Tobe estaba incorporado en la cama, pálido.↓
+“¿Le pasa algo?”·· Y resulta que Tobe estaba temblando.
+--
+“E-eh… no, nada.·Me duele un poco la herida.·¿Me das un calmante?”·· Intentaba decirlo como si nada, pero no podía ocultar el temblor de la voz.↓
+Pero mientras el propio Tobe no diga nada, los demás no pueden hacer nada.
+--
+<4c6800>Así que le dio un calmante y volvió al control.↓
+Pensando que, con lo vivo que estaba, esta vez la maldición de la cama no funcionaría…·…·↓
+Y en poco más de una hora volvió a sonar el timbre. Otra vez la habitación de Tobe.
+--
+<4c20e0>Tobe, al ver llegar a Sahara, le gritó como para morderla.↓
+“¡¿Qué me has dado
+a mí?!”··“¿Cómo que qué? Un analgésico. ¿No le ha hecho efecto?”
+--
+“N-no… efecto sí me ha hecho, pero…·…·”·· Al preguntarle, Tobe cambió de actitud de golpe.↓
+“·…·…·Oye, ¿en este hospital no pasa algo chungo,
+o qué?”·· Sahara se quedó desconcertada.
+--
+Pero Tobe, blanco como el papel, siguió:↓
+“¡Antes había una enfermera de pie en el rincón! ¡La miré y se desvaneció!”··<4b8b>·…·…·La verdad, Sahara casi se echa a reír.
+--
+Porque tanto escándalo por una enfermera que desaparece.↓
+Tobe estaría medio dormido y lo soñó.
+--
+“Hoy está un poco cansado.·Esa enfermera ya no va a salir.·Duerma tranquilo”·· Al decirle eso Sahara, Tobe se tumbó en la cama, más tranquilo.↓
+<da>Pero al rato volvió a sonar el timbre.
+--
+Al ir, la esperaba un Tobe más alterado que antes.↓
+<4f20e0>“¡Ha vuelto a salir la enfermera! ¡¡Y más cerca!!”·· La agarró del brazo y la zarandeó.
+--
+Al rato de dormirse, Tobe notó una presencia y se despertó.↓
+Y en el rincón había, igual que antes, una enfermera de pie.↓
+Y más cerca de la cama que antes…·…·
+--
+Tobe tenía la cara pálida, casi blanca, empapada de sudor.↓
+Tenía miedo de verdad. Así que no hubo más remedio que darle un sedante.↓
+<8a08><4c6800>Gracias a eso, enseguida Tobe se quedó dormido.
+--
+En el control volvió a sonar el timbre unos cuarenta minutos después.↓
+<8834>¿Con el sedante, no tenía Tobe que dormir al menos hasta la mañana?↓
+
+Sahara y una compañera fueron corriendo, por enésima vez esa noche, a la habitación de Tobe.
+--
+<4a20>“¡¿Señor Tobe?!”·· Estaba tirado en el suelo.↓
+La cara, ya de color terroso. Con el cuerpo dormido por el sedante, habría intentado huir como fuera.↓
+Pero, por mucho que miraron, en la habitación no había nadie.
+--
+Se mirara como se mirara, el problema solo podía estar en el propio Tobe.↓
+Hasta pensó que al día siguiente convendría mandarlo al psicólogo.↓
+Sahara y la otra tardaron casi media hora en volver a dormirlo.
+--
+Como aún le quedaba sedante, consiguieron que se durmiera.<8a1e><d8> ¿Te parece que Sahara es fría?·
+{OPC}Sí
+No
+@1250e1
+Vaya, qué buena eres, {N}. Entonces te preocupará qué fue de Tobe.↓
+Mejor que la historia de Sahara, cuente la de Tobe.
+--
+<8811>
+@125112
+Tobe estuvo un rato adormilado. Pero algo le inquietaba y no podía dormirse.↓
+Le picaba la nuca, como si el aire de pronto pesara más. No será…·…·
+--
+Tobe abrió a la fuerza los párpados pesados y miró al rincón.↓
+<e8><b009><518c><5020><a4><8800><7a>Un uniforme blanco de enfermera flotando en la oscuridad…·…·…·…·. Estaba tan oscuro que no se le veían ni ojos ni nariz, pero sí una boca roja, rajada hasta las orejas.
+--
+De la garganta paralizada de Tobe salió un grito desgarrador.↓
+La enfermera, riéndose con su boca rajada, intentaba acercarse.↓
+Sin que se le moviera la falda, venía hacia él como deslizándose. ¿La falda…·…·?
+--
+Tobe contuvo el aliento: bajo la falda no había más que oscuridad negra.↓
+La mitad de abajo de la enfermera se iba fundiendo poco a poco con el aire.↓
+<8a08><da><e9><5a><8819>“¡Aaaaaah!”··<92><8800> Gritando de terror, Tobe perdió el conocimiento.
+--
+“·…·…·¡Señor! ¡Señor Tobe!”··<8a1e><d330><5020><518b><af13><b009><7300003003><7801><e4><7300003000><5a><d5> Al volver en sí, Sahara le miraba a la cara.↓
+“¿Está bien? Ha dado un grito tremendo”··“A…·…·”··<8806> Las palabras con que Tobe iba a pedir ayuda se le congelaron. No le movía la lengua.
+--
+No le salía la voz. ¿Sería por el sedante, o le habría hecho algo aquella enfermera?↓
+A Tobe, que solo podía temblar los labios, Sahara le sonrió.
+--
+“No se preocupe.·El susto del accidente ha sido mayor de lo esperado.·Si duerme tranquilo, mañana estará como nuevo”·· No, no es eso.↓
+¡Me da miedo esta habitación, sacadme de aquí!·
+Tobe intentó como fuera gritar.
+--
+Aunque fuera con un gesto…·…·, pero no le movía ni la punta de los dedos.↓
+Así volverían a dejarlo solo. Solo de pensarlo, a Tobe se le llenaron de lágrimas los ojillos.
+--
+“Llore si quiere.·Cuando uno está herido o enfermo, todo el mundo se siente desamparado”·· Sahara sonreía con dulzura, como una virgen.↓
+Veía que a Tobe le pasaba algo, pero no sabía qué.
+--
+“Me quedaría con usted, pero hoy, como sabe, hay muchos heridos.·Si pasa algo, mal; tengo que volver”·· Dijo Sahara, como disculpándose.↓
+Tobe tenía miedo de quedarse solo.
+--
+Pero sin voz, ¿cómo iba a decírselo?↓
+<8a1e><d9>Sahara se fue. Tobe, solo, sin poder gritar ni huir, quedó abandonado en la oscuridad.
+--
+<b009><e8><518c><a3><8804><5a><7a>Y, como si esperara eso, junto a la cama apareció, borrosa, la enfermera.↓
+Claramente más cerca que antes. Unos pocos pasos más y ya llegaría a tocarlo.
+--
+Tan cerca, tendría que verle la cara, pero seguía sin verse nada aparte de la boca roja, todo negro, como pintado.↓
+Tobe la miraba pasmado. El pulso le golpeaba fuerte en los oídos.
+--
+Despacio, la enfermera de la boca roja se acercaba. Dos pasos, tres…·…·…·…·↓
+<a138e0><e9><be502020><7715><e4>Y luego, tan cerca que ya casi lo tocaba…·…·↓
+“N-no te acerques…·…·”·· Con todas sus fuerzas, Tobe agitó su brazo grueso.↓
+Con el golpe, la enfermera salió despedida.
+--
+<da><c0>Y entonces el cuello le bamboleó y la cabeza se le cayó.↓
+De la cabeza, que cayó al suelo con un ruido asqueroso, salieron unas cosas largas y finas como ramitas.↓
+<be603020><7715><4f34fa>Le salían unas cinco a cada lado de la cabeza y la sostenían bien.
+--
+Parecía una araña enorme. La araña-cabeza trepó rapidísimo a la cama.↓
+<a13600><c0><be503030><7715><e2>De cerca, en esa cara, además de la boca roja, ¡había cinco ojos en fila, como agujeros sin fondo!
+--
+Esos ojos se asomaron a los ojos de Tobe, desorbitados de terror.↓
+“¡¡…·…·…·…·!!”·· En la boca, abierta para gritar, le metió rapidísimo una de sus patas como ramitas.↓
+El grito de Tobe se quedó ahogado.
+--
+El pelo que colgaba alrededor de la boca roja, rajada y sonriente, se agitó.↓
+El pelo, como un ser vivo con voluntad propia, se retorció en el aire y se acercó a Tobe.↓
+Y se le clavó en la piel de la cara, hundiéndose.
+--
+En un momento, la cara de Tobe quedó cubierta por el pelo de la araña-cabeza y ya no se veía.↓
+<8a1e><9f20><c0><d330><e2><d318>·…·…·…·…·Al día siguiente encontraron a Tobe, irreconocible. No, al principio ni sabían que era él.↓
+Lo confirmaron por las huellas dactilares.
+--
+Porque…·…· la cara de Tobe, piel y músculo, estaba más de la mitad deshecha.↓
+La autopsia descubrió algo aún más inexplicable. El cráneo de Tobe estaba vacío.↓
+El cerebro…·…· los sesos, habían desaparecido.
+--
+Ni los médicos supieron qué rara enfermedad era. Y tampoco el misterio de los muchísimos agujeritos en el músculo que quedaba.↓
+·…·…·Y así, otra vez, se confirmó la fama de «la cama que llama a la muerte».<e7060e><880e> Pero…·…· qué curioso, ¿verdad?
+--
+Si fuera la maldición de la cama, todos morirían de lo mismo. ¿Por qué cada uno muere de una forma distinta?↓
+
+Igual cada vez es obra de algo distinto. O…·…· no, no lo sé.↓
+Seguro que nadie lo sabe…·…·
+--
+La tía Masami dijo eso y se calló. No pude aguantarme y le pregunté.↓
+“Espera, tía Masami.·¿Cómo sabes tú todo eso? Si Tobe está muerto…·…·”··<d710> La tía sonrió.
+--
+“Pues porque…·…· yo puedo hablar con los muertos.·Esta historia me la contó el propio Tobe, ya muerto”···…·…·…·…·¿Qué?↓
+
+¿Qué querrá decir? ¿Es una broma?·
+Pero la cara de la tía no parece de estar mintiendo.
+--
+Igual dice la verdad. ¿La tía Masami puede oír de verdad a los muertos?·
+{OPC}Me lo creo
+No me lo creo
+@1259d9
+<5a>No me lo creo. Seguro que la tía nos quiere tomar el pelo.↓
+Con lo seria que parece, qué divertida es en el fondo. Iba a decírselo riendo.↓
+<8a08><a13600><be502020><7715><e2>Y entonces la tía Masami, callada, se soltó el pelo recogido.
+--
+El pelo negro se le extiende suave por los hombros. Entre él, por un instante, vi…·…·…·…· ¿eso es una ramita?↓
+
+No, más que una ramita, algo más nudoso, con pelitos finos.
+--
+
+@125a7c
+<8804>Pero entre el pelo no puede verse algo así. Eso sería como lo de la historia de…·…·↓
+Como leyéndome el pensamiento, la sonrisa de la tía se hizo más grande.
+--
+<4e10>“Ay, {N}.·¿Has visto algo?”·· En sus ojos, siempre tranquilos, brilló una luz pringosa como aceite.↓
+Y con un viento que se levantó de repente, el pelo de la tía Masami salió volando hacia arriba.↓
+Parecía un ser misterioso, bello y terrible a la vez…·…·
+--
+
+@125b1e
+·…·…·Igual sí. He oído que hay gente con ese don…·…·↓
+¿La tía Masami será médium?
+--
+
+@125b4e
+“Jujuju…·…· {N}, me crees, ¿verdad?·Entonces harás caso de mi consejo, ¿verdad?”↓
+“¿Consejo…·…·?”··“Sí, un consejo muy importante.·¿Me prometes que lo cumplirás?”·· La tía me mira fijamente a los ojos.
+--
+¿Tengo que contestar aquí y ahora…·…·?·
+{OPC}Lo prometo
+No puedo prometerlo
+@125bd8
+“Vale, tía.·Lo prometo”·· La tía Masami sonrió satisfecha.↓
+“Sabia elección.·Entonces, disuelve esta reunión ahora mismo.·Si seguimos en este cuarto, pasará algo malo”
+--
+“¡¿Qué?!”··<8a08><d60e><5a> Ante algo tan inesperado, todos exclamaron.↓
+“Lo has prometido, ¿verdad?·Se está juntando algo malo…·…·.·Yo lo noto”
+--
+
+@125c6d
+La cara de la tía está seriísima. ¿No será verdad…·…·?↓
+
+Quiero preguntar, pero no me sale la voz. Tengo la cabeza como embotada.↓
+<da><8811>De repente me pareció que bajaba la temperatura del cuarto. ¿Era tan oscuro este cuarto?
+--
+<be503018><7715><4d37>Y esa especie de neblina blanca que flota en el cuarto…·…·↓
+“{N},
+¿qué te pasa?”··“No te quedes empanada, {N}”·· Todos me miran preocupados. Tengo que decir algo.
+--
+“Nada…·…· no es nada.·Me voy a dormir…·…·”··“¿{N}?”·· Una voz extrañada.↓
+¿De quién era esta voz…·…·?·
+Como acalorada y aturdida, salí tambaleándome del cuarto.
+--
+<8a08><8825><9f1f><c0><e2>Al fondo del largo pasillo, en el cuarto que me dieron, ya estaba puesto el futón.↓
+Me meto y me tapo hasta la cabeza. Tengo escalofríos.↓
+Temblando, me dormí sin darme cuenta.<d330><d8><d5>·…·…·…·…·…·…·…·…·…·…· Noté una presencia y me desperté.
+--
+<be402018><7715><5038><a2><884c>Al abrir los ojos, tenía delante caras blancas flotando. ¿Unas diez en total?↓
+
+La del centro me parecía de alguien que conozco. Pero ¿de quién?↓
+“Jujuju…·…· te esperaba, {N}”·· La cara blanca abrió la boca.
+--
+“Qué apetitosa.·Pasada la hora del buey, nuestro poder se debilita; estaba preocupada.·Menos mal, a tiempo”·· Esta voz también me suena.↓
+Parece contenta…·…·. Hasta yo me alegro al oírla y se me escapa una sonrisa.
+--
+“Sí, no te preocupes.·No te va a doler nada…·…·”·· Y la boca de la cara se rajó de golpe hasta las orejas.↓
+Me mordió el cuello.·…·…·Creía que dolería, pero no tanto.↓
+Solo algo caliente me mojaba del cuello a los hombros, el pecho y la barbilla.
+--
+Con la consciencia yéndose, me di cuenta de que la cara blanca era la tía Masami.↓
+¿Por qué ella?·
+¿La tía no era humana, o…·…·?↓
+Antes de dar con la respuesta, me hundí en la oscuridad.
+--
+
+@125f2b
+“No puedo prometer eso.·Si ni sé qué me vas a pedir…·…·”↓
+<8a08><d60e><5a>“No, tienes que prometerlo.·Es importante”·· Cortándome, la tía alzó la voz.
+--
+“Aquí se está juntando algo malo.·Si no nos separamos ahora, pasará algo terrible”
+--
+
+@125fac
+Así es.
+--
+
+@125fb2
+Sahara tenía trabajo; qué remedio. En cuanto volvió al control, tocó la ronda.↓
+Así que salieron a recorrer el hospital.<dd04><5022><518b><5a><a4><882c> Por el pasillo nocturno, largo y recto.
+--
+Fuera había muchas nubes y la luz de la luna entraba a ratos.↓
+No eran noches raras, pero Sahara, quién sabe por qué, tenía un mal presentimiento.↓
+Y entonces.↓
+<8a08><8819>“¡¡Uaaaaaaah!!”··<92> Un grito resonó por el hospital.
+--
+“¡Es por la habitación de Tobe!”··<a12000><a2><880e> Al llegar corriendo, Tobe estaba acurrucado en la cama.↓
+“Está ahí… está ahí.·La enfermera… la enfermera…·…·”·· Lo repetía encogido.
+--
+“Tranquilo.·Cálmese, señor Tobe”·· Dicho eso, Sahara le tocó el hombro.↓
+Tobe le apartó la mano y señaló la cortina de la ventana.
+--
+“¡Está ahí! ¡¿No la ves o qué?!”··<d8> Pero la cortina blanca de la habitación colgaba quieta, sin más.↓
+Seguramente Tobe solo tenía los nervios a flor de piel.
+--
+Para tranquilizarlo, Sahara fue hasta la ventana.↓
+“Voy a abrir la cortina.·No puede haber nadie”·· Lo dijo en tono calmante y cogió la cortina.↓
+En ese instante, un escalofrío le recorrió el cuerpo.
+--
+<8a1e><5038><be502020><7715><e2>¡¿Me está mirando alguien?!·
+·…·…·Sabiendo que eso no puede ser.↓
+<8811>Aquí, seguro, hay alguien más que nosotras…·…·…·…·. Pero en la habitación no hay dónde esconderse.↓
+¿Y fuera de la ventana…? La habitación está en el segundo piso; todavía menos.
+--
+Sahara sudaba frío por todo el cuerpo. ¿Alguien intentaba entrar?↓
+
+No, en el exterior del edificio no hay nada a lo que agarrarse.↓
+Trepar es imposible.
+--
+·…·…·¿Y si no fuera humano?·
+Es más, ¿y si no fuera algo vivo? ¿No podría subir una pared vertical?↓
+
+Una idea horrible crecía cambiando de forma.
+--
+A Sahara hasta le pareció oír algo trepando la pared, con un ruido pegajoso…·…·↓
+<8a08><d8><c0>“¡¿Tú también lo notas, verdad?!”·· De repente, a su espalda, le cayó la voz de Tobe.
+--
+“¡Sabes que hay algo, por eso no abres la cortina!”·· El alarido de Tobe, como el miedo hecho sonido.↓
+Al oírlo, el brazo de Sahara se movió solo. La cortina se agitó de golpe.
+--
+Y la ventana que apareció detrás…·…·!·
+<ba105003><5401080001><5030><a2><880e><7a><5a>No tenía nada.↓
+En el marco, un trozo cuadrado de cielo nocturno con algunas estrellas.↓
+Una noche tranquila, sin viento que meciera las siluetas de los árboles. Sahara soltó el aire.
+--
+“¿Ve? No hay nada…·…·”·· Iba a volverse sonriendo.↓
+<8a08><da><890e>“¡¡Sahara!!”·· Al oír el grito de su compañera, sintió un dolor agudo en el dedo.↓
+Sahara quiso soltar la cortina deprisa. Bueno, lo intentó.
+--
+Pero la cortina seguía pegada a su mano. Miró la cortina y…·…·…·…· gritó.↓
+<8a08><5175><a3><880f>“¡¡Kyaaaaaaah!!”··<92> En la cortina había una cara de mujer deformada.↓
+Abría los párpados hinchados y le mordía el pulgar.
+--
+Sonó un crujido siniestro. Los dientes afilados le destrozaron el pulgar a Sahara.↓
+
+@1264b5
+<92>Con la sangre saliendo y un dolor que le atravesaba hasta la coronilla, Sahara volvió a gritar.↓
+Mientras tanto, la cara de la cortina torció la boca ensangrentada y se rio.
+--
+Y la cortina, sin viento, se levantó, se soltó de los ganchos y se lanzó sobre Tobe.↓
+<9f34><be503030><7715><a2><8819>“¡¡Uaaaaah!!”··<92><8804> Envuelto en la cortina, Tobe gritó con todas sus fuerzas.↓
+Pataleaba intentando librarse de la cortina.
+--
+Pero, como si se le hubiera pegado, no podía soltarse.↓
+A través de la cortina se veía que Tobe se movía cada vez más despacio.↓
+Y al final dejó de moverse del todo. Como si esperara eso, la cortina se movió suave.
+--
+La cortina cayó al suelo deslizándose y apareció Tobe.↓
+Con la boca abierta como a punto de gritar, la cara congelada mirando al vacío.↓
+Su palidez dejaba claro que ya no estaba vivo.
+--
+Y Sahara y su compañera se desmayaron.↓
+<8a1e><a1060e><c0><e4>·…·…·Cuando las encontraron por la mañana, las dos habían perdido el juicio.↓
+O miraban la pared, o de repente se ponían a gritar.
+--
+Lo que acabo de contar es lo que les sacaron a duras penas.↓
+Sí, claro, el hospital no se lo creyó.<d711><883e> Pero…·…· me enteré de algo.↓
+Tobe murió desangrado.
+--
+O sea, que murió por perder muchísima sangre.↓
+Pero en el cuerpo no tenía ni un rasguño, dicen.↓
+¿Adónde se iría su sangre…·…·? Dijo la tía Masami, con la mirada perdida.
+--
+Eso también es raro, pero quiero preguntar otra cosa.↓
+“Tía, ¿y la cortina de esa habitación, la miraron?”·· Y la tía sonrió.
+--
+<d610><5a>“Qué buen ojo tienes, {N}.·Pero la cortina no tenía nada raro.·Por eso aún menos les creyeron.·Eso sí, corre el rumor de que a medianoche la cortina blanca se vuelve roja…·…·”···…·…·…·…·Me desinflé un poco.
+--
+Ese rumor es como de los siete misterios que se oyen en cualquier sitio. Y la tía Masami se rio bajito.↓
+“¿Te ha aburrido, {N}?”··“N-no.·No es eso…·…· pero…·…·”·· Me sentí pillada y me puse nerviosa.
+--
+“No pasa nada.·Pero…·…· ¡¿y esto también te aburre?!”··<8a1e><a10075><a3><8800> La voz de la tía se volvió cortante.↓
+Sin darme cuenta se había quitado la chaqueta y estaba en blusa blanca. La blusa se va tiñendo de rojo a ojos vista.↓
+Los ojos rasgados de la tía se hinchan, abultados, y me miran fijo.
+--
+<a13400><be604040><7715><e2>“¡¡Keeeeeh!!”·· ¡Con un grito como de pájaro monstruoso, la tía se lanzó sobre mí!↓
+
+¿Por qué… cómo?·
+¡¿Qué es esto?!·
+Antes de que nadie contestara, sonó un crujido siniestro.↓
+Sería la tía Masami, mordiéndome el cuello, rompiendo hueso o tendón.
+--
+Se me oscurece la vista. Ya…·…·…·…· no veo nada.
+--
+
+@1268e3
+Claro que sí. Tú eres así. Ya lo sé, jujuju…·…·
+--
+
+@1268ff
+No me lo creo. Seguro que la tía nos quiere tomar el pelo.↓
+Pero, para eso, tiene la cara demasiado seria…·…·. ¿Y si es verdad?↓
+
+Al tragar saliva, la tía sonrió.
+--
+
+@126950
+Vaya, Oda. Es verdad: siendo chica, hablaba fatal y se portaba como una bruta…·…·↓
+Pasaba de castaño oscuro, ¿verdad? Sahara pensó lo mismo.
+--
+<5066><518b><a4><880e>“Jefa…·…· para alguien tan joven el susto habrá sido muy grande.·¿Y si le damos la individual a Oda…·…·?”↓
+“Pero, eso…·…·”·· Ante la duda de la jefa, Oda chasqueó la lengua.
+--
+<4bd4>“Vieja, ¿algún problema o qué? Yo me pido la individual.·Ya está decidido”↓
+“Ningún problema.·La individual es para Oda”·· Lo dijo Sahara, tranquila pero tajante.
+--
+Eso fue lo que lo decidió, y al final Oda durmió en esa cama.↓
+<4a20>“Bueno, me voy a sobar.·No me molestéis, ¿eh?”·· Dicho eso, Oda les cerró la puerta en las narices.
+--
+“Bah.·Qué mala suerte, joder”·· Refunfuñando, Oda se tiró en la cama.<da> Bueno, {N}.
+--
+Siendo también estudiante de instituto, ¿qué piensas de Oda?·
+{OPC}Me cae mal
+No es asunto mío
+@126ae9
+<4f060e>Ya veo. Que lo que les pase a los extraños te da igual.↓
+Suena a opinión muy abierta, pero no. A ti, si no te toca, te da igual lo que le pase a nadie.<d710><5a>·…·…·…·…· Ay, jujuju.
+--
+¿Con esa cara crees que me he enfadado?·
+Solo lo estaba comprobando.↓
+Que eres de la misma clase de persona que Oda. Recuerda bien lo que acabas de elegir.↓
+·…·…·Bueno, hablábamos de Oda.
+--
+<8a0c><da>Estaría cansada, claro. En cuanto se tumbó en la cama, se quedó frita.↓
+Pero al rato notó algo. Del sueño no podía abrir los ojos.↓
+Y aun así notaba que alguien la miraba de cerca.
+--
+<be503018><7715><4d38>“Ayúdame…·…· ayúdame…·…·”·· Ese alguien decía, sin duda, «ayúdame».↓
+En un caso así, {N}, ¿tú qué harías?·
+·…·…·Ay, qué pregunta más tonta.
+--
+Tú, claro, pasarías de esa voz, ¿verdad?{OPC}Claro que sí
+No es verdad
+@126c58
+Ya es tarde para decir eso. Si acabas de decir que lo de los demás no es asunto tuyo.↓
+Oda, por eso, claro, dijo esto:
+--
+“¡Qué pesadez! ¡Que tengo sueño, déjame en paz!”··<884c> El aire se agitó.↓
+Una atmósfera tensa, muy peligrosa, la envolvió. Le hormigueaba la piel que asomaba de la ropa.
+--
+<a100d4><c0><e3>“¡¿Pero qué es esto?!”·· Oda, sorprendida, se incorporó de un salto.↓
+En la habitación a oscuras, una silueta blanca. <a1378d><be502020><7715><e4>Justo a la altura de la cara flotaban dos globos oculares, mirándola.↓
+Y cuando se le iba a escapar un grito…·…·
+--
+Como un globo hinchándose, los ojos se hicieron grandes.↓
+Y reventaron. ¡Pum!↓
+
+<da><c0>Sonó un ruido seco y los trozos de ojo, blancos y turbios, le cayeron encima a Oda.
+--
+<8a08><880f>“¡¡Noooooooo!!”··<92> Oda gritó y cayó desmayada.↓
+<5020><a2><8837>·…·…·Al día siguiente, Sahara fue a la habitación y comprobó que Oda estaba bien.↓
+Se arrepentiría luego de haberla metido en «la cama que llama a la muerte».
+--
+Curiosamente, Oda no recordaba nada de lo de la noche.↓
+Al verla irse de alta igual que la noche anterior, Sahara respiraría aliviada.↓
+¿O se llevaría un chasco?
+--
+Porque se había roto la fama de «la cama que llama a la muerte».↓
+Bueno, Oda se fue rápido a casa.<4a84> Aunque sus padres la dejaran salir de noche, volver de día no se lo iban a perdonar.
+--
+Al llegar corriendo a un cruce, de repente se mareó.↓
+<8a08><8820><92><890a><691808002000200001><5b1808002000201070><7701><7709><884d>Por un instante lo vio todo rojo, y un camión que se saltó el semáforo dio un volantazo y volcó.↓
+<7a>En la parte delantera, sangre pegada…·…·
+--
+Con el ruido y los gritos, se agachó sin querer.↓
+<9403><9404><691808000020200001><5b1808000020201070><7701><7709><7a><6a00000030><5c00000018><880f>“¡Kya!”··<7a><92> Pero alguien le toca el hombro.↓
+“¿Le pasa algo? ¿Está bien?”
+--
+<4ed4>“Pero qué…·…·”·· Iba a gritarle qué decía, y miró el cruce, pasmada.↓
+<5084><a2><8803>El camión que había chocado no estaba por ningún lado.
+--
+“¿Qué… ha sido eso, una alucinación…·…·?”·· Se quedó plantada, pasmada.↓
+Mire donde mire, solo hay un paisaje tranquilo, como siempre.↓
+¿Por qué habría tenido esa visión…·…·?
+--
+Pensándolo, iba a echar a andar. ¡Piiii! Un pitido ensordecedor y se volvió.↓
+Un camión se salta el semáforo y entra en el cruce. Una moto que venía recta sin verlo intenta esquivarlo y cae…·…·
+--
+<8a08><8820><92><890a><a13400><be503020><7715><a2><8803>Un ruido tremendo y gritos. Delante de ella, justo lo que había «visto» unos segundos antes.↓
+Como si Oda hubiera previsto lo que iba a pasar.
+--
+<a100d4><c0><e3>“Una premonición… ¡claro, una premonición!”·· Cayó en la cuenta y dio una palmada.↓
+Pensó que con el susto del accidente le había despertado un don de premonición.↓
+Es la edad en que interesan esas cosas, ¿verdad?
+--
+Oda se puso como loca de contenta. Empezaba su vida de vidente.↓
+Ganaría dinero y sería famosa, pensaría.<8a1e><4d84> Llegó cerca de casa toda ilusionada.↓
+Y al ir a cruzar un cruce.
+--
+<8820>Sonó un frenazo estridente.<92><da><8824> Se volvió de golpe y en su vista apareció el morro de un camión, encima mismo.↓
+
+@12721f
+<92><880f>“¡¡Kyaaaaah!!”··<92> Antes de que acabara el grito, el camión, convertido en un arma enorme, arrolló a Oda.
+--
+Murió en el acto, dicen. La sangre pegada en el camión volcado era idéntica a la de la visión de Oda.↓
+<d8>Y esa misma noche… el cuerpo de Oda lo llevaron al depósito.
+--
+<884c>Pasada la medianoche, el cuerpo empezó a brillar débilmente.↓
+Y los párpados de Oda se abrieron despacio y los ojos se elevaron en el aire.↓
+<be503030><7715><4f378d>Los dos ojos subieron alto, flotando.
+--
+Una neblina blanca se fue juntando a su alrededor y tomando forma humana.↓
+Era la silueta blanca que apareció la noche anterior en aquella habitación. La silueta miraba el cuerpo de Oda.↓
+Y luego desapareció.
+--
+<8a1e><a1060e><c0><e4>Qué eran esos ojos y esa silueta, no lo sé. Ni si tienen que ver con «la cama que llama a la muerte» o son algo totalmente distinto.↓
+Pero enseñarle a Oda, a propósito, la escena de antes de su propia muerte…·…·↓
+Sea lo que sea, es de muy mal gusto, ¿verdad?
+--
+La tía terminó así la historia.↓
+<e602><880e>“Pero ¿cómo sabes eso?”·· Saltó Yoshio.↓
+Para lo tonto que es, de vez en cuando dice algo bueno. La tía Masami se queda pasmada.
+--
+<4c0900>“¿Cómo sé qué…·…·?”··“Pues eso que has contado.·Lo de los dos ojos y tal…·…·”↓
+“¿Ojos?”·· Algo no encaja en la conversación.↓
+La tía nos mira a todos, extrañada.
+--
+“¿Qué queréis decir? Si ahora iba a contar una historia de miedo buenísima que me contó una amiga enfermera”↓
+“¿Ahora? Masami, si ya la has contado”·· Yasuaki frunce el ceño, preocupado.↓
+Qué guapo es, hasta en un momento así.
+--
+Pero la tía negó con la cabeza.↓
+“No sé de qué habláis.·Así parecería que yo…·…·”·· Mientras habla, algo se mueve en su hombro.↓
+<8a08><a1378d><be402018><7715><e4>Blanco y redondo, eso es…·…· ¿un ojo?·
+Mientras lo miro, el ojo se hincha como un globo y revienta.
+--
+¡Pum!·
+<da><c0><8800>Me cayeron encima los trozos del ojo.↓
+Y a la vez, todo se vuelve negro. ¡¿Qué es esto?!↓
+
+Según la historia de la tía, tendría que ver una escena roja…·…·. Me ahogo.
+--
+Intento coger aire y no entra. Noto los pulmones pidiendo oxígeno.↓
+Pero la oscuridad, como hecha sólida, me aplasta y no me deja respirar hondo. ¿Por qué… por qué?
+--
+En el instante en que la oscuridad me tragaba, me di cuenta de que esa oscuridad era la escena de antes de mi muerte…·…·
+--
+
+@12760a
+Jujuju, claro que sí. Sabía que tú dirías eso, {N}.↓
+Oda, claro, dijo esto:↓
+“¡Qué pesadez! ¡Que tengo sueño, déjame en paz!”·· El aire se agitó.
+--
+<884c>Una atmósfera tensa, muy peligrosa, la envolvió. Le hormigueaba la piel que asomaba de la ropa.↓
+<a100d4><c0><e3>“¡¿Pero qué es esto?!”·· Oda, sorprendida, fue a incorporarse.
+--
+Pero un instante antes, unos brazos que salieron de debajo de la cama la abrazaron y no pudo moverse.↓
+<b009><d0><4e31><5a>Unos brazos blancos, viscosos, como sin articulaciones; diez, veinte, salían y la aplastaban contra la cama.
+--
+“¡No! ¡S-socorro…·…·!”··<4c0096> Cuando iba a gritar, un brazo le tapó la boca.↓
+“Ayúdame…·…· ayúdame…·…·”·· Se oían voces como susurros por todas partes.↓
+·…·…·Sí, salían de los brazos blancos.
+--
+Sin poder ni gritar, Oda quedó sepultada bajo un sinfín de brazos.↓
+Y siguieron unos crujidos sordos.<8a08><4c060e> Al día siguiente, Sahara, que fue a ver cómo estaba, encontró a Oda muerta, con sangre en la boca.
+--
+Tenía rotos todos y cada uno de los huesos, dicen. La causa directa de la muerte serían los órganos dañados por los huesos.↓
+Y así, otra vez, se cumplió la fama de «la cama que llama a la muerte».↓
+<a10900><a2><8837>La tía terminó así la historia.
+--
+“¿Y entonces qué era esa cama?”·· Preguntó Yoshio.↓
+“No se sabe bien.·Pero por el sitio que es…·…·.·Igual quedaban los sentimientos de los que murieron allí”
+--
+“Mmm, igual sí”·· Intervino la tía Kazuko.
+--
+“Antiguamente, por aquí se hacía algo de guata de seda.·Y contrataban a chicas de familias pobres para trabajar.·Pero algunos patrones eran unos demonios, y muchas chicas lo pasaron fatal”
+--
+“¿Qué dices, mamá?·No tiene nada que ver”··“Calla, Yoshio.·El caso es que dicen que la guata empapada de lágrimas de esas chicas guarda rencor y llora de noche…·…·.·¿Las sábanas del hospital de Masami no serán de guata?”
+--
+“Pues…·…· creo que son de algodón”·· La tía Masami no parece convencida.↓
+A mí también me extraña. Porque eso no explica por qué solo pasa algo en «la cama que llama a la muerte».↓
+Y además, ¿el algodón y la guata son lo mismo?
+--
+Al final, sin aclararlo, nos fuimos a dormir. Quería estar un rato más con Yasuaki.↓
+<4a1f>Al volver al cuarto que me dieron, ya estaba puesto el futón. ¿Papá y mamá seguirán charlando?↓
+Pensando en eso, me metí en el futón.
+--
+<8a1e><d8>·…·…·¿Cuánto rato pasaría? Me pareció oír una voz y me desperté.↓
+Una voz como un susurro…·…· ¿serán imaginaciones? Pero…·…·↓
+<4e96>¡De repente, delante de mí apareció un brazo blanco que fue a por mi cuello!
+--
+<880f>“¡¡Kyaaaaah!!”··<92> Grité y agité los brazos.↓
+<b009><d0><5131><a3><884c><7a><5a>Con un siseo, un sinfín de brazos salió de la sábana y me sujetó.↓
+“·…·…·dame…·…· ayú…·…· dame…·…·”·· ¡¿Me van a matar así?!
+--
+“¡No! Que alguien…·…·”·· La boca, al ir a gritar, me la tapó una mano blanca.↓
+Huele a crudo; me ahogo.↓
+“Ayúdame…·…· ayúdame…·…·”·· Las manos que agitaba también me las sujetan brazos fríos.<a13700><be502020><7715><e2> ¿Se acabó…·…·?
+--
+“¡{N}!”·· Me llegó una voz conocida.↓
+Y luego unos golpes, pum, pum, como de algo pesado.↓
+Me tiran fuerte de la muñeca.
+--
+“¡Por aquí!”·· Salí del mar de brazos blancos y miré con lágrimas en los ojos a quien me había salvado.↓
+<a10012><c0><e3>·…·…·¡¡Yasuaki!!·
+Yasuaki me mira fijamente.↓
+“¿Estás bien,
+{N}?”·· Ay…·…· parece un príncipe.
+--
+Asentí una y otra vez.↓
+“Bien.·¡Ya vale, Tetsuo! ¡Huimos!”··<4b16> Le dijo Yasuaki al tío Tetsuo, que golpeaba las manos blancas retorcidas.↓
+“¡Sí, Yasuaki!”·· El tío Tetsuo salió del cuarto detrás de nosotros.
+--
+<8a1e><d9><880e>·…·…·Lo de después no lo recuerdo bien. Al día siguiente, a primera hora, nos volvimos a casa.↓
+Qué pena no haber podido darle las gracias a Yasuaki con calma. Ya le llamaré por teléfono.
+--
+·…·…·Aun así, ¿aquel futón estaría hecho con la guata de aquellas chicas maltratadas?↓
+Igual era verdad lo que dijo la tía Kazuko. Y un día me llegó una carta.↓
+El remitente…·…·…·…· la tía Masami.
+--
+«Era el relleno de la cama». Solo pone eso. Creo que quiere decir que el relleno de aquella cama era guata de seda de esa zona.↓
+Seguro que a la tía también le intrigaba. Cómo lo averiguó, me da igual…·…·
+--
+A la casa familiar o al hospital de la tía Masami, no vuelvo ni loca. Lo decidí firmemente.
+--
+
+@127d44
+¿Verdad? Qué persona más desagradable. Por eso le dio por hacer una travesura.↓
+<4e8b>Sahara quiso asustar a Oda. Normalmente, ella no habría pensado algo así, creo.
+--
+Las enfermeras pensamos ante todo en los pacientes. Ay, igual era una broma para que Oda no se sintiera sola.↓
+Tras apagar las luces, fue a esa habitación.<8a08><4c20d4> Oda aún estaba despierta.
+--
+“¿Qué quieres? Que tengo sueño, ¿no lo pillas?·¿Eres tonta o qué?”·· Ante la actitud descarada de Oda, Sahara se acercó despacio.
+--
+<e68b><883e>“Me preocupaba por ti.·Porque…·…· en esta habitación hay fantasmas”·· Oda levantó una ceja.↓
+“¿En serio? ¿De verdad?”··“Claro.·¿Quieres saber qué espíritu es?”·· Sahara soltó una risita.
+--
+Había picado de maravilla, ¿verdad?↓
+“Nadie sabe qué es.·Solo que el que pasa la noche solo en esta habitación muere antes del amanecer.·Hay quien dice que es la cama…·…·”·· Oda saltó deprisa de la cama donde estaba tumbada.
+--
+<4bd4>“Jejeje…·…· ¿miedo? Pues no es todo.·Dicen que los que murieron aún no descansan en paz.↓
+
+Que noche tras noche están de pie junto a la cama donde murieron, rencorosos…·…·.·¿No los ves?”·· Oda, cabizbaja, negó con la cabeza a lo loco. Parecía bastante asustada.
+--
+Aquí, el remate, pensó Sahara riéndose por dentro.↓
+Y señaló fuera de la ventana.↓
+<8a1e><4c008b>“Yo sí los veo.·¡Mira,
+ahí!!”··<880f>“¡Kyaaah!”··<92> Oda se agarró a Sahara.
+--
+Por muy chula que fuera, no dejaba de ser una estudiante de instituto. Sahara se echó a reír.↓
+“Jaja, ¿te has asustado? Perdona, no hay nada”·· Oda, aún cabizbaja, murmuró con voz grave.
+--
+“Ya, ahí no”··“¿Eh?”··
+@128015
+<8805>Justo al ir a preguntar, unos colmillos afilados se clavaron en el cuello de Sahara.↓
+Oda la había mordido con dientes de fiera.
+--
+“¿Q-qué…·…·”·· En lugar del grito, una sangre negruzca le borbotó de la boca.↓
+Y Sahara murió allí mismo. Tras beberse a gusto su sangre, Oda levantó la cara.
+--
+<4ed4>“Me tragué un accidente sin querer y pensé que qué mala suerte, pero con esto quedo en tablas”·· Al soltarla, el cuerpo de Sahara se desplomó.
+--
+“Bah, qué cama sospechosa ni qué leches.·Esto es un simple espíritu atado al lugar”·· Oda clavó el dedo en la cama.↓
+De la punta de la uña saltó una chispa azulada.
+--
+“Qué tontería, tenerle miedo a un pringado que desaparece con esto”·· Lo soltó con desprecio y abrió la ventana.↓
+Y salió a la oscuridad de la noche.<8a1e><e7060e><880e> Cuando encontraron el cuerpo de Sahara, no le quedaba ni una gota de sangre, dicen.
+--
+Oda siguió desaparecida. La muerte de Sahara y la desaparición de Oda se las achacaron a «la cama que llama a la muerte».↓
+Por eso esa cama sigue prohibida hoy en día.<d710><5a> Con lo que se molestó Oda en dejarla usable…·…·
+--
+Jujuju. La tía se tapó la boca y se rio, divertida.↓
+Qué raro. ¿La tía tenía los ojos tan brillantes?↓
+Parece que me quedé mirando fijamente la cara de la tía Masami.
+--
+“¿Tengo algo en la cara?”·· La tía sonrió.↓
+De su boca asomaron unos colmillos afilados.↓
+“Tía…·…· ¿e-eres de verdad la tía Masami?”·· Me tembló la voz.↓
+La tía pareció reírse bajito, desde el fondo de la garganta.
+--
+“Qué cosas dices, {N}”··<8a1e><9f36><be604030><7715><a2><8804> Con esas palabras, algo de la tía va cambiando.↓
+No sé explicarlo, pero bajo la piel,
+como si la «maldad» misma se retorciera…·…·↓
+Entonces, desde fuera, se oyó un aleteo fuerte. Y no uno ni dos.
+--
+Igual decenas de pájaros enormes se estaban posando en el jardín.↓
+·…·…·Pero yo sabía que eso era imposible. Pájaros enormes volando a medianoche no hay en Japón.↓
+Pero…·…·. Pero ¿por qué a nosotros?
+--
+Tenía el cuerpo helado, como si me metieran una barra de hielo por la espalda.↓
+“Por fin han llegado…·…· Bueno, empecemos.·Es la cena”·· La tía Masami sonrió, preciosa.
+--
+
+@12837c
+Vaya, Ishii. ¿No da un poco de pena?·
+{OPC}Puede ser
+¡Qué va!
+@12839a
+¿Verdad? Sahara tampoco quiso meter a Ishii en esa cama.↓
+Así que eligió a otro. ¿A quién?·
+Jujuju…·…·
+--
+
+@1283d0
+Vaya, qué buena eres, {N}. Entonces entenderás lo duro que lo tuvo ella.
+--
+
+@1283ed
+¿Ah, sí?·
+Igual te entenderías bien con Sahara, {N}.↓
+Porque ella eligió lo mismo. Sahara llevó a Ishii a esa habitación individual.
+--
+<5020><518b><a4><880e>“Bueno, descanse aquí hasta la mañana”·· Cuando iba a irse, Ishii le habló.↓
+“Esto… ¿me daría la mano hasta que me duerma?·Creo que así me calmaría”
+--
+“·…·…·…·…·Tengo trabajo”·· Y cerró la puerta al decirlo.↓
+<4bc4>“Jo.·Con la oportunidad de tocar a una enfermera de verdad”·· Al oír el comentario de Ishii, ya solo, alguien soltó una risita.
+--
+¡¿Si en la habitación no tenía que haber nadie?!·
+<4c00b3>Se volvió y había una niña pequeña.↓
+Una niña como de primero de primaria. Con falda roja plisada con tirantes y dos trenzas.
+--
+Le miraba sonriente.↓
+“¿De quién eres? ¿Por dónde has entrado?”··“Soy Noko.·Oye, cógeme en brazos”··<8a1e><d9> La niña tendió los brazos.↓
+De los dedos le salían unas garras afiladas y retorcidas.
+--
+Ishii se echó atrás sin querer.↓
+“¿No te gustan estas uñas?”·· Dijo la niña y, delante de él, las uñas encogieron a ojos vista.↓
+<be402018><7715><5036><51b3><a4><8804>“¿Así vale?”·· Al verla sonreír, a Ishii se le puso la piel de gallina.
+--
+Supo con claridad que la niña no era humana…·…·↓
+“Cógeme en brazos”·· La niña le miraba con inocencia.↓
+Si no pensaba en lo de antes, era una niña monísima.
+--
+¿Te gustan los niños, {N}?·
+{OPC}No mucho
+Me encantan
+@128664
+Ya. Pero aunque te gusten los niños, coger en brazos a uno que no sabes qué es da miedo, ¿verdad?↓
+Ishii también tenía miedo.↓
+“No. ¡No te acerques, monstruo!”·· Y apartó a la niña de un empujón.
+--
+<da><c0>“¡Kya!”·· La niña salió despedida y se dio contra la pared.↓
+<890a>Sonó un golpe feo, de cosa dura contra cosa dura. Y quedó inerte en el suelo.↓
+<8a08><4ec4>A Ishii le entró la inquietud.
+--
+¿Y si lo de las uñas fue un error suyo?↓
+
+Pensó que igual había matado a la niña de verdad.↓
+“Oye… oye, ¿estás viva?”··<a12b00><a2><884d> Al asomarse, la niña abrió los ojos de golpe.
+--
+Con un chasquido, las trenzas se deshicieron y un pelo ondulado se esparció por el suelo.↓
+Y entre el pelo se vieron varios tentáculos. No, más bien parecían patas de insecto.↓
+Porque se movían y sostenían su cabeza, levantándola.
+--
+La cabeza se separó del cuerpo y se quedó de pie en el suelo.<a136fa><be603030><7715><e4> Parecía una araña enorme.↓
+“Cógeme…·…·”·· Murmuró la araña-cabeza con voz ronca y saltó rapidísimo sobre Ishii.
+--
+<8a08><8819>“¡¡Aaaaaaah!!”··<92><a1060e><c0><e4>·…·…·…·…·Al día siguiente encontraron a Ishii, irreconocible.↓
+Bueno, un cuerpo que seguramente era de Ishii…·…·. ¿Que qué quiero decir?
+--
+Al cuerpo que encontraron casi no le quedaba carne.↓
+Estaba tirado junto a la cama maldita, con los huesos al aire.↓
+Y así se confirmó la fama de «la cama que llama a la muerte».
+--
+<a13600><be502018><7715><e2>Al llegar ahí, la tía se calló de repente. Cabizbaja, en silencio, se suelta el pelo recogido.↓
+“¿Tí…·…· a?”·· No sé por qué, la voz me salió ronca.↓
+Entre el pelo de los hombros, por un instante vi…·…· ¿eso es una ramita?
+--
+No, más que una ramita, algo más nudoso, con pelitos finos. Como una pata de insecto.
+--
+
+@128982
+Vaya, qué sorpresa. Creía que tú eras de las que adoran a los niños y la familia, {N}.↓
+Las apariencias engañan, ¿verdad? Bueno, eso también vale para Ishii.↓
+Él, que parecía algo siniestro, resultó que adoraba a los niños.
+--
+Claro que sabía que Noko no era humana.↓
+Pero Noko no transmitía ninguna maldad. Mirándolo desde abajo y pidiendo brazos, pasaba por una niña normal sin problema. Quizá por eso.
+--
+La cogió en brazos.↓
+“¡Bien, qué alto!”·· Noko se reía a carcajadas.↓
+Una sonrisa inocente de niña. Al verla, se le deshizo el último reparo.
+--
+<8a1e><a120c4><c0><e4>Al día siguiente, Sahara se sorprendió al ver a Ishii tan bien.↓
+Y no solo eso. El día antes miraba los uniformes de ellas de arriba abajo, y hoy ni de reojo.↓
+Solo de vez en cuando miraba hacia abajo, de lado, y sonreía.
+--
+Le sonreía a Noko, que estaba a su lado. Pero Noko solo la veía él.↓
+Sahara y las demás, sin saber nada, lo verían de lo más siniestro.
+--
+Se llevó a casa a Noko, que le había cogido muchísimo cariño.↓
+<e716b3><880e>No es que hicieran nada especial. Noko miraba el cuarto de Ishii y, cuando se aburría, pedía brazos.
+--
+Ah, a veces sacaba libros de la estantería.↓
+Aun así, él se sentía lleno. Pasaba mucho tiempo solo; Noko le importaría mucho.↓
+Pero había un problema.
+--
+Noko sabía que Ishii conocía lo que era desde el primer día.↓
+Por eso, o no, a veces se le olvidaba mantener la forma humana.
+--
+<a13600><be503018><7715><e2>Cuando la cogía y la lanzaba hacia arriba, a veces, de lo emocionada, se le caía la cabeza.↓
+O, adormilada, se le deshacía la forma como medio derretida y se volvía transparente.
+--
+Ishii, que se sentía como un hermano mayor, odiaba ver eso.↓
+Pero ya no imaginaba la vida sin Noko.↓
+Con Noko, no necesitaba nada más, dicen.
+--
+¿Entiendes ese sentimiento?·
+{OPC}Más o menos…
+Nada
+@128cc7
+Ya…·…· bueno, da igual.<8a08><a100c4><c0><e3> La vida de los dos se rompió muy poco después.↓
+Ishii trabajaba a tiempo parcial para vivir. Un día se rompió el brazo en el trabajo.↓
+Pero no quiso ni curarse ni ingresar.
+--
+¿Sabes por qué, verdad?·
+Por Noko. No soportaba dejarla sola.↓
+Al final, casi huyendo, se fue deprisa a casa. Aun así, llegó bastante más tarde que de costumbre.
+--
+Abrió y Noko le esperaba de pie, enfurruñada.↓
+<4c16b3>“¡Tarde! ¡Cógeme!”··“Perdona, Noko.·Me he hecho daño y no puedo cogerte”↓
+“¡No, no! ¡Brazos!”·· Noko negaba con su cabeza de trenzas.
+--
+Ishii la habría cogido si hubiera podido.↓
+Pero con el brazo recién roto esa misma tarde, levantar a una niña, aunque fuera pequeña, era imposible.↓
+<9f36><be503030><7715><a2><8804>Al oírlo, a Noko le cambió la cara.
+--
+Desapareció la carita mona y puso una expresión de demonio, con ojos de hielo.↓
+“Unas manitas que no me cogen…·…·…·…· no hacen falta”··
+@128e7e
+Con ese tono frío, saltó sangre.
+--
+Los brazos de Ishii se abrieron en mil cortes y le brotó sangre.↓
+El brazo roto también sangraba, desbordándose entre la escayola.↓
+“¡¿Aaaaah?!”·· Del dolor y el susto, Ishii rodó por el suelo.
+--
+Con cada movimiento, la sangre roja teñía el cuarto.↓
+“Las piernas tampoco hacen falta”·· Antes de que Noko terminara, ahora le brotó sangre de las piernas.
+--
+“Si no juegas con Noko, la cara tampoco hace falta”·· Y en ese instante, la cara de Ishii se rajó.↓
+<9f34><be402020><7715><e2>Hecha jirones, como si le hubieran hecho cortes finos con cuidado.↓
+“Uo…·…· u…·…· uu…·…·”·· Ya solo se oían gemidos sordos.
+--
+Con tanta sangre perdida, ya casi ni estaría consciente.<4eb3> De pie junto a él, tirado, Noko inclinó su cabecita.↓
+“Adiós”·· Y, meciendo la falda roja, abrió la puerta y se fue.
+--
+<8a08><a1060e><c0><e4>Días después, la muerte extraña de Ishii salió en un rinconcito del periódico. Sahara la vio; si pensó que era la maldición de la cama…·…·↓
+Eso no lo sé. Pero ¿adónde iría Noko?
+--
+¿Volvería Noko al hospital, después de dejar la cama maldita?↓
+Eso es lo único que me inquieta…·…·.<a10900><a2><8837> Terminó la historia de la tía Masami.↓
+“Ay, madre, qué hora es”·· Exclamó la tía Kazuko.
+--
+Miro el reloj y ya casi amanece. Con lo animados que estábamos, no nos dimos cuenta.↓
+“Venga, venga, todos a dormir”··“¡Jo, si {N} aún
+no ha contado nada!”·· Protestó Yoshio, pero nadie le hizo caso.
+--
+La tía Kazuko es la que manda.<dd04><4a14><5a> Pero me ha salvado.↓
+Después de las historias de todos, no sabría qué contar.↓
+Cuántas historias de miedo sabe todo el mundo.
+--
+Echados por la tía Kazuko, volvimos a nuestros cuartos a dormir.↓
+<4e13>Yasuaki me dijo adiós con la mano.↓
+“Buenas noches, {N}.·Que sueñes bonito”·· Ojalá.↓
+<da>Si puede ser, que sueñe con Yasuaki.
+--
+Recorrí el largo pasillo y, al abrir la puerta de papel del cuarto,<4f7eb3> me saltó a la vista un rojo vivísimo.↓
+Una niña pequeña me mira desde abajo.↓
+“Cógeme en brazos”·· A los lados de su sonrisa monísima se mecen dos trenzas. El suelo empieza a temblar.
+--
+Agarrándome a la puerta para no caerme, le pregunté a la niña:↓
+“¿Tú… quién eres?”··<9f34><be503020><7715><e2> Ante mi voz débil y temblorosa, la niña sacó pecho, orgullosa.↓
+Sus labios rojos, pequeñitos, forman una palabra increíble…·…·…·…·.“Soy Noko”
+--
+
+@129268
+<a1060e><c0><e4>Ya. Los sentimientos de Ishii tenían raíces algo más hondas de lo normal.↓
+Cómo decirlo… Noko tenía un poder extraño. Hacía que la quisieras; algo que te hacía pensar «quiero protegerla», «quiero tenerla cerca».
+--
+Igual era una especie de feromona. Ya sabes, el olor con que las hembras atraen a los machos.↓
+He oído que en las personas también existe. Noko era, a simple vista, una niña indefensa y pequeña.
+--
+Que la protegieran sería lo que necesitaba para sobrevivir.↓
+Ishii, feliz; Noko, a salvo; todo ventajas, ¿verdad?↓
+<8a1e>“Pero, tía.·¿Y luego qué pasó con los dos?”·· Me metí sin querer.
+--
+La tía Masami me miró y sonrió.↓
+<d710><5a>“Nada.·Seguramente siguen viviendo juntos y felices”↓
+“¿Cómo?”··<882c> Cuando abrí los ojos como platos, unos pasos se acercaban derechos por el pasillo.
+--
+<8a04><8825><4c08e3><92><8908>“Uf, perdón, perdón.·Se me ha hecho tardísimo”·· El que abrió la puerta corredera fue el tío Kazuhiro.↓
+Dentro de casa y con el abrigo largo puesto. ¿Hará tanto frío fuera?
+--
+“Qué tarde, Kazuhiro.·No te quedes ahí, entra”··“Eso.·¡Dijiste que venías a las tres y llegas tardísimo!·Nos tenías preocupados”·· Todos le hablan a la vez.↓
+Pero el tío Kazuhiro no hace más que vacilar.
+--
+“Pues… es que viene una más, ¿vale?”·· El abrigo del tío se abultó.↓
+<4c06b3>Por el bajo asomó una niña monísima.
+--
+“¡¿Y esa niña?!”··“Ah, pues… me la han dejado un rato”·· Mientras habla el tío, la niña entra a pasitos y nos mira a todos.↓
+Qué mona. Pestañas largas, ojazos.
+--
+El pelo, algo ondulado, brilla castaño con la luz.↓
+“Ay, qué mona.·¿Cómo te llamas?”·· Ante la voz de la tía Kazuko, la niña sonrió contenta.↓
+“Noko”···…·…·…·…·…·…· No daba crédito.
+--
+Para ser casualidad, es demasiado. Pero tampoco es un nombre tan raro…·…·↓
+<8b08><da>“¡¿Kazuhiro?! ¡¿Qué es esto?!”·· Al grito de Yasuaki, todos nos volvimos de un respingo.↓
+Yasuaki le levanta el bajo del abrigo al tío Kazuhiro.<be604030><7715><5034><a2><8804> Lo que empapa la camisa de debajo es…·…· ¿sangre?
+--
+Y en el tatami, un cuchillo de cocina manchado de rojo…·…·…·…·↓
+“¡No tenía otra! ¡Quería traer a esta niña! ¡Y como Ishii no quería, sin querer…·…·!”·· ¿Ishii? ¿El de la historia de la tía Masami?
+--
+Entonces esta Noko es de verdad… ¡¿y el tío Kazuhiro, para quitarle a Noko, a Ishii…?!↓
+
+Me da vueltas la cabeza.↓
+“Yasuaki, lo entiendes, ¿no?·
+No quería matarlo.·Fue él el que…·…·!!”
+--
+<4e15>“Sí, lo entiendo”·· Contestó Yasuaki con voz grave, y cogió el cuchillo rapidísimo.↓
+<8a04><882d>Y se lo clavó en la barriga al tío Kazuhiro, que estaba indefenso.
+--
+<92><8804>“Como dice Masami, esta niña tiene un poder extraño.·Es una pena que se la quede Kazuhiro solo”·· Allí había un Yasuaki que no conocía, con los ojos centelleando.↓
+Mira con frialdad al tío Kazuhiro, que cae echando sangre.
+--
+“Tranquila.·Yo te protegeré”··<4b0d>“¡Eso no!”·· La voz cortante de Yukari.↓
+Ha sacado el pinchaflores del jarrón del tokonoma y lo empuña. Apuntando a los ojos o partes blandas, eso también es un arma.
+--
+<d9>Me doy cuenta de que el tío Tetsuo también, sin saber cuándo, empuña un cuchillo de supervivencia.↓
+No, la tía Kazuko, la tía Masami, hasta Yoshio tienen la mirada cambiada.↓
+·…·…·Pero los entiendo.
+--
+<4eb3>Noko, que nos mira pasmada, es monísima de verdad.↓
+Sobre todo el color profundo de sus ojos. Precioso, de los que te atrapan.↓
+Preciosa, monísima…·…·…·…· me dan ganas de tenerla solo para mí. Me levanté tambaleándome.
+--
+Noko tiene que ser mía. Al que se meta en medio, lo mato…·…·…·…· aunque sea Yasuaki.↓
+Noté que del fondo del cuerpo me subía algo caliente, burbujeando. Bueno…·…· que empiece la batalla.
+--
+
+@129849
+Vaya, Sato. ¿No da un poco de pena?·
+{OPC}Puede ser
+¡Qué va!
+@129868
+¿Verdad? Sahara tampoco quiso meter a Sato en esa cama.↓
+Así que eligió a otro. ¿A quién?·
+Jujuju…·…·
+--
+
+@12989f
+<4f060e>Vaya, qué sorpresa. Creía que eras más buena, {N}.↓
+¿No te preocupa Tobe?·
+{OPC}Bueno, un poco…
+Qué va
+@1298dd
+<d711>Ya veo.·…·…·Qué decepción. Parece que te tenía en más estima de la cuenta, {N}.↓
+No quiero hablar con alguien tan frío. Dicho eso, la tía Masami giró la cara, ofendida.↓
+·…·…·¿Se acabó la historia, o qué?
+--
+¿Qué hago? ¿Le pido perdón?·
+{OPC}Pedir perdón
+No pedirlo
+@129948
+·…·…·Dudé, pero decidí no pedir perdón. Porque de verdad no me preocupa.↓
+<5a><d9>Como me quedé callada, la tía Masami se levantó y se fue del cuarto.<5102><a3><880e> Yoshio me mira de reojo.
+--
+“Jo.·Por tu culpa, {N}, se ha cortado el rollo”··“¿Por qué?”··<4b12> Al ir a replicarle, noté la mirada de Yasuaki.↓
+¿Eh…·…· Yasuaki también cree que es culpa mía?·
+Jo.↓
+Si solo he dicho la verdad.
+--
+<da>Todos me miran. A diferencia de Yoshio, son adultos y no dicen nada…·…·↓
+Pero seguro que creen que es culpa mía. Con lo que me costó ver a Yasuaki después de tanto tiempo, qué mala suerte.↓
+Ya…·…· ojalá no hubiera venido al funeral.
+--
+Suspiré a escondidas.
+--
+
+@129a42
+La tía Masami sonrió.
+--
+
+@129a4e
+<d710><5a>¿Verdad? Así eres tú, {N}.↓
+En el fondo te preocupa Tobe, ¿verdad? Pues te lo cuento.
+--
+<da>
+@129a7d
+¿Ah, sí?·
+Qué poco me lo esperaba. Pero igual te entenderías bien con Sahara, {N}.↓
+Porque ella eligió lo mismo.<5020><518b><a4><880e> Sahara llevó a Sato a esa habitación individual.
+--
+“Bueno, descanse aquí hasta la mañana”··<4bc5> Ante sus palabras, Sato asintió apenas.↓
+Y apartando la mirada. Hay gente así, ¿verdad?↓
+No es el tipo que más me guste.
+--
+A Sahara le pasaba igual, por lo visto. No dijo nada más y salió de la habitación.↓
+<4c688b>Pero al volver al control de enfermería, le entró la duda.↓
+¿No habría estado bien avisar a Sato, al menos, de que tuviera cuidado…·…·?
+--
+Una vez lo pensó, ya no se lo quitaba de la cabeza.↓
+Así que en cuanto amaneció, fue a la habitación de Sato.↓
+<8a08><4a20>“Señor Sato, la revisión de la mañana”·· Sin paciencia ni para llamar, abrió la puerta y vio a Sato.
+--
+<4bc5>Estaba de pie en el mismo sitio, como si no se hubiera movido desde la noche.↓
+“Señor Sato…·…·”··<8811> Iba a hablarle, y al instante contuvo el aliento.↓
+<d480><7909><e8>Con la luz de la mañana, la figura larguirucha de Sato se fue difuminando despacio hasta desaparecer.
+--
+<7a><d5>Como en la tele o las películas. ¿Fundido a negro, se dice?↓
+
+Justo así, dicen.<8a08><a1060e><e9><a4><884c> Claro que se armó un revuelo, pero no se le volvió a encontrar.
+--
+Por lo visto no tenía familia; desapareció del todo, en el sentido literal.↓
+¿También será el poder de «la cama que llama a la muerte»? ¿Habrá llegado a tener poder para borrar a una persona entera?·
+·…·…·No lo sé.
+--
+Pero en este mundo hay muchas cosas que ni imaginamos.↓
+Contar estas historias medio en broma…·…·…·…· a saber qué pasa.↓
+Esta noche, al acostarte, ten mucho cuidado. Dicen que las historias de miedo atraen a los espíritus, ¿verdad?
+--
+Hoy ya hemos oído seis historias. Algo pasará.↓
+<d710><5a>Es una corazonada mía…·…· jujuju. Cuando te metas en el futón y apagues la luz, cierra los ojos y cuenta despacio hasta veinte.↓
+Luego abre los ojos, y lo que verás allí es…·…·!
+--
+Ojalá no veas ningún fantasma…·…·…·…· jujuju.
+--
+
+@129dd3
+Himekawa, ¿eh? Ay, {N}…·…· jujuju.↓
+Es verdad que hay mucha gente a la que no le gusta ese tipo de persona.↓
+Sahara también eligió a Himekawa.<5020><51d3><a4><880e> Himekawa entró en la individual como si le tocara.
+--
+“Ay, qué estrecha.·¿Qué diría el diputado, el hermano de mi marido, si la viera?”···…·…·Refunfuñaba así.↓
+El caso es que Sahara se volvió.<da> Seguramente quejándose por dentro de la señora Himekawa.
+--
+Claro, la señora Himekawa ni se enteraba.↓
+Ya era muy tarde y le entraría sueño. Se tumbó refunfuñando por lo dura que era la cama.↓
+La herida tampoco era nada.
+--
+Se quedaba solo por poder decirles a sus amigas, las señoras, que «había estado ingresada».↓
+Se durmió en un momento.<8a08><885a> Al rato, junto a ella, dormida, se oyó un ruido.
+--
+Al principio Himekawa quiso no hacer caso, pero era tan insistente que al final abrió los ojos.↓
+<4f20d3>“Pero bueno, ¿qué ruido es este?·¡No dejar dormir, qué se creen que es un paciente!”··<a13300><be304030><7715><e2> Miró hacia el ruido y en el suelo había un charco.
+--
+Y del techo caía de vez en cuando una gota que agitaba el agua. Lo que no la dejaba dormir era el ruido del agua.↓
+<8a08><a120d3><c0><e4>“¡¿Una gotera?! ¡Qué antihigiénico!·¡Y esto es un hospital!”·· Himekawa alargó la mano al botón para llamar a la enfermera.
+--
+Entonces sonó un chapuzón fuerte.<a13500><be503020><7715><a2><8834> Se volvió sorprendida y del techo caía más agua.↓
+Lo que goteaba se había vuelto un chorro como de grifo abierto.↓
+El charco del suelo se extendía a ojos vista.
+--
+Eso ya no podía ser una gotera. Además, tras la cortina se veían estrellas, ni una nube de lluvia.↓
+¿Habría reventado una tubería? Entonces habría revuelo en otros sitios también.
+--
+<a120d3><c0><e4>Himekawa llamó deprisa a la enfermera. Pero la luz de respuesta no se encendía.↓
+Parecía que la línea no funcionaba.↓
+“¡¿Qué pasa en este hospital?!”·· Maldiciendo, Himekawa bajó de la cama.
+--
+<a13500><be503030><7715><e2>Chof: el agua le llegó al tobillo. Sin darse cuenta, el nivel había subido.↓
+El chorro como de grifo ya era tan gordo como un canalón.
+--
+El agua, que hacía unos minutos solo llegaba al tobillo, ya iba a llegarle a la pantorrilla.↓
+Una velocidad asombrosa. No era un frío que entumeciera, pero aun así le iba bajando la temperatura. Tenía un frío horrible.
+--
+<4ed3>Himekawa quiso abrir la puerta.·…·…·Pero no se abría.↓
+La puerta abría hacia dentro y la presión del agua no la dejaba abrir.↓
+Mientras tanto, el agua seguía subiendo. ¡Así se iba a ahogar!
+--
+
+@12a230
+Himekawa, temblando de miedo y de rabia, gritó.↓
+Normal, ¿verdad? Tú también harías lo mismo, ¿no, {N}?↓
+
+<da><c0>Imagínatelo. Un agua que casi te cubre las rodillas.
+--
+Un timbre que no funciona. Una puerta que no abre.·…·…·¿Tú qué gritarías, {N}?·
+{OPC}«¡Socorro!»
+«¡Basta de bromas!»
+@12a2c6
+Vaya, eres más agresiva de lo que creía. Himekawa también era de ese tipo.↓
+<a135d3><be503030><7715><e4>“¡Basta de bromas! ¡¿Sabéis quién
+soy yo?!”·· Detrás de ella, que chillaba histérica, se oyó una voz como un susurro.
+--
+“·…·…·¿Y tú sí lo sabes?”··<8a08><a12000><c0><e2>“¿Qué?”·· Miró alrededor y en la habitación no había nadie.↓
+Es más, el chorro que entraba había parado y la habitación estaba en silencio.
+--
+“¿Quién? ¡Si hay alguien, que salga!”·· Como respondiendo, sonó un ruidito: fuf.↓
+
+@12a3ad
+Sobre la cama se encendió una llama roja. La llama, bailando ondulante, pasó al instante a la cortina y tiñó la habitación de un rojo siniestro.
+--
+Un mar de fuego, era la expresión exacta. Quiso apagarlo, pero toda aquella agua había desaparecido sin dejar ni una gota.↓
+<d8><b009><d0><4ed3><5a><7a>“¿Q-qué está pasando?”·· El calor le abrasaba las mejillas, pasmada.
+--
+El escozor de la piel encogiéndose parecía demostrar que no era una alucinación.↓
+“¡H-hay que huir!”·· Al tocar el pomo, la punta de los dedos le chisporroteó.↓
+“¡Ay!”·· El metal estaba al rojo por las llamas.
+--
+Al tambalearse de dolor, el fuego le prendió el bajo de la falda.↓
+El fuego, como un ser vivo, la envolvió en un instante.↓
+“¡¡Aaaaaaah!!”·· Le arden el pelo, la cara, los brazos y las piernas.
+--
+En un momento, la piel se le seca y se agrieta, y nota cómo se quema la carne viva.↓
+Un olor horrible llenó la habitación. Entre los dientes apretados, el fuego se le mete buscando la lengua y la garganta. Y no solo por la boca.
+--
+Por la nariz, los oídos, los ojos…·…· y por todos los poros, el fuego intenta meterse.↓
+Como si quisiera quemarla entera, también por dentro.
+--
+
+@12a5a6
+<d330><d430><5709><da><c807><c0><c802><e9><9d0b53><5a><d5>Con un dolor que la cubría entera, gritó con las fuerzas que le quedaban. ¿Imaginas qué gritó?·
+{OPC}«¡Socorro!»
+«¿Qué he hecho yo?»
+@12a600
+Exacto.↓
+<be503020><7715><e8><4f32d3>“¡¿Pero qué he hecho yo?!”···…·…·Eso gritó.↓
+<8a08><a12000><c807><c0><c802><e9><e2>Como si fuera una señal, se apagó todo el fuego de la habitación. Y también las llamas infernales que la abrasaban.
+--
+En la cama y la cortina, ni una quemadura. Himekawa, caída en el suelo, tampoco parecía tener quemaduras.↓
+Fue entonces cuando oyó la voz de antes.↓
+“Esto no es nada”·· Se quedó rígida de golpe y, debajo de ella, el suelo se retorció.
+--
+<9f36><be502030><7715><a2><8800>Y no de golpe, como un terremoto, sino en pequeños movimientos sueltos…·…·↓
+También llegaba un olor a crudo. Al apoyar la mano para levantarse, el suelo resbaló.↓
+¡Lo que creía el suelo era una alfombra entera de serpientes vivas!
+--
+Las serpientes de debajo levantaban la cabeza y la miraban. Paralizada por esos ojos fríos, sin emoción, a Himekawa se le heló la espalda.↓
+<4ed3>“¡Iiiiih!”·· Intentaba levantarse, pero no tenía dónde apoyarse.↓
+Apoyaba la mano y resbalaba; intentaba ponerse de rodillas y resbalaba.
+--
+Las serpientes, furiosas, se le enroscaron al cuerpo.↓
+“¡No! ¡Noooo!!”·· Con serpientes enroscadas por todo el cuerpo, Himekawa se echó a llorar.↓
+Y, como si el llanto les molestara, las serpientes le clavaron los colmillos.
+--
+“¡¡Aaaah!!”·· Los colmillos finos le atraviesan la piel y se hunden en la carne.↓
+Como si le clavaran cientos de chinchetas por todo el cuerpo. Del dolor, pegó un salto.↓
+Con el movimiento, le salpicó en la cara el fluido de una serpiente aplastada.
+--
+El olor a crudo pareció hacerse más fuerte. De asco instintivo, se le torció la cara.↓
+<da><c0>Y volvió a gritar. ¿Qué crees que gritó esta vez?·
+{OPC}«¡Socorro!»
+«¡Ya basta!»
+@12a8b5
+<be502030><7715><4f36d3>“¡Ya basta! ¡No sé quién eres, pero no te lo voy a perdonar!!”··<8a08><a12000><c0><e2> En ese instante, desaparecieron las serpientes que llenaban la habitación.↓
+Y otra vez, aquella voz…·…·
+--
+“¿Aún no te acuerdas?”··<4ed3>“¿Q-qué…·…·?”·· La voz se le quedó enganchada en la memoria a Himekawa.↓
+Ahora que lo pensaba, le sonaba de algo. Pero negó con la cabeza.
+--
+“¡No he hecho nada para merecer esto!”··<9f38><be604040><7715><a2><8804> Al instante, en la habitación se arremolinó una presencia negrísima.↓
+Antes ya se notaba peligro, pero no tan apremiante.↓
+Hasta Himekawa se achantó.
+--
+“¡Pues muere!”·· Una voz cortante, como un tajo.
+--
+<da><c0>
+@12a9eb
+Al oír esa voz, el cuerpo dejó de moverle.↓
+Y no solo brazos y piernas. Los pulmones y los músculos de alrededor no se movían, como negándole la respiración.
+--
+“¡¡…·…·…·…·!!”·· De la garganta agarrotada ya no sale voz.↓
+Se le seca la boca de miedo. Piensa con claridad, pero no sabe en absoluto cómo mover los músculos que quiere.
+--
+Un bulto pesado en la boca del estómago parece extenderse despacio por todo el cuerpo.↓
+En el fondo del cuerpo, palpita fuerte. Será la sangre corriendo en busca de oxígeno.↓
+Sin que ella quiera, el cuerpo empieza a convulsionar.
+--
+<be503030><7715><e8><b009><4f3894>Entonces, en la oscuridad de la habitación, apareció borrosa una silueta.↓
+“Así, sufre hasta morir.·Tú me mataste…·…·”·· La mujer que miraba con odio a Himekawa iba envuelta en una tela amplia que le cubría desde la cabeza.
+--
+Se mirara como se mirara no parecía japonesa, pero se entendía lo que decía.↓
+Y al verla, Himekawa recuperó la memoria. Bueno, no exactamente «la memoria de Himekawa».↓
+Era la memoria de su vida anterior.
+--
+En su vida anterior fue alguien muy poderoso. Con un poder absoluto, gobernaba por el terror y aplastaba sin piedad a quien se le oponía.↓
+Y la mujer que flotaba delante era una víctima a la que aquel poderoso mató.
+--
+A Himekawa se le saltaron las lágrimas. Aunque recordara, querría decir que ella, ahora, no tenía la culpa.↓
+Pero la mujer la miraba desde arriba con ojos fríos.↓
+“Veo que te acuerdas.·En agradecimiento, te pararé ese corazón”·· ¡¡No!!
+--
+<da><c0><5a><e9>·…·…·El grito de Himekawa no llegó a ser voz. Al instante, su corazón se paró para siempre.↓
+<8a1e><4d20>Por la mañana encontraron el cuerpo de Himekawa. Sahara y las demás murmuraron que era la nueva víctima de «la cama que llama a la muerte».
+--
+
+@12acc1
+<4c060e>Pero…·…· yo creo que no iban tan desencaminadas.↓
+¿No estará esa cama conectada con otra dimensión?↓
+Como si resucitara la vida anterior de quien duerme en ella, o atrajera a quien tiene alguna conexión con ella…·…·
+--
+Creo que a los que murieron antes les pasaría algo parecido a lo de Himekawa.↓
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·.·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·.↓
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·.
+--
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·.<d710><5a><880e>·…·…·Por cierto, {N}.↓
+¿Sabes por qué he contado esta historia?·
+Porque yo también recuerdo mi vida anterior.↓
+Aunque no desde siempre.
+--
+Me acordé hace poco. ¿Tú no recuerdas tu vida anterior, {N}?↓
+La tía Masami me miraba. Sonríe con la cara, pero los ojos están fríos y afilados. Tengo un mal presentimiento.
+--
+“{N}, contéstame”·· Insiste la tía.↓
+“Pues… no, nada…·…·”·· Me sale la voz aguda.↓
+¿Qué es esta inquietud?·
+A la tía le brillaron los ojos.
+--
+<8a1e>“Ya…·…· ya veo.·Entonces tampoco recuerdas que en la vida anterior éramos hermanas.·Ni que te aliaste con mi amante, me traicionaste y me mataste…·…·”·· En la mano derecha de la tía brilla una hoja plateada. ¿Eso es un bisturí?
+--
+<9f38><be402020><7715><a2><8804>Al levantarse tambaleante, no parecía una persona viva.↓
+Era como…·…· un espectro que vi una vez en un libro.↓
+“Esa vieja rencilla… ¡la voy a saldar!”·· Hasta la voz grave que murmura es amenazante; no parece la tía Masami.
+--
+Pero eso es absurdo. Que me maten por algo de una vida anterior que ni recuerdo, no me lo creo.↓
+¡Hay que huir!·
+Intenté levantarme. Pero un instante antes, la tía, con cara de demonio, levantó el bisturí y se lanzó sobre mí…·…·
+--
+
+@12af50
+<8a08>“¿Socorro…·…·, dices?”·· Sin saber cuándo, delante tenía a una mujer desconocida.↓
+<8804>“Cuando yo pedí socorro, tú te reías tan contenta…·…·”
+--
+
+@12af94
+<a094><b009><e8><e3><5a>Al pensar eso, delante tenía a una mujer desconocida.↓
+“¿Recuerdas lo que me hiciste…·…·?”·· La mujer que miraba con odio a Himekawa iba envuelta en una tela amplia que le cubría desde la cabeza.
+--
+Se mirara como se mirara no parecía japonesa, pero se entendía lo que decía.↓
+Y al verla, Himekawa recuperó la memoria. Bueno, no exactamente «la memoria de Himekawa».↓
+Era la memoria de su vida anterior.
+--
+En su vida anterior fue alguien muy poderoso. Con un poder absoluto, gobernaba por el terror y aplastaba sin piedad a quien se le oponía.↓
+Y la mujer que flotaba delante era una víctima a la que aquel poderoso mató.
+--
+Y encima la había hecho morir ahogada en un pantano, viva y atada de pies y manos.↓
+“Así entenderás lo que sufrí…·…·”·· La mujer se rio sombría, moviendo los hombros.↓
+A Himekawa se le saltaron las lágrimas.
+--
+Aunque recordara, querría decir que ella, ahora, no tenía la culpa.↓
+Pero la mujer la miraba desde arriba con ojos fríos.↓
+“Adiós.·Enseguida esta habitación se llenará de agua”··<da><e9><c0> ¡¡No!!↓
+
+·…·…·El grito de Himekawa no llegó a ser voz.
+--
+<8a1e><4d20>Por la mañana encontraron el cuerpo de Himekawa. Curiosamente, la causa de la muerte fue ahogamiento.↓
+Sahara y las demás murmuraron que era la nueva víctima de «la cama que llama a la muerte».
+--
+
+@12b1a3
+<d8><b009><d0><4e94><5a>Al pensar eso, delante tenía a una mujer desconocida.↓
+“¿Recuerdas lo que me hiciste…·…·?”·· La mujer que miraba con odio a Himekawa iba envuelta en una tela amplia que le cubría desde la cabeza.
+--
+Se mirara como se mirara no parecía japonesa, pero se entendía lo que decía.↓
+Y al verla, Himekawa recuperó la memoria. Bueno, no exactamente «la memoria de Himekawa».↓
+Era la memoria de su vida anterior.
+--
+En su vida anterior fue alguien muy poderoso. Con un poder absoluto, gobernaba por el terror y aplastaba sin piedad a quien se le oponía.↓
+Y la mujer que flotaba delante era una víctima a la que aquel poderoso mató.
+--
+Y encima la había hecho morir arrojándola viva a una olla de hierro con aceite hirviendo.↓
+“Así entenderás lo que sufrí…·…·”·· La mujer se rio sombría, moviendo los hombros.↓
+A Himekawa se le saltaron las lágrimas.
+--
+Las lágrimas se secaban enseguida con el calor. Aunque recordara, querría decir que ella, ahora, no tenía la culpa.↓
+Pero la mujer la miraba desde arriba con ojos fríos.↓
+“Adiós.·Ya solo te queda morir quemada”··<5709><d330><d430><da><c807><c0><c802><e9><9d0b53><5a><d5> ¡¡No!!
+--
+·…·…·El grito de Himekawa no llegó a ser voz.<8a1e><4d20> Por la mañana encontraron el cuerpo de Himekawa.↓
+Carbonizado y encogido. Sahara y las demás murmuraron que era la nueva víctima de «la cama que llama a la muerte».
+--
+
+@12b3db
+Ay, {N}. Eso no puede ser.↓
+Murió consumida. Pero es raro, ¿no te parece?
+--
+
+@12b408
+<d60e>Mentira. Te has reído. ¿Creías que no me daría cuenta?↓
+
+No es ninguna broma. Eso es burlarse de mí.↓
+Me desvivo día y noche por los pacientes; no tienen por qué reírse de mí.
+--
+Qué feo.<d711> ¡Qué persona más desconsiderada y maleducada!↓
+
+Dicho eso, la tía Masami giró la cara, ofendida.·…·…·¿Se acabó la historia, o qué?
+--
+¿Qué hago? ¿Le pido perdón?·
+{OPC}Pedir perdón
+No pedirlo
+@12b4b0
+·…·…·…·…·Si pides perdón así de sincera, igual te perdono.↓
+Es que soy buenísima, hasta salir perdiendo. Te perdono…·…· jujuju.↓
+Yo también me he pasado un poco, ¿verdad?<d60e><5a> Bueno, sigo con la historia.
+--
+Aunque uno no se crea un rumor, no está bien reírse de él.
+--
+
+@12b52b
+<d60e>Vaya, {N}, tú no crees en estas cosas.↓
+Pero los fantasmas existen de verdad. Me gustaría que lo creyeras.↓
+Si no, me cuesta seguir contando.{OPC}Vale, lo creo
+Aun así, no lo creo
+@12b577
+Qué bien. Así puedo seguir con la historia.
+--
+
+@12b58c
+<d711>Ya…·…·. Qué pena. La tía Masami bajó la cabeza, triste.↓
+Y se va difuminando.<8a3c><d460><7909><e8> ¡¿Qué?!·
+¡¿Qué es esto?!
+--
+<7a><9404><d5><d8><e9><94022020><d2><bc4040><c603><5009><9d0b52><a2><884c><7a><5a>Pasmada, delante de mí, Yukari, el tío Tetsuo… ¡¿desaparecen?!↓
+
+“Adiós, {N}…·…·”·· ¡Hasta Yasuaki!↓
+
+Todos los que estaban hablando conmigo van desapareciendo uno tras otro.
+--
+<cf4a><970c00><9d0100><dc0100><e1805f><bd9040><bbc01001><5500e00003><4eca><5a><d3c8><d4c8><bc0040><c6ff><5006><bd4040><7909><a2><7a><9404><5a><d5><9d0b53><cf43><c603><bc4040><58000801><976001><976101><5006><52><970c0d><940b><976000><976100><dc0100><bd9040><bbc03001><5500e00003><4eca><9d0101><5a><87><e9>Cuando desaparecen del todo, hasta el contorno del salón empieza a difuminarse.↓
+“Mentira… ¡¿es mentira, no?!”·· No entiendo nada. ¿Qué está pasando?↓
+
+¡¿Dónde estáis todos?!
+--
+<8a1e><bc4040><690000001800189040><cf87><7709><d8><b6><970900><5a><e9>·…·…·Al darme cuenta, estaba sentada en algo como las ruinas de un gran edificio quemado.↓
+El paisaje de alrededor me suena de algo.
+--
+Esto es…·…·↓
+“¿Qué haces ahí,
+chica?”·· Me volví al oír una voz grave.↓
+Hay un policía con cara de buena persona, llevando una bici.↓
+“¿Eres conocida de los {A} o algo? Los que se salvaron ya están en el hospital”
+--
+·…·…·¿Qué quiere decir?·
+¿De qué habla este hombre?↓
+
+“Menuda desgracia, ¿eh?·Si no hubiera sido el sexto aniversario de la difunta señora, habría habido menos víctimas”↓
+“¡¿Qué quiere decir?!”·· Corrí hacia el policía.
+--
+“Que anoche, tarde, la casa familiar de los {A} ardió entera, ¿no?·Hoy tocaba la ceremonia del aniversario y, mira, no ha podido ser…·…·”·· ¡¿Un incendio en la casa familiar?!↓
+
+Pero si yo estaba en la casa hasta ahora. Hablando allí…·…·…·…·
+--
+<883c>El corazón me dio un vuelco. Porque de repente recordé las palabras de la tía Masami.↓
+“Los fantasmas existen de verdad…·…·”·· La tía lo dijo con cara triste.↓
+Cuando dije que no lo creía, desaparecieron todos. Y este paisaje…·…·
+--
+Con lo quemado no lo reconocía, pero sin duda es lo que se veía desde el jardín de la casa.↓
+Pero no puede… ¡es absurdo!·
+El policía sigue hablando.
+--
+“Por desgracia, el fuego corrió muy rápido y muchos no se salvaron.·Por ejemplo…·…·”↓
+“¡¡Calle, por favor!!”·· Grité. No quiero oír nombres de muertos.↓
+Si entre ellos estuvieran los de aquellos cinco…·…·
+--
+De repente me mareé y me caí.↓
+“¡{N},
+{N}, oye!”··<8a08><886a><b009><d330><ba105003><58000902><771c><4f1c8a><d5><5a> Me desperté de golpe.↓
+Esto es…·…· un asiento de tren. En el de enfrente, mamá sonríe.
+--
+“Te habías quedado frita.·Ya casi llegamos a la estación”··“¿La e-estación…·…·?”↓
+“¿Cuántos años hace?·Te alegrará ver a todos después de tanto tiempo, {N}”·· Papá también sonríe.
+--
+“¿Tanto tiempo…? ¿Y el s-sexto aniversario de la abuela?”··“¿Qué dices, dormida? Si es hoy, ahora, en la casa familiar”↓
+“¿Hoy…·…·?”·· ¿El aniversario aún no ha pasado?·
+¿Lo he soñado?
+--
+Pero era tan real…·…· como un sueño premonitorio. ¡No, qué va!↓
+
+Yo no tengo ningún don así. Me mordí el labio.↓
+Tranquila. Seguro que los veré a todos sanos. Tengo que creerlo.
+--
+Tranquila, seguro que todo irá bien…·…·…·…·. Para ahogar la inquietud que me da vueltas en el pecho, lo murmuro una y otra vez.↓
+Y el tren, frenando, entró despacio en la estación…·…·
+--
+
+@12bb0c
+<d710>Ay, jujuju. Lo científico no siempre es lo correcto.↓
+Y, psicológicamente, tampoco se puede zanjar tan tajante.↓
+No es que sea una prueba, pero en nuestro hospital también hay. Ya sabes…·…· siete misterios.
+--
+Lo típico, ¿no? Por ejemplo, «el fantasma de solo piernas que anda de noche», o que hay «un duende de la casa con forma de hombre con bata».↓
+Uno de ellos es «la cama que llama a la muerte». O sea, que el paciente al que le toca esa cama muere sin remedio…·…·
+--
+Un poco típico, ¿verdad?<d60e><5a> Aun así, si investigas, es verdad que en el pasado ha habido muertos.↓
+Y muchos murieron por causas desconocidas.
+--
+Creérselo de verdad es un poco…·…·, pero tampoco se puede ignorar, ¿verdad?↓
+Así que, sin saber cuándo, se dio por hecho que esa cama se dejaba vacía.
+--
+Las enfermeras nos pasamos el aviso de esa cama de generación en generación.
+--
+<8a1e>
+

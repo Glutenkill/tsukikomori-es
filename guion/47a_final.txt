@@ -1,0 +1,791 @@
+@144a71
+Ay, me toca a mí. La verdad es que, oyendo esta historia, se me ha ocurrido algo.↓
+¿Cómo se llamaba la chica de la historia de Yoshio?·
+{OPC}Akane
+Midori
+Kiiro
+@144ab0
+Akane…·…·. Akane Sonobe, ¿verdad?↓
+¿Y por qué se la llevó la ambulancia a Sonobe?·
+{OPC}Se ahogó
+Cayó de la azotea
+Comió tarta envenenada
+La mordió un perro
+@144afa
+Entonces…·…· debe de ser una paciente que conozco.
+--
+
+@144b0f
+<4c18b4>Aquella chica que llegó a nuestro hospital hace unos meses…·…·. También se apellidaba Sonobe.↓
+Por lo que oí, se cayó de algún sitio alto y se hizo daño.
+--
+Por suerte no fue grave, pero como el susto fue tan grande, la trasladaron a nuestro hospital, mejor equipado.↓
+Ay, pero…·…· en la historia de Yoshio hay bastantes malentendidos.↓
+Claro, aún va a primaria; es normal.
+--
+Ahora os cuento la verdadera historia de Sonobe.↓
+<8a1e><d8><880e>Sonobe, al llegar, estaba hundida, que daba pena.↓
+No es solo por la herida…·…·…·…· lo intuí al momento.
+--
+Así que hablé con ella todo lo que pude, para animarla.↓
+Por eso, quizá, se abrió conmigo. Y me dijo que tenía un secreto.↓
+<ca30><d0><de02><4eb4><5a><ca03>·…·…·Que desde pequeña siempre había vivido con una hermana.
+--
+No, mejor dicho: una hermana que solo ella conocía, dentro de ella.↓
+La psicología no es lo mío…·…· pero he oído que hay gente así.↓
+O sea, que dentro de Sonobe había otra personalidad además de la suya…·…·, podría decirse.
+--
+Según ella, la otra personalidad era de carácter fortísimo y muy caprichosa.↓
+Aun así, ella… bueno, ellas se llevaban bien.↓
+Sí, hasta que se mudaron por el traslado de su padre.
+--
+<8a1e><4a3a><8838>En el nuevo colegio, Sonobe conoció a un chico.↓
+Él, apartado de los compañeros que se le acercaban por curiosidad, miraba a Sonobe desde lejos.↓
+Y de tanto fijarse, ella se enamoró de él.
+--
+Oye, {N}. ¿Te imaginas de quién hablaba Sonobe?·
+@144d9c
+{OPC}Me lo imagino
+No
+@144da4
+Ya…·…·. Pues sigo contando un poco más.
+--
+
+@144db8
+El chico era muy movido; corría por el patio con sus amigos.↓
+Tan metido estaba que a veces se le olvidaba cuidar de los peces de colores de la clase.↓
+Entonces Sonobe los cuidaba por él.
+--
+Diciendo que a ella le gustaban esas cosas. De verdad le encantaban los animales, por lo visto.↓
+Pero creo que pesaba más querer hacer algo por el chico que le gustaba. Qué tierna, ¿verdad?
+--
+<8a1e><d8><880e>Pero a la otra «ella» eso no le gustaba, por lo visto.↓
+Sonobe llamaba a la otra personalidad «Midori». A Midori no le hacía ninguna gracia que Sonobe se preocupara por alguien que no fuera ella.
+--
+Le arrebató a la fuerza el cuerpo a la consciencia de Sonobe. Y volcó y rompió la pecera.↓
+El cristal se rompió y el agua se derramó por el suelo. Midori cogió los peces que saltaban y los partió con un cúter.
+--
+Sonobe no podía hacer nada; solo mirar.↓
+Luego Midori sacó del bolsillo el espejo que Sonobe tanto quería y lo estrelló contra el suelo.
+--
+<4be4>“Si encuentran este espejo, ¿de quién sospecharán?”·· Dijo eso Midori y se rio.↓
+Por suerte, con los cristales de la pecera esparcidos, nadie se dio cuenta, pero…·…·
+--
+<de02><4c5cb4><5a>Midori siguió fastidiando a Sonobe.↓
+Por ejemplo, los pajaritos que tenían en el patio.·Sabiendo que a Sonobe le dolería, Midori los mató a propósito y les arrancó las plumas.
+--
+Pero entonces pasó algo inesperado. {N}, ¿sabes qué?<8a08>{OPC}Se escaparon
+La vio el chico
+@14503a
+·…·…·Eso, eso fue.
+--
+
+@145044
+<8805><4bb4>Sorprendida por el chico que llegó corriendo, Midori le devolvió el cuerpo a Sonobe.↓
+Sonobe entró en pánico. Sus queridos pajaritos, aunque fuera por culpa de Midori, habían muerto por sus propias manos.
+--
+“Los pajaritos… los pajaritos…·…·”·· Dijo, y se echó a llorar.↓
+El chico se sorprendió, pero se quedó a su lado, callado.↓
+Por eso, Sonobe se enamoró aún más.
+--
+<da>Pero Midori no iba a quedarse mirando. Se retiró un momento, pero volvió a quitarle el control a Sonobe.↓
+Y al día siguiente, tras las clases, fue a por los animales del cole.↓
+Con el perro grande que tenían de guardián.
+--
+<be403030><7715><de02><4f34b4><5a>Midori, con el cuerpo de Sonobe, soltó al perro en la jaula de los conejos.↓
+El perro, alterado, mató a los conejos a mordiscos…·…·…·…·. Cuando se dio cuenta, allí estaba aquel chico.↓
+La habría seguido, seguro.
+--
+Sonobe, de desesperación y vergüenza, casi se desmaya, dice.↓
+<8a1e><a12f00><c0><a2><8800><7a>Pero Midori sonrió con malicia. Los labios se mueven y salen palabras que Sonobe ni piensa.
+--
+“·…·…·Lo has visto…·…·…·…·”·· Sonobe, que lee la mente de Midori, sintió como si le apretaran el corazón.↓
+Con el poder de Midori, la mano de Sonobe señaló recta al chico.↓
+<7a><a134c7><be403030><7715><e4>El perro ladró una vez y echó a correr.
+--
+Babeando con sangre, corre hacia el chico.↓
+El chico se dio la vuelta y huyó, y el perro detrás, a toda velocidad. Sonobe intentó con todas sus fuerzas recuperar el control.↓
+¡Así, al chico lo despedazarán!
+--
+La distancia se acorta y ya casi lo alcanza.↓
+Y…·…·“¡Ah!”·· con un grito, el chico cayó de espaldas.↓
+Los colmillos del perro le habían pillado el bajo de la camisa.
+--
+Al chico, caído, se le echan encima unos colmillos gordos.↓
+<a100b4><c0><e3>“¡¡Basta!!”·· En ese instante, Sonobe recuperó el control del cuerpo.↓
+Llamó al perro deprisa. El chico no se levanta.↓
+Parece que se dio en la cabeza y perdió el conocimiento.
+--
+Querría atenderle, pero se fue corriendo a casa.↓
+Porque, cuando por fin pudo mover el cuerpo, tenía la ropa y la cara manchadas de sangre.↓
+La sangre de los conejos que Midori hizo matar al perro. Así no podía quedarse fuera.
+--
+<8a0c><d9>Pero…·…· {N}. Con lo que llevamos, ¿no te imaginas ya quién es el chico?·
+{OPC}Creo que sí
+Ni idea
+@145436
+Vaya…·…·. Bueno, sigo.
+--
+
+@145447
+<e53a><880e><7a>Sonobe, aunque se fue, estaba preocupadísima por el chico, dice.↓
+Así que al verle llegar al cole al día siguiente, respiró aliviada. Y como tocaba clase de cocina, aprovechó para hacerle un regalo.
+--
+<de02><a138b4><be502020><7715><e4><5a>Pero Midori volvió a estorbarla.↓
+Apartó la consciencia de Sonobe y le quitó el control del cuerpo.↓
+Y metió dentro de la magdalena de la clase de cocina un trozo de cristal que llevaba en el bolsillo.
+--
+Sonobe intentó desesperada impedirlo. Pero la voluntad de Midori era más fuerte.↓
+Como si Sonobe no existiera, Midori le llevó la magdalena al chico, dice.
+--
+<8a08><a100da><c0><e3>“Toma, la he hecho en cocina.·Cómetela…·…·”·· La cara tensa del chico al oírlo.↓
+Dijo que no la olvidaría en la vida.
+--
+Para el chico, Sonobe solo sería alguien horrible que intentó matarlo.↓
+A ella le hizo mucho daño. Pero a Midori le daba igual y le insistía con la magdalena.
+--
+{N}, ¿crees que el chico aceptó la magdalena?·
+{OPC}La aceptó
+No la aceptó
+@145611
+·…·…·Eso es. ¿De verdad no sabes quién es el chico de esta historia, {N}?
+--
+
+@14562f
+<d9>Bueno, da igual. El chico aceptó la magdalena.↓
+Pero el que se la comió no fue él, sino un amigo suyo.<884d>
+@145662
+Y el amigo, con el cristal en la garganta, se cortaría con el filo.↓
+Vomitó sangre roja, dice.
+--
+Al verlo, el chico pensaría que Sonobe la había envenenado.↓
+“¡Tú, Sonobe! ¡Me las vas a pagar!”·· Gritó eso y fue a por ella.↓
+<d8><ca33><7902><d0><de02><51b4><7a><cf44><971800><9719ff><9301><9d0d28><9d0d00><9d0fd8><9d0f00><53><5a><51b4><53><7802><9301><e9><7a><ca03>En ese instante, en la cabeza de Sonobe sonó la voz de Midori.
+--
+“¿Y ahora qué haces? Te odia del todo”·· Como si se rompiera una parálisis, de repente pudo mover el cuerpo.↓
+<9f21><9d0f00><9d0f00><e2>Midori había vuelto a dejar a Sonobe sola en una situación desesperada.
+--
+Sonobe, pálida, gritó:↓
+“¡N-no es eso!”·· Y para huir, subió corriendo las escaleras.↓
+El chico la sigue.<d9><9d0d00><9d0d00><4a27> Al final la acorraló en la azotea.
+--
+Ella se escondió detrás del depósito de agua y el chico la busca. ¿Le preocuparía que se hubiera caído?↓
+Se asomó por el borde de la azotea para mirar abajo. Al verlo, el cuerpo de Sonobe se tensó.
+--
+<8a1e><d8><ca30><d0><4eb4><ca03><5a>Esta sensación… ¡Midori quiere quitarle el cuerpo otra vez!↓
+
+“¡No…·…·!”·· Sonobe se muerde el labio como puede.↓
+<cf46><de02><51b4><53><5a><d360><d460><7809><7901><9301><e8><7a><e9><d5><8804>Pero Midori, como arrancándoselo, le quitó el control del cuerpo, dice.
+--
+¡Y empujó con todas sus fuerzas la espalda del chico, agachado!↓
+
+“¡¡Kyaaaaah!!”··“¡¡Uaaaah!!”·· Se juntaron dos gritos.↓
+El chico, a punto de caer, se agarró como pudo al borde de hormigón y aguantó.
+--
+<4d27>Se le rasparon las manos y las piernas. Midori se rio, contenta.↓
+“Lástima, no te has caído.·Y la magdalena, creía que te la comerías tú.·Qué duro de pelar eres”
+--
+“¿Q… qué?”·· El chico preguntó con voz ronca, dice.↓
+Pero Midori, con una sonrisita de burla, le mira desde arriba.
+--
+“Jujuju… ¿quieres que te salve? Pídeme que no te mate”·· La cara del chico se torció de rabia.↓
+A Sonobe le daban ganas de llorar, dice. ¿Por qué Midori era tan mala con Sonobe?
+--
+Así el chico solo la odiaría. ¿Tanto le fastidiaba que se enamorara del chico?↓
+
+El caso es que él dijo:↓
+“Ayúdame, por favor”···…·…·Una voz llena de humillación, como empujada entre los dientes apretados, dice.
+--
+Sabiendo o no que a Sonobe le dolía el corazón, Midori, con una sonrisa asquerosa…·…·↓
+“¡N…·…·!”·· Antes de que pudiera gritar «para», su pie pateó la espalda del chico, encogido.↓
+<a13400><be503030><7715><e2>Y fuerte, una y otra vez.
+--
+Así, Midori seguro que mata al chico. Al pensarlo, a Sonobe le vino una fuerza extraña.↓
+No podía dejar morir así a alguien tan importante…·…·, pensaría.↓
+Se concentró en el pie que pateaba, dice.
+--
+<d8><4eb4>Y de repente el pie se paró. Hasta entonces no había manera de recuperar el cuerpo de Midori.↓
+Sonobe intentó a la fuerza apartar la consciencia de Midori.↓
+Pero Midori no cedía.
+--
+Las dos fuerzas igualadas hacían tambalearse su cuerpo.↓
+“¡Ahora!”·· Con un grito seco, el chico le barrió las piernas.↓
+<8a04><880f>“¡¡Kyaaaaah!!”··<c801><5706><d9><5a><92> Sonobe, pillada por sorpresa, se cayó de la azotea.
+--
+Y la ambulancia que llamaron los profesores la llevó al hospital.↓
+<7a><c802><4f060e>Bueno, {N}, con todo esto, ya lo sabes, ¿verdad?↓
+
+Quién es el chico que le gusta a Sonobe…·…·{OPC}Ya lo sé
+Aún no del todo…
+@145c3f
+Sí, Yoshio.
+--
+
+@145c49
+A Sonobe le gustaba Yoshio. Y por la otra ella, la que llama Midori, la malinterpretaba…·…·…·…· y sufría.↓
+<883e><4c20b4>“Mientras esté ella, no seré feliz…·…·”·· Lloraba diciéndolo.
+--
+Pero en origen son una sola personalidad. Con alguien que la entienda y con paciencia, la personalidad de Midori desaparecería.↓
+Se lo dije y la abracé por los hombros. Y entonces…
+--
+“¡No me toques!”·· De repente me apartó la mano.↓
+Sonobe, con los ojos rasgados, me mira con odio.↓
+“Tú también estás de su lado.·¡Pues eres mi enemiga!”·· La voz era la de Sonobe, sin duda.
+--
+Pero su cara y su forma de hablar…·…·…·…· parecían de una niña que no conocía.↓
+Pensé que igual…↓
+“¿Eres Midori…·…·?”·· Le pregunté.↓
+Y le dio una rabieta y me tiró el jarrón que tenía al lado.
+--
+<8a08><8821><92>Se hizo añicos a unos centímetros de mí.↓
+<d8><884d>¡Y al instante se me lanzó encima y me agarró del cuello!↓
+
+“No, yo soy Akane Sonobe.·¡Midori es ella!”·· Gritó.↓
+Aunque sean manos de niña, si aprietan en serio, te ahogas.
+--
+Sin querer, la empujé con todas mis fuerzas. Rodó por el suelo, pero se levantó de un salto, gritando.↓
+“¡Desde pequeña pegada a mí, queriendo mi cuerpo! ¡Por mucho que engañes a los mayores haciéndote la buena, mi cuerpo no te lo doy!!”··<d9><be604040><7715><4d34> Y se lanzó a por los trozos del jarrón.
+--
+¡¡Y se acercó al cuello la punta afilada!!↓
+
+“¡Sonobe!”·· Fui corriendo.↓
+Pero el trozo se había parado a unos milímetros del cuello.↓
+La mano que lo apretaba temblaba, con los nudillos blancos.
+--
+Apretaba con mucha fuerza. Y aun así el trozo no se movía ni un pelo.↓
+Como si una fuerza invisible lo impidiera.↓
+Ella se mordió el labio.
+--
+“No te metas… Midori…·…·!”·· Parecía hablarle a alguien que no estaba.↓
+Estaría muy alterada. Intenté como fuera que soltara el trozo.↓
+<8a08><8841><5b1f1f1f2000201070><691f1f1f2000200001><7709><7701><92><7a>¡En cuanto le toqué la mano, saltó una chispa!
+--
+<8835><880f>“¡Kya!”··<92> Salté hacia atrás sin querer.↓
+<9403><c0><691f1f1f0020200001><5b1f1f1f0020201070><7701><7709><7a><5a><6a00000030><5c00000018><e8><de04><4f20b4><5a><8806>Y delante de mí brotó, borroso, un humo blanquecino.↓
+Me pareció que tenía forma de niña.
+--
+“Por fin te dejas ver, Midori.·
+¡Antes que darte mi cuerpo, prefiero morir!”·· Gritó ella.↓
+Yo…·…· la verdad, me quedé de piedra. Porque aquello era claramente un espíritu.
+--
+No era ninguna doble personalidad. Ya sabéis que tengo percepción para esto.↓
+Por eso lo sé: aquello era un alma de verdad. Pero ¿qué quería decir?
+--
+<d8><ca30><e9><d0><4eb4><5a><ca03>Que Akane Sonobe es la dueña del cuerpo, eso seguro.↓
+Pero de las dos, ¿cuál era Akane y cuál Midori?↓
+
+¿La que flota triste, en forma de espíritu blanco? ¿O la que mira con odio?
+--
+En cualquier caso, que dos almas usen un solo cuerpo no es bueno.↓
+El cuerpo no descansa nunca y se va consumiendo. Había que separar a Midori del cuerpo.
+--
+¿Sabes cuál era Midori, {N}?·
+{OPC}El espíritu triste
+La que mira con odio
+@1461b5
+Sí…·…· yo también lo creo. Midori, tímida y buena, aunque quisiera impedirlo, no podía con Akane, la dueña de verdad del cuerpo.↓
+Akane mataba animales y fue a por Yoshio solo para hacer sufrir a Midori.
+--
+Eso lo entendí, pero…·…·. Queda otro problema, ¿verdad?<8a1e>{OPC}Exacto
+¿Eh, cuál?
+@146235
+Ay, {N}. ¿Lo dices en serio?·
+Si lo acabo de decir.↓
+Que dos almas usando un cuerpo lo van consumiendo.
+--
+
+@146274
+<da><8834>Si no se separaba a Midori del cuerpo, hasta peligraba su vida. Por suerte, yo tengo poder para manejar esos espíritus.↓
+Separar un alma del cuerpo y hacerla desaparecer es facilísimo.↓
+Pero…·…· ¿de verdad podía hacer desaparecer a la buena de Midori?
+--
+La verdad, dudé. ¿Tú qué harías, {N}?·
+{OPC}Quitar a Midori
+Quitar a Akane
+@14630e
+·…·…·¿Verdad? Qué pena hacer desaparecer a Midori, tan buena, solo por no tener cuerpo.↓
+<be503030><7715><4d34>Así que le apreté el cuello a Akane.↓
+“¿Qué haces…·…·?”·· Fue a gritar, pero con la garganta apretada no se puede gritar.
+--
+Al rato, quedó sin fuerzas. Ay… no, no la maté.↓
+Por mi oficio, sé hasta dónde se puede.<e8><de04><a120b4><c0><e4><5a> Y luego le dije a Midori, el espíritu blanco:
+--
+“Venga, entra rápido en el cuerpo”·· Midori, dudando, entró suave en el cuerpo inconsciente.↓
+<d418><5709><d9><b009><de06><51b4><a3><5a>A cambio salió un espíritu turbio.<7a><5a> Era el espíritu de Akane, desmayada, sin duda.
+--
+Lo aplasté con las dos manos.<da><e9> Con un leve plof, como burbujeando, el espíritu se desvaneció.↓
+Jujuju…·…· así todo quedó arreglado, ¿no? Midori consiguió su cuerpo, y los padres seguro que prefieren a la hija de buen carácter.
+--
+<8a1e><4f0610>Ay, pero no le pregunté a Midori quién era ni de dónde.↓
+Igual era un espíritu sin ninguna relación con Sonobe.↓
+·…·…·…·…·Aunque eso da igual. Jujuju…·…·
+--
+La tía Masami se encogió de hombros y se rio.<8840> Un aire frío me acarició la mejilla.↓
+<4c0800>Por la rendija de la puerta corredera entraba corriente…·…·. Miré sin querer y vi aquello que brillaba, lo que vi después de la historia de Yoshio.
+--
+<8a08><a1378e><8824><be502020><7715><e4>¡Dos ojos en fila, centelleando, llenos de odio!↓
+
+<92>“T-tía… a, a…·…·”·· Temblando que me castañeteaban los dientes, señalé la puerta.↓
+“·…·…·…·…·…·…·”·· La tía Masami se levantó en silencio y se puso delante de la puerta.
+--
+Y la abrió de golpe.<8827><d9> Con un ruido seco, la puerta se abrió del todo.↓
+Y en ese instante…·…·…·…· lo vi.<8800> La tía Masami cortó con la mano la neblina blanca que había detrás de la puerta.
+--
+La neblina desapareció antes casi de que la tocara.↓
+<a10810><c0><e4>Luego la tía se volvió despacio.↓
+“Qué pesadez.·Por mucho que los espante, no se acaban”·· Dijo, y sonrió.
+--
+La sonrisa de siempre, pero como escondiendo un filo.↓
+No sé…·…· da miedo. ¿La tía Masami era así?
+--
+“¿Qué te pasa, {N}?·Venga, oigamos la historia del siguiente”·· Dijo la tía, poniéndome la mano en el hombro.↓
+Al tacto frío se me pone la piel de gallina. Los ojos brillantes y pringosos de la tía me miran.
+--
+Moviendo a la fuerza la lengua agarrotada, intenté hablar.↓
+“Sí…·…· vale.·Pues ahora…·…·…·…·”
+--
+
+@146721
+·…·…·¿Verdad? Por mal carácter que tenga, el cuerpo es de Akane.↓
+No se lo vamos a dar a Midori.<de04><4f20b4><5a> Así que acerqué la mano al espíritu de Midori.↓
+Midori temblaba débil, inquieta. Qué delicada.
+--
+Yo también se lo dije con toda la dulzura que pude.↓
+“Tienes que morir”·· Y Midori desapareció.↓
+Jujuju…·…·.<8a1e><4c0610> La tía Masami se encogió de hombros y se rio.
+--
+Me pareció que un aire frío me acariciaba la mejilla. ¿Tía…·…·?↓
+
+“Ay, {N}.·¿Por qué me miras con esa cara?·
+Si tú también dijiste que había que quitar a Midori”
+--
+“P-pero… ¿cómo la quitaste?”·· ¿Se habrá dado cuenta de que me tiembla la voz?↓
+Me mira sonriendo.↓
+“Yo soy una mujer que maneja espíritus…·…· y puede hacerlos parte de su poder”·· Dice, cogiéndome la mano.
+--
+<9f37><be402020><7715><8800><e2>Y en ese instante vi un sinfín de neblinas blancas pegadas a la tía Masami.↓
+¿Se retuercen de dolor?·
+Mirando bien, parece que tienen cara.↓
+“¡Kya!”·· Aparté la mano de la tía.
+--
+<9f06><c0><e2>Dejan de verse las neblinas blancas. Eso… no será…·…·?!↓
+
+“Parece que lo has visto”·· La tía Masami me miraba con unos ojos que te tragaban.↓
+¿Eran espíritus?·
+¡¿La tía colecciona almas?!·
+¿Pero por qué…·…·?
+--
+Sin palabras, la tía me pasó el brazo por los hombros y se volvió hacia todos.↓
+“Venga, sigamos con las historias”
+--
+
+@146952
+<8837>Entonces, {N}.·
+¿Cuál es el otro problema?{OPC}Por qué iba a por Yoshio
+Dos almas, un cuerpo
+Si a Yoshio le gustaba
+@14699f
+Ay, {N}. Pues porque Midori se enamoró de Yoshio, claro.↓
+Yoshio decía que Sonobe era una bruja, ¿no? Akane se hizo odiar a propósito por Yoshio, para hacer sufrir a Midori.
+--
+Porque odiaba a Midori…·…·. Qué niña más horrible.↓
+Pero hay algo más importante. Te lo dije antes, ¿no?↓
+Que dos almas usando un cuerpo lo van consumiendo.
+--
+<8a1e>
+@146a3e
+Eso es. Así, el cuerpo se va consumiendo.↓
+Pero ¿qué hacer? Elegir una, eso no se puede.↓
+Las dos quieren vivir igual.
+--
+¿Verdad?·
+{OPC}No sé yo
+Claro que sí
+@146aa0
+Gracias. Me alegra que estés de acuerdo.↓
+·…·…·…·…·Pero eso es puro idealismo. En la realidad, tienes delante un cuerpo que se consume.↓
+Si no se elige una, mueren las dos.
+--
+Al final, que dos almas usen un cuerpo no es natural.
+--
+<8a1e>
+@146b13
+Ay, no lo entiendes. Como enfermera, tengo el deber de respetar las ganas de vivir.↓
+Pero…·…· si el cuerpo deja de servir, no hay remedio.↓
+Así que se me ocurrió un método.
+--
+Que es…·…·…·…·.<8a08><da><886f> Clac.<92> De repente un ruido seco cortó la historia.↓
+Antes noté que la puerta corredera estaba abierta…·…· ¡¿al final no eran imaginaciones y hay algo?!↓
+
+<8825><4d08>Pero la tía Masami se levantó y abrió la puerta.
+--
+<92><4c00ea>·…·…·Allí había una muñeca francesa de pie. Al entrar en el cuarto no estaba.↓
+¿Desde cuándo…·…·?↓
+“Qué mala eres.·Te dije que esperaras en el cuarto”·· Dijo la tía Masami, como calmando a una niña, y cogió en brazos la muñeca.
+--
+<4c0810><883e>“Voy a llevarla a su cuarto”·· La trata como si fuera una persona viva de verdad.↓
+¿A la tía le gustaban estas cosas de niña?·
+·…·…·Como leyéndome el pensamiento, la tía se volvió.
+--
+“El método que decía, ¿sabes? Las almas, si tienen un recipiente, duran mucho…·…· jujuju”··<d9> Por un instante, los ojos de la muñeca me miraron…·…·…·…· o eso me pareció.↓
+Pero no. No puede ser que una muñeca venga andando sola.
+--
+Que dentro de la muñeca esté el alma de una niña… qué tontería…·…·↓
+Seguro que la tía quiso asustarnos. Seguro.↓
+Hay que oír la siguiente historia.<4e10> La tía volvió enseguida.
+--
+“Perdonad, todos…·…·”·· Tapando lo que iba a decir, alcé la voz deprisa.“¡Venga, la siguiente historia!”
+--
+
+@146d4a
+<4c0610>Qué cosas te preocupan, {N}. ¿No te gustará Yoshio…·…·? Jujuju.↓
+Dijo la tía Masami y se rio.<4c0900> Me doy cuenta y todos me miran con sonrisita.↓
+¡¿Hasta Yasuaki?!·
+Ugh… qué disgusto.
+--
+Y el tonto de Yoshio, cosa rara en él, colorado. Jo, no reacciones raro.↓
+¡Que me descolocas a mí también!↓
+“¡Anda, {N} se ha puesto colorada!”·· ¡Calla, tío Tetsuo!
+--
+“Vaya, {N}, que te van los más pequeños”·· ¡Yukari, tú también, para!!↓
+
+¡Jo, os odio a todos!!·
+<8a08><8825><d8> Me dio una rabia tremenda y me fui del cuarto.↓
+<92><8835>¡Paso de historias de miedo! ¡No me hace falta oírlas!
+--
+
+@146e4d
+Sí, yo también lo pensé. Porque no me creo que la de mal carácter sea la de verdad.↓
+Igual Akane, echada a la fuerza, estaba en apuros.↓
+<8a1e><9f34><4bb4><be503020><7715><8834><e2>Así que le apreté el cuello a Akane.
+--
+Bueno, al cuerpo de Akane. Porque dentro estaba el alma de Midori.↓
+“¿Qué haces…·…·?”·· Fue a gritar, pero con la garganta apretada no se puede.↓
+Al rato, quedó sin fuerzas.
+--
+<de06><a120b4><c0><e8><e4><5a>Del cuerpo salió suave un espíritu blanco. Jujuju… no todo el mundo lo ve.↓
+Salvo quien tiene ese don, como yo. El espíritu que salió… no Akane, sino Midori, salida del cuerpo de Akane, estaba sin fuerzas.
+--
+No lo sabrás, {N}, pero los espíritus también se desmayan.↓
+<de04><4bb4><5a>Aprovechando, le dije al espíritu de Akane:↓
+“Venga, vuelve ahora a tu cuerpo”···…·…·así.↓
+Akane, contenta, entró en su cuerpo.
+--
+<8a1e><a10610><e9><a4><8800>Jujuju, y ya está. Ah, el alma de Midori, que quiso quedarse con el cuerpo, la despaché yo como es debido.↓
+Sería un espíritu menor que se le pegó por casualidad.↓
+Tranquilo, yo no me equivoco. Quédate tranquilo, Yoshio.
+--
+La próxima vez que la veas, Akane Sonobe será una niña buena y alegre.↓
+Jujuju…·…·. Bueno, acabo mi historia. ¿A quién le toca?
+--
+
+@14707c
+Ay, ¿todavía no?·
+No eres muy rápida, {N}.↓
+·…·…·Ay, ¿te ha sentado mal? Qué remedio, te lo digo. Es Yoshio.
+--
+Si escuchabas la historia de antes, te habrías dado cuenta de lo que tienen en común.
+--
+
+@1470df
+{N}, de verdad no sabes quién es el chico.
+--
+
+@1470f8
+<4c060e>¿De verdad te lo imaginas?·
+{OPC}Que sí
+Ya no estoy segura
+@147118
+Vaya. Te has dado cuenta de que es Yoshio.
+--
+
+@14712b
+Ay, {N}. Ya no estás segura. Pues sigo.
+--
+
+@147147
+Ay, no. No es eso. La vio el chico que le gustaba.
+--
+
+@14716c
+·…·…·¿Eso crees?·
+Pues no.<8834> La vio el chico que le gustaba.↓
+El chico llegó sin aliento. Y agarró a Sonobe del cuello de la ropa.
+--
+“¡¿Qué haces?!”·· A su cara de enfado, Sonobe… no, Midori, le restregó un pájaro muerto.↓
+“¡Uaah!”·· El chico gritó y la soltó.↓
+<d8>Sin perder la ocasión, Midori echó a correr con el cuerpo de Sonobe.
+--
+“¡¡Jajajajá!!”·· Riéndose a gritos. El chico, enfadado, la siguió.↓
+Sonobe, pálida, gritó:↓
+“¡P-para!”·· Pero no le salió la voz.
+--
+<d9><4d21>Midori entra en el edificio y sube las escaleras corriendo; el chico detrás.↓
+Y al final llegaron al borde de la azotea.<de02><4c27b4><5a> Y entonces.↓
+Midori se volvió y abrazó al chico.
+--
+“¡¿Qué haces?!”·· El chico, sorprendido, intenta soltarse.↓
+Pero Midori se agarra a él con todo el cuerpo.
+--
+“¡Todo lo que le gusta a Akane lo destrozo!!”·· Gritó eso y, abrazada al chico, ¡Midori saltó de la azotea!↓
+
+<8a08><da><8882>“¡¡Uaaaaah!!”·· El grito del chico se fue alejando al caer.
+--
+<92>
+@147344
+Cuando llegaron los vecinos, el chico ya no respiraba.↓
+Pero Sonobe se salvó. Y la llevaron al hospital…·…·↓
+<4c0611>Dijo la tía Masami y se calló.
+--
+Cabizbaja, parece algo triste, pero…·…·?↓
+
+“Sonobe me lo pidió.·Que ayudara a ese chico…·…·”·· Sigue la tía, con voz fina.↓
+<d70e><5a>Esa cara seria se volvió de repente a mirar a Yoshio.
+--
+“Yoshio…·…· ya va siendo hora de que te des cuenta”·· Yoshio se levantó como un resorte.↓
+<e602><884c><7a>“¿Q-qué dices? ¡No digas cosas raras!”··“Yoshio”·· La voz clara de la tía calla a Yoshio. No, no solo a Yoshio.
+--
+Nadie de los que estamos aquí puede decir nada.↓
+“Yoshio…·…· ya estás muerto.·Si no te das cuenta pronto, no podrás descansar en paz”·· La mano de la tía Masami brilló suave.
+--
+<e8><d460><5709><d9><5a>Iluminado por esa luz, Yoshio… ¡¿se va desvaneciendo?!↓
+
+“¡Yoshio!”·· Delante de nosotros, que nos levantamos deprisa, Yoshio desapareció del todo.↓
+<7a><d5><e9>No puede ser…·…·. ¡¿Puede pasar algo así?!
+--
+<4e0e>“·…·…·Akane Sonobe me dijo.·Que no dejara que, por culpa de Midori, Yoshio se quedara como alma errante…·…·.·En origen Midori también era un alma pobre sin cuerpo.·Se pegó por casualidad a Sonobe, que puede ver espíritus”·· La tía Masami dice algo.
+--
+Pero…·…· no lo entiendo. No puedo pensar bien. Que Yoshio desaparezca delante de mí…·…·
+--
+“Midori odiaba todo lo que estaba vivo.·Eso se acabó.·A ella también la hice descansar en paz…·…·”·· La tía Masami sigue hablando, como para sí.↓
+¿Tía Masami…·…·?·
+No, no es ella.
+--
+Antes del funeral lo dijo la tía Kazuko. Que la tía Masami había avisado que hoy no podía venir…·…·↓
+Entonces, ¿quién es la que está aquí?·
+Por mucho que lo pienso, no lo entiendo.
+--
+<d9>Mientras estábamos pasmados, la mujer desconocida que decía ser la tía Masami salió del cuarto…·…·…·…·
+--
+
+@14762d
+<4c060e>¿De verdad te lo imaginas?·
+{OPC}Que sí
+Ya no estoy segura
+@14764d
+Vaya.<8a08> Te has dado cuenta de que es Yoshio.
+--
+
+@147664
+Ay, {N}. Ya no estás segura. Pues sigo.
+--
+<4c3ab4>
+@147684
+<d711>Ay, ¿sí? Me parecía que era otra cosa…·…·↓
+Pero si tú lo dices, {N}, igual es así.↓
+·…·…·Ay, perdón. Era una historia de miedo.
+--
+<8a1e><d60e><5a>
+@1476ca
+<4c1800>Trabajando en un hospital, como yo, se oyen muchas historias de miedo, o más bien raras.↓
+Os cuento una. Entre mis pacientes había un hombre, el señor Muraoka.
+--
+Un hombre en plena edad de trabajar, con mujer y un hijo pequeño, que ingresó por agotamiento.↓
+<e520><883e><7a>Eso sí, él quería salir pronto y volver a primera línea.↓
+“Aquí dentro se me oxida el olfato para el trabajo”···…·…·decía.
+--
+Así que le dije que, al menos ingresado, se estuviera quieto.↓
+Pero el señor Muraoka no hacía ni caso.↓
+·…·…·Y un día.
+--
+Tras apagar las luces, el señor Muraoka se acordó de repente, en la cama, de algo del trabajo.↓
+Por lo visto, algo importante de un contrato, y urgente.↓
+Así que quiso llamar a un empleado suyo.
+--
+Las once o las doce de la noche, para un ejecutivo en primera línea, es como horario de trabajo…·…· dicen.↓
+Yo ni me lo imagino.
+--
+Llamar a esas horas ya es increíble, ¿verdad?{OPC}Increíble
+Es lo normal
+@147871
+¿Verdad?<8a1e><dd04><4a22><5a><882c> Pero, en fin, el señor Muraoka iba por el pasillo, con las luces apagadas, al teléfono público.↓
+Iba al de al lado de la sala de espera porque, si le veíamos las enfermeras, le reñíamos, decía.
+--
+Y eso que se lo decimos por su bien; no hay quien les haga entender.↓
+<4a5d>La sala de espera también estaba ya a oscuras.↓
+Solo se veía, borrosa, la luz verde de la salida de emergencia.
+--
+Al pasar por detrás de los bancos para ir al teléfono…·…·↓
+<8807>se oyó un frufrú, leve.<92><dd03><4a66><5a> Parecía venir de un banco.↓
+El señor Muraoka pensó que era papel rozándose. Que alguien se habría dejado una revista de día.
+--
+Y quiso llevársela para leerla en un rato libre.↓
+Se asomó al banco.<a100fb><a3><8824><7a><930a><b000><de02><51fb><a3><92><5a>·…·…·¡Allí había un montón de cabezas cortadas, puestas en fila, ordenaditas!↓
+
+En fila sobre el banco, mirando a recepción, como esperando su turno.
+--
+El frufrú era el pelo revuelto rozando el plástico del banco.↓
+El señor Muraoka, del susto, no podía respirar, dice. Y al instante, las cabezas se volvieron todas hacia él.↓
+Caras medio deshechas, ojos tapados con vendas, mejillas pálidas: todas mirando al señor Muraoka.
+--
+<d9><8819>“¡¡Uaaah!!”··<92> Gritó y salió corriendo.↓
+<8815>Detrás se oían carcajadas.<4d20><92> El señor Muraoka entró en su habitación de un salto y se metió en la cama.↓
+Y no pegó ojo hasta que se hizo de día, dice.
+--
+Pero no se lo dijo ni al médico ni a mí, su enfermera.↓
+<883e>Intentaba convencerse de que había sido un sueño. Esa tarde vino su familia a verle.
+--
+Pero el niño se quedó en la puerta de la habitación, sin querer entrar.↓
+La mujer tiraba de él y no quería, así que el señor Muraoka le preguntó:↓
+“¿Qué te pasa, hijo?”·· Y el niño, con cara de miedo, le señaló.
+--
+“Papá… ¿quién es la que llevas a caballito?”··“¿Qué?”·· La mujer pone cara de no entender.↓
+Claro, el señor Muraoka tampoco notaba nada…·…·. Y entonces.
+--
+<d8>Le pareció notar unos dedos clavándose en el hombro y se volvió de golpe.↓
+Detrás…·…·…·…· no había nadie. Pero vio el espejo colgado en la pared de al lado.↓
+<8824><4e4c>¡Allí se veía él mismo, con una mujer ensangrentada abrazada a su espalda!!
+--
+<92>·…·…·Y con eso, el señor Muraoka se desmayó.↓
+<4c060e><880d>Si ya se lo advertí. En sitios como un hospital, no es raro que a la gente con energía se le acerquen cosas raras.
+--
+Las atraerá la vitalidad, seguro. Bueno, la culpa es del señor Muraoka, por no hacer caso.↓
+Qué le vamos a hacer. El señor Muraoka se fue de alta.↓
+<d710><5a>Sin nada de energía, como si fuera otro…·…· jujuju.
+--
+Mi historia acaba aquí. Oigamos la siguiente.
+--
+
+@147ce6
+{N}, ¿tú eres de las que se pasan horas al teléfono de madrugada?↓
+No está muy bien. Molestas a la familia del otro.↓
+<8a1e><dd04><4a22><5a><882c>Pero, en fin, el señor Muraoka iba por el pasillo, con las luces apagadas, al teléfono público.
+--
+<4a5d>Iba al de al lado de la sala de espera porque, si le veíamos las enfermeras, le reñíamos, decía.↓
+Y eso que se lo decimos por su bien; no hay quien les haga entender.↓
+La sala de espera también estaba ya a oscuras.
+--
+Solo se veía, borrosa, la luz verde de la salida de emergencia.↓
+Al pasar por detrás de los bancos para ir al teléfono…·…·↓
+<8a08><884a>se oyó un ruido leve, como arrastrándose. Parecía venir de la oscuridad del pasillo, adonde no llegaba la luz.
+--
+<dd04><4a22><5a>El señor Muraoka miró fijamente. Y por el pasillo oscuro se movía algo.↓
+Del tamaño de una persona, viniendo hacia aquí a rastras.↓
+Con los ojos ya hechos a la oscuridad, poco a poco vio qué era «eso».
+--
+Parecía una persona. Pero con los brazos pegados al cuerpo, avanzaba arrastrándose.↓
+<8a08><4ec1><5a><8841>Mirando bien, el cuerpo blanco temblaba un poco, y se movía con esa vibración.↓
+Y en la cabeza no tenía ni pelo, ni ojos, ni nariz, dice.
+--
+Hay un yokai, el «nopperabo», el sin cara, ¿no? Era como eso, dice.↓
+O sea, un ser blanco, sin cara, igualito a una persona, arrastrándose por el pasillo a oscuras.↓
+<da>El señor Muraoka volvió corriendo a su habitación.
+--
+Y así esperó a la mañana, dice.<4f060e><880d> Esto me lo contó el propio señor Muraoka.↓
+En nuestro hospital eso no es nada raro. Varias enfermeras lo han visto en la ronda de noche.↓
+Cuando se lo dije, el señor Muraoka se puso blanco.
+--
+Y ese mismo día pidió el alta a la fuerza y se fue.↓
+<d710><5a>Parecía un hombre duro; las apariencias engañan…·…· jujuju.↓
+Que un hombre como el señor Muraoka se asuste de eso, qué curioso, ¿no?·
+No lo entiendo.
+--
+·…·…·Mi historia acaba aquí. Oigamos la siguiente.
+--
+
+@14800c
+<4b03>“¿Qué dices, {N}?·
+¿Has escuchado mi historia?”·· De repente se enfadó Yoshio.↓
+“Sonobe se cayó de la azotea”·· Al oírlo, la tía Masami frunció sus bonitas cejas.↓
+<4b11>Ay…·…· entonces es eso.
+--
+Entonces debe de ser una paciente que conozco.
+--
+
+@148072
+·…·…·¿Ah, sí?·
+¿De verdad?·
+{OPC}De verdad
+Era mentira
+@148085
+Ya decía yo. Me extrañaba. Sonobe se cayó de la azotea, ¿verdad?↓
+Entonces debe de ser una paciente que conozco.
+--
+
+@1480b3
+<d711>Ay, ¿sí? Me parecía que era otra cosa…·…·↓
+Pero si tú lo dices, {N}, igual es así.↓
+<d60e><5a>Pues lo de Sonobe lo dejamos. Sigo con la historia.
+--
+<8a1e>
+@1480ff
+·…·…·¿{N}?·
+¿De verdad crees que alguien se llama Kiiro, «amarillo»?↓
+
+Qué ocurrencias tienes. ¿O es que eres una llevacontrarias?↓
+Qué remedio, me acuerdo yo.
+--
+Era…·…· ¿Akane, no?·
+De nombre completo, Akane Sonobe.↓
+Igual es una paciente que conozco.
+--
+
+@14817e
+¿Midori…·…· era?·
+Ay, entonces me he confundido.↓
+Creía que la conocía…·…·. Bueno, pues os cuento una.
+--
+{N}, ¿sueñas mucho?·
+{OPC}Sí
+No
+@1481c5
+Ya. Pero dicen que todo el mundo sueña.
+--
+
+@1481dc
+Solo que al despertar no se acuerdan. Aun así, si hubiera alguien que no sueña…·…·?↓
+
+<8a1e><4c1800>En nuestro hospital estuvo ingresado un tal Watanabe.↓
+Un hombre aún joven, pero en cada visita médica se quejaba de insomnio.
+--
+De que no podía dormir. Bueno, hay quien no duerme si le cambian la almohada.↓
+Y aunque no, ingresar pone tenso a cualquiera.↓
+<e54a><880e><7a>Así que el médico le dijo que ya se acostumbraría y dormiría.
+--
+Pero pasaban los días y el insomnio de Watanabe no se curaba. Con ojeras negras, se iba consumiendo.↓
+Y empezó a decir cosas raras. «Alguien me roba los sueños»…·…·, así.
+--
+Según él, no dormía por eso. Claro, el médico se rio.↓
+Eso es imposible. Pero Watanabe iba en serio.
+--
+<8a08><e520><8834><7a>Iba de habitación en habitación preguntando a otros pacientes si le habían robado los sueños.↓
+Eso ya era demasiado. El médico fue deprisa a pararle.
+--
+“¡Basta, señor Watanabe! ¡Nadie le ha robado los sueños!”·· Al oír al médico, Watanabe se volvió.↓
+Tenía la mirada vacía, desenfocada, como sin ver nada.↓
+En el instante en que el médico intuyó el peligro…
+--
+“¡¡Entonces has sido tú!!”·· ¡Watanabe sacó un cuchillo que escondía y se le echó encima!↓
+
+
+@1483f9
+Cuando la gente los separó, el médico estaba en el suelo con el cuchillo clavado hondo en el pecho, dicen.↓
+<8a1e><e7060e><880d><7a>Y a Watanabe lo pasaron a un pabellón especial.
+--
+·…·…·…·…·{N}, ¿sabes? Hay sueño REM y sueño no REM, y los sueños se tienen en la fase REM.↓
+Pues en el pabellón especial vieron que Watanabe no tenía fase REM.
+--
+Normalmente no puede ser…·…·. Igual, por la tensión de ingresar, se le descompuso el cuerpo.↓
+Hay experimentos que dicen que quien pierde el sueño REM sufre una ansiedad y un estrés tremendos.
+--
+Con todo eso junto, Watanabe sentiría que le robaban los sueños.↓
+<d710>Es una historia rara, pero le puede pasar a cualquiera, en cualquier momento.↓
+Y quién sabe qué lo desencadena…·…·…·…· jujuju. ¿Os vale mi historia?
+--
+El siguiente, por favor.
+--
+
+@148562
+Ya. Bueno, dicen que todo el mundo sueña.
+--
+

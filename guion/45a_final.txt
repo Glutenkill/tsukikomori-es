@@ -1,0 +1,576 @@
+@140067
+Una luz intensísima, como no había visto nunca…·…·. Me deslumbró tanto que cerré los ojos sin pensar.↓
+Y entonces…·…·.<880c>«¡¡Pero vosotros! ¿¡Qué habéis hecho!?·»↓
+
+De repente oí a un hombre gritando.
+--
+Una voz que no conocía de nada.↓
+“¡¿Quién?! ¿Ha hablado alguien?”··“¿Qué dices, {N}?·
+¡Si nadie ha dicho nada!”···…·…·¡¿Cómo?!↓
+
+¿Esa voz era de Yukari?·
+Otra vez tomándome el pelo.
+--
+“¡Mentira! Si ahora mismo…·…·”··«Ah, así que te llamas {N}.·Bien, lo apunto»↓
+
+·…·…·¿Ves? Otra vez se oye.↓
+“No es mentira, {N}.·
+Y… ¿por qué cierras los ojos?”
+--
+·…·…·¿Eh?·
+¿Los demás tienen los ojos abiertos?·
+¡¿Con esta luz tan fuerte?!↓
+
+Si a mí, con los ojos cerrados, aún me deslumbra…·…·
+--
+«Jejeje.·Atenta, {N}.·
+Mi voz solo la oyes tú.·Ese brillo maravilloso solo lo ves tú.·Una voz y una luz especiales que los demás no notan.↓
+
+¿Qué tal? Impresionante, ¿eh? Mi voz solo te llega a ti.·Así que, si os salváis o no, depende de ti.·¿Vale?·»
+--
+·…·…·Ya. Esto…·…·, ¿puedo preguntar una cosa?↓
+
+«¿Qué? ¡Una, te la contesto!·»·
+{OPC}¿Quién eres?
+¿Por qué me riñes?
+¿Qué chica te gusta?
+@140260
+·…·…·Esto, ¿por qué me ha reñido antes?·
+«Oye, oye, ¿no hay algo que preguntar antes?·»↓
+
+·…·…·¿Eh?·
+«¡Lo normal es preguntar primero el nombre! ¡Lo demás, después!·»
+--
+·…·…·Pero si solo puedo preguntar una, mejor el porqué de la riña que el nombre…·…·↓
+«¡Ay, qué pesada! Vale, también contesto esa, pero pregúntame ya quién soy.·Y, claro, primero te presentas tú.·Es lo mínimo, ¿vale?·»·
+·…·…·Vale, vale.
+--
+A ver…·…·, me llamo {N} {A}…·…·.«Ya lo sé»↓
+
+·…·…·Grr… si fue él quien dijo que me presentara.«¡Venga, rápido!·»·
+·…·…·¿Quién eres?
+--
+«Ts, ts, ts…·…·, así no se pregunta.·Tú…·…·, ¿esa es forma de pedir algo? Bueno, da igual.·Soy generoso como un dios.·Te contesto, como cosa especial.·Soy…·…·, ¡un chico guapo que pasaba por aquí!·»
+--
+<8a0a><d8>·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¡Ah!↓
+
+<880c><e2>¿Qué ha sido eso?·
+Por un momento me he quedado en blanco…·…·
+--
+«Jejeje, no te lo crees.·Bueno, normal.·Aún no me has visto»↓
+
+·…·…·…·…·…·…·.«B-bien.·Contesto la pregunta de antes…·…·.·A ver, ¿cuál era?·»↓
+
+·…·…·¿Por qué me ha reñido antes?
+--
+«¡Ah, eso! Bien, te contesto.·¿Atenta? Estáis en una situación peligrosísima»
+--
+
+@1404a7
+<8a14><8803>·…·…·¿Qué dice?·
+¿Qué quiere decir…·…·?·
+«La noche del aniversario, si cuentas historias de miedo, resucitan los muertos…·…·.·
+¿Has oído esa tradición?·»·
+{OPC}La he oído
+No la he oído
+@1404f3
+·…·…·La he oído. Creo que lo dijo Yasuaki…·…·↓
+«Bien recordado.·Pues… ahora mismo, fuera del cuarto cerrado donde estáis, se está juntando una multitud de espíritus de muertos»
+--
+
+@14053b
+·…·…·¡¿Qué?!·
+¿D-de verdad?·
+«Sí, de verdad.·Escucha bien.·¿No lo oyes? Los gemidos de sufrimiento de los muertos…·…·.·Golpes en el suelo, en las paredes, en el techo…·…·»·
+{OPC}Lo oigo
+No lo oigo
+@140591
+<8a14>·…·…·No oigo nada de eso.
+--
+«¿Seguro? Escucha mejor.·Tienes que oír una voz grave, llena de rencor, que sube del fondo de la tierra.··…·…·Mira, ¿y ese ruido? ¿Hojas secas? A lo mejor es una voz del infierno llamándoos por vuestro nombre…·…·.·
+--
+¿Qué? ¿No lo oyes? Lo oyes, ¿verdad…·…·?·»·
+{OPC}Lo oigo
+No lo oigo
+@14062e
+<880c>«¿Qué? ¿No lo oyes? Qué raro…·…·»·
+·…·…·Pues no, nada de nada.↓
+«¡Bah! Contigo sola no hay manera.·¡Voy para allá!!·»↓
+
+·…·…·¡¿Qué?!·
+¡¿Que viene aquí?!
+--
+«Bah, es fácil.·¡Un, dos, tres! ¡Ya estoy! Venga, abre los ojos»·
+{OPC}Abrirlos
+No abrirlos
+@1406bf
+<8a14><9f09><c0><ca33><af04><e2><5a><ca03>Abrí los ojos con miedo. Lo primero, que la luz intensa de antes había desaparecido.↓
+Pero no se veía por ningún lado a nadie que pudiera ser el de la voz.
+--
+¿Será un gato, o un tanuki…? Miré por todas partes, pero no había nada raro.↓
+Solo todos mirándome…·…·↓
+<8803><4c0606>“¿Qué te pasa, {N}?·Por fin abres los ojos y pones esa cara de pasmo…·…·”
+--
+La que pone cara de no entender nada es la tía Kazuko.
+--
+¿Qué hago…·…·? Los demás no saben nada de esa voz misteriosa.{OPC}Contar lo de la voz
+Decir que nada
+@1407af
+“No, nada…·…·”·· No pude contestar nada.<4c8300> Y me quedé mirando la puerta de papel, distraída.↓
+Pensando que la luz entró primero por esta puerta…·…·. Y entonces…·…·!
+--
+
+@140804
+<8803>“¡{N}!·
+¡Abre ahora de par en par esta puerta de papel que nos separa!”·· Desde fuera me llamó una voz.↓
+Seguro: la voz de antes, la de la telepatía.
+--
+<4a09>“{N}, ¿el que te llama ahí fuera es amigo tuyo?”··“Ay, siendo voz de chico, di al menos «¿tu novio?·», por cumplir”·· Esta vez los demás también la oyen.
+--
+Pero ¿le dejo entrar en el cuarto?·
+{OPC}Dejarle entrar
+No dejarle
+@1408c0
+Pensándolo bien, no sé nada del dueño de esa voz.↓
+Dejar entrar a alguien así es peligrosísimo. ¿Y si es un atracador…·…·?↓
+
+¿Y si es un asesino…·…·?·
+¿O las dos cosas…·…·?·
+Tampoco se puede descartar.
+--
+<4a83>“¡Oh, {N}!·
+¿Qué te da vergüenza?·
+¡Quita ya esta puerta tan sosa y recíbeme…·…·!!”·· Aun así, no supe qué contestar.↓
+No contesté nada. Y entonces…·…·
+--
+“Ya veo, eres tímida.·¿Te puedo llamar {N} la Tímida? ¿Eh? ¿Ni hablar? No seas tan seca.·Si no abres tú, entro yo”··<d8> Y en ese instante, la puerta corredera del lado contrario se abrió de par en par.
+--
+Me pilló totalmente por sorpresa. Creía que se abriría la puerta de papel…·…·…·…·↓
+<8a08><880c><4f082e>·…·…·Allí había un hombre de pie.
+--
+
+@140a26
+Al verle, todos, aunque solo un instante, no pudieron ocultar la sorpresa.↓
+Se parece a alguien que conozco…·…·. Lo pensarían todos, ¿no?↓
+Pero a él los demás le daban igual.
+--
+Entró a lo bruto en el cuarto y se sentó de rodillas en medio del corro.↓
+<4a06>Y, mirándonos a todos, pasmados,
+--
+“Dentro de poco os va a pasar algo horrible…·…·.·¿Entendéis? ¡Habéis hecho algo terrible de verdad!”·· nos riñó, muy serio.↓
+<9f36><be502020><7715><e2>Os habéis puesto en contra a muchísimos espíritus de muertos.
+--
+Por mancillar un ritual sagrado: «historias de miedo en la noche del aniversario».↓
+Si se hace el ritual, resucitan los muertos…·…·. Y aun sabiéndolo, lo empezasteis y nadie contó ninguna historia de miedo.↓
+Por eso el ritual quedó a medias.
+--
+Se abrió la puerta entre el más allá y este mundo, pero el camino se cortó…·…·↓
+Así, ni pueden resucitar en este mundo ni volver al otro, y los espíritus están furiosos.↓
+¿Lo oís?·
+Noto una rabia tremenda.
+--
+A los espíritus lo que más les fastidia es que se les tome en broma.↓
+Habéis roto el mayor tabú. Así que esta situación es la consecuencia lógica…·…·↓
+<9f06><c0><e2>Claro…·…·. La consecuencia lógica…·…·
+--
+Entonces no hay motivo para salvaros.{OPC}¡No, sálvanos!
+No hace falta
+¿Puedes salvarnos?
+@140c4a
+¿Me pides ayuda?·
+{N}…·…·. Entiendo muy bien lo que sientes.↓
+Pero esto también es serio para mí.
+--
+
+@140c7a
+<8a0a><8804><9f36><be503020><7715><e2>El rencor de los espíritus crece y crece. Ni con mi poder igual lo contengo…·…·↓
+Pero lo intentaré. {N}, por ti…·…·↓
+¡Venga, espíritus! Volved tranquilos bajo tierra.
+--
+Puñolón purupuru, puñolón punipuni…·…·. ¡¡Kieeeeeeh!!↓
+
+<8a0a>·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·Uf, uf.<9f06><c0><e2> No hay manera…·…·…·…·
+--
+Yo solo no puedo contenerlos. ¡{N}!↓
+
+Te pido un favor. La mejor forma de calmar a los espíritus…·…·. Es…·…·↓
+¡¡Hacer un número!!·
+Un monólogo, humor, canciones, baile, lo que sea.
+--
+Hacer un número para calmar la rabia de los espíritus. Quiero que lo hagas tú.↓
+No hay otra forma de calmar a estos espíritus. ¿Qué, lo harás?·
+{OPC}Vale, lo hago
+No quiero
+@140dd4
+Ya…·…·. No lo vas a hacer…·…·.<880c><9f36><be403030><7715><e2> Qué remedio, lo intentaré otra vez.↓
+Puñolón purupuru, puñolón punipuni…·…·. Puñolón puñopuño, puñolón puñapuña…·…·↓
+¡Kieeeeeeh!·
+¡Taaaaaah!
+--
+¡Tuuuuuuh!·
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·Uf, uf.↓
+No hay manera…·…·.<9f06><c0><e2> Nunca me he arrepentido tanto de lo inútil que soy.
+--
+No puedo salvaros. Hasta ahora contenía a los espíritus con una barrera en este cuarto, pero ya la van a romper.↓
+{N}, te lo pido otra vez. Haz un número y calma la rabia de los espíritus.
+--
+Solo calmándolos os salváis. ¿Aun así no lo harás?·
+{OPC}Vale, lo hago
+No quiero
+Si es con todos, vale
+@140f2c
+¿Con todos, dices?
+--
+
+@140f3a
+“¡Bien, pues a bailar todos! Si dicen que la diosa del sol salió de la cueva celeste porque los demás dioses bailaban fuera, ¿no?·Perfecto para calmar la rabia de los espíritus”·· E-es verdad…·…·
+--
+“¡Bien! Os enseño el baile para calmar espíritus que se transmite en mi familia.·Levantaos todos.·Eso es”·· El hombre nos miró y asintió fuerte. Y…·…·↓
+
+“¿Vale? Imitad mi baile y lo aprenderéis enseguida”·· Dicho eso, el hombre,
+--
+“Pururún, pororón, puru, puru, puru”···…·…·tarareando una melodía sin sentido, se puso a bailar.↓
+<9f38><be503020><7715><e2>Primero, pies juntos, doblar y estirar las rodillas…·…·. Luego, pies separados, otra vez doblar y estirar…·…·
+--
+Girar los brazos, torcer la cintura a los lados.·…·…·Oye, ¿esto…?↓
+
+Conozco algo parecido. Es…·…·↓
+Lo que se hace siempre en gimnasia…·…·. ¡Eso! ¡Si esto son ejercicios de calentamiento…·…·!!
+--
+<9f06><c0><e2>“¿Qué pasa, {N}?·
+Si no bailas con más ganas, no calmarás a los espíritus”↓
+“Esto…·…·, ¿de verdad esto es un baile?”
+--
+“¡Pues claro! ¿No ves lo maravilloso que es este baile? No solo calma las almas: es también un baile que mantiene la salud del cuerpo y una danza de combate, transmitida solo en mi familia, los Kazama”
+--
+El hombre contestó así, seriísimo. ¿Lo dirá en serio…·…·?↓
+
+“¡Venga, a bailar! La rabia de los espíritus aún no se ha calmado.·Puru, puru, puru”··<8a1e><da>·…·…·¿Cuánto tiempo pasó?
+--
+“Puru, puru…·…·…·…·”·· Bailamos todo el rato, sin dormir.↓
+Sin darnos cuenta, el hombre había desaparecido. Entró un sol radiante y entonces supimos que había amanecido.<4d09>·…·…·Ya estamos a salvo.
+--
+Todos suspiran aliviados.↓
+“Qué sed”·· Dijo la tía Kazuko y abrió la puerta corredera para salir.↓
+<4c0809>Y entonces…·…·!↓
+
+<880f>“¡¡Kyaaaaah!!”··<92> Sonó un grito agudo.
+--
+<d9>La tía Kazuko salió corriendo por el pasillo, como esquivando algo.↓
+<4e16>“¿Qué? ¿Qué pa…·…·,<d718> ¡uh!”·· El tío Tetsuo, que fue a mirar, también se calló…·…·↓
+¿Qué pasa?·
+<e583><d616><7a>El tío Tetsuo cruzó el cuarto sin decir nada y ahora abrió la puerta de papel y…·…·
+--
+“Uah, aquí también”·· ¿Qué ha pasado?·
+Me armé de valor y abrí la puerta corredera con miedo.↓
+<8805><a13400><be502020><7715><e2>“¡Ih…·…·!!”·· La puerta, desgarrada. Paredes y suelo con arañazos…·…·↓
+Y, por todas partes, un sinfín de huellas de manos manchadas de rojo…·…·
+--
+Sentí que se me iban las fuerzas de todo el cuerpo.↓
+Si…·…·. si no hubiéramos bailado aquel baile, nosotros…·…·…·…·?!
+--
+
+@14139a
+«Oye, oye, para preguntar el nombre de alguien, primero te presentas tú.·Qué maleducada.·Venga, otra vez»↓
+
+·…·…·…·…·¡Jo, qué pesado! A ver…·…·, me llamo {N} {A}…·…·.«Ya lo sé»
+--
+·…·…·Grr… si fue él quien dijo que me presentara.«¡Venga, rápido!·»↓
+
+·…·…·¿Quién es usted?·
+«Yo soy…·…·, mmm, digamos un buen tío que pasaba por aquí»
+--
+<8a0a><d8>·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¡Ah!↓
+
+<880c><e2>¿Qué ha sido eso?·
+Por un momento me he quedado en blanco…·…·
+--
+«Jejeje, no te lo crees.·Bueno, normal.·Aún no me has visto.·Por cierto, con esto se te ha acabado la pregunta…·…·.·Pero soy generoso.·Te contesto una más, como cosa especial»·
+{OPC}¿Por qué me riñes?
+¿Qué chica te gusta?
+@141508
+·…·…·Esto, ¿por qué me ha reñido?·
+«Uf, no os enteráis de nada.·¿Atenta? Estáis en una situación peligrosísima»
+--
+
+@141549
+«¿Qué? ¿Qué tipo me gusta?·Pues…·…· no tengo muchas manías.·Me gusta todo el mundo, chicos y grandes.·Claro, tú también me encantas.·¿Qué? ¿Te alegras?·»·
+@141593
+{OPC}Sí
+No
+@14159a
+«Hmpf, despreciar así mi buena voluntad…·…·.·Bien, se te acabaron las preguntas.·Pues me voy.·Tened mucho cuidado»↓
+
+·…·…·Dicho eso, la voz misteriosa se cortó de golpe.
+--
+Abro los ojos con miedo y ya no se ve la luz intensa.↓
+En su lugar…·…·…·…·.<8a0a><8804><9f36><c0><be503030><7715><e2> Lo que vi fue a todos con los ojos centelleantes…·…·↓
+y detrás, un sinfín de sombras negras retorciéndose…·…·
+--
+Paralizada de asombro y miedo, la voz me volvió a hablar.↓
+«Son la multitud de espíritus de muertos que vinieron atraídos por vuestras historias»·
+·…·…·¿Espíritus de muertos?
+--
+«Lo siento, ya no os salváis.·Os poseerán los espíritus y os arrastrarán al infierno.·Jo, con lo que quería salvaros…·…·»↓
+
+·…·…·P-por favor, no digas eso…·…·.«¡Uy, se me olvidaba!·Ahora tengo una cita con Kiri, la de la estrella Kokyu.·¡Adiós!·»
+--
+·…·…·Pero bueno…·…·.<d8><c0> Y ya no volví a oír esa voz…·…·↓
+Tragada por las sombras negras…·…·, me imaginaba, distraída, al dueño de la voz en una cita con una extraterrestre…·…·
+--
+
+@141768
+«Bien, bien.·Qué obediente.·Pues como cosa especial te digo por qué te reñí.·¿Atenta? Estáis en un peligro tremendo»
+--
+
+@1417b2
+«¡Vaya, preguntarme eso de buenas a primeras! Qué atrevida.·Bueno, te entiendo…·…·.·Te has enamorado de mí, ¿eh?·»↓
+
+·…·…·Me da que me he equivocado de pregunta.
+--
+«No hace falta disimular.·Es verdad que ligo mucho.·Uf, qué rompecorazones soy.·Bien, te contesto con todas mis ganas.·Mi tipo es…·…· ojitos redondos y húmedos.·Piel verde, brillante como una esmeralda.·Y unos tentáculos finos y flexibles…·…·.·Más o menos»
+--
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·
+--
+«¿Qué pasa? ¡Ya sé!·Te has quedado sin palabras de lo guapa que es.·Bueno, solo es el ideal.·La verdad es que no tengo muchas manías.·Me gusta todo el mundo, chicos y grandes.·Claro, tú también me encantas.
+--
+¿Qué? ¿Te alegras?·»·
+@141916
+·…·…·No la he oído.«Ts, ts, ts, no mientas…·…·.·La has oído.·De la boca de tu querido Yasuaki…·…·.·¿Verdad?·»↓
+
+·…·…·¡Ah, es verdad! Olvidar lo que dijo Yasuaki… ¿tan cansada estaré?
+--
+«Eso, estás cansada.·¿Qué tal una cita conmigo para despejarte?·…·…·Bueno, no puede ser.·Ahora, fuera del cuarto cerrado donde estáis, se está juntando una multitud de espíritus de muertos»
+--
+
+@1419d4
+«Ya…·…·, has oído las voces de esos espíritus…·…·.·¿Sabes? Oír a los muertos es señal de que te han echado el ojo»↓
+
+·…·…·¡N-no puede ser!·
+¡No quiero morir aún…·…·!!
+--
+«Jejeje, tranquila.·Pensar en la muerte solo porque te hayan echado el ojo es de
+ton-·ta-·i-·na.·
+Nadie te va a matar»·
+·…·…·¿Seguro?
+--
+«Claro.·Empezasteis el ritual sagrado de «historias de miedo en la noche del aniversario» y nadie contó ninguna, ¿no?·Por eso la magia se quedó a medias y los espíritus están furiosos porque no pueden resucitar»·
+·…·…·Así que era eso…·…·…·…·
+--
+Al final estas cosas no se pueden hacer medio en broma.↓
+Me arrepentí en serio como nunca.«Pero yo os lo agradezco.·¿Por qué? Porque gracias a vuestras historias, mi familia, a punto de extinguirse, ha podido revivir»
+--
+·…·…·Ya. Esto, no entiendo muy bien qué quiere decir…·…·?↓
+
+«¿No? Pues recuerda las historias de todos»·
+<d8>¿Las historias de todos…·…·?
+--
+A ver, las historias de todos eran…·…·…·…·?·
+{OPC}De extraterrestres
+Del chico que me gusta
+De gente rara
+Se me ha olvidado
+@141b99
+¡Eso! Todo historias de gente rara.
+--
+
+@141baa
+Y hasta con el mismo nombre…·…·. Creo que era «Kazama».<880c><e2>«¡¡Correcto!! ¡Enhorabuena!·»
+--
+·…·…·Pero si me lo agradece por eso…·…·. ¿No será…·…·?↓
+
+«Jejeje.·¡Eso! Como suponías, me llamo Kazama.·El hombre que será el próximo líder de una familia de inteligencia, gusto y belleza sin igual»
+--
+¿El de esta voz es el famoso Kazama…·…·?·
+«¿Que soy famoso…·…·? Bah, qué apuro.·Así que ya soy tan famoso.·Si solo llevo unos cientos de años en este planeta…·…·.·Qué duro es ser guapo»·
+·…·…·…·…·…·…·¿Cómo?
+--
+«¡Revivid, familia mía!·El ritual se ha cumplido.·¡Con estos multiplicaremos a los nuestros y construiremos nuestro paraíso en esta tierra!·Oh, it's a Sunbararia paradise! Venga, {N}.·Abre los ojos y mira alrededor.·Y siénteme con el corazón»
+--
+Abrí los ojos, como me dijo. Y entonces…·…·?↓
+
+<d8><c0><8804><4efc>“¡¡Kyaaaaah!!”·· ¡T-todos…·…·!·
+¡¡Todos tienen la misma cara!!↓
+
+La cara de un hombre que no conozco ni he visto nunca…·…·. No sé si se dan cuenta o no…·…·…·…·
+--
+Todos me miran sonriendo igual.«¿Qué pasa, {N}?·
+¡Por gritar de repente, ha fallado la fusión!·»↓
+
+Otra vez esa voz.·…·…·Es que todos…·…·…·…·
+--
+«¿Era eso lo que te asustaba? Maravilloso, ¿verdad?·Ya sois todos de la familia Kazama.·Pero contigo ha fallado la fusión.·Solo te ha cambiado un poco el aspecto, no te preocupes mucho»·
+·…·…·¡¿Qué?! ¡¿Yo también?!
+--
+<d9>Entonces me di cuenta de que me habían salido como bigotes finos en la boca.↓
+Ay, ¿qué es esto?·
+Al ir a tocarlos, los bigotes se mueven junto con mi mano.↓
+Lo que se mueve lamiendo alrededor de la boca no son bigotes: ¡¡son tentáculos verdes y finos…·…·!!
+--
+<be503020><7715><4d38>“¡¡MLCDKDKIJSW!!”·· Lo que grité ya era un sonido raro que ni yo entiendo…·…·↓
+Ay…·…·. Ya no entiendo nada…·…·…·…·↓
+«¡Primero haremos de este país el país Kazama! Luego este planeta, el planeta Kazama…·…·.·¡Amanece la era de cien millones de Kazamas!·»
+--
+En el fondo de mi cabeza confusa, otra yo gritaba contenta…·…·
+--
+
+@141f3f
+A ver, ¿de extraterrestres?·
+«No hombre, ¿solo te acuerdas de eso?·»↓
+
+·…·…·Espera. También estaba el viejo misterioso, y el dueño de la posada sospechosa.↓
+¡Eso! Todo historias de gente rara.
+--
+
+@141f90
+¿Del chico que me gusta…·…·…·…·?·
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·No.↓
+Eran todas historias con gente rara.
+--
+
+@141fc8
+·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·…·¿?↓
+
+Se me ha olvidado…·…·.«Oye, oye, espabila»·
+¿De qué iban…·…·?
+--
+¡Aaaah, ya me acuerdo! De gente rara.
+--
+
+@142023
+<880c>«Así que tú también las has oído.·Las voces de los espíritus.·Lo siento, pero salvarte va a ser difícil.·Oír a los muertos es señal de que te han echado el ojo.·Te quieren arrastrar al infierno»↓
+
+·…·…·¡N-no puede ser!·
+¿Qué hago?
+--
+«Tranquila.·¿Para qué crees que he contactado contigo…·…·?·Claro, para salvarte»·
+·…·…·¿De verdad?
+--
+«Claro.·¿Atenta? Los espíritus van a por tu alma a través de la vista.·Así que, hasta que yo llegue, no abras los ojos por nada.·¿Me lo prometes? Pues salgo ya.·A ver, tardaré unos cinco minutos.·
+Como señal, llevaré un sapo verrugoso en la cabeza.·Bueno, en cinco minutos…·…·»
+--
+·…·…·¡Sí! ¡¡Le espero!!·
+«·…·…·…·…·…·…·Uy, perdón, perdón.·Cinco minutos en mi tiempo; en tiempo de la Tierra son mil ochocientos cincuenta y siete años, doscientos treinta y tres días, once horas y cincuenta y cuatro minutos.·Pues espera con ilusión ese momento»
+--
+<d8><c0>·…·…·…·…·Dicho eso, la voz misteriosa se cortó. ¡¿Que espere mil ochocientos cincuenta y siete años, doscientos treinta y tres días, once horas y cincuenta y cuatro minutos…·…·?!·
+¡Eso es imposibleee!!
+--
+
+@142219
+¡No…·…·!·
+Si ahora abro los ojos, me da que voy a ser desgraciadísima. ¡Ni hablar!
+--
+«No digas eso, abre los ojos.·¡Bah, aunque no quieras, te los haré abrir!·¡Anda, viene el ídolo de la tele Joe Satoshi, sonriendo!·¡Mira, te saluda con la mano, {N}!!·»↓
+
+¿Qué?·
+¡¿Joe Satoshi?!
+--
+·…·…·…·…·No, no pico. Es el truco de siempre.↓
+«¿Anda? ¿El que va al lado de Joe Satoshi no es el gran actor de pelis de samuráis Eijuro Sugawara…·…·?!·»↓
+
+·…·…·¡¿Qué?!·
+¡¿Eijuro Sugawara?!
+--
+«V-voy a pedirle un autógrafo…·…·.·Es que soy fan de Eijuro Sugawara.·Jejé…·…·»↓
+
+¡Eh, nada de colarse!·
+¡¡Que yo también soy superfan de Eijuro Sugawara!!↓
+
+«Jejeje.·Pues yo soy súper, superfan»
+--
+¡¿Qué?! ¡Pues yo súper, súper, superfan!·
+«¡¡Pues yo súper, súper, súper, superfan!! Que le sigo desde su debut»↓
+
+¡¿Qué…·…·?!·
+De Eijuro Sugawara yo también sé un rato.
+--
+<9f09><c0><e2>“¡¡Yo soy súper, súper, súper, súper, súper, súper, súper, súper, súper, superfan de Eijuro Sugawara!! ¡Su debut lo vi en la reposición! ¡Y de sus pelis tengo tres vídeos de cada una: para ver, para prestar y para guardar!!”··<8a1e>·…·…·…·…·…·…·¡Ah!↓
+
+¡No! He abierto los ojos.
+--
+La luz intensa de antes ya no se ve, pero…·…·. Todos me miran con los ojos como platos.↓
+¿Yo…·…·. lo de ahora… lo he gritado en voz alta?↓
+
+·…·…·…·…·…·…·…·…·…·Qué vergüenza.·…·…·…·…·…·…·
+--
+·…·…·…·…·…·…·.·…·…·…·…·Pero bueno. Nadie dice ni una palabra; me miran fijamente.↓
+¿Qué les pasa?·
+No puedo más.↓
+No aguanto este silencio.
+--
+Y la voz sospechosa ya no se oye…·…·. ¿De quién sería?↓
+
+¡¡En cuanto lo pensé…·…·!!·
+<8825><4a08>De repente se abrió la puerta corredera. Y
+--
+<880c><4e2e>“¡¡Holaaaa!! ¡Soy Kazama, reportero de «Caja Sorpresa, ¡Pum!·»!”···…·…·entró un hombre con una sonrisa deslumbrante.↓
+«Caja Sorpresa, ¡Pum!·»… es un programa de la cadena de Yasuaki.
+--
+Uno de esos especiales de variedades con cámara oculta para asustar a la gente.↓
+He oído que tiene bastante audiencia. Pero ¿qué hace ese programa aquí…·…·?↓
+
+·…·…·…·…·¡Ah!·
+¿No será…·…·?!
+--
+Abrí la puerta de papel de golpe. Y…·…·↓
+<da><4edc>Lo que pensaba: focos enormes, micrófonos, una cámara de vídeo gigante.↓
+Y un montón de gente del equipo…·…·
+--
+<4c0606>“Ya-su-a-kiii?”··<4b0b>“Habrá caché, ¿no?”·· La tía Kazuko y Yukari sonríen, pero en el tono y detrás se les nota la rabia.↓
+<4b13>Qué feo, grabarnos sin decir nada.
+--
+Me habría arreglado un poco más. ¡Ahora, como sea, que me presenten al Eijuro Sugawara de verdad!
+--
+
+@1426cb
+Decidí contarlo todo. Seguro que me creen…·…·↓
+“Pues veréis…·…·”·· Y entonces…·…·!
+--
+<4c8300>
+@142703
+Con lo que ha venido, da pena no dejarle entrar. Aunque sea un ladrón o un asesino, tranquila.↓
+Porque está el tío Tetsuo. Por la voz, no creo que sean muchos.↓
+Así que me levanté para abrir la puerta de papel.
+--
+<d8>Y en ese instante, la puerta corredera del lado contrario se abrió de par en par. Me pilló totalmente por sorpresa.↓
+<8a08><880c><4f082e>·…·…·Allí había un hombre de pie.↓
+“Hola, perdona.·{N}, es que no podía esperar más.·Las ganas que tenía de verte”
+--
+Dicho eso, el hombre sonrió.
+--
+
+@1427d8
+“No hace falta que nos salve”·· Porque no me fío.↓
+El que se toma a broma a los espíritus es él.↓
+“Ya…·…·.·Reconoces vuestra culpa y aceptas el castigo”···…·…·¿Eh?
+--
+No era esa la idea…·…·…·…·↓
+“Me ha conmovido tu sinceridad.·¡Bien! Yo también me arremango para salvaros”·· Mmm, qué giro más raro…·…·. Bueno, vale…·…·…·…·
+--
+
+@142884
+¡Pues claro!·
+Aunque no lo parezca, soy un hombre de primerísima.↓
+¿Sabes?·
+Un hombre de primera está de parte de las mujeres en apuros.↓
+Pero uno de primerísima está de parte de todos los que tienen problemas.
+--
+{N}, ahora me pides ayuda. Y no solo tú.↓
+Los siete que estáis aquí, en algún rincón, me pedís ayuda. No hace falta disimular.↓
+Pero esto también es serio para mí.
+--
+
+@142921
+<880c>¡Bien!·
+Pues te enseño un buen método.↓
+Es…·…· ¡bailar!·
+¿Qué?·
+¿Que te da vergüenza bailar sola?↓
+
+¿Qué dices a estas alturas?
+--
+
+@142961
+<880c>No digas eso…·…·. ¡Ya sé! Con todos, sí, ¿no?
+--
+

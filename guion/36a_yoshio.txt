@@ -1,0 +1,1637 @@
+@12bffc
+Bueno, me toca. Los peces gordos salen al final, eso está claro.↓
+Por eso me he preparado una buenísima. {N}, ¿conoces los siete misterios?↓
+
+En mi cole ahora son lo más de lo más.
+--
+Bueno, no son los siete misterios del cole. Son de toda esta zona…·…· como rumores, más o menos.
+--
+¿Cuál te interesa?·
+
+@12c07a
+{OPC}<02100c29>Perro cara humana<03200c1b><03400c16><03800c11><03010d0c><03020d07><02040d36><e0>
+<e0><02200c30>Váter come-almas<03400c1a><03800c15><03010d10><03020d0b><02040d05><0003><e0>
+@12c180
+Ya ves. Lo del perro con cara humana ya armó follón una vez, ¿no?↓
+Es verdad que un perro con cara de persona es rarísimo. Normal que se hablara de él por todo Japón.↓
+Hacia las cinco de la tarde, en las papeleras de un parque, hay un perro mediano.
+--
+Si te acercas a darle chuches, se vuelve. Y tiene cara de hombre, dicen.↓
+Pero un bicho así no puede existir. Aunque se casen una persona y un perro, no tienen hijos, ¿eh?
+--
+<8a1e><a152af><a4><880e>Y aun así, mi amigo Ohara se creyó lo del perro con cara humana.↓
+¡¿A que es tontísimo?!·
+Con pienso para perros, dando vueltas por el parque por la tarde, buscándolo.↓
+Yo le dije mil veces que lo dejara.
+--
+<da>Un día Ohara faltó a clase. Así que, al volver, le llevé las fichas.↓
+<be402020><7715><4f36af>Estaba fatal. Colorado, resoplando; tendría fiebre o algo.
+--
+“El perro con cara… hay que buscarlo… mi abuela…·…·”·· Decía Ohara, con lágrimas en los ojos.↓
+Le pregunté y resulta que su abuela está enferma. Ni los médicos saben bien qué tiene ni cómo se llama.
+--
+El caso es que está siempre en la cama. Así que la miró un monje muy importante.↓
+Y dijo que era cosa de un espíritu maligno, y que se curaría ofreciendo un perro en sacrificio.↓
+“¿Tú te lo crees en serio?”·· Se lo pregunté sin querer.
+--
+“Me lo creo.·Pero con un perro normal no funcionó.·Con uno con cara humana igual sí”·· Lo decía Ohara con cara seria.↓
+<8a1e><a10602><c0><e4>Yoshio asiente, solo, con cara de entenderlo todo. No parece darse cuenta de lo grave de lo que ha dicho.
+--
+“Con un perro normal no funcionó”··, o sea, ¡¿que ya lo había probado?!↓
+
+Ese Ohara está bastante zumbado. Jo, ¿cómo no se da cuenta Yoshio de esto?·
+¿De verdad es tan tonto?
+--
+Mejor que Yoshio, le pegaría llamarse Tontio o Bobio.↓
+·…·…·Sin darse cuenta de lo que pienso, Bobio… digo, Yoshio sigue con la historia.↓
+<d8><8806>Esa noche llamó la madre de Ohara y dijo que Ohara había desaparecido.
+--
+Seguro que se escapó a buscar al perro con cara humana. Igual en el parque de siempre.↓
+Salí de casa a escondidas, sin que me viera mamá.·…·…·No pongas esa cara, mamá.↓
+Que tenía un motivo, perdóname, ¿vale?
+--
+<dd02><4c52af><5a>En el parque de noche estaba Ohara solo, de pie.↓
+“¿Qué haces, si estás malo?·Tu madre está preocupada”·· Pero él estaba como ido.↓
+Pensé que era la fiebre, pero no. Porque murmuraba cosas.
+--
+“He visto al perro con cara… el perro existe…·…·…·…·”··“¡Tú con la fiebre ves cosas raras! ¡Venga, vámonos!”·· Le tiré del brazo y se soltó.↓
+Y salió corriendo, gritando.
+--
+Fue tan rápido que ni pude seguirle.<8a78><da> ·…·…·Al día siguiente, Ohara volvió a faltar.↓
+Su madre llamó a todas partes, pero está desaparecido.↓
+<4d52>Esa tarde volví al parque.
+--
+Buscando, se movieron los arbustos.↓
+“¡Ohara!”··<8801><de02><a13877><be406040><7715><e4><890e><5a><92>·…·…·Lo que salió fue un perro.↓
+Cuando nos miramos, casi se me sale el corazón.↓
+Porque el perro tenía la cara de Ohara.
+--
+Me miró y puso cara de ir a llorar. Creí que iba a decir algo, pero se dio la vuelta y se fue corriendo otra vez.↓
+<d478><d378><5709><8a78><a10602><c0><5a><d5><a4><8813>Desde entonces, por aquí se dice que sale un perro con cara humana.↓
+Que te mira fijo, como queriendo decir algo.
+--
+·…·…·Será Ohara, digo yo. Qué le pasó, ni idea…·…·. Esta es la historia del perro con cara humana.
+--
+
+@12c6da
+¿Hay alguna otra de los siete misterios que quieras oír?·
+{OPC}Sí
+No
+@12c6ee
+¿Pues cuál quieres?·
+
+@12c6fa
+<d704>Jo, ¿qué pasa? Con lo que me apetecía contártela.↓
+¿De verdad no quieres que siga?·
+{OPC}Que no
+Vale, cuéntala
+@12c729
+<d602><5a>¿A que sí?·
+¿Pues cuál quieres?·
+
+@12c73d
+¡¿Tan aburridas son mis historias?!·
+¡Pues vale!↓
+
+<8a1e><d9>Yoshio se levantó y se fue. ¿Me habré pasado un poco…·…·?↓
+Pero ya es tarde.<9f1f><a2><8838> Y me está entrando sueño.
+--
+Las historias de miedo son para pasar el rato. Me apunté solo por si podía abrazarme a Yasuaki con alguna excusa.↓
+Mañana se madruga; a dormir.
+--
+
+@12c7cb
+<d703><5a>Vale, la del váter. Los váteres tienen un montón de historias de miedo, ¿eh?↓
+Es que son oscuros, vas solo, están húmedos…·…·↓
+<8a1e><a15700><a2><8837>Solo en el cubículo, piensas cosas chungas.
+--
+Que miras arriba sin querer y te está mirando una mujer llena de sangre, o algo.↓
+O que del váter sale una mano fría, sssh, ¿sabes?↓
+{N}, al venir, ¿viste el váter del parque de la estación?·
+Ese también tiene algo raro.
+--
+Desde la entrada hay que dar una vuelta y desde fuera no se ve.↓
+Igual es por eso, pero parece otro mundo.↓
+Y además… hay una historia chunga.<4c00b0> En el barrio de al lado había uno de quinto, Tonami.
+--
+No era de mi cole. Altura normal, notas normales, cara normal: un tío normal.↓
+Volviendo de jugar, le entró dolor de barriga. Ya era de noche y había una luna creciente.
+--
+Tenía que volver rápido, pero no aguantaba.↓
+Así que entró en el váter del parque de la estación.<8a1e><a13800><be402020><7715><e2> Pero de los tres cubículos, dos tenían el cartel de «averiado».
+--
+Al ir a entrar en el que quedaba, entró corriendo un tío a lo bestia.↓
+Uno de instituto, de pelo teñido, muy chulito. Empujó a Tonami y se metió en el único cubículo libre.↓
+Tonami estaba ya al límite.
+--
+Con un dolor de barriga que casi se caía, ¿eh?·
+Qué cabrón.↓
+Cuando ya estaba mareado y sudando frío, salió el de instituto.↓
+Miró a Tonami con una sonrisita y se apartó.
+--
+“Perdón, perdón.·Todo tuyo”·· Querría decirle algo, pero Tonami se metió de cabeza en el cubículo.↓
+<d8><c0>Es que no podía más. Cuando acabó, pasó del infierno al cielo de golpe, dice.
+--
+Al respirar aliviado, vio una pintada delante.<4f0602> {N}, ¿qué pintadas de esas son las que más te llaman la atención?↓
+
+{OPC}Un poema en letra mini
+Palabras guarras
+Palabras furiosas
+@12cade
+Anda, ¿sí? Pues lo que vio Tonami era algo así.↓
+<a1579c><a4><890e>Con rotulador negro o algo, bien clarito.↓
+«La noche de luna creciente morirás», ponía. Le dio muy mal rollo y salió del cubículo deprisa.
+--
+<8a3c><4c00b0>Por la ventana fija entraba luz blanca de luna. Ahora que lo pensaba, hoy había luna creciente…·…·↓
+Al acordarse, se le heló el estómago. ¿Ya se habría ido el de instituto?↓
+Pensando eso, iba a salir deprisa.
+--
+<cd00><8819>“¡¡Aaaaaaaaaargh!!”<ce><933c> Se oyó un grito tremendo desde fuera.↓
+Al ir a salir, le dio un golpe tremendo en la sien.↓
+<d9><890a><5b1808003000300001><7701><7a>Tonami salió despedido contra el lavabo.
+--
+¿Como el puñetazo de un boxeador de los pesados, o qué?↓
+
+“Uuh…·…·”·· Al ir a levantarse, algo le agarró del hombro.↓
+Y a la vez, un ruido como de respiración.↓
+<5b1808000030300001><7701><7a><5b0000000018180001><5a><d5><be406040><7715><8804><4f34b0>“…·…·…·…·…·…·”·· Tonami, cagado, se quedó tieso de espalda.
+--
+¡¿Hay alguien detrás?!·
+Aguantó la respiración y miró atrás de reojo.↓
+No había nadie. Pero se notaba algo. Como si alguien le mirara aguantando la respiración.↓
+“¿Q…·…·”·· Iba a preguntar si había alguien.
+--
+Y por el rabillo del ojo algo se movió.
+@12cd0a
+El que cayó al suelo de golpe era el del pelo teñido de antes.↓
+Con los ojos muy abiertos, como sorprendido. Y llorando lágrimas de sangre.↓
+Todo eso lo veía reflejado en el espejo de delante.
+--
+<e3>Y entonces a Tonami se le quedó la boca abierta. ¿Sabes por qué, {N}?↓
+
+Tenía un espejo delante. Y en el espejo, delante de él, solo salía él. ¿Te imaginas?
+--
+En el espejo no hay nadie más. Pero por detrás se oye una respiración.↓
+Y encima, un olor como a crudo. Le temblaban las piernas.
+--
+<9f34><be406040><7715><e2>Miró con miedo al hombro y una mano blanca azulada, de uñas afiladas, le agarraba la ropa.↓
+Sin venas ni pelillos, lisa como una figura de cera.↓
+Nada que pareciera vivo…·…·. A Tonami se le acelera la respiración.
+--
+No se cree lo que ve. Al oído, «eso» se rio por lo bajo.↓
+“Si me miras…·…· te mato”·· Con el susurro, le llegó un aliento a crudo.↓
+Un olor como a hierro, que pica dentro de la nariz.
+--
+¿No será olor a sangre?·
+Como si le pegaran hielo, dice.↓
+Tonami asintió como loco. Normal. Nadie quiere morir.↓
+Y entonces le soltó.
+--
+<8a78><da><c0>Con toda la espalda alerta, Tonami notó que se ponía a su lado.↓
+Mirando de reojo ahora, sabría qué es. {N}, ¿tienes valor para mirar al lado?↓
+
+{OPC}Creo que sí
+No sé yo
+@12cf29
+Ya, igual es lo normal. Tonami también se quedó quieto, mirando el espejo.↓
+Del grifo de su lado sale el agua a chorro. «Eso» ha abierto el grifo.↓
+Salpica gotas por todos lados. Parece que se lava las manos.
+--
+Luego cierra el grifo y se aparta del lavabo. Solo los pasos de «eso», que no sale en el espejo, rodean a Tonami por detrás, con la cara desencajada.↓
+Y sale despacio del váter. Ahora seguro que le puede ver la espalda. ¿Qué haces, {N}?
+--
+Tú no dejarías pasar la oportunidad, ¿a que no?↓
+
+{OPC}Claro, me vuelvo
+Paso, gracias
+@12d01a
+¡¿A que sí?!·
+Tonami pensó lo mismo, claro.↓
+Si es el que mató al del pelo teñido, hay que verlo. Que te acusen de algo que no has hecho, ni de coña.↓
+Tonami aguantó la respiración y se volvió despacio.
+--
+<884d><4e75>¡Justo delante había un tío con los ojos inyectados en sangre, abiertos que se le salían!·
+Dos ojos sin párpados, como pelotas de tenis, mirando a Tonami.↓
+Los dientes apretados, afilados como de tiburón, y entre ellos un aliento a crudo.↓
+<8882><a10603><933c><e4>·…·…·Tonami gritó y se desmayó, dicen.
+--
+A la mañana siguiente encontraron a Tonami muerto. Junto con el del pelo teñido.
+--
+
+@12d103
+<8813><d702><d602><5a>Desde que se supo, nadie de mi cole entra en el váter del parque de la estación.↓
+Que si te lo encuentras, mal. Pero…·…· ¿qué será un monstruo que no sale en el espejo?
+--
+
+@12d156
+Esta es la historia del váter come-almas.
+--
+
+@12d166
+Qué gallina.<8800> Pero Tonami también.↓
+Se acojonó y no se volvió. Se quedó quieto hasta que los pasos se perdieron fuera, dice.↓
+Y entonces, de repente, un ruido de aleteo.
+--
+Al otro lado de la ventana fija pasó una sombra un instante. Como si se fuera volando un pájaro enorme…·…·↓
+<8a1e><a10602><a4><8813>Tonami no recuerda cómo volvió a casa.↓
+Y el cuerpo del del pelo teñido desapareció sin que nadie supiera cuándo; no lo encontraron.
+--
+
+@12d21b
+Eres del mismo tipo que Tonami, {N}. Él también se creía valiente.↓
+Así que se volvió…·…·…·…·.<8824><be402020><7715><4d34><931e><8804> Y al instante sintió un dolor tremendo en los ojos.
+--
+“Animal inferior, que ni cumple una promesa…·…·”·· Oyó una voz fría, como escupiendo.↓
+Pero Tonami no estaba para eso. Le ardían los ojos, como si le metieran brasas. Le dolía muchísimo.
+--
+<cd00><8882>“¡¡Guaaaaaaaah!!”
+@12d2d2
+Del dolor, Tonami se llevó las manos a los ojos.↓
+¡Y se los arrancó!·
+De la mano ensangrentada se le cayeron y rodaron por el suelo.↓
+Y entonces, con un fuf, se prendieron fuego, dicen.
+--
+Los ojos chisporroteaban y se encogían entre las llamas.<8a78><4c0603>·…·…·…·…·Al día siguiente encontraron el cuerpo de Tonami.↓
+Se armó un buen lío. Es que en un váter público había dos cadáveres llorando sangre.
+--
+
+@12d381
+<d705>·…·…·Jo, jo. Qué guarrilla eres, {N}.↓
+Si hay palabras guarras, las miras encantada, ¿no? Pero eso, ¿se dice?↓
+
+{OPC}Me he equivocado
+¿Y qué pasa?
+@12d3cd
+¿Equivocado?·
+Ya, ya.<d602><5a> ¿Pues qué pintada te llama la atención?↓
+
+{OPC}Un poema en letra mini
+Palabras furiosas
+@12d40f
+<d602><5a>Eh, no… no pasa nada, pero.·No te pongas chula.↓
+Bueno, lo de la pintada. Lo que vio Tonami no era nada guarro.↓
+<a1579d><a4><8811>«Sigue a quien amas»···…·…·Solo ponía eso. Parece una clave secreta.
+--
+Una contraseña o algo. Pero para él podía tener otro sentido.↓
+Resulta que su hermano gemelo había muerto hacía poco.↓
+Volviendo de la academia, alguien le atacó…·…·. Lo estrangularon y lo mataron.
+--
+Uno que ha pasado por eso, si ve un mensaje de «síguele», ¿qué va a pensar?↓
+
+·…·…·Bueno, yo tampoco lo pillo del todo, pero le sentaría fatal.↓
+Así que abrió la puerta mosqueado.<8a1e><a134b0><be406040><7715><a4><884d> Y en ese instante, un brazo de fuera agarró a Tonami del cuello de la camisa.
+--
+Con una fuerza bestial, lo sacó del cubículo.↓
+“¡¿Qué…·…·?!”·· Al ir a resistirse, algo como una cuerda se le enroscó al cuello.↓
+¡Y apretó de golpe!↓
+
+“¡Ugh… gh…·…·!”·· Las venas de la cabeza a punto de reventar.
+--
+Lo veía todo rojo, dice. Intentando arrancarse la cuerda, se le rompieron las uñas.↓
+Pero ni lo notaba. A la desesperada, Tonami echó la cabeza hacia atrás de golpe.↓
+Sonó un golpe sordo; notó el choque.
+--
+“¡Ah!”·· El de la cuerda se tambaleó, perdiendo el equilibrio.↓
+Al chocar de espaldas con la puerta del váter, la cuerda apretó todavía más.↓
+“¡Mocoso!”·· Se le va la consciencia. Se queda sin fuerzas…·…· ya no se tiene en pie.
+--
+Al final cayó de rodillas. Ya no puede más…·…·…·…·!↓
+
+<8a1e><da><c0><8800>“¡¿Iiih?!”·· Y entonces sonó un chillido agudo.↓
+A la vez, se aflojó la cuerda.↓
+“¡¿?!”·· Tonami se volvió como pudo.
+--
+El del pelo teñido, aún con la cuerda en la mano, miraba algo por encima de Tonami.↓
+Siguió su mirada y…·…· era el espejo. El tío estaba muerto de miedo mirando el espejo de delante.
+--
+“No… a ti te maté… ¡¡si te maté!!”·· Gritó el del pelo teñido y salió corriendo del váter.↓
+
+@12d71b
+·…·…·Salió hasta la carretera y lo atropelló un camión, dicen.↓
+Murió en el acto, claro. Pero gracias a eso se supieron muchas cosas.
+--
+En su casa encontraron un diario. Dentro tenía pegadas un montón de fotos polaroid de los niños que había matado.↓
+Era un asesino en serie que iba a por niños. Y en la lista también estaba el hermano de Tonami.
+--
+La policía dijo que vería en el espejo la cara de Tonami sufriendo y la confundiría con la de su hermano, al que había matado.↓
+Es verdad que, si te mira desde el espejo alguien que has matado, da un miedo que flipas.↓
+<d8>Pero había una cosa que Tonami no entendía.
+--
+Así que fue solo al váter del parque de la estación.↓
+<be402020><7715><4f38b0>Se puso donde lo estrangularon y se agachó. Justo a la altura de cuando estaba de rodillas.
+--
+Y el espejo quedaba más de treinta centímetros por encima de su cabeza.↓
+O sea, que su cara no podía salir en el espejo. Y si salía, sería la cabeza vista desde arriba, en diagonal.↓
+·…·…·¿A quién vio el asesino?
+--
+Igual de verdad su hermano, para salvarlo…·…·…·…·↓
+<8a1e><a10602><c0><a4><8813>Es broma. La verdad no se sabe, pero desde entonces, dicen que en ese váter se oyen voces raras.
+--
+
+@12d900
+Ah, ya, ya. Te pica la curiosidad y lo lees, ¿eh?↓
+Ponen palabras raras, difíciles. No entiendes qué quieren decir, pero mola más que leer el libro de texto.↓
+Pero lo que vio Tonami no era eso.
+--
+<a1579e><a4><8811>«Sé alimento de mi amada criatura»···…·…·eso ponía.↓
+No sabía qué era «alimento», pero le dio mal rollo. Así que, al ir a salir deprisa…↓
+plic…·…· le cayó algo en el hombro.
+--
+Miró y estaba mojado; pensó que era una gotera. Pero al tocarlo, hacía hilillos pegajosos.↓
+Puaj, ¿qué es esto?, pensó Tonami, y miró arriba.<8882><4c2f00><931e><8804> ¡Allí había una araña con cara de mujer!↓
+
+Patas gordas con pelillos y una barriga a rayas, hinchadísima.
+--
+De la boca, con colmillos, le colgaba baba.↓
+“¡Aaaah!”·· Tonami salió rodando del cubículo. Rodó por el suelo guarro, pero no estaba para eso.↓
+{OPC}¡Puaj, qué asco!
+Claro, no es momento
+@12da7f
+¿A que sí? Fijo que sí.<d8> Tonami, agobiado, fue a salir corriendo.↓
+¡Y por detrás le enroscó el pie un hilo blanco!↓
+
+“¡Ah!”··<be402020><7715><4d36> Tonami se volvió a caer, tío.
+--
+Se volvió de golpe y tenía delante una boca abierta de par en par.↓
+
+Contuvo el aliento y cerró los ojos fuerte. ¡¡Que me mata!!↓
+
+·…·…·…·…·Pero la mujer araña no le mordió.
+--
+“·…·…·…·…·?”·· Tonami abrió los ojos con cuidado.↓
+<9f2f><c0><e2>La cara de la mujer araña, sonriendo, estaba al lado. Fue a levantarse y no podía moverse.
+--
+“¡¿Qué?!”·· ¡Sin darse cuenta, estaba envuelto en hilo blanco!↓
+
+Al ver a Tonami cagado, la mujer araña entornó los ojos, contenta.<a134b0><be406040><7715><e4> Y se dio la vuelta y le acercó el culo enorme.
+--
+La punta le tocó la mejilla.↓
+“¡Ay!”·· Un pinchazo, como un palillo.↓
+Se oye un ruidito, como burbujitas reventando. ¡¿Qué es?!↓
+
+Aunque quiera mirar, de los hombros para abajo está bien atado y no se mueve.
+--
+Entonces se movió el culo de la mujer araña. Ahora apretó la punta en un hueco de la camisa, entre los hilos.↓
+Otro pinchazo. ¡Y la mujer araña empezó a soltar huevos del tamaño de una uña por la punta!
+--
+Burbujitas…·…· el ruido sigue. Era la mujer araña poniendo huevos.↓
+¿Entonces en la mejilla también…·…·?!↓
+
+“¡¡S-suéltameee! ¡¡Para!!”·· La voz se le quiebra, ronca. La mujer araña no para.
+--
+Sigue poniendo huevos, despacio, sin fallar.↓
+“¡¿Me quieres de cebo o qué?!”·· Retumbó el alarido de Tonami.↓
+Pero nadie lo oyó…·…·.<d478><d378><5709><8a78><a10603><c0><5a><d5><e4> Al día siguiente encontraron un cadáver raro en el váter del parque de la estación.
+--
+Un cuerpo sin identificar, con la cara y el pecho comidos. Con heridas como de una boca pequeñísima mordiendo cientos de veces.↓
+Se supo que eran bichos, pero no coincidía con los dientes de ningún insecto carnívoro conocido.<d702><8813><d602><5a>·…·…·…·…·¿Tonami?
+--
+Sí, desapareció. Hubo quien dijo que tenía que ver con el cadáver del váter.↓
+·…·…·Pues sí, igual sí.
+--
+
+@12ddef
+Jo, por eso no aguanto a las chicas. No es momento de quejarse de eso.↓
+<d8>Tonami, agobiado, fue a salir corriendo. ¡Y por detrás le enroscó el pie un hilo blanco!↓
+
+“¡Ah!”··<be402020><7715><4d36> Tonami se volvió a caer, tío.
+--
+Se volvió de golpe y tenía delante una boca abierta de par en par.↓
+
+Contuvo el aliento y cerró los ojos fuerte. ¡¡Que me mata!!↓
+
+·…·…·…·…·Pero la mujer araña no le mordió.
+--
+“·…·…·…·…·?”·· Tonami abrió los ojos con cuidado.↓
+<9f2f><c0><e2>La cara de la mujer araña, sonriendo, estaba al lado. Fue a levantarse y no podía moverse.
+--
+“¡¿Qué?!”·· ¡Sin darse cuenta, estaba envuelto en hilo blanco!↓
+
+Al ver a Tonami cagado, la mujer araña entornó los ojos, contenta.<a138b0><be406040><7715><e4> Y se dio la vuelta y le acercó el culo enorme.
+--
+“¡¿Qué haces?, para…·…·!!”·· En la boca, al ir a gritar, le entraron huevos del tamaño de una uña.↓
+Le llega un olor entre crudo y dulzón.↓
+“Ugh…·…·”·· Le sube algo ácido del pecho.
+--
+Pero los huevos siguen entrando. Ni puede escupirlos.↓
+Del agobio le saltan las lágrimas. No puede ni respirar. La boca, llena de huevos, se desborda.↓
+Si intenta respirar, le entran también huevos.
+--
+La cara de Tonami se pone morada. Brazos y piernas le tiemblan con espasmos.↓
+Y así, de agobio y de miedo, se fue desmayando, dicen.↓
+<d478><d378><5709><8a78><a10603><c0><5a><d5><e4>Al día siguiente encontraron un cadáver raro.
+--
+Un cadáver como de piel pegada al esqueleto. Que no, que no es una forma de hablar.↓
+Bajo la piel no tenía ni músculo ni grasa, de verdad. Como si le hubieran chupado toda la carne.↓
+<d702><8813><d602><5a>Ni su familia lo reconoció a la primera, dicen.
+--
+Será que cambias tanto, ¿no?
+--
+
+@12e0c9
+Ah, la señora Rosa. Esta historia es un poco especial.↓
+¿Por qué? Porque la señora Rosa existe de verdad. No es un rumor del nivel de «la mujer de la boca rajada». Yo la he visto, ¿eh?
+--
+Es que a la hora de salida siempre está por la puerta del cole.↓
+<d8><b001><d0><4e7e><5a>Con un vestido rosa lleno de volantes. De esa tela brillante de las muñecas que visten las chicas.↓
+Y una sombrilla rosa con lunares blancos, ¿cómo se llama?
+--
+Eso lleva. Y en la cabeza, un lazo rosa enorme.↓
+Flipante, ¿eh? Y si ve a uno de primaria volviendo solo, se acerca rapidísimo y le pregunta:↓
+“¿No quieres una joya?”···…·…·así.
+--
+Si dices que sí, te pregunta qué joya quieres.↓
+Y ahí hay alguna regla, y si no contestas lo que toca, te mata, dicen.↓
+Pero si contestas bien, te da una joya de verdad.
+--
+<4c0602>·…·…·Eh, {N}, ¿qué cara es esa? ¿No te lo crees?↓
+
+{OPC}Una vieja hortera
+Qué nombre más raro
+@12e26a
+<d704><5a>¿Cómo dices eso si ni la has visto?·
+La señora Rosa existe de verdad.↓
+En el pueblo de al lado hay una chica, Katayama.<8a1e><da><880e> Vino a mi cole hasta segundo.↓
+Su hermano, cuando iba a primaria, se encontró con la señora Rosa.
+--
+Era un día nublado y oscuro. El hermano de Katayama, que salía tarde por la guardia de clase, iba a salir solo por la puerta del cole.↓
+Y justo al lado oyó una voz ronca.↓
+“¿No quieres una joya?”··<4e7e> Se volvió y, sin saber cuándo, tenía al lado a la señora Rosa.
+--
+Todos conocían el rumor, pero nadie había oído hablar a la señora Rosa de verdad.↓
+Así que se quedó de piedra. Y con los nervios, contestó sin pensar.↓
+“Sí, quiero”·· La señora Rosa sonrió, siniestra.
+--
+“Ya…·…· ¿y qué joya quieres?”·· Joyas hay un montón, ¿no?↓
+<4c0602>Yo de eso no sé mucho, pero ¿a ti qué joya te gusta, {N}?↓
+
+{OPC}Esmeralda
+Rubí
+Diamante
+@12e3de
+Anda, qué casualidad. El hermano de Katayama dijo lo mismo.
+--
+<4c007e>
+@12e3fa
+Y la señora Rosa sonrió de oreja a oreja.↓
+“Ya.·La esmeralda rige la prosperidad y la curación.·Ven, ven…·…·”·· La señora Rosa le hace señas.↓
+El hermano de Katayama dudó. Normal, yo también dudaría.
+--
+Tú también dudarías, ¿no, {N}?·
+{OPC}Claro
+Yo no dudo
+@12e468
+Anda, qué valiente. El hermano de Katayama dudó y dudó hasta que por fin asintió.↓
+<8a1e><d9>Fueron a casa de la señora Rosa. Una chabola de paredes negruzcas que parecía que se caía si soplaba el viento.↓
+Ahí no podía haber joyas.
+--
+Acojonado, fue a escaparse y los dedos arrugados de la señora Rosa le agarraron del brazo.↓
+<4e7e>“¿Adónde vas?·¡Por aquí, venga!”·· Una fuerza bestial, no parecía de vieja.↓
+Al hermano de Katayama lo metió dentro a rastras.
+--
+Lo pasó a un salón grande de tatami.<883e><4d16> Una habitación preciosa, que desde fuera ni te imaginas.↓
+En medio, una mesa baja enorme, con té y dulces.↓
+El hermano de Katayama miraba pasmado, y la señora Rosa le empujó por la espalda.
+--
+“Venga, cómete un dulce.·Ahora vuelvo”·· Y se fue.↓
+<d9>El hermano de Katayama se sentó en el cojín, cortado. Todo el mundo se pone nervioso en casa de alguien que no conoce.
+--
+Y entonces al hermano de Katayama le entraron ganas de ir al váter.↓
+Miró el pasillo y la señora Rosa no estaba. Pero la puerta del fondo tenía pinta de serlo.↓
+Así que fue hasta allí.
+--
+<8a1e><d8>Cogió el pomo de madera viejo. Al ir a abrir con fuerza, justo detrás sonó una voz.↓
+“¿Qué haces?”··<e3> La señora Rosa estaba detrás sin que se diera cuenta.↓
+El hermano de Katayama, del susto, se tambaleó y se dio contra la puerta.
+--
+La puerta se abrió chirriando y…·…· se vio el interior.<59a80401><a0ba><881b><931e><a3><890e><5a><d5> Un niño pequeño acurrucado en un cuarto oscuro, sin ventanas.↓
+Los brazos, la cara, la piel que se veía, arrugada y seca como papel de oblea.↓
+Los ojos, hundidos, huecos negros.
+--
+Y en la frente, una piedra verde, como una esmeralda, incrustada.↓
+¡¿Eso es una momia?!·
+¡Una momia con una esmeralda incrustada!↓
+
+<8882><931e><a1347e><be406040><7715><a4><8805>Al saltar hacia atrás, la mano huesuda de la señora Rosa le sujetó el hombro.
+--
+“A ti también te pongo de compañero de este niño”·· Le susurró una voz grave al oído.↓
+Y al volverse, le dio en la frente con un machete pesado.
+@12e78c
+Saltó la sangre a lo bestia y el hermano de Katayama cayó.
+--
+La señora Rosa bajó el machete y sonrió.↓
+“Muy bien…·…· tú también reza por mi felicidad”·· Dijo, sacó una esmeralda del bolsillo↓
+y se la metió en la herida de la frente, apretando, dicen.
+--
+Luego lo apoyó en la momia, se apartó un poco y asintió satisfecha.↓
+“Listo…·…· mi dios protector de la prosperidad…·…·”·· Y la señora Rosa cerró la puerta.↓
+<6060><cbcc><6201><ca00><5703><5604><8a60><a10603><c0><5a><d5><cbc0><ca03><a4><8806>Por eso el hermano de Katayama sigue desaparecido.
+--
+La familia de Katayama pidió a la policía que investigara a la señora Rosa, por lo visto…·…·↓
+Pero si aún no la han pillado, será que no encontraron al hermano, digo yo.↓
+Y la familia Katayama se mudó al pueblo de al lado. La señora Rosa todavía viene a veces a mi cole.
+--
+Igual busca nuevas víctimas. Da grima, pero parece una vieja normal.↓
+Los pequeños igual ni saben lo que es. Pero nosotros nunca volvemos solos.↓
+Acabar como el hermano de Katayama, ni de coña.
+--
+<8a1e><930f><d702><8813><d602><5a>Esta es la historia de la señora Rosa.
+--
+
+@12e943
+<d703>Bueno…·…· {N}, ¿te habías dado cuenta?·
+Con esto se han acabado los siete misterios.↓
+Ya lo dicen de siempre. Si te sabes los siete misterios enteros, pasa algo horrible…·…·↓
+¿No tienes un mal presentimiento?
+--
+Yo hace rato que tengo escalofríos…·…·<8a78><d605> Yoshio sonrió con malicia.↓
+Quiere asustarme. Qué pesado es, de verdad.↓
+“Lo siento, pero…·…·”··<884c> Justo al ir a decirlo, la figura de Yoshio tembló. ¿Qué ha sido eso?
+--
+Delante de nosotros, sorprendidos, la sonrisa de Yoshio se hizo más grande. Desaparece despacio, empezando por los pies.↓
+¿Qué pasa?·
+¡¿Por qué Yoshio?!·
+Nadie podía moverse.↓
+<d478><5709><d9><5a><d5>Solo pudimos mirar pasmados hasta que Yoshio desapareció del todo.
+--
+Y entonces todos caímos a la vez.↓
+“Y-Yoshio…·…·”··“¿Quién? ¡No conozco a ningún Yoshio!”·· Gritamos todos a la vez.↓
+<9f38><be402020><7715><e2>Eso…·…· la tía Kazuko no tiene hijos.
+--
+A nadie le pareció raro, pero en la casa familiar no tiene que haber ningún niño así.↓
+Entonces ese niño…·…·…·…· ¿quién es?·
+Sin palabras, nos miramos.↓
+La oscuridad de primavera era profunda y el amanecer, aún lejano…·…·
+--
+
+@12ead6
+Ya. Y dudando y dudando, le entró miedo.↓
+Así que empujó a la señora Rosa y salió corriendo.↓
+<8a1e><be406040><7715><883a><4d37>“¡Espera!”·· La señora Rosa grita y le persigue.
+--
+Con un vestido largo que arrastra, y corre que no te lo crees.↓
+A una velocidad como volando, con las uñas largas preparadas. El hermano de Katayama corría medio llorando.↓
+Corre que corre y, cuando se dio cuenta, ya era tarde.
+--
+<da><c0>Había llegado a un paso a nivel con la barrera bajada. Por detrás venía la señora Rosa.↓
+Acorralado, el hermano levantó la cartera. ¡Como un bateador de béisbol, la gira con todas sus fuerzas!·
+<890a>¡Pum!
+--
+La cartera le dio de lado en la cabeza a la señora Rosa, que venía corriendo, con una fuerza bestial.↓
+“¡Ah!”·· La señora Rosa se tambaleó y rodó al otro lado de la barrera.↓
+Y justo, por mala suerte, venía el tren.
+--
+
+@12ec30
+Lo demás…·…· ya te lo imaginas. El hermano de Katayama volvió tarde, lleno de sangre, dicen.↓
+Como si le hubieran echado sangre por la cabeza. Su familia se preocupó, pero él no dijo nada.↓
+Normal, no puedes decir que has matado a alguien.
+--
+Al día siguiente, el hermano de Katayama fue al cole medio ido, y apareció algo increíble.↓
+<a1007e><a3><8804>Sí, la señora Rosa. Tan pancha, sin una mancha en su vestido rosa de siempre.↓
+La señora Rosa le miró y sonrió. De la boca le cayó un hilo de sangre.
+--
+“¡P-perdóneme!”·· Gritó eso y salió corriendo por donde había venido.↓
+“¡Cuidado!”·· Cuando alguien gritó, ya era tarde.↓
+
+@12ed27
+Saltó la valla y lo atropelló un coche.
+--
+Quedó hecho polvo; se vio a la primera que no tenía salvación, dicen.↓
+Se armó un lío tremendo y, cuando se dieron cuenta, la señora Rosa había desaparecido.↓
+La familia de Katayama se mudó por el disgusto.<8a1e><4c0602> ·…·…·Pero a mí me mosquea.
+--
+Hace poco, la señora Rosa, que llevaba un tiempo sin aparecer, ha vuelto a dejarse ver, dicen.↓
+Igual busca nuevas víctimas. Ojalá no sea yo ni mis amigos.
+--
+
+@12eddd
+<d702><8813><d602><5a>Esta es la historia de la señora Rosa.
+--
+
+@12edf2
+Anda, qué casualidad. El hermano de Katayama dijo lo mismo.↓
+<4c007e>Y la señora Rosa sonrió de oreja a oreja.↓
+“Ya.·Dicen que el rubí saca el talento de su dueño y le da confianza.·Pues ven, ven…·…·”·· La señora Rosa le hace señas.
+--
+El hermano de Katayama la siguió, como ido.<8a1e><d9> Fueron a una casa vieja.↓
+Lo pasaron a un salón y hasta le sirvieron té, dicen.↓
+<dd01><be402020><7715><884c><4d35><5a>Un té rojo y transparente, precioso.
+--
+Pensó que sería un tipo de té negro. Lo probó y estaba buenísimo.↓
+Olía bien, entraba suave, y al final dejaba un dulzor…·…·↓
+Un té riquísimo, como no había probado nunca.
+--
+Al verle bebérselo de un trago, la señora Rosa, sonriendo, le dice:↓
+<e3>“¿Está rico? Es un té especial”··“¿Especial? Por eso está tan bueno”·· La señora Rosa se tapó la boca y se rio, divertida.
+--
+“Ya, me alegro.·Este té está hecho disolviendo rubíes”↓
+“¡¿Qué?!”·· El hermano de Katayama se quedó de piedra.
+--
+“¿No te lo crees?·Pues es verdad: rubíes en un líquido especial, disueltos durante meses.·¿Por qué hacer eso…? Te extraña, ¿eh?”·· La señora Rosa sigue hablando.↓
+Pero a él le empezó a doler el cuerpo. Le punzaba todo.
+--
+Y encima tenía el cuerpo pesado; no podía levantar los brazos…·…·↓
+“Lo bueno de este té es que puedes multiplicar los rubíes todo lo que quieras”·· La señora Rosa sigue hablando.
+--
+“¡Ahora te lo demuestro!”·· ¡¡Con un cuchillo que tenía en la mano sin que se viera, la señora Rosa le cortó el brazo al hermano de Katayama!!↓
+
+<da><c0><cd00><8882>“¡¡Aaaah!!”<ce><933c>·…·…·Tendría que salpicar sangre.<be406040><7715><4d34> Pero del corte salía algo, cayendo como granitos.
+--
+El dolor del cuerpo era cada vez peor. Comparado, dolía menos que le cortaran el brazo.↓
+<8834><4e7e>“Jejeje…·…· qué bonita es la sangre de los niños”·· La señora Rosa, contenta, recogía lo que caía del brazo.
+--
+Era rojo, transparente, con forma de cristal. Era como…·…·
+--
+“¿Sabes lo que es «sangre de paloma»?·Dicen que el rubí más bonito es del color de la sangre de paloma.·Pero seguro que el color de la sangre humana es más bonito.·Mira…·…·”·· La señora Rosa mira la piedra roja a contraluz.↓
+El hermano de Katayama ya no tenía fuerzas ni para hablar.
+--
+Del dolor estaba ido. Como toda su sangre se había vuelto rubí, se le rompían por dentro venas y órganos.↓
+Enterrado en la sangre de rubí que se le salía, el hermano de Katayama murió.↓
+<d478><d378><5709><8a78><a10603><c0><5a><d5><a4><880e>Su familia lo buscó, pero no había ninguna pista.
+--
+Nosotros sabíamos que la señora Rosa era sospechosa…·…·. Pero ella seguía mirando a los niños a la salida, como siempre.↓
+Así parece una vieja normal y punto. Por eso los mayores se dejan engañar.
+--
+La familia de Katayama al final se mudó al pueblo de al lado. En mi cole, esta historia se pasa a los pequeños de generación en generación.↓
+Para que no haya más víctimas, claro…·…·
+--
+<8a1e><930f>
+@12f2bf
+Anda, qué casualidad. El hermano de Katayama dijo lo mismo.↓
+<4c007e>Y la señora Rosa sonrió de oreja a oreja.↓
+“Ya.·Dicen que quien tiene un diamante tiene asegurados riqueza y éxito.·Pues ven, ven…·…·”·· La señora Rosa le hace señas.
+--
+El hermano de Katayama la siguió, como ido.<8a78><da> Fueron a una casa vieja.↓
+Lo pasaron a un salón, lo sentaron delante de la mesa baja. Acojonado, esperando qué iba a pasar, le pusieron delante una bolsita.
+--
+“Ábrela”·· Como dijo la señora Rosa, abrió la bolsa y…·…·↓
+<8801><931e><be402020><7715><4d37><8802>¡Dentro había cinco o seis diamantes de más de un centímetro!↓
+
+¡¿Con esto no podría vivir de fiesta toda la vida?!·
+Normal pensarlo, ¿no?
+--
+Porque a todo el mundo le gusta la vida fácil.{OPC}Eso no es verdad
+Es lo normal
+@12f40b
+Bah, no te hagas la guay. Todo el mundo lo pensaría, fijo.↓
+El hermano de Katayama lo pensó también.
+--
+
+@12f434
+Así que de golpe cogió la bolsa y se levantó.↓
+<a1007e><c0><e3>“¡¿Qué haces?! ¡Aún no he dicho que te la dé!”·· La señora Rosa se le agarró y le dio una patada con todas sus fuerzas.↓
+<890a>La señora Rosa cayó de espaldas y se dio en la cabeza con la esquina de la mesa.
+@12f495
+Sonó un golpe sordo, feo.
+--
+La esquina quedó llena de sangre. La señora Rosa se deslizó hasta el tatami y ya no se movió.↓
+¡¿Está muerta?!·
+Al ir a mirarle la cara, sonó un ruido blando, como derritiéndose.↓
+<9f34><be406040><7715><a2><8804>¡Y la señora Rosa se derritió y se deshizo!
+--
+Como un helado de cucurucho en el microondas, en un momento.↓
+“¡Ah, aaah!”·· El hermano de Katayama, cagado, salió corriendo.↓
+<d8>Al salir de casa de la señora Rosa se chocó con alguien. Un adulto de traje, desconocido, dicen.
+--
+“Eh, eh, cuidado”··“¡S-socorro…·…·!”··<e2> Al levantar la vista, delante de él, una cara de buena persona se derritió.↓
+“¡¡Aaaaaaah!!”·· Se soltó como pudo y volvió a correr. ¡¿Qué está pasando?!
+--
+¡¿Ese es compinche de la señora Rosa?!·
+Pensando eso, por fin llegó a casa.↓
+Abrió la puerta casi cayéndose.<8a1e><d8><c0> Su madre, que estaba en la cocina, se asomó sorprendida.↓
+“Ay, no seas bruto”·· Al oírla, el hermano de Katayama pegó un salto.
+--
+<be402020><7715><890e><4d36>¡¿Y si su madre también se derrite como aquel adulto?!·
+Eso pensó.↓
+{N}, ¿crees que eso puede pasar?·
+{OPC}Puede pasar
+No puede ser
+@12f678
+Anda, ¿sí? Pues normal que se acojone. Al final el hermano de Katayama se armó de valor y miró a su madre.
+--
+
+@12f6a2
+<8a78><d8><c0>·…·…·…·…·La cara de su madre no tenía nada raro. Era la de siempre.↓
+Al respirar aliviado, se quedó sin fuerzas. Le salió un sudor bestial por todo el cuerpo.↓
+Se dio cuenta de que su madre lo miraba con cara de no entender.
+--
+“¿Qué, has venido corriendo del cole?·Estás empapado; métete primero en el baño”·· Le hizo caso y fue al baño.↓
+Al ir a quitarse la ropa, vio el espejo del lavabo. En el espejo estaba empapado, como si saliera de nadar.
+--
+“Jo”·· Cogió una toalla y se frotó la cara.↓
+Pero al apartar la toalla de la cara, cayó algo pastoso color carne, haciendo hilos.↓
+<8811>“¿Qué?”·· Miró al espejo al momento. Allí salía…·…·…·…· su cara medio derretida.
+--
+<8882><931e><be406040><7715><4d34><8818>Sonaba como algo blando deshaciéndose. Quiso taparse la cara deprisa, pero la mano también se derretía por los bordes.↓
+“S-socorro… que alguien…·…·”·· Quiere gritar y no le sale la voz. Su cara deshaciéndose era horrorosa, terrible, asquerosa.
+--
+Las lágrimas se mezclaban como barro. Y el hermano de Katayama se derritió y desapareció, dicen.
+--
+
+@12f867
+<8a1e><a10603><c0><a4><883e>Al día siguiente encontraron al hermano de Katayama muerto delante de la puerta del cole. Nada derretido, normal, pero con cara de haber visto algo horrible.↓
+¿Que qué quiere decir?·
+<d702>Ni idea. Pero la familia dice que no volvió del cole…·…·
+--
+¿Lo que le pasó al hermano de Katayama lo soñó todo él?↓
+Entonces, ¿por qué murió? Dicen que de un infarto del miedo.↓
+La familia Katayama se mudó al pueblo de al lado.
+--
+La señora Rosa todavía ronda mi cole, eso sí.
+--
+<8a1e><930f>
+@12f937
+<8a1e><a10602><c0><a4><883e>Al rato, la madre de Katayama fue a ver y no quedaba nada.↓
+Solo la ropa y los calcetines en el suelo, como si el contenido hubiera desaparecido de golpe.↓
+La policía investigó, pero no encontraron al hermano de Katayama. Normal. Se había derretido.
+--
+Poco después, la familia Katayama se mudó al pueblo de al lado.↓
+La señora Rosa todavía ronda mi cole, eso sí.
+--
+<8a1e><930f>
+@12f9d1
+Anda, ¿sí? Como el hermano de Katayama.↓
+Él se armó de valor y miró a su madre.
+--
+
+@12f9f4
+Ya. Todo el mundo lo pensaría. Por eso el hermano de Katayama también lo pensó.
+--
+
+@12fa0f
+<d703><5a>Ya ves. Quién lo empezó a decir, ni yo lo sé.↓
+Un nombre con pinta sospechosa, ¿eh? La señora Rosa existe de verdad.↓
+En el pueblo de al lado hay una chica, Katayama.<8a1e><da><880e> Vino a mi cole hasta segundo.
+--
+Su hermano, cuando iba a primaria, se encontró con la señora Rosa.↓
+El hermano de Katayama, que salía tarde por la guardia de clase, iba a salir solo por la puerta del cole.↓
+Y justo al lado oyó una voz ronca.
+--
+“¿No quieres una joya?”··<4e7e> Se volvió y, sin saber cuándo, tenía al lado a la señora Rosa.↓
+El hermano de Katayama tenía ganas de conocer a la señora Rosa. Así que, contento, contestó sin dudar.↓
+“Sí, quiero”·· La señora Rosa sonrió, siniestra.
+--
+“Ya…·…· ¿y qué joya quieres?”··“¡Una esmeralda!”·· Esta vez tampoco dudó.↓
+Es que la esmeralda era la piedra del mes de nacimiento de su madre, por lo visto.
+--
+
+@12fb50
+La Cosa del Bosque, ¿eh? {N}, ¿conoces Ukigamori?↓
+
+{OPC}Lo conozco
+No lo conozco
+@12fb6c
+¿Nunca te llevé?·
+Está yendo hacia el monte, al meterte por un atajo.↓
+Me da que de pequeño fui a jugar allí contigo, {N}.↓
+
+@12fbae
+{OPC}Te lo imaginas
+Igual no me acuerdo
+@12fbc2
+¿Tú crees?
+--
+
+@12fbc8
+·…·…·Bueno, da igual. En ese bosque, antes, había un ogro come-hombres, la Cosa del Bosque, dicen.↓
+Iba a por las mujeres jóvenes, y los del pueblo, hartos, trajeron un samurái de la capital.↓
+El samurái y la Cosa del Bosque lucharon, y ganó el samurái.
+--
+Y así volvió la paz por aquí, dicen.<d704> ·…·…·No pongas cara de burla.↓
+Que esa historia existe de verdad. Por aquí la sabe todo el mundo.↓
+Y claro, hubo alguien a quien le pareció interesante.
+--
+Una niña de primaria, monísima, con trenzas. Igual quería hacer el trabajo libre de vacaciones de verano.↓
+Se metió sola en Ukigamori.<8a1e><a13b00><a2><8837> Un bosque bastante espeso; la luz del sol casi no pasa entre las ramas.
+--
+Un olor a humedad que te da en la nariz. A cada paso, el zapato se hunde blandito en el suelo, inestable, dice.↓
+Ya sabes, en esos sitios hay musgo y mantillo.↓
+Y un montón de bichos, escarabajos rinoceronte y ciervos volantes.
+--
+Bueno, eso da igual.<d8> La niña avanzó un rato y encontró el túmulo de la Cosa del Bosque.↓
+Estaba hecho polvo; aunque tuviera algo escrito, no se leía. Así que pasó el dedo por encima.↓
+<881a><933c><8837>Y entonces notó un calambrazo, como una descarga.
+--
+“¡Kya!”·· Al ir a apartar la mano, oyó una voz.↓
+<8a1e><9f37><be402020><7715><a2><884c>“¡No sueltes la mano!”··“¿Qué?”·· La niña, sorprendida, se quedó quieta.↓
+Y la voz volvió a sonar.
+--
+“Escúchame así.·¿Me echarías agua en el túmulo…·…·?”·· Entonces se dio cuenta de que la voz no le llegaba por los oídos, sino directamente a la cabeza.↓
+¿Entonces la que habla es el túmulo?·
+Pero el túmulo es de la Cosa del Bosque.
+--
+¿La Cosa del Bosque entiende el idioma de las personas? La voz no parecía la de un monstruo así.↓
+¿Tú le harías caso, {N}?·
+{OPC}Si me lo pide, sí
+Me da miedo, no
+@12fe8b
+La niña también le hizo caso. Una chica normal habría salido gritando, pero.↓
+Por casualidad llevaba la comida y una cantimplora. Abrió la cantimplora y le echó el agua por encima al túmulo.↓
+Con un chapoteo, el túmulo se fue mojando. Cuando la cantimplora quedó vacía…
+--
+Detrás sonó un ruido fuerte.<8a1e><a11500><c0><a2><884d> Se volvió y, apartando el mantillo negro, ¡estaban saliendo un montón de esqueletos!↓
+
+Huesos grises con tierra húmeda pegada. Venían hacia ella gimiendo.
+--
+“¡Noooooo!”·· Se quedó sin fuerzas en las piernas del susto.↓
+Se agarró al túmulo temblando. Los esqueletos iban derechos a por ella.↓
+Unos dedos secos y rotos le agarraron el pelo largo, que temblaba.
+--
+Y tiraban para arrastrarla.↓
+“¡¡Kyaaaaah!!”··<d8><5b1f1f1f3000300001><7701><7a> ¡En cuanto gritó, todo quedó envuelto en una luz intensísima!↓
+
+“¡Uooooh…·…·!”·· Con un rugido de fiera, los esqueletos se deshacen.↓
+Se desmoronan, como volviendo a la tierra.
+--
+Las calaveras, sin cuerpo, rodaron por el suelo. La niña, pasmada, miró el túmulo al que se agarraba.↓
+Porque lo que daba esa luz cegadora era el túmulo.
+--
+<8a3c><5b1f1f1f0030300001><7701><7a><5b0000000018180001><5a><d5><be406040><7715><884c><4d37>
+@1300a9
+En la cabeza de la niña volvió a sonar la voz de antes.↓
+“Me diste agua.·Por eso te ayudo…·…·”··“¿Q-quién eres?”↓
+“Los humanos me llaman la Cosa del Bosque…·…·”·· La niña, esta vez sí, casi se cae de espaldas del susto.
+--
+¡¿Por qué la Cosa del Bosque, que es un monstruo, la salva de los esqueletos?!↓
+
+Igual le leyó el pensamiento.
+--
+“Esos esqueletos son los que me comí.·Que aún no descansen en paz… o me odian mucho, o les queda apego a este mundo…·…·”·· Sonó la voz tranquila de la Cosa del Bosque.↓
+Pero, un momento.·
+Entonces la Cosa del Bosque sí se comía a la gente.
+--
+“Tú me has dado fuerzas.·Te tomaré por esposa…·…·”··<6ef0><b010><4e78><5a><d5> Junto al túmulo apareció, borroso, un hombre.↓
+Con un kimono raro, como de la época Heian. Se mecía como un espejismo; aunque estaba cerca, no se le veía bien la cara.
+--
+¿Este hombre es la Cosa del Bosque?↓
+
+“Ven, acércate…·…·”·· La niña, como sonámbula, fue tambaleándose hasta la Cosa del Bosque.↓
+La Cosa del Bosque la rodeó con el brazo y la tapó con la manga del kimono, como abrazándola. Y al instante.
+--
+
+@130248
+·…·…·…·…·Se oyó algo como romperse, como quebrarse. La Cosa del Bosque se rio grave, desde la garganta.↓
+La manga del kimono se fue manchando de rojo oscuro.
+--
+“Je…·…· vámonos, esposa mía…·…·”·· Mirando eso satisfecho, la Cosa del Bosque se desvaneció, dicen.↓
+Luego dicen que quedó un montón de sangre…·…·. Pero como debajo era mantillo,↓
+se absorbió enseguida y no quedó nada.
+--
+Y la niña desapareció para siempre.<4c0602> Desde entonces, cada año desaparece más o menos una chica de primaria o secundaria, como si se la llevaran los dioses.↓
+¿Será que, por darle agua, la Cosa del Bosque recuperó fuerzas?
+--
+Hace dos años fue la presidenta del consejo de alumnos de entonces, y el año pasado, una de la clase de al lado.↓
+No te lo creas si no quieres; ríete.<d703> Hace dos años y el año pasado, las que desaparecieron fueron chicas que se burlaron y se rieron así.
+--
+Si de verdad no te lo crees, mañana vete a Ukigamori.↓
+Con suerte encuentras los esqueletos o el túmulo. O igual a las chicas desaparecidas.↓
+Lo que pase después, ni idea.
+--
+<8a1e><930f><d602><5a>
+@1303e6
+<8813>Esta es la historia de la Cosa del Bosque.
+--
+
+@1303f3
+En la cabeza de la niña volvió a sonar la voz de antes.↓
+“Me diste agua.·Por eso te ayudo…·…·”··“¿Q-quién eres?”↓
+“Los humanos me llaman la Cosa del Bosque…·…·”·· La niña, esta vez sí, casi se cae de espaldas del susto.
+--
+¡¿Por qué la Cosa del Bosque, que es un monstruo, la salva de los esqueletos?!↓
+
+“Esos esqueletos son los que me comí.·Que aún no descansen en paz… o me odian mucho, o les queda apego a este mundo…·…·”·· Sonó la voz tranquila de la Cosa del Bosque. Pero, un momento.
+--
+Entonces la Cosa del Bosque sí se comía a la gente.↓
+“Tú me has dado fuerzas.·Te tomaré por esposa…·…·”··<6ef0><b010><4e78><5a><d5> Junto al túmulo apareció, borroso, un hombre.↓
+Con un kimono raro, como de la época Heian.
+--
+Se mecía como un espejismo; aunque estaba cerca, no se le veía bien la cara.↓
+¿Este hombre es la Cosa del Bosque?↓
+
+“Ven, acércate…·…·”·· La niña, como sonámbula, fue tambaleándose hasta la Cosa del Bosque.
+--
+La Cosa del Bosque, con sus uñas largas y afiladas, le cogió una trenza a la niña.↓
+Y, sin que pareciera hacer fuerza, el pelo se cortó de un tirón.↓
+La Cosa del Bosque, con la trenza en la mano, empezó a desvanecerse despacio.
+--
+“Me quedo tu pelo como prenda de la promesa.·Hasta que venga a buscarte, no te lo dejes crecer…·…·”··<8a78><a13b00><c0><e2> Cuando sonó esa voz, la Cosa del Bosque ya no estaba.↓
+·…·…·A la niña la encontraron tirada en el bosque.
+--
+Pero no recordaba nada de por qué tenía el pelo cortado.↓
+Y…·…·↓
+<a10606><a4><883e>“¡Para, Yoshio!”·· De repente gritó la tía Kazuko. Mira a Yoshio muy seria.
+--
+“Esto ya es de mal gusto.·¡Como sigas, te vas a enterar!”·· Yoshio no contesta.↓
+Pero ¿por qué se enfada tanto la tía?
+--
+“Tía, tampoco hace falta enfadarse tanto…·…·”··<d708><5a> Iba a decir, y la tía Kazuko me miró con cara de no creérselo.↓
+“{N}…·…· ¿tú estás
+bien con esto?”···…·…·…·…·¿Qué?·
+¿Qué quiere decir?
+--
+La tía está pálida.↓
+“¿No te acuerdas? ¿De quién es la niña que perdió la memoria en la historia de Yoshio…·…·?”·· La inquietud se me revuelve en el pecho.↓
+¿Qué es esta mala sensación?<4b05> Yoshio sonríe.
+--
+“{N}, ¿nunca te has preguntado por qué
+llevas el pelo corto?”·· ¿Mi pelo?↓
+
+¿Por qué yo… pero si…·…·? Estoy hecha un lío, no aclaro las ideas.
+--
+
+@130784
+Yoshio se levantó tambaleante.<8a78><5701><b001><d0><a078><cf4e><d360><e3><5b0f0f0f3000300001><7701><7a><884c><5a><d5> Detrás de él surgió, borrosa, la figura de un hombre.↓
+Esa figura difusa, como vista a través de un filtro, me sonaba de verdad.↓
+Es…·…· vago como un sueño de hace mucho, pero sí, es…
+--
+“He venido a buscarte…·…· esposa mía”·· Las piernas se me mueven solas y me pongo delante de él.↓
+¡No, no quiero ir!·
+¡¡Yasuaki, ayúdame!!·
+Quiero pedir ayuda, pero el cuerpo no me obedece.↓
+Una sonrisa triunfante se acerca.
+--
+Me rodea con los brazos y me abraza.<b50080><5b1f1f1f1800180001><7701><7a><b50080><5b1f1f1f1800181070><7701><7a><b50080><9403><9404><5b0000006000600001><7701><7a><5b0000000018180001> Y al instante, unos colmillos afilados me atravesaron el cuello.
+--
+
+@1308d5
+<d8><cf4e><5b0f0f0f3000300001><7701><7a>Yoshio se levantó tambaleante.↓
+“Qué fría eres, {N}.·Ni te acuerdas del bosque…·…·”·· Esa voz no es la de Yoshio de siempre.↓
+Sobre la cara de siempre se ve, como en doble exposición, otra cara desconocida.
+--
+Está borrosa, pero esa cara es…·…·↓
+“Te esperaba…·…· vamos”··<8a1e><d430><5709><5b0f0f0f0030300001><7701><d9><7a><5b0000000018180001><cf47><be406040><7715><884c><4d37> Ay…·…· así que era eso. Para estar a mi lado, me ha estado esperando todo este tiempo con la forma de Yoshio.↓
+El pecho se me llena de algo cálido.
+--
+Oigo una voz como un grito de alguien. Pero…·…· ya me da igual.↓
+Con él me basta. Iré adonde sea. Yoshio… no, él me tiende la mano.↓
+Le cogí fuerte esa mano nudosa, con garras.
+--
+
+@130a11
+Ya, ya. Una chica normal saldría corriendo gritando.↓
+La niña también se acojonó. Y, desobedeciendo a la voz misteriosa, soltó el túmulo.↓
+Quería huir.<d8><c0> Pero entonces sonó un ruido fuerte.
+--
+Se volvió hacia el ruido y se quedó helada. ¿Qué crees que vio?↓
+
+<884d><4d15>¡Un montón de esqueletos saliendo, apartando el mantillo negro!↓
+
+Huesos grises con tierra húmeda pegada.
+--
+Venían hacia ella gimiendo.↓
+“¡Noooooo!”·· Se quedó sin fuerzas en las piernas del susto.↓
+Intentó huir como fuera, como nadando con los brazos. Pero la alcanzaron enseguida.
+--
+Unos dedos secos y rotos le agarraron el pelo largo, que temblaba.↓
+<9f34><be406040><7715><e2>“¡¡Kyaaaaah!!”·· Al momento, decenas de brazos intentaron despedazarla con toda su fuerza.↓
+Querían convertirla en esqueleto como ellos.
+--
+Medio inconsciente, oyó otra vez la voz de antes.↓
+“Si me hubieras dado agua, habría recuperado este poder.·Ahora no tengo fuerzas para salvarte…·…·”··<8a78><a10603><c0><e4> Cuando la encontraron, era casi solo huesos, dicen.↓
+Todos pensaron que la atacaron perros salvajes.
+--
+Así que al final no se sabe qué es la Cosa del Bosque. Ni los esqueletos de su túmulo.↓
+<d702><d602><5a>Pero la Cosa del Bosque quiso salvar a la niña de los esqueletos, ¿no?↓
+¿Igual no es tan mala?
+--
+{N}, igual mola investigarlo.
+--
+
+@130c6c
+<d705>¿A que sí? Menos mal, algo te acuerdas.↓
+Si es que fuimos, de verdad.
+--
+<d602><5a>
+@130c90
+Eso, ¿no fuimos un día a jugar los dos?·
+
+@130ca3
+Ya, ya me lo imaginaba. Lo habrás visto al venir: el centro cívico de aquí es bastante nuevo, ¿eh?↓
+Lo hicieron hace solo unos años. Y ya salen fantasmas.
+--
+Ahora hasta lo llaman lugar paranormal y viene gente de lejos a verlo.↓
+Y el fantasma ese, ¿dónde crees que sale?·
+{OPC}En el rellano
+En el espejo
+Junto al conducto
+@130d2e
+Sí, eso es. Un amigo mío fue a propósito a verlo.↓
+Se llama Kiryu; un payaso, pero buen tío. Tonto, eso sí.
+--
+
+@130d5e
+<8a1e><da><880e>Y el centro cívico de noche cierra, ¿no? Se coló por la tarde y esperó a que oscureciera.↓
+Luego fue al rellano famoso. Pero, mira por dónde, ya había alguien.↓
+<4e9f>Una mujer de pelo largo, de unos veinte años, dice.
+--
+Kiryu miraba desde abajo de la escalera. Ella miraba la pared, fijamente.↓
+Como si hiciera algo malo, Kiryu fue a retroceder.↓
+Y la mujer se volvió.
+--
+Kiryu se quedó quieto y ella le miró con unos ojos que se lo comían, dice.↓
+<4c2b00>Con las luces apagadas y solo la luz de la ventana, se notaba que tenía unos ojos preciosos.↓
+Así que se le quedó mirando sin querer.
+--
+La boca de la mujer, sin expresión, sonrió. Y cuando Kiryu iba a devolverle la sonrisa…↓
+<8824><9f36><be406040><7715><931e><a2><884d>los ojazos se le dieron la vuelta y se le quedaron en blanco. Kiryu se cagó y la mujer abrió los brazos.↓
+¡Y con los ojos en blanco, saltó escalera abajo!
+--
+A una velocidad que rugía como el viento. Más que saltar, como si bajara corriendo por el aire.↓
+Cuando se dio cuenta, tenía la cara de la mujer delante. A unos diez centímetros, dice.↓
+Del susto se le cortó la respiración, decía.
+--
+Y al instante, la cara de la mujer se hinchó en burbujas. Como agua hirviendo, dice.↓
+Imagínatelo, {N}. Una cara de mujer deformándose a burbujones a diez centímetros de tu nariz.
+--
+Kiryu dijo que se desmayó. Normal.↓
+<8a78><a10602><c0><e4>Por la mañana lo encontró uno del personal, tirado.↓
+De la mujer, claro, ni rastro. Le echaron una bronca tremenda, decía.
+--
+Pero tampoco hace falta ser tan duros, ¿no?·
+{OPC}Ya ves
+Ni hablar
+@130ffb
+¿A que sí?·
+Entonces, ¿no será que hay un motivo para enfadarse?↓
+<8803><d703>Kiryu decía que, mientras construían el centro cívico, cerca desapareció una mujer.↓
+Y aún no la han encontrado.
+--
+Kiryu fue a la biblioteca a mirar los periódicos de entonces. La foto que salía se parecía al fantasma de aquella noche.↓
+¿Te lo crees, {N}?·
+{OPC}Me lo creo
+No me lo creo
+@131087
+<8a1e><930f><d602><5a><8813>·…·…·Bueno, normal. Pero es verdad, ¿eh? Yo también lo vi luego.↓
+Aquella vez me cagué de verdad. Y otros amigos también lo han visto.↓
+O sea, que el fantasma sale todas las noches.
+--
+Si no te lo crees, ve tú también, {N}. Como se cuela todo el mundo, han puesto más vigilancia.↓
+Pero nosotros sabemos un atajo. ¿Si quieres vamos ahora mismo?↓
+
+{OPC}Sí, vamos
+Ni hablar
+@131131
+Anda, qué valiente. Pero esta noche ya no. Si es muy tarde, el fantasma no sale.↓
+Igual tiene que ver con la hora a la que murió.
+--
+
+@13116b
+Esta es la historia del centro cívico con fantasma.
+--
+
+@13117c
+<d705>Jeje, qué gallina. ¡Bueno, siendo tú, {N}, qué se le va a hacer!↓
+
+Yoshio se frota debajo de la nariz, chulito. Qué rabia me da.↓
+Siendo un crío…·…·. Mientras fulminaba a Yoshio con la mirada, vi algo raro.
+--
+<8a78><d602><5701><b001><d0><a09f><d378><cf4e><e3><5a><d5>Blanco y borroso, como neblina, no se ve bien.↓
+·…·…·…·…·Parece una mujer. ¿Por ir a verla medio en broma, se le ha pegado un fantasma a Yoshio?↓
+
+Pero eso no puede…·…·.“¿Qué cara pones, {N}?
+--
+<8800>Si la historia del centro cívico con fantasma ya ha terminado.
+--
+
+@131254
+¿Hay alguna otra de los siete misterios que quieras oír?·
+{OPC}Sí
+No
+@131268
+“Sí…·…·”·· iba a decir, y caí en algo.↓
+No, seguir contando es peligroso. No quiero provocar al fantasma que está al lado de Yoshio.
+--
+“Ya no quiero oír más…·…·”··<d704>“¿Qué? ¿Por qué?·Con lo que me apetecía contártelas.·¿De verdad no quieres que siga?”··{OPC}Que no
+Vale, cuéntala
+@1312e6
+“Vale…·…·”·· iba a decir «cuéntala», y caí.↓
+¿Pero qué digo? Si acabo de pensar que es peligroso. ¡Ay, qué tonta, tonta, tonta!
+--
+
+@131327
+“De verdad, no quiero oír más”··“Pues vale, ¡haz lo que te dé la gana!·
+¡¡Tonta, {N}!!”·· Yoshio gritó y se fue del cuarto.
+--
+<8a78>
+@13135e
+<5a><a10600><cf47><e2>Llevándose al fantasma, claro. ¿Me habré pasado? Creo que podía haberlo dicho de otra forma.↓
+<8882>De repente, desde el pasillo, el grito de Yoshio.↓
+“¡¿Yoshio?!”·· La tía Kazuko sale corriendo.
+--
+<8825><d8><931e><8834>Los demás salimos detrás y vimos a Yoshio tirado.↓
+“¡Yoshio! ¡Despierta, Yoshio!”·· La tía Kazuko lo incorpora y lo sacude.↓
+Yoshio tiene los ojos en blanco; parece inconsciente.
+--
+<4d2f>Entonces, la mujer blanca y borrosa me miró. Sus labios, lo único rojo, formaron una sonrisa nítida.↓
+¡«Eso» quiere matar a Yoshio!·
+Le hagan lo que le hagan, seguro que no se salva.↓
+Un presentimiento horrible me atraviesa como un carámbano y me congela.
+--
+Todos siguen alborotados. Alguien fue corriendo a llamar a la ambulancia.↓
+Pero…·…· no sirve de nada. Mientras esté esa mujer blanca, pegada a Yoshio.↓
+Sin que se me ocurriera nada, solo pude quedarme allí plantada.
+--
+
+@1314c5
+<9f06><cf47><d703><e2>Bueno…·…· {N}, ¿te habías dado cuenta?·
+Con esto se han acabado los siete misterios.↓
+Ya lo dicen de siempre. Si te sabes los siete misterios enteros, pasa algo horrible…·…·↓
+<8a78><d605>Yoshio sonrió con malicia. Quiere asustarme.
+--
+“Lo siento, pero no caigo en esas cosas de críos”··<d704> Al decírselo, Yoshio se mosqueó.↓
+“Pues vale, haz lo que quieras”·· Se levantó y se fue del cuarto tan pancho.
+--
+
+@13156f
+<d704>“Ya no quiero oír más…·…·”··“¿Qué? ¿Por qué?”·· Yoshio pone morros.↓
+Qué remedio. No quiero provocar más al fantasma que está al lado de Yoshio.
+--
+“Con lo que me apetecía contártelas.·¿De verdad no quieres que siga?”··{OPC}Que no
+Vale, cuéntala
+@1315de
+<d605>·…·…·Ya, vale. Un día ve tú también, {N}.↓
+En ese centro cívico, si vas de noche, sale el fantasma todas las noches, dicen. Te lo juro.
+--
+<8a1e><930f><d702><8813><d602><5a>
+@13162b
+<8813>Jo, qué sosa. Bueno, da igual.
+--
+
+@13163f
+<d705><5a>¡Pues no! ¡La correcta era la primera, «el rellano»!↓
+
+Es broma. Un amigo mío fue a propósito a verlo.↓
+Se llama Kiryu; un payaso, pero buen tío. Tonto, eso sí.
+--
+¿Qué dice este? Suspiré a escondidas.↓
+Dios los cría y ellos se juntan.
+--
+
+@1316b0
+Sí, era en el conducto de la basura. Un fantasma ahí no se oye mucho, ¿eh?↓
+Pero por lo visto hay. No se ve, pero se oye llorar, snif, snif.↓
+Tengo un amigo, Kiryu.
+--
+Fue a comprobarlo. El conducto está en la primera, segunda y tercera planta del centro, que tiene cuatro.↓
+El fantasma que llora está en la tercera. Por la tarde, cuando hay poca gente, Kiryu fue.
+--
+<8a1e><da>La luz naranja entraba por la ventana al pasillo. Los pasos resonaban raro, toc, toc, y hasta el payaso de Kiryu dijo que le dio mal rollo.↓
+<4d55>Al llegar delante del conducto, respiró hondo.
+--
+Y, sin hacer ruido, aguantando hasta la respiración, escuchó.↓
+·…·…·…·…·Al principio no sabía qué se oía. Pero…↓
+snif… snif…·…·. Débil, pero se oía llorar, ¡seguro!
+--
+<8800><cf4e><4e9f><5a>Y entonces apareció como una silueta borrosa. Qué mentirosos son los rumores.↓
+¿No decían que no se veía? Y la sombra miró a Kiryu.↓
+Él no podía ni huir y tragó saliva.
+--
+Y entonces…·…· la silueta señaló despacio el conducto.↓
+Parecía pedir algo. ¿Tendría que ver con el conducto?
+--
+¿Tú qué pensarías, {N}?·
+{OPC}Mirar dentro
+No está dentro
+@1318a6
+Como Kiryu. Él también abrió el conducto y se asomó.↓
+<8a1e><a1003d><cf47><a3><8843>Desde abajo subía un aire con olor raro. ¿Se vería algo abajo?↓
+
+Kiryu fue a asomarse un poco más.
+--
+Y en ese instante, la tapa del conducto se cerró con una fuerza bestial. ¡Pum!, retumbó por el pasillo.↓
+
+@131928
+Kiryu tenía la mano en la tapa para asomarse. Y como se cerró rapidísimo…·…·↓
+cayeron al suelo varios dedos, con sangre.
+--
+“¡¡Aaaaah!!”·· Kiryu se retuerce por el suelo.↓
+<cd00><8815>“¡Jijijijijí!”<ce><933c><8805><9305> Una risa aguda de niño. Sin que se diera cuenta, la silueta había desaparecido, dejando allí a Kiryu.↓
+<8a1e><a10602><a4><8813>Desde entonces está prohibido usar el conducto. ¿Kiryu…·…·?
+--
+Se mudó a un pueblo lejos. No querría estar cerca del centro cívico, digo yo.
+--
+
+@131a10
+<da><cf47>Anda, igual piensas como Kiryu, {N}. Él también pensó que mirar dentro no servía.↓
+Porque lo de dentro tiene que haber caído abajo. Así que fue al cuarto de la basura de la planta baja.↓
+<4d0d>En el cuarto de la basura había cosas de todo tipo amontonadas.
+--
+No sabía qué quería la silueta. Y entonces oyó una vocecita.↓
+“Muñeca…·…· la muñequita…·…·”·· Salía de la boca del conducto.↓
+Parecía decir «muñeca».
+--
+Y es verdad que cerca de la boca del conducto se veía algo así.↓
+Se acercó y sí, era una muñeca. De unos treinta centímetros, de las que abrazan las niñas pequeñas.↓
+La silueta querría esto, seguro.
+--
+<8a1e><d8>Al agacharse a cogerla, de la boca del conducto salió un ruido.↓
+“¿Eh, has dicho algo…·…·?”·· Pensó que la silueta de arriba había vuelto a decir algo.↓
+Así que, sin pensar, fue a meter la cabeza, y en ese instante…
+--
+<890a><933c><890e>con un ruido pesado, cayó delante un bloque de hormigón.↓
+Un poco más y le da a Kiryu en la cabeza, ¿eh?↓
+Y a él, sin fuerzas en las piernas, le sonó una voz fría al oído.
+--
+“Jo…·…· he fallado”·· La voz era la misma de antes, pero sonaba llena de odio y crueldad.↓
+<cd00><8815>“¡Jijijijijí!”<ce><933c><890e> La risa aguda de un niño.<4d55> Kiryu volvió deprisa a la tercera. Pero la silueta ya no estaba.
+--
+¿Por qué quiso matar a Kiryu?<8a1e><a10602><a4><8813> Kiryu me lo preguntó a mí también, pero…·…·…·…· ni idea.↓
+La silueta no se volvió a ver. Pero el llanto todavía se oye.↓
+Así que igual algún día vuelve a aparecer la silueta…·…·
+--
+
+@131c8b
+Ah, esta es de un instituto del pueblo de al lado. En el laboratorio de ese instituto había un esqueleto de modelo.↓
+Hecho por encargo, de un metro sesenta, dicen.
+--
+{N}, ¿cuánto crees que mido?·
+{OPC}Un metro cuarenta
+Un metro cincuenta
+Ni de coña uno sesenta
+@131d15
+Sí, más o menos.
+--
+
+@131d1f
+<8a1e><a10098><a3><880e>¡El caso es que es más grande que yo!·
+Flipante, ¿eh?↓
+Hasta corría el rumor de que era un esqueleto humano de verdad. Que hace mucho fue de un investigador, uno de verdad.↓
+El tío era un poco raro y cuidaba muchísimo ese esqueleto.
+--
+Lo limpiaba cada día, le daba cera. Un poco zumbado, ¿eh?↓
+¿Igual se había enamorado del esqueleto?·
+<4c8100>Los de alrededor ya casi se habían rendido y no decían nada.↓
+Y el investigador, aprovechando, hacía lo que quería.
+--
+Una mañana, como siempre, fue a darle los buenos días al esqueleto.↓
+Y al ver la pierna derecha se paró del susto.<883b><9f34><be402020><7715><931e><a2><8803> ¡En lugar del hueso blanco y fino de siempre, tenía una pierna humana, con músculo blandito!
+--
+Al tocarla, fría pero elástica; nada que ver con un maniquí.↓
+¿Que si el investigador se acojonó?·
+Pues nada de eso.↓
+Al revés, se puso contentísimo.↓
+Pensaría «mi amor ha sido correspondido».
+--
+Y aún le puso más cariño. Hasta le restregaba la mejilla en la pierna.↓
+Una pierna pálida, sin vida, de cadáver total, dicen.↓
+Al día siguiente, el investigador vio el esqueleto con las dos piernas.
+--
+La izquierda también tenía carne y era normal. Unas piernas finas y bonitas: seguro que de mujer.↓
+El investigador, encantado. Se encerró en el cuarto, día y noche al lado del esqueleto.
+--
+A veces se dormía y, al despertar, a una parte del esqueleto le había salido carne.↓
+Después de las piernas, los brazos, luego el tronco. Parecía que el esqueleto se iba volviendo persona.↓
+<9f81><c0><e2>El investigador estaba emocionadísimo. Porque por fin tocaba la cabeza.
+--
+Esta vez quería estar despierto y ver el momento en que aparecía la cara.↓
+El investigador ya sentía el esqueleto como su amada del destino.↓
+Pensaba que, cuando estuviera completo, se movería y le declararía su amor, seguro.
+--
+Así que esperó sin dormir. Pero ese día la cabeza no apareció.↓
+El investigador se desanimó, pero no se rindió. La noche siguiente también pensaba aguantar despierto.↓
+<8a1e><d8>Pero dos noches seguidas sin dormir es durísimo.
+--
+Antes de amanecer ya tenía la cabeza embotada. No puedo dormirme, no puedo.↓
+Lo piensa, pero el cuerpo no le obedece. Y al final, como desmayándose, se quedó dormido.↓
+No sabe cuánto rato pasó.
+--
+<e2>Notó una presencia rara y se despertó de golpe. Se había quedado frito en la silla.↓
+Se volvió a mirar el esqueleto al momento.<a13498><be406040><7715><a4><8811> Pero el esqueleto estaba como el día antes, con el cráneo al aire, mirándole con las cuencas abiertas.
+--
+Decepcionado, el investigador notó que tenía algo encima de las rodillas.↓
+Pesaba bastante y parecía mojado. El pantalón estaba frío y húmedo.↓
+“¿Qué es…·…·?”·· El investigador se miró las piernas.
+--
+Unos ojos vacíos, ladeados, mirándole desde abajo. Pelo enmarañado colgando por todos lados.↓
+
+@1321b8
+¡Lo que tenía en las rodillas era la cabeza cortada de una mujer!↓
+
+“¡¿Aaaaah?!”·· Del corte irregular aún salía sangre.
+--
+O sea, que no hacía mucho que la habían cortado.↓
+¡¿Por qué hay algo así aquí?!·
+Al investigador le entró el pánico y se levantó, como huyendo de la cabeza. ¡Pum!
+--
+Junto con la cabeza cayó un cuchillo ensangrentado, que se clavó en el suelo.↓
+¡¿Por qué hay esto también?!·
+¡¡Así parece que yo…·…·!!↓
+
+Los ojos de la cabeza en el suelo se movieron de golpe y miraron al investigador.
+--
+Los labios morados sonrieron…·…·.<8819><4c0603> Al rato llegó la policía.↓
+Por los ataques que venía habiendo seguidos, contra mujeres, por la calle.↓
+Querían preguntarle al investigador.
+--
+Y encontraron al investigador desmayado, y brazos, piernas y tronco sueltos, atados torpemente al esqueleto.↓
+·…·…·Pues sí.<d702><8813><d602><5a> Al esqueleto no le salió carne ni le crecieron piernas.
+--
+Era lo que el investigador se «agenciaba» atacando a mujeres cuando no estaba consciente.↓
+Mirándolo bien, la pierna derecha y la izquierda tenían un largo y un color algo distintos.↓
+O sea, de personas distintas…·…·. El investigador ahora está ingresado en un hospital de la policía, dicen.
+--
+El esqueleto no lo destruyeron; en secreto lo cedieron a un colegio lejano, dicen.↓
+Y el rumor es que es el instituto del pueblo de al lado. Esta es la historia del esqueleto vivo.
+--
+
+@1323db
+<d704><5a>¡Tonta, no te pases!·
+Soy más alto. No me trates como a un crío.↓
+·…·…·Bueno, me falta un poquito para el metro cincuenta.
+--
+
+@132419
+<d704><d604><5a>¡¿Qué dices?!·
+Qué rabia. Eres una borde, {N}.↓
+Ya no te cuento esta.
+--
+
+@132447
+<d703>·…·…·…·…·¿Qué cara es esa? ¿Te sabe mal o qué?↓
+
+Pues igual me lo pienso.
+--
+Pero otra historia, ¿eh?<d602><5a>
+@13247c
+Vale, entendido. El descampado de esta historia no siempre estuvo ahí.↓
+Antes de ser descampado había una casa grande. Como de extranjeros, de estilo occidental, bonita, dicen.
+--
+{N}, ¿qué te gusta más, casa occidental o japonesa?·
+{OPC}Occidental, creo
+Japonesa, claro
+@1324e1
+Anda, ¿sí? ¿No lo dirás por compromiso, viendo mi casa?↓
+
+Yo prefiero mil veces la occidental. Porque mola.↓
+Esa casa molaba un montón, dicen. Vivían el padre, la madre y la hija, de secundaria.
+--
+El padre, ejecutivo de una empresa comercial, y la madre, profesora de ikebana: una familia de tebeo.↓
+Pero un día.<8a78><4c00b1> La madre se presentó de repente en el cole de la hija, Michiru.↓
+Y le dijo a Michiru esto:
+--
+“Papá ha muerto en un accidente de tráfico”··<8841><be402020><7715><4d38><931e><883e> Michiru se quedó de piedra, claro.↓
+Le dieron permiso y volvió corriendo. Creía que iban al hospital, pero la madre fue a casa.
+--
+“Al hospital ha ido la abuela.·Mamá y tú tenemos que esperar en casa las llamadas de la empresa de papá y de la policía”·· Michiru lo entendió.↓
+<a14c00><c0><e2>Y esperaron en casa la llamada.
+--
+Pero no llamaban nunca. En un momento así, Michiru y su madre no tenían mucho que decirse.↓
+La casa estaba en silencio total. La madre, sentada en el sofá, cabizbaja, sin ánimos.
+--
+Michiru, aguantándose la pena, quería consolar a su madre.↓
+{N}, ¿tú qué harías en un momento así?·
+{OPC}Abrazarla
+Hacerle un té
+@1326d8
+Ya. Tomar algo calentito te calienta la tripa y te tranquiliza.↓
+Michiru hizo eso.<8a78><d8> Fue a la cocina y puso la tetera al fuego.↓
+Y en ese momento sonó el teléfono.
+--
+<8903><931e><8900>Paró enseguida, así que Michiru pensó que lo habría cogido su madre.↓
+Y llevando el té, preguntó:<e2> “¿De dónde era la llamada?”↓
+“¿Qué dices, Michiru?·No ha llamado nadie”·· Michiru se quedó de piedra.
+--
+Hace un momento había sonado el teléfono, seguro. ¿Por qué dice que «no ha llamado nadie»?↓
+
+A Michiru le extrañó y fue a ir al teléfono. Y su madre la agarró del brazo.
+--
+<a10075><a3><8800>“¿Adónde vas? ¡Quédate al lado de mamá!”·· Los ojos con que la miraba brillaban, inyectados en sangre.↓
+A Michiru le dio miedo y se soltó.
+--
+“Tranquila, mamá.·Solo miro si el teléfono está bien colgado”↓
+“¡Michiru!”··<4bb1> Gritó la madre, pero Michiru pasó y fue al teléfono.↓
+Y lo vio. El cable del teléfono estaba arrancado de cuajo. Michiru se volvió hacia su madre.
+--
+“¡¿Mamá?!”··“P-perdóname, Michiru.·Me daba miedo que, si hablaba con alguien por teléfono, la muerte de papá se hiciera definitiva…·…·”·· La madre estaba a punto de llorar.
+--
+<d9>¿Entiendes eso, {N}?·
+{OPC}Lo entiendo
+No mucho
+@1328cf
+Anda, ¿sí? Yo no lo pillo mucho.↓
+¿La madre de Michiru no se volvería un poco loca del disgusto?↓
+
+Así que Michiru también se acojonó un poco. La madre se levantó, tambaleante.
+--
+<4e75>“Michiru…·…· ¿por qué pones esa cara? Quédate al lado de mamá”·· Estira los brazos y agarra a Michiru.↓
+Las uñas bien arregladas se le clavaron en la piel. Le salía sangre y la madre ni se daba cuenta.
+--
+Mirando a Michiru con los ojos muy abiertos.↓
+“Michiru…·…· quédate con mamá”··“¡N-no!”··<8a1e><a13400><7715><a2><884d> Michiru empujó a su madre y se escapó al pasillo.↓
+“¡Espera, Michiru!”·· La madre la sigue.
+--
+A Michiru ya le parecía otra persona, no su madre de siempre, dice.↓
+Igual era el pánico por el accidente del padre. Pero sintió que, si se quedaba a su lado, acabaría mal.↓
+Así que Michiru fue a salir a la calle.
+--
+Sin zapatos, empujó la puerta.↓
+“¡Ay!”·· Alguien que estaba fuera saltó hacia atrás.↓
+<8841><a1377d><931e><a4><8804>¡Miró y era su padre!·
+¡¿Un fantasma?!↓
+
+Se le puso la piel de gallina. Al ir a gritar…
+--
+“Michiru, ¿estabas en casa? Ya te has enterado del accidente”·· dijo el padre.↓
+“Será duro para ti también, pero a partir de ahora, ánimo, ¿vale?”·· Y se le saltaban las lágrimas.↓
+<4bb1>Michiru, sin entender nada, se quedó pasmada.
+--
+“P-pero… papá, ¿no habías muerto en un accidente?”··“¿Qué dices?·La que ha muerto es mamá.·Volviendo de la exposición de ikebana…·…·”·· ¡Mentira, si mamá está ahí…·…·!!↓
+
+Michiru se volvió, horrorizada.
+--
+<8a78><da><c0>Y…·…· en el pasillo, recto, no había nadie.↓
+Al poco, Michiru y su padre se mudaron. Derribaron la casa y quedó un descampado.↓
+<8813><4f0602>Pero el espíritu de la madre de Michiru sigue allí, dicen.
+--
+Gente que pasa dice que ha oído «Michiru…·…·».↓
+Y si niños de hasta secundaria juegan en el descampado, sin que se den cuenta desaparece uno, dicen.↓
+Seguro que la madre de Michiru busca a Michiru.
+--
+Igual se siente sola…·…·
+--
+
+@132be2
+Esta es la historia del descampado que lleva al mundo de los muertos.
+--
+
+@132bf5
+Ya, no se entiende. Pero igual Michiru sí lo entendió.↓
+<4f4cb1>Fue al lado de su madre y le cogió la mano.↓
+“Mamá, ánimo.·Las dos, ánimo”·· Lo repitió una y otra vez.↓
+A la madre se le caían las lágrimas.
+--
+Y abrazó a Michiru. Michiru, casi llorando, se agarró a su madre.↓
+<882d><5b1808001800180001><7701><7a><5b1808001800181070><7701><7a><9404><9403>Y entonces notó en la espalda un golpe ardiendo, dice. Algo goteó a sus pies. Miró y era sangre roja.
+--
+<5b1808000030300001><7701><7a><5b0000000018180001><5a><d5><884d><4e75>“¡¡Jajajajajá!!”·· La madre, riéndose de forma vulgarísima, se apartó de Michiru.↓
+En la mano, un cuchillo de carnicero con sangre pegada. Y abrió de golpe la puerta del cuarto de al lado.↓
+De dentro rodó el padre de Michiru, sangrando del pecho.
+--
+“¡¡Jajajajajá!!”·· Y luego la madre de Michiru, con el cuchillo de carnicero, se volvió el arma contra sí misma.↓
+
+@132d71
+Brotó la sangre.↓
+“Jijiji…·…·”·· Con una voz como de aire escapando, la madre seguía riéndose, dicen.↓
+<d378><8a78><a10602><d5><a4><8813>·…·…·Oye, {N}, ¿conoces el «demonio del camino», un yokai?
+--
+Se mete en la gente que va por la calle y la vuelve violenta. La palabra «agresor callejero» viene de ese yokai, dicen.↓
+Lo leí en un manga. Igual a la madre de Michiru se le metió algo así.
+--
+Al tiempo del suceso, derribaron la casa y quedó un descampado.↓
+Todavía, si pasas por allí, se oyen gemidos de sufrimiento, dicen.↓
+No se sabe si es la familia de Michiru o el yokai.
+--
+Eso sí, si entras en ese descampado, te da fiebre y te mueres en tres días, dicen.↓
+Así que, si es el demonio del camino, la maldición sigue, ¿no?
+--
+
+@132e92
+<d8>¡Puaj, qué cursi!·
+Ni que fuera extranjera; ¿quién hace eso?↓
+Bueno, igual Michiru quería. Pero antes de que hiciera nada, sonó la puerta de la entrada abriéndose.↓
+Había venido alguien. Fueron a ver y era el padre.
+--
+<8a1e><930f><be402020><7715><de01><8804><4f347d><5a>“Hola, Michiru, hoy llegas pronto”·· Lo dice sonriendo.↓
+Pero con la cabeza abierta sangrando y un brazo torcido a lo raro.↓
+Herido gravísimo. Y anda como si no le doliera.
+--
+¿No estará ya muerto el padre?·
+Así que Michiru lo empujó.↓
+<a100b1><c0><e3>“¡Lárgate! ¡Tú no eres mi padre!”·· Y cerró la puerta con llave.↓
+El padre aporrea la puerta.
+--
+“¡¿Michiru, qué pasa?! ¡Michiru!”·· Michiru se tapó los oídos con las dos manos y aguantó.↓
+Al rato dejó de oírse la voz, dicen. Había desaparecido sin que se dieran cuenta. Michiru respiró.
+--
+Igual le dolía haber muerto dejando a la familia, pero.↓
+Que vengas hecho un cristo, pringando, pues no, hombre.↓
+El caso es que pensó que se había acabado…·…·…·…·. Pero al día siguiente el padre volvió.
+--
+La sangre ya estaba seca, acartonada.↓
+<7715><de01><4c347d><5a>“Michiru, soy papá.·¿No me reconoces?”·· Al agacharse, se le cayó un ojo.↓
+“¡¡Kyaaaaah!!”·· Michiru y su madre consiguieron echarlo otra vez, dicen.
+--
+Desde entonces, el padre venía cada día a casa. Aunque cerraran con llave, sin saber cómo estaba en la entrada.↓
+Y eso sí, cuando lo echaban, solo aporreaba la puerta y no hacía nada.↓
+Y desaparecía sin que se dieran cuenta, dicen.
+--
+<4c3800>La madre, del estrés, casi no salía de la cama.↓
+Michiru también estaba al límite. El padre se pudría un poco más cada día.↓
+La piel colgando, blandurria, y se veía algo moviéndose dentro.
+--
+Ya sin ojos, los labios hechos polvo, se le veían los dientes.↓
+Y aun así se seguía moviendo.
+--
+<de01><4c347d><5a>“Oye, Michiru.·¿Por qué no dejas entrar a papá en casa?”·· Y con una mano sin uñas intentaba darle en el hombro.↓
+“¡Para!”·· Sin querer, Michiru se la apartó de un golpe.
+--
+
+@1331da
+Y con el golpe, al padre se le cayó el brazo. Del roto salió a chorro un líquido verde turbio que le cayó a Michiru.↓
+Olía a pescado podrido, dice. Y en ese instante, algo se rompió dentro de Michiru, parece.
+--
+Qué pasó luego, no se sabe.<9f32><7715><a2><8822> Pero por la noche, de repente, la casa de Michiru se incendió.↓
+El fuego corrió rarísimo de rápido; ni los bomberos llegaron a tiempo. Se quemó entera.↓
+<8815><933c><8822>Eso sí, dicen que de entre las llamas salía una risa aguda de mujer.
+--
+La madre de Michiru estaba en la cama, ¿no? Entonces, ¿le pegaría fuego Michiru?↓
+Y con el cadáver del padre dentro…·…·.<8a1e><a10602><c0><a4><8813> Esto me lo contaron ya siendo descampado.↓
+En ese terreno no aguanta nadie, dicen.
+--
+Muere gente o se mudan de repente. Igual Michiru y los suyos también quedaron atrapados por algo así, el rencor del terreno.
+--
+
+@13332b
+Qué cara tienes, {N}. ¿Es una indirecta por mi casa?↓
+
+Bueno, vale. Esa casa la derribaron como al medio año.↓
+Por lo visto el dueño desapareció.
+--
+Y quedó un descampado con el cartel de «prohibido el paso».↓
+Bueno, el cartel da igual, ¿no? Íbamos a jugar mucho, y en medio del descampado había un agujero enorme. Profundísimo.
+--
+Le tirabas piedras y no se oía el fondo. Y claro, ahí la cosa se pone interesante.↓
+Y salió uno que quería explorarlo. No, yo no.↓
+No me mires así, mamá.
+--
+Morio, uno de la clase de al lado, y sus amigos.<8a1e><da><8833> Morio y los suyos bajaron por el agujero, de pendiente empinada, agarrándose como podían.↓
+Un rato llegaba la luz del sol, pero con las paredes llenas de rocas, enseguida se puso oscuro.
+--
+<be402020><7715><4d36>Así que encendieron linternas y siguieron bajando. Igual diez minutos, o treinta.↓
+Y no se veía el fondo. Cuando ya empezaban a agobiarse, algo se movió en la oscuridad.↓
+Del susto, apuntaron la luz hacia allí.
+--
+<a1008e><c0><a3><8824>Pelo desgreñado, brazos y piernas esqueléticos, el cuerpo lleno de escamas.↓
+En la mano, una rata medio comida. Unos ojos saltones sin párpados los miraron.↓
+Morio y los suyos salieron corriendo gritando.
+--
+<d9><883a>Detrás se oían chillidos. Los perseguía, parece.↓
+A sus pies se desmoronaba la tierra. Pero aunque perdieran el equilibrio y apoyaran la mano, no podían caerse.↓
+Si los alcanzaba, a saber qué les hacía.
+--
+Con la cara y la ropa llenas de barro, Morio y los suyos siguieron corriendo. No sé cuánto rato.↓
+<d418><b009><4b3c><d5><5a>Arriba se veía entrar luz. ¡Salvados!↓
+
+En cuanto respiraron, de la oscuridad de detrás salió un brazo fino con escamas.
+--
+El brazo agarró con las dos manos la cabeza de uno de los amigos y lo arrastró a la oscuridad.↓
+<5709><a13400><5a><8882><9305><8a60><be406040><7715><e2>Y de repente se cortó el grito, y retumbó un ruido terrible, crac, crac.↓
+Morio y los que quedaban, sin fuerzas en las piernas, fueron a gatas hacia la luz.
+--
+No los persiguieron más. Igual no aguantan la luz.↓
+<d418><5709><a10602><c0><a4><8813><d5><5a>Pero ¿qué eran ese agujero y esos bichos?·
+Yo pensé en los condenados del infierno, pero.↓
+De condenados con escamas nunca he oído, ¿eh?
+--
+Un tiempo después metieron una excavadora en el descampado. Querían rellenar el agujero.↓
+Pero por mucha tierra que echaran, el agujero no se tapaba. Desde entonces nadie de mi cole juega allí.
+--
+No, ni acercarse quiero. No hay ninguna garantía de que esos no salgan, ¿eh?
+--
+
+@133746
+<d703>Bueno…·…· {N}, ¿te habías dado cuenta?·
+Con esto se han acabado los siete misterios.↓
+Ya lo dicen de siempre. Si te sabes los siete misterios enteros, pasa algo horrible…·…·↓
+¿No tienes un mal presentimiento?
+--
+Yo hace rato que tengo escalofríos…·…·<8a78><d605> Yoshio sonrió con malicia.↓
+Quiere asustarme. Qué pesado es, de verdad.↓
+Al ir a quejarme…<a13600><be402020><7715><a2><8804> de golpe todos me miraron.
+--
+Yasuaki, la tía Kazuko, el tío Tetsuo…·…· hasta Yoshio, me miran con el cuerpo congelado.↓
+·…·…·No, no es eso. ¡¡Miran detrás de mí!!·
+Desde atrás me llega un aire frío.↓
+¿Qué hay detrás de mí…·…·?!
+--
+
+@133845
+<d703>Oye, {N}, ¿te habías dado cuenta?·
+Con esto se han acabado los siete misterios.↓
+Pero la del «esqueleto vivo» la dejamos a medias, ¿no? Así no son siete misterios.↓
+Hasta que no están las siete, no son «siete misterios».
+--
+Se queda sin completar. Y eso que ahora venía lo bueno…·…·
+--
+
+@1338b7
+<d605>Dijo eso Yoshio y se rio, chulo. Qué odioso.↓
+“Bueno, yo me voy a sobar.·Que por tu culpa, {N}, se ha cortado el rollo”·· Dijo eso a propósito y se fue del cuarto.↓
+<d9>Los demás hacen como que no han visto nada.
+--
+¡Ay, jo!·
+No tenía que ser así. Quería que Yasuaki, después de tanto tiempo, me viera más mayor que antes.↓
+Y por culpa del tonto de Yoshio…·…·. Así parece que Yoshio y yo somos igual de críos. Lo peor.
+--
+Suspiré hondo, hondo.
+--
+
+@133981
+<d703>Bueno…·…· {N}, ¿te habías dado cuenta?·
+Con esto se han acabado los siete misterios.↓
+Pero la del «esqueleto vivo» antes no la conté, ¿no? Así no pillas la gracia de verdad de los siete misterios.
+--
+Hasta que no están las siete, no son «siete misterios».
+--
+

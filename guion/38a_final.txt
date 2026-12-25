@@ -1,0 +1,983 @@
+@13400d
+<4c0606>“Primero vienes conmigo a la capilla.·Espera un momento.·Voy a preparar las cosas”·· La tía Kazuko salió deprisa del cuarto cerrado.↓
+<8a28><d9>La visita a la niña de los zapatos rojos. He dicho que iría, pero ¿cómo será? Una visita cruel…·…·
+--
+<4b0a>“Pero oye, yo tampoco hice ninguna visita especial a los tres años.·¿No te lo habrás tomado demasiado en serio?”·· Me dijo Yukari, mirándome.
+--
+<4b12>“Yukari no lleva directamente la sangre de la abuela, ¿no?·Por eso.·De los que estamos aquí, los únicos con sangre de la abuela somos yo, Yoshio y {N}”·· Yasuaki me da una palmadita en el hombro.·…·…·Ay, qué nervios.
+--
+<e602><8813>“{N}, ¿de qué te alegras?”·· Se metió Yoshio.
+--
+“¿No es momento de sonrisitas, eh? Que tienes que ir a la visita.↓
+
+¡Ya sé, {N}, que te da miedo!·
+Te hago un conjuro. Saca la mano izquierda”··{OPC}Sacarla
+No sacarla
+@134167
+“Bien.·Pues cierra los ojos”·· Y Yoshio, de repente, me pintarrajeó la mano con un rotulador.
+--
+
+@13418d
+“·…·…·¡¡Yoshio!!”·· ¡Pero qué crío!↓
+
+“¿Por qué te enfadas? ¿No te he dicho que era un conjuro?”··{OPC}Vale, perdona
+Ni me lo creo
+@1341bf
+“¡No me fío ni un pelo!”··“Qué borde.·Tanto babear… Si el tío Yasuaki no es para tanto”
+--
+
+@1341f0
+“¡Calla!”··<d704><5a> Le grité y Yoshio puso morros, enfurruñado.↓
+“Hmpf…·…·”·· Refunfuña algo. Ni caso.↓
+<8a28>·…·…·En esto, la tía Kazuko entró con una caja blanca.
+--
+<4b06><8814>“Ya estoy”·· Dijo, se sentó en el tatami y abrió la caja.↓
+<4c00de>Dentro había una muñeca japonesa con kimono blanco. Tenía el cuello partido en dos.
+--
+“¡Kya…·…·!”··<4c0606>“Ay, {N}, no.·Da miedo, mejor no la mires mucho.↓
+
+Como hemos hecho la visita con esta muñeca muchas veces, ha acabado así”·· Al retroceder yo sin querer, la tía Kazuko me tendió la mano derecha.
+--
+“Venga, {N}.·Dame un pelo”··“¿Un… pelo?”↓
+“Hace falta para la visita.·Venga…·…·”·· En la punta de la nariz de la tía Kazuko se veía sudor.↓
+Si te fijas, en la palma también le sale sudor.
+--
+¿Qué piensa hacer…·…·?
+--
+“Esta muñeca hará de ti, {N}.·Se mete tu pelo en el pecho del kimono de la muñeca y se va a la visita.·Así la muñeca recibe por ti la desgracia de la niña de los zapatos rojos”·· La tía Kazuko me miró derecha a los ojos.
+--
+Yo tampoco puedo apartar la vista de ella.“Venga, {N}.·Arráncate un pelo…·…·”·
+@1343c4
+{OPC}Arrancarlo
+Negarme
+@1343cd
+“Gracias.··…·…·Te habrá dolido.·Perdona”··<4c00de> La tía Kazuko sacó la muñeca con cuidado.↓
+Me mete el pelo en el pecho de la muñeca. Y, abrazando la muñeca por delante, se pasó al hombro la cinta del kimono blanco y la ató bien.
+--
+<4c0606>“Pues vamos a la visita”··<4b14>“Espere un momento.·¿Van a ir las dos solas? ¿A estas horas?”·· Yasuaki se levantó.
+--
+<4b06>“Tranquilo.·La capilla está aquí al lado.·Andando no son ni tres minutos”·· La tía Kazuko sonrió con calma.↓
+“Venga, {N}.·Vamos”·· Llevada de la mano por la tía Kazuko, salgo del cuarto cerrado.
+--
+<8825><dd04><4c1400><5a><882c>El pasillo estaba en un silencio que daba miedo. Los parientes ya se habrán ido o estarán durmiendo.↓
+Los pasos por el pasillo resonaban muchísimo.<8826><d8><931e><8840> Al salir por la entrada, la tía Kazuko encendió una linterna. Fuera está muy oscuro.
+--
+Solo con la linterna no se ven bien los pies.↓
+<4e06><8814>“{N}, ten cuidado.·Esta noche es tsukikomori”··“·…·…·¿Tsukikomori?”··“Mira el cielo.·No hay luz de luna, ¿ves?·Lo contrario de la luna llena: la noche en que la luna se esconde.
+--
+Está oscuro…·…·.·Ten cuidado de no caerte”··<4bde> En la oscuridad, el blanco del kimono de la muñeca atada al hombro de la tía Kazuko brillaba levemente.↓
+En el pecho de esa muñeca está mi pelo…·…·
+--
+<4b06>“Me acuerdo de tu primera visita al santuario, {N}”··“¿Eh?”··“Cuando nace un bebé, como al mes se le lleva al santuario, ¿no?
+--
+Tu primera visita la hicimos en este santuario.·Mira, así, con un traje de fiesta blanco…·…·”·· La tía Kazuko meció la muñeca en brazos como si la acunara.
+--
+“Bueno, {N}.·Ya hemos llegado.·Primero, haciendo como que esta muñeca eres tú, imitamos la primera visita”··<8a1e><dd03><4c5300><887a> La tía Kazuko empezó a subir la escalinata de la capilla.↓
+Voy detrás. Más allá de la escalinata se ve un torii rojo.
+--
+<4e06>“¿Sabes? La primera visita al santuario era en origen para levantar una impureza”··“¿Impureza…·…·?”
+--
+“Para que me entiendas, algo que no se debe tocar.·Que si te metes, te cae algo malo.·Antes, el parto se consideraba impuro.·¿Por qué será?·Si es algo feliz.·Que nazca un niño”·· La tía Kazuko seguía hablando sola.
+--
+“Yoshio también hizo aquí su primera visita.··…·…·De bebé era monísimo, ¿eh?·Ahora se ha vuelto un respondón, pero”·· La tía Kazuko miró el torii con nostalgia. Sonríen las comisuras de sus ojos.
+--
+“Parece que fue ayer…·…· los niños crecen tan deprisa.·Qué sensación más rara.·Es tu hijo, y crece con un corazón distinto al tuyo”··<d9><882c> Escalón a escalón, vamos subiendo.↓
+Está tan oscuro a mis pies que es como pisar la oscuridad.
+--
+Noche de tsukikomori…·…·. Qué frío.·Como era cerca, he venido en pijama…·…·↓
+Me fijo y la tía Kazuko tampoco lleva chaqueta. Pero no parece importarle.↓
+¿Pesarán más los nervios que el frío?
+--
+<4e06>“¿Qué pensará Yoshio de mí?”·· La tía Kazuko soltó eso de repente.“¿Eh?”
+--
+“Ese niño no me hace ningún caso.·Hasta me lleva la contraria a propósito”··{OPC}Los niños son así
+Igual la odia
+@134884
+“Ya, claro.·Pero a veces lo pienso.
+--
+
+@13489b
+¿Sabrán los hijos cuánto los quieren sus padres…·…·?”··<da> La espalda de la tía Kazuko se veía tristísima.↓
+¿Todas las madres pensarán estas cosas?<8835> En esto, llegamos arriba de la escalinata.
+--
+La tía Kazuko y yo vamos a la capilla.↓
+<4e06>“Junta las manos ante la capilla.·Con esto acaba la primera visita”·· Junto las manos y cierro los ojos. Se me aflojan un poco los hombros.
+--
+“Volvamos un momento.·Luego volvemos aquí.·Esta vez haremos algo un poco cruel…·…·”·· Se me hiela la espalda.↓
+<8811>Eso, era una visita cruel. ¿Qué va a hacer?
+--
+“Tía Kazu…·…·”··“Venga, {N}, volvamos rápido”·· La tía Kazuko echó a andar sola, deprisa.↓
+“Ah, espere…·…·”··<d9><8851> Entonces sonó algo cayendo, pum. De repente se oscureció todo.
+--
+A la tía Kazuko se le ha caído la linterna.↓
+<8a08><880f>“¡¡Aaaaah!!”<92><883a> De repente gritó la tía Kazuko.↓
+“¿Tía? ¡¿Qué
+pasa?!”··“Ugh, ugh…·…·”·· En vez de respuesta, se oían gemidos. Desde abajo de la escalinata.
+--
+¿No se habrá caído…·…·?↓
+“¡¡Tía Kazuko!!”·· A tientas, cojo la linterna. Alumbro abajo y la tía Kazuko se retorcía con las manos en el pecho.↓
+<4e09>“Me ahogo… aire… ugh…·…·”·· Intenta respirar como puede, jadeando.↓
+Parece que se ha dado en el pecho y no puede respirar.
+--
+<d9>Entonces, detrás, algo se movió. Un ruido como de pisar hojas.↓
+<dd01><4d40><5a>¡¿Hay alguien?!·
+Fuerzo la vista y una sombra negra se escondió entre los árboles.{OPC}Seguir a la sombra
+Ir con la tía Kazuko
+@134ae2
+<8a1e>“T-tía Kazuko…·…·”
+--
+
+@134af0
+La llamo y no contesta.↓
+<4c0009>“Tía Kazu…·…·”·· La tía Kazuko se había quedado inmóvil, con los ojos abiertos.↓
+No estará muer…·…·↓
+“¡¡Kyaaaah!!”··<d9><8876> Corrí como loca.↓
+“¡¡Ay!!”·· Me caigo por el camino.
+--
+Pero no puedo pararme. Me levanto enseguida y corro hasta la casa.↓
+<dd03><4f8016><5a>“¡¡S-socorro!!”··“¿{N}?·
+¡¿Qué pasa?!”·· En el jardín, me para el tío Tetsuo.
+--
+“¡La tía Kazuko… se ha caído por la escalinata!”·· Se lo explico a toda prisa y voy al cuarto cerrado.↓
+<4c0602>“¡¿Mi madre?!·
+¡¿Está bien?!”·· Al contarlo, Yoshio se levantó al instante.
+--
+“N-no lo sé.·¿Qué hago? Y por la capilla había una sombra negra…·…·”↓
+“¿Dónde está mi madre?”··“P-perdón, en la escalinata de la capilla… así, tal cual…·…·”↓
+“¡¿Qué?!”·· A Yoshio le tiembla la voz.
+--
+<4b0e>“Yoshio, cálmate”·· Se acercó la tía Masami.↓
+“Primero hay que preguntarle bien a {N}.·Dijiste que viste una sombra negra, ¿verdad?·Pues has hecho bien en huir.·No sé qué sería, pero quedarte allí habría sido peligroso, seguro”
+--
+<4b02>“¡Eso ya lo sé! ¿Pero cómo está mi madre? ¡Hay que ir a ayudarla ya!!”↓
+<4b12>“¡Espera, Yoshio!·…·…· Voy yo a ver”·· Yasuaki se levantó.
+--
+<4b0e>“Si queréis, voy yo también.·Le haré los primeros auxilios.·Y estaría bien que vinieran algunos hombres más”↓
+<4b16>“¡Masami, yo
+voy!”·· El tío Tetsuo también se levanta.
+--
+<4b0a>“¿Qué? ¿Os vais todos? ¡Pues yo también! A ver esa capilla”·· Hasta Yukari.↓
+<4b03>“¡Yo también voy!”·· Dijo Yoshio, firme, como para que nadie se opusiera.
+--
+<4c0700>“Esperad, así {N} se queda sola”·· Ante la duda de Yasuaki, contestó Yukari:
+--
+“Pues vamos todos.·De todos modos {N} tiene que enseñarnos dónde cayó la tía Kazuko”··<d8><8825>·…·…·En ese momento.↓
+De repente se abrió la puerta corredera.↓
+“¡Kya!!”··<4f08e3> Grité sin querer y miré: había un hombre de unos treinta.
+--
+“¡Kazuhiro!”·· Gritó Yasuaki. ¿Este es Kazuhiro?↓
+
+El que dijo la tía Masami que aún no había llegado…·…·. ¿Había alguien así en la familia?
+--
+“Qué tarde. ¿Qué ha pasado?”··“Ah, se me ha alargado un poco el trabajo”·· Así hablaron Yasuaki y Kazuhiro.↓
+“Por cierto… ¿qué os pasa a todos, con esas caras?”·· Kazuhiro miró el cuarto.
+--
+<4c0614>“No… nada.·Venga, vamos”·· Yasuaki sale deprisa del cuarto.<da>{OPC}Salir con ellos
+Detenerlo
+@134ebe
+Claro. Ahora mejor no contarle nada a lo loco.↓
+“Con permiso…·…·”·· Dejamos a Kazuhiro y salimos.
+--
+
+@134ef1
+<8840><4e12>“Uf, qué oscuro”·· Dice Yasuaki nada más salir.↓
+“Ah, enciendo la linterna.·Sin ella no se ve nada”↓
+<4b02>“{N}, ten cuidado, que esta noche es tsukikomori”···…·…·Yoshio.
+--
+Dice lo mismo que la tía Kazuko.<dd03><4c5300><5a> Fuimos deprisa hacia la capilla.↓
+Al llegar a la escalinata, la tía Kazuko seguía tirada tal cual.↓
+<4e0e>“Le tomo el pulso”·· Se acerca la tía Masami.
+--
+<4b16>“·…·…·¿Qué, está bien?”·· El tío Tetsuo se asoma.↓
+<8a1e><4b11>La tía Masami no dice nada. Cabizbaja, quieta.·…·…·No será…
+--
+“Lo siento…·…·”<8841> La tía Masami levantó un poco la cara y solo dijo eso. ¿La tía Kazuko ha muerto?↓
+
+<4b03>“¡Mentira! ¡Mírala
+mejor!!”·· Grita Yoshio.
+--
+<4b11>“No es mentira…·…·”·· La tía Masami lo dijo tajante.↓
+<4b03>·…·…·¡Yoshio!·
+¿Qué hago? Que acabe así…·…·!↓
+
+Yoshio se calló de golpe.
+--
+<8808>“¿Yoshio…·…·?”·· Le hablo y no contesta. Al rato, Yoshio se movió despacio.↓
+Se lleva la mano a los ojos y se seca algo. Tras hacerlo varias veces, se frotó la nariz con la manga.↓
+·…·…·Está llorando sin hacer ruido…·…·
+--
+Nadie pudo decir nada. Todos cabizbajos, pendientes de Yoshio.↓
+<8a1e><d702><5a>“{N}, la sombra negra… ¿por dónde estaba?”·· De repente, Yoshio levantó la cara, como decidido.↓
+Y subió corriendo la escalinata hacia el torii.
+--
+“¡Voy a pillar al culpable!!”<8876><4b12> “¡No, Yoshio!”·· Yasuaki le sigue.↓
+<d9>Y el tío Tetsuo también. Se oían varios subiendo la escalinata.↓
+¿La tía Masami, o Yukari?
+--
+<4b0d>“Yoshio, ir solo es peligroso… ¡¡ah!!”·· Quien gritó fue Yukari.<da>{OPC}Ir a ver
+Huir corriendo
+@135186
+¡¿Ha pasado algo más?!
+--
+
+@13518f
+Al alumbrar, vi el cuerpecito de Yoshio en el aire.↓
+Detrás, las caras de la tía Masami y el tío Tetsuo, con los ojos muy abiertos.↓
+<882d><890a>Y luego retumbó un ruido sordo, como de algo pesado aplastándose.
+--
+“¡¡Yoshio!!”·· Pasos bajando la escalinata. De golpe, me quedé un rato sin poder pensar.↓
+¿Qué acaba de pasar…·…·?↓
+
+<dd03><4f5318><5a>“¡Yoshio! ¡Yoshio!”·· El tío Tetsuo parecía sacudir el cuerpo de Yoshio.
+--
+<4b0e>“¡No lo muevas así! ¡Déjame a mí!”··<d711><5a><8910><9328>·…·…·Tras mirar a Yoshio, la tía Masami negó con la cabeza, en silencio.<8879>↓
+
+<4b14>“V-volvamos de momento.·Llevemos a la tía Kazuko y a Yoshio a casa”·· Propone Yasuaki.<a13600><be503020><7715><e2> ¿Qué está pasando?
+--
+Que a Yoshio le pase esto también. ¿Será la maldición de la niña de los zapatos rojos?↓
+
+Pero ¿por qué?·
+¿La maldición no era solo para las niñas?↓
+
+Yasuaki me da una palmada en el hombro, cabizbaja.
+--
+<dd03><a15312><c0><e4><5a>“{N}, volvamos”·· Llevamos los cuerpos de la tía Kazuko y de Yoshio al cuarto cerrado…·…·↓
+<8ac8><d3a0><a106e3><d5><e4>“Ya estáis, …·…·! ¡¿Qué ha pasado?!”·· Nada más volver, nos habló Kazuhiro.↓
+Todos se miran sin saber qué hacer.
+--
+“Es largo de contar…·…·”·· Yasuaki abrió la boca y explicó lo que pasó.↓
+“¿Qué? ¿Y quién ha sido?”·· Kazuhiro alzó la voz.
+--
+<4b16>“¿Quién…? No lo sé.·Igual es cosa del espíritu de la niña de los zapatos rojos”·· Dice el tío Tetsuo.
+--
+<4be3>“Qué tontería…·…·.·No, ir a esas horas a las ruinas del santuario, ni hablar.·Y esa niña, en pijama.·No se sabe si anda por ahí algún tipo raro”·· Dijo Kazuhiro, mirándome.↓
+No parece creer nada en espíritus.
+--
+Con los accidentes seguidos pensé que era cosa de espíritus, pero con esas palabras me calmé un poco.↓
+<da><8834>Ahora que lo pienso, aquella sombra negra. Igual era de alguien vivo.↓
+¿Y entonces quién?·
+Lo pensé un poco.·…·…·Lo de Yoshio antes.
+--
+Se cayó por la escalinata delante de todos. Pero con lo oscuro que estaba, no se puede saber quién lo empujó.↓
+Pensando eso, Yasuaki se movió. Está tapando con sábanas blancas los cuerpos de la tía Kazuko y de Yoshio.
+--
+Y, como acordándose, soltó esto:↓
+<4f0612>“Oye, {N}.·Lo de la visita de antes”··“¿Eh…·…·?”↓
+“Si la dejamos a medias, ¿no será peor?”·· ¿Qué dice ahora, de repente?
+--
+“No sé si lo de ahora es la maldición de la niña de los zapatos rojos, pero si lo es…·…·.↓
+
+Hay que hacer la visita hasta el final.·No, si no la haces tú, {N}, la niña de los zapatos rojos igual ataca a otros”
+--
+<4be3>“Eh, Yasuaki, ¿qué dices?”·· Le fulminó Kazuhiro.↓
+<4b12>“Ya lo sé.·Mandar a {N} es peligroso, claro.·Si quieres, voy yo solo”·· Yasuaki siguió sin mirarle siquiera.
+--
+“·…·…·{N}.·La muñeca que abraza la tía Kazuko tiene tu pelo, ¿no? ¿La vas a dejar así?”···…·…·Es verdad.
+--
+“¿Ves? Primero, con la muñeca haciendo de ti, hicimos la primera visita, ¿no? Ahora la muñeca hace la visita del Shichi-go-san.·Y luego, en tu lugar, se tira escalinata abajo”·· Yasuaki desató del hombro de la tía Kazuko la cinta del kimono de la muñeca.
+--
+<4c00de>“Como hacían eso en la visita, a la muñeca se le partió el cuello.··…·…·Bastante cruel, ¿eh?”·· Yasuaki se ata la cinta al hombro con cuidado.
+--
+<4c0612>“Al final se reza a la tablilla de la capilla, pero… eso puede ser mañana.·En fin, voy a la escalinata a tirar esta muñeca”·{OPC}Espera, voy contigo
+No, no vayas
+@1356ba
+“¿Quieres venir? ·…·…·Vale, igual es mejor.·Si rezas con ganas, igual la niña de los zapatos rojos no provoca más accidentes”
+--
+
+@1356f2
+<4be3>“·…·…·Oye, Yasuaki.·¿Lo dices en serio?”·· Yasuaki se soltó de la mano de Kazuhiro y se levantó.↓
+<4c0612>“Bueno, {N}, vamos…·…·”·· Volvimos a la capilla.↓
+<8af0><d3f0><da><d5><dd03><4d53><5a>Subimos la escalinata y tiramos la muñeca.
+--
+<882e>·…·…·Sonó un ruido feo, y la muñeca rodó partida en cabeza y cuerpo.↓
+“Yasuaki, ahora a la capilla…·…·
+¡¿ah?!”·· Se vio algo como una silueta.↓
+¿No irá a hacer algo otra vez?↓
+
+<8876>“¡Yasuaki, cuidado!”·· Me agarro a Yasuaki. Y algo como un cuchillo me roza la mano.
+--
+¿No será que van a por mí…·…·?↓
+
+<4e12>“¡{N}, corre!!”·· Huimos los dos.↓
+Subimos la escalinata y buscamos dónde escondernos.
+--
+“¡Ya sé, dentro de la capilla…·…·!”·· Yasuaki me llevó dentro de la capilla.↓
+<8a1e><d8>“{N}, escondámonos aquí un rato.··…·…·Ya que estamos, haz la visita.·Tiene que estar la tablilla de la niña de los zapatos rojos.·Búscala y reza…·…·”··“Pero, Yasuaki…·…·”
+--
+“Tranquila.·La entrada la vigilo yo bien”·· Yasuaki se sienta delante de la puerta.↓
+<d9>Alumbré con la linterna buscando la tablilla.·…·…·Aquí está.↓
+<887b><4e97>Con letra torpe de niña pone: «devolvedme a mi mamá».
+--
+Junté las manos y pensé un rato en la tía Kazuko y en Yoshio.↓
+(Que no haya más víctimas, por favor…·…·)↓
+
+<8a18><d9>“·…·…·Yasuaki, ya he rezado”·· Se lo dije bajito.↓
+“·…·…·¿Yasuaki?”·· No contesta.
+--
+“Yasu…·…·”··<be503030><7715><5034><a2><884d> Yasuaki estaba apoyado en la puerta, sangrando del pecho.↓
+Y de un lado, un silbido cortando el aire.↓
+“¡¡Kyaaaah!!”·· Algo me atacó con un cuchillo.
+--
+¿Quién?·
+¡¡Me va a matar!!{T}
+@13595b
+{OPC}Tirarle la tablilla
+Tirarle la linterna
+Huir como sea
+Ver quién es
+@135980
+Le tiré la linterna sin pensar. Se echa atrás un instante. Se oyó un gemido y la sombra se agachó.↓
+¡¡Ahora!!·
+Paso junto a la sombra y salgo de la capilla.
+--
+¡Rápido, tengo que volver rápido!!·
+<dd03><9f53><c0><e2><5a>Enseguida llegué a la escalinata.{OPC}Bajar corriendo
+Bajar con cuidado
+Saltar
+@1359f9
+Bajo la escalinata corriendo de un tirón. Ya me había acostumbrado algo a la oscuridad.↓
+Llegué abajo como pude, y algo me hizo tropezar y caí.↓
+<d8>“¡¡K-kyaaaah!!”·· Era la cabeza de la muñeca que tiramos antes. ¡No…·…·!
+--
+¿Por qué me tiene que pasar esto?·
+Eché a correr hacia la casa.↓
+Me late de dolor la rodilla. Me habré hecho daño al caer.↓
+Pero no estoy para eso. ¡Hay que volver como sea…·…·!
+--
+Enseguida apareció la casa.↓
+<dd04><4d14><5a>“¡¡Socorro!!”·· Que alguien…·…·! ¡¡Si me atacan sola, esta vez me matan!!↓
+
+No es ningún espíritu de la niña de los zapatos rojos. Aquella sombra respiraba aliento caliente.
+--
+¿Me seguía aquella sombra por detrás?·
+¿Se oían sus pasos?↓
+
+Con el pánico no lo sé. Si me ha visto entrar en esta casa… ¡¡¿qué hago?!!·
+{OPC}Ir al cuarto cerrado
+Entrar al salón grande
+@135b44
+<4a16>Me metí sin pensar en el salón grande de al lado. Quien sea.↓
+Que alguien…·…·!↓
+
+“·…·…·Ki…·…·”·· Ya ni me salía el grito. En el salón grande hay muchos parientes tirados. ¿Están muertos?
+--
+Con miedo, fui mirando la cara de cada uno.↓
+“·…·…·Respiran”·· Todos estaban solo dormidos.↓
+También están mi padre y mi madre.↓
+“¡Papá! ¡¡Mamá!!”·· Nada. Por mucho que los sacudo, no se despiertan.
+--
+Todos tirados de cualquier manera, sin futón. ¿Los habrán dormido con alguna droga?↓
+
+¿El culpable ya estaba en esta casa hace rato?·
+¿Nos atacó antes porque nos vio salir desde algún sitio?
+--
+Huir fuera… no, ¿adónde, a estas horas?·
+Hasta la casa de al lado hay que ir en coche.↓
+¡Eso! ¿Y los demás, estarán bien?
+--
+
+@135c66
+<4a06>Fui al cuarto cerrado.·…·…·No había nadie.↓
+Están tumbados los cuerpos de la tía Kazuko y de Yoshio. ¿Dónde estarán todos?↓
+<8a0c>“{N}…·…·”·· Me hablaron de repente y me quedé helada.<4e0e> Es la tía Masami.
+--
+“Esto… ¿dónde están todos?”··“·…·…·{N}, antes lo viste, ¿verdad?”·· La tía Masami no contesta a mi pregunta y me suelta eso.
+--
+“¿Eh? ¿El qué?”··“¿Viste quién empujó a Yoshio escalinata abajo, verdad?·
+Si estabas alumbrando con la linterna”↓
+<8804>“¿Qué…·…·?”··<4c0816> Entonces se abrió la puerta corredera y entró el tío Tetsuo.
+--
+“Han vuelto Yukari y Kazuhiro.·Están en la entrada.·Ahora vienen”··<4c060e> La cara de la tía Masami se ensombreció un poco.↓
+“{N},
+¿te cruzaste con Yukari y Kazuhiro en la escalinata?”··{OPC}No
+¿Por qué?
+@135d93
+“Ah, ¿no?·Fueron a ver cómo estabais Yasuaki y tú, preocupados.·Os habéis cruzado sin veros”
+--
+
+@135dc0
+¿Cómo?·
+¿Ah, sí?·
+Si allí había aquella silueta rara.↓
+¿Estarán bien los dos?↓
+
+<8825><4c080a>“¡¡{N}! ¿Ya has vuelto?”·· Yukari abrió la puerta y entró.
+--
+“¡Menos mal! Estaba preocupada.·¡Es que en la capilla Yasuaki estaba tirado…·…·!”·<4be3> Detrás, también Kazuhiro.↓
+“{N},
+¿qué ha pasado?”···…·…·Tengo la garganta seca.↓
+No sé si me saldrá bien, pero hay que contarlo.
+--
+Conté como pude lo que pasó en la capilla.↓
+“·…·…·Qué horror.·Pero ¿quién? ¿Para qué?”·· Kazuhiro se llevó las manos a la cabeza.
+--
+“Y Yasuaki…·…·”··“·…·…·…·…·”·· Kazuhiro se calla.↓
+No. Entonces, muer…·…·↓
+<4c0616>“¡{N}!”·· El tío Tetsuo me sujeta al tambalearme.<890c>·…·…·Qué miedo.
+--
+Si sigo aquí, seguro que a mí también me matan…·…·↓
+<8b14><4b0e>“{N}, ¿tienes un momento?”·· Me susurró la tía Masami.↓
+“¿Hablamos en el cuarto de allí?”·· ¿Qué querrá, de repente?
+--
+La tía Masami, sin esperar respuesta, fue hasta la puerta corredera. Y me hizo una seña con los ojos.{OPC}Seguirla
+No ir
+@135f31
+¿Qué será…·…·?
+--
+
+@135f38
+<4b0a>“Eh, {N},
+¿adónde vas?”··<4b0e>“Volvemos enseguida”·· La que contestó fue la tía Masami.↓
+<8825><dd04><4c1400><5a>Salimos del cuarto cerrado y fuimos por el pasillo. Y entramos en un cuarto pequeño.
+--
+<8825><4c7e0e>“{N}, sigamos con lo de antes”·· Nada más entrar, la tía Masami se volvió y me cogió la mano.↓
+<d710>“Lo viste, ¿verdad?·Que fuimos nosotros los que empujamos a Yoshio escalinata abajo”·· ¿Qué?
+--
+<8879>La tía Masami sonrió, con sus ojos preciosos temblando.↓
+“Por eso fui a hacerte callar… y te me escapaste”·· Como si su voz fuera la señal, la puerta corredera de detrás de mí se abrió.↓
+Alguien me tapó la boca. Una mano grande de hombre.
+--
+“Mmf… mmgh…·…·”·· No me sale la voz. La tía Masami, al verme, levantó la barbilla.
+--
+“Jeje, ¿te ahogas?↓
+
+Oye, lo de la niña de los zapatos rojos que contó la tía Kazuko… ¿qué te parece, {N}?”··{OPC}Qué pena
+Qué miedo
+@136071
+<d60e>“Ay, ¿y esa cara?·¿Te da pena, o qué?↓
+
+·…·…·Qué asco.·Esa actitud es la que más me revienta”
+--
+
+@1360ab
+“·…·…·Mmf…·…·”·· Si intento hablar, la mano aprieta más.↓
+No puedo respirar bien. Me ahogo…·…·. La tía Masami empezó a hablar con ojos fríos.↓
+·…·…·Antes de que mueras, te lo voy a contar.
+--
+<9f38><be503020><7715><e2>La niña de los zapatos rojos sobrevivió. Lo diré más claro.↓
+La niña de los zapatos rojos es mi abuela. Resentida por lo que le hizo tu abuela, se las apañó para casarse con un pariente, para quitarle a la familia {A} su fortuna.
+--
+Pobre mujer. Siempre, siempre quejándose…·…·↓
+Cuando creyó que al casarse viviría algo mejor, su suegra la maltrató mucho, por lo visto.↓
+Sí, la sed de venganza se le fue avivando.
+--
+Casada con una rama tan lejana, siempre pensó que algún día le quitaría la fortuna a los {A}.↓
+<d711>Triste, ¿verdad? Viendo esa vida, me prometí no ser nunca como mi abuela.↓
+Quise vivir ayudando a los demás.
+--
+<d60e>Por eso me hice enfermera. Día tras día me esforcé pensando en los pacientes.↓
+Pero…·…· a veces pensaba. Que tanto ayudar a la gente y no era capaz de salvar ni a mi familia.
+--
+La verdad es que mi abuela murió hace poco.·…·…·Tenía una cara de muerta horrible.↓
+Como de sufrimiento, de rencor.↓
+Como si dijera que aún no quería morir. Fue de cáncer de estómago.
+--
+¿Sabes?·
+Con el estrés salen úlceras, ¿no?↓
+
+Hay casos en que esas lesiones se vigilan como fase previa al cáncer.↓
+Entonces hay que comprobar cada cierto tiempo si crecen.
+--
+La de mi abuela crecía año tras año. Tanto como crecía, tanto sufriría y guardaría rencor.↓
+Tras su muerte vi las radiografías. La foto, comida por esa gran lesión, solo daba pena.
+--
+Al verla, me decidí. Quería vengar a mi abuela.↓
+Por eso venía tanto a la casa de los {A}, pero…·…·↓
+No esperaba que hoy la tía Kazuko contara de repente la historia de mi abuela.
+--
+Y que, para librarse de la maldición de mi abuela, hicieran esas visitas.↓
+Más que pedirle perdón a mi abuela, parecía que lo hacían por protegerse ellos.↓
+Imperdonable. Y vi también la ocasión.
+--
+La gente de aquí es bastante supersticiosa, ¿verdad? Pensaba empujar a la tía Kazuko y los demás escalinata abajo y echarle la culpa a la maldición de la niña de los zapatos rojos.↓
+Si no me hubieras visto, todo habría salido bien…·…·.<d710>·…·…·Oye, {N}.
+--
+¿No te parece?·
+¿Que si no hubiera pasado lo de tu abuela, la mía no se habría vuelto así…·…·?{OPC}Puede ser
+La culpa no es solo suya
+@13647d
+Es verdad, puede ser. ¿Se le notaría?↓
+La tía Masami empezó a decir esto:<d60e> “Si lo entiendes, no te metas.
+--
+
+@1364b1
+Pienso entrar como hija adoptiva en la casa principal de los {A}.·
+Ahora que han muerto la tía Kazuko y Yoshio…·…·.↓
+
+Esta casa se ha quedado sin heredero.·
+No pienso dejarles el puesto a los otros primos.↓
+
+El tío {A} me tiene mucho aprecio.
+--
+<9f7e><c0><a2><d710><5a><7a>·…·…·Ay, qué miedo.·
+{N}, qué ojos de rabia pones.↓
+
+¿Porque también han matado a tu querido Yasuaki?·
+No había más remedio.↓
+
+Él te protegía…·…·.
+--
+Si en la capilla te hubieras estado quietecita, no habría pasado esto.↓
+
+¿Verdad, Tetsuo?”··<da>·…·…·¿Tetsuo?↓
+
+“Perdóname, {N}”·· La mano que me tapaba la boca tembló. Una voz conocida.
+--
+¿La sombra negra era el tío Tetsuo?·
+<be502020><7715><4d36>Ahora que lo pienso, cuando la tía Kazuko cayó por la escalinata, el primero que me habló en el jardín de la casa fue el tío Tetsuo.↓
+Cuando cayó Yoshio, el que alumbró la linterna también.
+--
+Y cuando me atacaron, el tío Tetsuo entró después en el cuarto…·…·↓
+<4e16>“Perdóname, {N}.·Yo siempre he querido a Masami.
+--
+Éramos amigos de la infancia; sé todo lo que ha sufrido.·Por eso no podía dejarla sola”·· Me llega el temblor del tío Tetsuo.↓
+La mano que me tapaba la boca se aflojó.↓
+“¡Ki… ya…·…·!”·· Del miedo, no me sale la voz fuerte.
+--
+Aun así, si hago ruido, igual alguien se da cuenta.↓
+Di una patada a la puerta corredera.↓
+“¡Pa…·…·!”·· El tío Tetsuo se puso nervioso.↓
+“Eh, ¿qué pasa?”·· Esta voz es…·…· ¿Kazuhiro?·
+¡¡Me salvo!!
+--
+<8825><a108e3><c0><e4><8876><9305>Kazuhiro abrió la puerta corredera de golpe.↓
+“¿Tetsuo? ¡¿Qué haces?!”··<8909> Al verme sujeta, Kazuhiro le da un puñetazo al tío Tetsuo.↓
+“¿Pero qué hacéis?”·· Sin hacer caso a la tía Masami, salí corriendo del cuarto.↓
+<8a1e><da>Con Kazuhiro, huyo de la casa.
+--
+<dd03><4d1c><5a><887a>Pero ¿adónde voy ahora?·
+Andando desde aquí no se llega a ningún sitio…·…·↓
+<4ee3>“¿Vamos a la capilla?”·· Propone Kazuhiro.{OPC}Ir
+Eso no
+@136796
+“Sí.·El único sitio con techo aquí cerca es ese”·· Acepté enseguida.
+--
+
+@1367bf
+<d8>Subimos corriendo la escalinata y entramos en la capilla. Allí estaba el cuerpo de Yasuaki.↓
+“Ah, perdona…·…·”·· Kazuhiro va a sacar el cuerpo fuera.{OPC}Impedirlo
+No impedirlo
+@1367fe
+<887b>“Espere.·Da igual, déjelo así”·· Me salen las lágrimas solas.↓
+“·…·…·Qué buena eres. ¿{N}, te llamabas?”··“Sí”↓
+“Casi no nos hemos visto, ¿eh?·Bueno, yo sí sabía de ti”··“¿Eh…·…·?”
+--
+“De los chicos cercanos a la casa principal, me entero”·· Kazuhiro me acarició la cabeza.↓
+<d9>De golpe me relajo. Ay, ahora me vienen las lágrimas…·…·. Yasuaki, Yoshio, la tía Kazuko…·…·↓
+Antes de la visita estaban todos tan bien.
+--
+Yoshio hasta me hizo la broma del rotulador. Y Yasuaki, hace nada, hablábamos…·…·↓
+Cabizbaja, vi la linterna en el suelo. La cojo y la enciendo.
+--
+La capilla se ilumina y aparecen muchas tablillas.{OPC}Mirar las tablillas
+Mirar a Kazuhiro
+@13690d
+<4e97>·…·…·Ahí está la tablilla de la niña de los zapatos rojos. Me acerco sin más.↓
+La niña de los zapatos rojos vivió, ¿no? Pero si armó todo este lío…·…·↓
+¿Anda?·
+Esta tablilla tiene un dibujo raro detrás.
+--
+La alumbré bien. No es un dibujo.↓
+¿Es un nombre?·
+Ponía el nombre de una niña.↓
+Claro, en estas tablillas se escribía el nombre detrás. «Hana».·
+Así se llamaba…·…·
+--
+<d9>Decidí buscar la tablilla con el nombre de la abuela. La noche es larga.↓
+Voy alumbrando una a una. No había ninguna con el nombre de la abuela.↓
+Pero, en cambio, encontré otra tablilla que ponía «Hana».
+--
+<8a1e><4ee3>“{N}, ¿qué haces?”··
+@136a17
+Kazuhiro iba a acercarse. Con la mano derecha a la espalda, como escondiendo algo.↓
+Al alumbrarle, algo brilló. Plateado… ¡¿la hoja de un cuchillo?!<8801><932d>
+--
+“Ah, perdona, ¿te he asustado? Este cuchillo lo tenía Yasuaki clavado en el pecho.
+--
+Estaba mirando si había alguna pista de esa sombra negra que lo usó”·· Kazuhiro sacó la mano derecha con el cuchillo.
+@136aa7
+{OPC}No me asuste
+¡Mentira, me mata!
+@136ab8
+“No me asuste…·…· ya da igual el culpable”·· Los culpables eran la tía Masami y los otros.↓
+¿Mañana tendré que decírselo a la policía?↓
+
+De verdad, ¿cómo ha llegado a pasar esto?
+--
+“¿{N}? ¿Por qué da igual el culpable?”·· Kazuhiro se acercó hasta tenerme delante.↓
+“·…·…·Perdone.·Hablemos mañana”··“Mañana… mañana no hay”·“¿Eh?”
+--
+<8805>Kazuhiro levantó de repente el cuchillo.↓
+“¿Intentas encubrir a Masami?·
+Lo de antes lo he oído desde detrás de la puerta.·Pero Masami es una blanda.·Decir que ha sufrido con tan poco”···…·…·Kazuhiro, ¿qué le pasa?
+--
+<be503020><7715><4d36>“La niña de los zapatos rojos tuvo más hijos.·
+Y uno, a escondidas.↓
+
+{N}, ¿sabes por qué la niña de los zapatos rojos odió a los {A} hasta el último aliento?↓
+
+Con tal de casarse, tuvo un hijo con un hombre de los {A}.
+--
+Pero la dejó tirada.·
+Así que escondió al hijo y se casó con una rama de la familia {A}.↓
+
+El hijo que escondió…·…· es mi madre”·· ¿Cómo puede ser?
+--
+¡Que lo que hizo la abuela de pequeña haya llegado tan lejos…·…·!
+--
+“A mi madre, recién nacida, la dejaron en casa de los padres de mi abuela.·Nunca pudo hablar con ella.·Una vez fuimos juntos a ver a la vieja.·Hizo como si no nos conociera.·¿Lo entiendes? ¡Como si no nos conociera!”·· Kazuhiro me agarra del brazo.
+--
+Con el tirón, se me cae la linterna. Dentro de la capilla apenas se ve.↓
+“Yo también iba a por la fortuna de los {A}.·Lo que la niña de los zapatos rojos… la vieja no consiguió, lo conseguiré yo.
+--
+No esperaba que la ocasión llegara tan pronto.↓
+
+Quién iba a decir que Masami tramaba lo mismo.·
+No contaré lo que hicieron Masami y los suyos.↓
+
+Cuando Masami entre como hija adoptiva en los {A}, le sacaré dinero.
+--
+Para eso…·…· ya lo entiendes, ¿no?·
+Que estés tú, que lo sabes todo, es un problema.↓
+
+Así que te voy a cerrar la boca.·
+Perdona, tú no tienes la culpa…·…·”
+--
+<da><c0>Se oyó a Kazuhiro levantar el cuchillo.{OPC}Esquivarlo
+Huir
+@136dd2
+Me protejo con la mano al instante. La hoja se clavó en la tablilla que tenía en la mano.↓
+La que escribió la niña de los zapatos rojos…·…·. ¡Ah!↓
+
+Se me ha caído la otra tablilla.
+--
+<4ee3>“Ahora te lo clavo en serio”·· Kazuhiro apretó fuerte el cuchillo contra la tablilla.↓
+¿Qué hago? Me duele la mano que la sujeta.
+@136e46
+{OPC}Huir
+Pedir clemencia
+Darle la tablilla
+@136e5c
+¡Eso! ¡Con la tablilla de la niña de los zapatos rojos, igual gano tiempo!↓
+
+“¡Kazuhiro, mire! ¡Es la tablilla que escribió su abuela!”↓
+“«Devolvedme a mi mamá», ¿no?·Ya lo sé”
+--
+“¡No, había otra tablilla más!”··“¡Mentira!”↓
+“¡Es verdad!·¡Ponía el nombre de «Hana»!”··“·…·…·¿Cómo?”··<d9> De la niña de los zapatos rojos había dos tablillas.↓
+En una está clavado el cuchillo de Kazuhiro.
+--
+La otra se me cayó en el forcejeo. ¿Qué hago?↓
+No sé cuál es la otra tablilla. ¿Le doy la que tiene el cuchillo?↓
+
+Pero si me equivoco…·…·
+--
+¿Y si recojo la otra y la miro con la linterna antes de dársela? Pero si mientras me clava…·…·↓
+¿Qué hago?·
+{OPC}Darle la que tengo
+Ver la del suelo antes
+@136f94
+<4ee3>“Espere un momento”·· Fui a recoger la tablilla del suelo.↓
+“¡¿Qué vas a hacer?!”·· Me amenaza Kazuhiro.↓
+“Mirar la tablilla con la linterna”··“¡Quieta! ·…·…·Lo hago yo”··<8a1e><d9> Kazuhiro recogió la linterna y la tablilla.
+--
+Alumbra la tablilla. Letra torpe de niña.↓
+En la otra tablilla ponía esto:<4ef1><887c> «Que mi hija sea feliz»↓
+
+Esto es…·…·. Claro, ya lo entiendo.
+--
+Cuando la niña de los zapatos rojos escribió «devolvedme a mi mamá», ¿qué hizo mi abuela?↓
+En su tablilla no escribió nada. Mejor dicho, se la dio a la niña de los zapatos rojos…·…·↓
+Y la que escribió luego sería esta, seguro.
+--
+<4be3>“Vieja…·…·”·· Kazuhiro cayó de rodillas al suelo.↓
+Le tiemblan los hombros.↓
+“La vieja era un desastre de mujer.·Dejarle hasta esto a los dioses…·…·”·· Murmura mirando la tablilla.
+--
+“Pero ¿de verdad pensaba así…·…·?”·· Kazuhiro se quedó un rato pensando.↓
+“En el fondo… lo sabía.·
+Que la vieja todo se lo echaba a otros o lo dejaba en manos de los dioses.
+--
+Que así no se iba a ningún sitio, lo sabía.·
+Pero no podía evitar pensar que, si ella era así, era por culpa de alguien.
+--
+Yo también soy débil.·Cuando las cosas se ponen difíciles, si no le echo la culpa de mi desgracia a alguien, no me quedo tranquilo…·…·”·· Kazuhiro se levantó, decidido.
+--
+“Perdona, {N}.·Me… me voy”··“¿Eh? ¿Adónde?”··“Vuelvo a la casa.·Tengo que enseñarles esto a Masami y los demás.↓
+
+La vieja no era de las que dicen algo así a la cara…·…·”··<d9> Kazuhiro me dio la espalda. Su figura se va perdiendo en la oscuridad…·…·
+--
+¿Qué hora será? El cielo sigue oscuro.·…·…·Tsukikomori…·…·↓
+Igual el corazón de la gente es así. Aunque pienses muchas cosas en el fondo, no todo sale a la superficie.↓
+A veces no le llega nada al otro.
+--
+¿Qué harán ahora la tía Masami y los demás? Yasuaki, Yoshio, la tía Kazuko…·…·↓
+¿Han muerto de verdad? No me parece real.↓
+Que hace un momento quisieran matarme, también parece mentira…·…·
+--
+Ojalá mañana al despertar todo fuera un sueño. Caí de rodillas y apoyé las manos en el suelo.↓
+Me tiemblan las manos.·…·…·La linterna me alumbró la mano izquierda.↓
+Ah, es la pintada de Yoshio…·…·
+--
+<9d0dd8><9d0d00><d460><b009><d0><4ee6><5a><9314><d480><9d3162><e8><b009><5709><4e04>
+@137303
+(Qué borde.·Tanto babear… Si el tío Yasuaki no es para tanto)··
+
+@13732a
+¡Yoshio…·…·!·
+Y yo que creía que era una broma…·…·
+--
+<d9><930a><4e06>(¿Sabes? La primera visita al santuario era en origen para levantar una impureza)↓
+
+Me vino de repente lo que dijo la tía Kazuko. Impureza…·…·
+--
+(Para que me entiendas, algo que no se debe tocar.·Que si te metes, te cae algo malo.·Antes, el parto se consideraba impuro.·¿Por qué será?·Si es algo feliz.·Que nazca un niño)
+--
+<d380><d9><9d3122><d8><9d0d00><9d0d00><5a><e9><dd03><5053><a2>Cogí la linterna y decidí bajar la escalinata.<7a><5a> Volveré a la casa. Seguro que ya no pasa nada. Kazuhiro estará calmando a la tía Masami y los demás.
+--
+Abajo de la escalinata estaba la muñeca de la visita.(Parece que fue ayer… los niños crecen tan deprisa.·Qué sensación más rara.·Es tu hijo, y crece con un corazón distinto al tuyo)
+--
+Dejo atrás la escalinata, despacio. En la oscuridad solo resuenan mis pasos…·…·
+--
+
+@137481
+“¡Que te lo hago, venga!”·· Me agarra la mano a la fuerza.↓
+“Mira para otro lado”·· Dice, y Yoshio me pinta rapidísimo la mano con rotulador.
+--
+
+@1374c0
+“Hmpf.·Todo lo que hago lo tomas a mal”··“Vale, vale, venga, no te enfurruñes”··“No me enfurruño.·Jo, {N}.·Todo sonrisitas para el tío Yasuaki”
+--
+
+@137507
+Tranquila, que no da miedo.
+@137511
+<d708>“¿Qué cosas dices?·
+Eso no puede ser.↓
+
+Yo a Yoshio lo quiero muchísimo.·
+<d606><5a>Pero…·…· sí, a veces lo pienso.
+--
+
+@13754c
+·…·…·¿Qué?·
+Al ir a seguirla, la sombra se perdió enseguida en la oscuridad.↓
+No hay manera. Me vuelvo hacia la tía Kazuko.<8a1e> “E-esto…·…·”
+--
+
+@137581
+“Espere”·· Detuve a Yasuaki.↓
+“·…·…·¿Qué pasa, has cambiado de idea? Pero no puedo dejarte sola”·· Todos asienten.↓
+Al final, dejé a Kazuhiro y salí del salón.
+--
+
+@1375cf
+No aguanto más aquí. ¡A huir corriendo!↓
+
+Al pensarlo, sonó un silbido raro, como cortando el aire.
+--
+
+@1375f9
+“Tranquila.·Pues voy”··“¡Espere, voy con usted!”·· Lo dije sin pensar.↓
+“·…·…·Ya.·Vale, igual es mejor.·Si rezas con ganas, igual la niña de los zapatos rojos no provoca más accidentes”
+--
+
+@137651
+Le tiré sin pensar una tablilla que tenía al lado. Pero no se inmutó.↓
+El cuchillo me rozó la mejilla.
+@13767b
+Le tiré la tablilla y la apartó con la mano sin más. ¡No, así me mata!·
+@1376a2
+¡Hay que huir!·
+Al dar un paso, la sombra negra me tiró de la ropa.↓
+Perdí el equilibrio y apoyé las manos en el suelo.
+--
+¡¡No, no puedo huir!!·
+@1376e0
+¡¡No, no puedo huir!!·
+@1376ec
+¿Quién es?·
+Le apunté con la linterna. En la luz aparece una persona.↓
+Era alguien a quien conozco bien…·…·↓
+“¿P-por qué hace esto…? ¡¡ugh!!”·· Descubierto, el culpable se puso hecho una furia.
+--
+Bajó el cuchillo con todas sus fuerzas. Me hirió en el hombro y caí al suelo.↓
+La sangre caliente empieza a correr. Ya no puedo…·…·↓
+Junto a Yasuaki, llegó mi último momento…·…·
+--
+
+@137789
+No hay que caerse con las prisas. Bajé la escalinata despacio a propósito.↓
+Me tiemblan las piernas. ¿Qué hago? Así igual me alcanza.↓
+·…·…·Detrás no se oían pasos.
+--
+¿Puedo seguir despacio así?·
+Respiré hondo.↓
+Entonces una mano me tapó la boca y no pude respirar. ¡¡Me ha pillado!!↓
+
+Por confiarme…·…·. ¡¡Tenía que haber huido rápido!!·
+<d350><d8><d5>El cuchillo se me clavó en la espalda.
+--
+Ya no puedo pensar en nada. El cuerpo se inclina y caigo escalinata abajo.↓
+El último cielo que vi estaba cerrado en una oscuridad profunda…·…·
+--
+
+@13785d
+<8a18><930c><8865>Con las prisas, no pensé bien.<4a86> Cuando me di cuenta, me había tirado escalinata abajo.↓
+¿Por qué? Me pareció que saltar era lo más rápido…·…·↓
+Enseguida, este cuerpo queda como un pastel aplastado.
+--
+Tuve un final que ni yo entiendo. En una oscuridad silenciosa…·…·
+--
+
+@1378da
+“Fueron a ver cómo estabais, preocupados.·¿No os habéis visto?·
+Os habéis cruzado sin veros”
+--
+
+@13790a
+“Solo un momento, por favor”·· La tía Masami no se rinde. Me saca a la fuerza.
+--
+
+@137933
+“Ay, con esos ojos de miedo.·
+¿Te asustó la historia?↓
+
+¿O te doy miedo yo?·
+·…·…·Qué apuro de niña.·
+<d60e>Seguro que más que lo de empujar a la niña de los zapatos rojos, te da miedo que se venguen”
+--
+
+@13798d
+<d60e>“Sí, sí, ya.·
+Pero eso no quiere decir que tu abuela no tuviera ninguna culpa.↓
+
+·…·…·{N}, no te metas.
+--
+
+@1379cf
+“Pero no hay otro sitio adonde ir.·
+·…·…·¿Quieres dormir al raso?”·· Tiene razón, la verdad.↓
+Al final fuimos a la capilla.
+--
+
+@137a04
+<d9>No pude decir nada. Ni mirar. Me quedé quieta, oyendo a Kazuhiro llevarse el cuerpo de Yasuaki.↓
+<4ee3>Kazuhiro volvió enseguida.↓
+“Ah, aquí hay una linterna”·· El clic del interruptor.
+--
+Kazuhiro me alumbró con la linterna. Qué deslumbre.↓
+Por un instante brilló algo. Kazuhiro esconde algo.↓
+En su mano derecha, en la entrada, se vio de reojo una hoja plateada.<8801>
+--
+“Ah, perdona, ¿te he asustado? Este cuchillo lo tenía Yasuaki clavado en el pecho.↓
+
+Estaba mirando si había alguna pista de esa sombra negra que lo usó”
+--
+Kazuhiro sacó la mano derecha con el cuchillo y dio un paso hacia mí…·…·
+@137aeb
+·…·…·Qué miedo. Miré a Kazuhiro sin querer.<4ee3> “¿Había una linterna?”
+--
+
+@137b0a
+<8805>Mentira. Kazuhiro tiene una mirada rara.↓
+Si me quedo aquí… ¡seguro que me mata!·
+No sé, no sé, pero no puedo quitármelo de la cabeza.↓
+Pero ¿qué hago? Está en la entrada. ¿Cómo voy a escapar?
+--
+“{N}, ¿qué te pasa?”·· Kazuhiro se acerca despacio.↓
+·…·…·Eso. Me quedo quieta. Cuando se aparte de la entrada… ¡me escapo como sea!·
+Apreté la linterna.
+--
+“{N}…·…·”·· Kazuhiro estaba ya a pocos pasos.↓
+Bastante lejos de la entrada.<d9> ¡¡Ahora!!·
+Cojo la puerta cerrada. Ah…·…·, no se abre…·…·!
+--
+<4ee3>“Buen olfato; te has olido el peligro.·¿Pero tan tonto me ves? Hasta he echado el pestillo”↓
+“¡Ay!”·· Me agarró del brazo sin esfuerzo. Y me aplastó contra la puerta.↓
+Tenía un pestillo de esos que solo se enganchan.
+--
+“Hasta un pestillo de juguete así sirve”·· Kazuhiro me bajó el cuchillo al cuello.↓
+
+@137c76
+P-pero por qué…·…·. Sin entenderlo, caigo. Por encima del hombro de Kazuhiro, muchas tablillas se mecían como riéndose…·…·
+--
+
+@137ca3
+<880f><cd02>“¡¡Kyaaaah!!”<ce><92> Esquivar no sirvió. El cuchillo se me clavó hondo en la mano.↓
+Se me corta la muñeca y la sangre sale a borbotones. Como si tuviera el corazón en la mano.↓
+<d8>Me voy…·…·…·…·…·…·…·…·…·…·
+--
+Y no sé cuánto pasó. Me desperté de golpe.↓
+<8828>Por la rendija de la puerta cerrada entra el sol de la mañana.·…·…·Me había desmayado.↓
+De la muñeca aún sale algo de sangre. Kazuhiro… ese hombre no está.
+--
+Creería que estaba muerta y se fue.·…·…·Volveré a casa.↓
+Y luego contaré todo lo que ha pasado. Iré a la policía…·…·↓
+Cogí la puerta.↓
+<881d>“·…·…·¿Eh?”·· No se abre. ¿Por qué?
+--
+Fuera se oyeron voces.↓
+<be502020><7715><4d38>“Esta capilla está maldita… ayer murieron tres personas”↓
+“Los de los {A}, ¿no? La de allí… ¿Masami se llamaba?·
+Pobrecilla.·Cuánto lloraba…·…·”
+--
+“Bien, la puerta está clavada y hemos puesto tablillas.·Escuchad, decídselo a todo el pueblo.·Que aquí no se acerque nadie nunca más”·· N-no puede ser…·…·!↓
+
+<8854>“¡¡Socorro, que alguien…!!”·· Aporreé la puerta gritando.
+--
+“¡Uah, se oye una voz dentro!”··“¡Es la maldición, no os acerquéis!!”·· Y yo que creía que me había salvado…·…·↓
+<8865>De repente me mareé. No, ya no puedo pensar. Apoyé las manos en el suelo.
+--
+Al otro lado de la puerta, se notaba a la gente marcharse, uno tras otro…·…·
+--
+
+@137eb7
+Le di la espalda a Kazuhiro. Si corro rápido, igual me salvo.↓
+Pero fui una ingenua. Me alcanzó enseguida y me agarró del cuello de la ropa.↓
+“{N}, no te escapas”·· Kazuhiro levanta el cuchillo.
+--
+
+@137eff
+Y caí al suelo, cubierta de sangre…·…·
+--
+
+@137f16
+“Eh, que no te escapas”·· Kazuhiro me aplastó contra la pared.
+@137f31
+“Kazuhiro, por favor, no me haga nada…·…·”·· Se lo suplico con toda el alma.↓
+“{N}, después de oír todo esto, eso no vale, ¿no?”·· Kazuhiro no parece dispuesto a dejarme ir.
+--
+¿Qué hago?·
+@137f71
+Se lo vuelvo a pedir.↓
+“Kazuhiro, por favor, no me haga nada…·…·”··“·…·…·…·…·”·· No hay manera.↓
+Kazuhiro no contesta. Saca el cuchillo de la tablilla y me lo baja encima.<882d><d350><d8><d5><8865> Se me nubla la vista.
+--
+No puedo respirar. Luego, un dolor terrible.·…·…·Caí al suelo.↓
+“Perdona, {N}.·Pero ya no puedo echarme atrás”·· La voz de Kazuhiro.↓
+·…·…·Qué cruel. Haciendo esto, solo será más desgraciado.
+--
+Se oyó a Kazuhiro irse corriendo. En mi cabeza aparecieron un instante las caras de mis padres, y se borraron…·…·
+--
+
+@13803c
+¡Hay que arriesgarse!·
+Le di la tablilla que tenía en la mano.↓
+<8a28><4ee3>“Bien…·…· no te escapes”·· Kazuhiro me agarró del brazo. Así, recogió la linterna y leyó la tablilla.↓
+El cuchillo clavado en la tablilla daba pena. Un rato de silencio.
+--
+¿Qué pasa? ¿Qué ponía la tablilla…·…·?↓
+
+“·…·…·Me has mentido”<8800> Kazuhiro dejó la tablilla en el suelo y me atrajo hacia él.↓
+Una mano fuerte me rodea el cuello. Me ahogo…·…·
+--
+“Querías aprovechar un descuido y escapar, ¿eh? Jugando con los sentimientos de la gente…·…·”·· La mano de Kazuhiro aprieta cada vez más.↓
+No pude resistirme. Tenía demasiada fuerza…·…·.<4b97> «Devolvedme a mi mamá»
+--
+Mirando la tablilla con el cuchillo clavado, fui perdiendo poco a poco la consciencia…·…·
+--
+
+@138152
+(No me enfurruño.·Jo, {N}.·Todo sonrisitas para el tío Yasuaki)··
+

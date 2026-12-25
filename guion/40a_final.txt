@@ -1,0 +1,94 @@
+@13a0ac
+Cric…·…·, cric…·…·. El crujido del pasillo se va acercando.↓
+“¿Quién será…·…·?”·· Murmuró el tío Tetsuo.↓
+“Seguro que es Kazuhiro”
+--
+“Venir a estas horas, menudo retraso, ¿eh?”·· La tía Masami y Yukari están convencidas de que es el tío Kazuhiro.↓
+·…·…·Pero. ¿De verdad es el tío Kazuhiro?·
+Cric…·…·
+--
+<8835>Los pasos se pararon justo delante de este cuarto.↓
+<4c060e>“¿Veis? Es Kazuhiro”<8811>·…·…·¿De verdad?·
+¡¿De verdad es el tío Kazuhiro…·…·?!↓
+
+Hace rato que tengo un escalofrío raro. Al otro lado de esta puerta hay alguien…·…·
+--
+Al pensarlo, me muero de miedo.↓
+<4b12>“¿Qué te pasa,
+{N}? Estás temblando…·…·”··“·…·…·No sé, me da miedo…·…·”·· ¡No hay que abrir la puerta…·…·!↓
+
+Me da esa sensación. No sé por qué, pero si se abre esta puerta va a pasar algo horrible…·…·
+--
+<4b06>“Ay, {N}, ni que hubiera un fantasma al otro lado de la puerta”↓
+<4b17>“¡Un fantasma! ¡Tranquila, que el tío Tetsuo se lo carga! ¡Juajajajá!”·· ¡No es eso…·…·!↓
+
+No, no es un fantasma…·…·
+--
+<4b0a>“Eso.·Con Tetsuo aquí, hasta un atracador nos da igual”···…·…·¡¿Un atracador…·…·?!↓
+
+<4c0900>¡En cuanto Yukari dijo esa palabra!·
+Todos se quedaron quietos de golpe.
+--
+Yoshio, la tía Kazuko, y hasta el tío Tetsuo, que se reía a carcajadas, están pálidos y temblando.↓
+Por fin lo han entendido. Que al otro lado de la puerta no está el tío Kazuhiro, sino un atracador terrible…·…·<8a18><d8><882e> Clac…·…·…·…·
+--
+La puerta hizo un ruidito.↓
+“¡No…·…·! ¡¡No abráis la puerta!!”·· ¡¿Quien grita es la tía Masami?!↓
+
+Pero aunque lo diga, la puerta no tiene cerrojo…·…·
+--
+“¡¡Todos, calma!!”··“¿Vale? En estos casos, aguantad la respiración y haceos los muertos…·…·”·· ¡Ay, jo!↓
+
+¡¡Tío Tetsuo, que no es un oso!!
+--
+“¡Escondámonos! Hay que esconderse en algún sitio”·· Mira, Yoshio, para variar, dice algo bueno.↓
+Eso. Si nos escondemos, el atracador no nos encuentra.↓
+Rápido, que va a abrir la puerta…·…·!!
+--
+<b165dc><be503030><7715><4d36>·…·…·Abren la puerta de golpe, asoma un cuchillo de cocina brillando…·…·↓
+El primero en caer es el tío Tetsuo. Luego la tía Kazuko…·…·↓
+·…·…·No sé por qué, pero me da esa sensación. Clac… clac…·…·. Mira, otro ruido.
+--
+¡Hay que darse prisa…·…·!·
+Pero ¡¿dónde nos escondemos?!·
+¡Ya no da tiempo!↓
+
+Ahora abren la puerta del todo y…·…·!!·
+·…·…·Nosotros…↓
+otra vez nos matan…·…·…·…·
+--
+<8afa><d3c0><d8><c0><933c><d5><8825><4f08e3>·…·…·El hombre se plantó ante la puerta abierta de par en par y recorrió el cuarto con la mirada.<b10dc8> Se levantó un leve aire y se alzó el polvo fino acumulado en el tatami.↓
+“¿Pasa algo?”·· Al oírlo, el hombre se volvió y allí había un policía de uniforme.
+--
+“No…·…·.·Me ha parecido que había alguien aquí”··“¿Alguien…·…·?”↓
+“Sí, juraría que oí voces…·…·”·· Al oírlo, el policía miró el cuarto con miedo.<4c0600>·…·…·Pero.
+--
+“No hay nadie…·…·”··“Claro que no.·Esta casa está vacía”·· Pero los ojos del hombre buscaban a alguien desesperadamente.↓
+Una mirada lejana, con un tono triste.
+--
+“Este era el cuarto cerrado.·Me lo decían desde pequeño.·Todos tenían que saberlo…·…·”·· Dijo el hombre, y miró con dolor las manchas negruzcas del tatami y las paredes.↓
+Manchas negruzcas y, apenas, restos de tiza blanca…·…·
+--
+<9f37><be502020><7715><e2>Hace seis años…·…·. En esta casa hubo un asesinato terrible.↓
+A la familia reunida por el funeral del sexto aniversario la atacó un atracador y asesino fugado, escondido en el monte de detrás.↓
+Una tragedia con siete muertos y seis heridos…·…·
+--
+¿Sería por estar cerca de la puerta trasera por la que entró? Los asesinados fueron todos los que estaban en este cuarto, al que llamaban «el cuarto cerrado».
+--
+La señora de la casa, Kazuko {A}.·Su hijo, Yoshio.·El productor de televisión Yasuaki Sanada.·La enfermera Masami Fujimura.·Tetsuo Yamazaki y Yukari Suzuki.·Y, a punto de empezar el instituto,
+{N} {A}…·…·
+--
+<9f06><c0><e2>“Aquel día…·…·.·Por trabajo, no llegué a tiempo al funeral de la familia.·Igual gracias a eso hoy sigo vivo…·…·”·· El hombre sonrió con amargura, y el policía, aún joven, sin saber qué decir, se calló.
+--
+Pero ese silencio duró muy poco.↓
+“¡Señor Kazama, ya sabemos la ruta de huida del culpable!”·· Desde fuera de la casa llaman al hombre.↓
+Al oírlo, el policía echó a correr.
+--
+“¡Bien! ¡Voy ahora mismo!”·· El hombre contestó y volvió a mirar el cuarto una vez más.↓
+<4c08f9>“Todos…·…·.·Os vengaré, seguro.·Descansad en paz tranquilos”
+--
+<8aa0><d3a0><da>·…·…·…·…·Ese día…↓
+detuvieron a Fumitaka Nashitake, el atracador y asesino fugado desde hacía seis años.↓
+El que lo detuvo fue un inspector llamado Kazuhiro Kazama…·…·
+--
+

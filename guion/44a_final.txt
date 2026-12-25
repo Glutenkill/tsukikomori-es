@@ -1,0 +1,691 @@
+@13d074
+<4c0900>“Bueno, yo me voy a dormir ya”·· Yukari se levantó de repente.↓
+“¿Ay, ya te vas? Si ahora viene lo bueno”·· La tía Kazuko intenta retenerla.
+--
+“Pues… es que me he cansado de hablar…·…·”··“Bueno, vale.·Pues te preparo el futón”·· La tía Kazuko también se levanta.↓
+<4c06a6>·…·…·Las dos salieron juntas del salón. Ay, qué faena.
+--
+Ahora quería oír la historia de la tía Kazuko. Bueno, da igual.↓
+Volverá enseguida.↓
+“Menuda historia la de Yukari”·· El tío Tetsuo está impresionado.
+--
+“Tío, te lo crees todo.·Qué crío eres”·· Mira lo que dice el Yoshio.↓
+A ver quién es el crío. Estuvimos un rato charlando de tonterías.↓
+·…·…·La tía Kazuko no vuelve.
+--
+<8a0c><4c0604>“Yoshio, ve a llamarla”·· Le di un codazo a Yoshio.↓
+“Paso, qué pereza”··“Venga ya.·¿No será que con tanta historia de miedo te has acojonado?”↓
+“Calla ya”·· Yoshio se ha puesto colorado.
+--
+“No me da miedo nada.·Pero la que quiere llamarla eres tú, {N}, ¿no?·
+Pues ve tú.··…·…·Si tanto insistes, te acompaño”··{OPC}Vale, vamos
+¡Te da miedo, eh!
+Mejor esperar
+@13d215
+“Vale, vamos juntos”·· Salí del salón con Yoshio.
+--
+
+@13d22e
+<882c><dd04><e514><d702><7a><5a>“Yoshio, ¿cuál es el cuarto donde dormimos?”··“Mmm, el salón grande de allí, creo”↓
+“Por allí, ¿no?”·· Yoshio me lleva al salón grande.↓
+<8a0c><8825><4c1600>“Tía Kazu… si no está”··<92> Yukari tampoco.
+--
+En el salón grande había unos cuantos parientes reunidos, despiertos.↓
+“Qué raro.·¿Entonces en aquel cuarto?”·· Vamos a otro cuarto.↓
+<d8>Allí tampoco estaban.
+--
+<dd04><4f1402><5a>“¿Mi madre y ella estarán hablando por ahí?”··“¿Eh? ¿Por qué?”↓
+“·…·…·Tú no tienes por qué saberlo, {N}”·· Yoshio habla como un mayor.<883e> Mmm, ¿qué será?
+--
+Me fijo y del cuarto del fondo del pasillo sale luz. ¿Me asomo?·
+{OPC}Asomarme
+Preguntar a Yoshio
+Volver al salón
+@13d343
+“Yoshio, ¿y ese cuarto?”··“¿Qué más da? Volvamos”·· Yoshio me tiró del brazo.↓
+“Que duele, para”··“Que volvamos ya”··“¿Qué pasa, escondes algo?”··<da> Me solté de Yoshio y fui hasta el cuarto.
+--
+Me asomo por la puerta.
+--
+
+@13d3a8
+·…·…·¡Ah!·
+Son la tía Kazuko y Yukari.↓
+“·…·…·Por eso, Yuka.·¿Por qué has contado esa historia?”·· Parece una conversación seria.
+--
+“Porque es la verdad.·La tía Kazuko y Yoshio me pusieron la marca”·· ¿La marca?↓
+
+<8811>¿No será lo de la historia de antes?
+--
+“Vi a Yoshio matar bichos y pajaritos.·Y no solo eso. Para hacerme víctima de un sacrificio, me restregasteis por esta mejilla un corazón de perro”·· Yukari se tapa la mejilla, temblando.↓
+¿Qué? ¿La historia de antes era de esta casa?
+--
+<cac3><7901><7902><7a><b6><9403><9404><ca03>“¡¡Mamá!!”·· De repente Yoshio gritó.↓
+“{N} lo ha oído.··
+¿Podemos entrar?”↓
+“¡Yoshio! ¿Por qué has venido? ·…·…·Bueno, entrad”··{OPC}Entrar
+Pedir ayuda
+@13d4c3
+<9025><af03><91><4d7e><5a>Entré en el cuarto con Yoshio. Tengo que oír lo que dicen.↓
+Que mi querida tía Kazuko hiciera lo que dijo Yukari.↓
+No me lo puedo creer.
+--
+La tía Kazuko soltó un largo suspiro y echó el cerrojo de la puerta.↓
+<8800><4e06>“{N}, ¿por qué has venido?·
+No quería que tú te enteraras”···…·…·¿Qué?
+--
+<4b02>“{N}, lo que contó Yukari es todo verdad.·Esta casa necesita un dios protector”·· ¿Y-Yoshio?↓
+
+Los dos están raros. ¿Qué está pasando?
+--
+<4b0a>“{N}, ¿por qué has venido? Lo de antes era un aviso”·· Se acercó Yukari.
+--
+<4b03>“No te acerques a {N}.·Antes dijiste que nos ibas a devolver la «marca», ¿no? Con un corazón humano.··
+¿No irás a matar a {N}?”·· Yoshio, ¿qué dices?↓
+
+Y encima llamándome sin más…·…·
+--
+Qué miedo, no es el Yoshio de siempre. Retrocedí sin querer.↓
+<4b0b>“No pensaba hacerlo, pero… claro, vosotros igual pensáis matar a {N}.·Porque sabe el secreto.·Entonces igual uso yo su corazón”·· ¡¿Yukari?!·
+¿Por qué dice eso?
+--
+Ni hablar.↓
+
+@13d668
+“Ay, no, ¿cómo vamos a matar a {N}?·Si la queremos”↓
+“{N}, ven aquí, rápido.·Ahí es peligroso”·· Yukari fulminó a Yoshio.
+--
+<cac3><7902><7a><b6><9404><ca03><4e0d>“Qué cara tienes.·{N}, ¿vale?·
+Lo de usar su corazón es si a {N} la matan.·En el peor caso, no queda otra.·Yo no voy a matar a {N}.·Así que ven aquí.·
+¡Huyamos las dos!”
+--
+<8a1e>Qué horror, todos dicen cosas increíbles.·…·…·¿Adónde voy?·
+{OPC}Con la tía Kazuko
+Con Yoshio
+Con Yukari
+Sola a un rincón
+@13d74f
+Ahora no puedo moverme a lo loco. Me fui sola a un rincón.“{N}, ¿por qué no lo entiendes?·
+Así solo te van a acorralar.··
+¡Que huyamos las dos!”
+--
+
+@13d792
+Yukari dio un paso hacia aquí.↓
+<8834><4b03>“Para, como te acerques más a {N}, verás”·· Se mete Yoshio.↓
+“¿Veré qué?·¿Qué va a hacer un crío como tú?”
+--
+“No te pases.·Tú tienes la «marca», ¿eh? Si haces alguna tontería, te mato”
+--
+
+@13d802
+“¡Basta! Yuka, no le hagas caso a este niño.↓
+La verdad es que no pensaba ponerte la «marca».·Pero viste el ritual… no había más remedio.·Perdóname”·· La tía Kazuko se disculpa, apenada.
+--
+Esos ojos eran los de la tía buena de siempre. Ya no entiendo nada.↓
+¿De verdad es esto real?·
+<4e0a>“Hacerte la buena no sirve.·No sé qué dios es, pero exigir una vida…··Yo no pienso ser ningún sacrificio”
+--
+“Vale, vale, Yuka.·Calmémonos y hablemos.↓
+
+Escucha…·…·”·· La tía Kazuko, con cara cansada, empezó a contar despacio.
+--
+“·…·…·{N}, perdona el susto.·Nosotros también tenemos nuestras cosas.·
+Que quise ponerle la «marca» a Yuka para hacerla dios protector es verdad.↓
+
+Pero no para hacerla un sacrificio.··…·…·Os lo cuento todo; venid conmigo”
+--
+“Mamá, ¿vamos
+allí?”↓
+<cac3><7902><7a><b6><9404><ca03><4e02>“Sí, si {N} y las demás quieren”·· ¿Qué será?↓
+¿Adónde vamos?
+--
+<4b0a>“{N}, ¿qué hacemos?”·· Yukari…·…·. Unos ojos llenos de curiosidad.↓
+¿Yukari quiere ir? ¿Qué hago?·
+{OPC}Ir
+No ir
+@13d9be
+“Voy…·…·”·· Ya no hay vuelta atrás, me parece.↓
+Después de oír esto, no puedo dejarlo aquí.↓
+“Yo también voy”·· Yukari me dio una palmada en el hombro.
+--
+<8a1e><4b06>“Bien, pues venid”·· Fuimos todos detrás de la tía Kazuko.↓
+<dd04><4c1402><5a>“{N}…·…·”·· Yoshio me cogió la mano. Ya no me llama a secas.↓
+Unos ojos suplicantes. Como asustado de algo…·…·
+--
+
+@13da48
+“Menos mal que estás bien, {N}”···…·…·¿Qué le pasa?↓
+
+Siempre tomándome el pelo. ¿Por qué pone esa cara?↓
+La mano que me coge está calentita. Me calma un poco, o me inquieta más. Una sensación rara.
+--
+<da><8833>Seguí en silencio a la tía Kazuko.↓
+Salimos por la entrada. En el jardín había una entrada con escaleras que bajaban a un sótano.↓
+No lo sabía. Había un sitio así.
+--
+“Venga, por aquí”··<882c> Bajamos escalón a escalón.↓
+Me pareció que a Yoshio le sudaba un poco la mano. Al final de las escaleras había una puerta.↓
+La tía Kazuko abre con llave.<8842><af03><4d7f><5a> La puerta se abrió chirriando.
+--
+“Tía Kazuko, ¿dónde está el dios?”·· El cuarto estaba vacío.↓
+En la pared colgaba un animal disecado. Nada más.
+--
+“Ay, {N}, mira bien”·· La tía Kazuko señaló tranquila lo disecado.↓
+<903b><d8><b000><91><4ebe><5a>“·…·…·…·…·!”·· Lo que creía una cabeza de animal disecada era la cabeza de un hombre.↓
+La tía Kazuko la descuelga de la pared.
+--
+<d9><b004><8837><de03><4e1d><5a>Debajo apareció el retrato de una mujer preciosa con kimono rojo intenso.↓
+“·…·…·Qué bonita, ¿verdad?·La primera vez que vi este cuadro, me quedé sin respiración”·· Me impresiona tanto que no me sale la voz.↓
+Pintado todo de un rojo crudo. El pelo, el contorno, los ojos, todo rojo, rojo, rojo…·…·!
+--
+“Este cuadro es de la época Edo.↓
+
+Mira el color del pintalabios.·Raramente sensual, ¿eh?↓
+Este cuadro, dicen, está pintado con sangre”·· Algunos rojos se han ennegrecido.
+--
+<4c7f06>La tía Kazuko empezó a contar mirando el cuadro.·…·…·Yuka, dijiste que la abuela contó esto, ¿no?
+--
+Que adorábamos a cierto dios. Y que los fieles preparan sacrificios…·…·↓
+Jeje, qué irónica. Esta historia seguramente no es lo que os imagináis.
+--
+El dios del que hablaba la abuela creo que es este cuadro. Nosotros no lo adoramos para nada.↓
+Más bien estamos atrapados por él.·¿Fieles?·
+Qué va.↓
+Nosotros…·…·
+--
+Bueno, lo cuento por orden.<8a1e><883f><4c3e1d> La mujer de este cuadro era, por lo visto, una belleza famosa de por aquí.↓
+Muchos pintores de ukiyo-e querían pintarla. Pero ella no se dejaba pintar.{OPC}¿Por qué?
+¿No le gustaba?
+@13dd95
+Pues porque había un trato: se casaría con el que mejor la pintara.↓
+Su padre era, por lo visto, un gran amante del arte. Pero ella no quería casarse por algo así.
+--
+
+@13dde5
+Así que echaba a todos los pintores que venían. Hasta que un día…↓
+desapareció de repente.<8a1e><8824>
+@13de18
+<92>Cuando la encontraron, días después, estaba abierta en canal, cubierta de sangre. Claro, sin vida.
+--
+<8804>Y al tiempo murió un pintor de ukiyo-e.↓
+No se sabe de qué. En casa de ese pintor encontraron este cuadro.
+--
+<d8><de03><4e1d><5a>·…·…·Dicen que el pintor la mató y pintó este cuadro con su sangre.↓
+Mojando el pincel en su sangre. Pintó su cara ya fría.↓
+Por qué lo hizo, no se sabe.
+--
+Ni qué pasó entre ellos. ¿Se enamoró de ella?↓
+¿O fue por el arte…·…·?<8a0c><7300003001><5713><d9><7300003000><5a><4f7f06> Oye, {N}.
+--
+¿Qué le pasaría mientras estuvo desaparecida…·…·?↓
+·…·…·Perdonadme las dos. Si quisimos hacer el ritual fue por haber comprado este cuadro.↓
+Una vez fui a casa de la mujer de un amigo y tenía un cuadro precioso.
+--
+Pensé que nosotros también podíamos colgar algo; ese fue el error.↓
+Fue cuando Yoshio tendría dos años.<da><880e><de03><4e1d><5a> En una tienda de antigüedades me recomendaron este cuadro y lo compré.↓
+Y desde entonces varios parientes tuvieron accidentes, uno tras otro.
+--
+Hasta hubo muertos. Yuka, ¿te acuerdas?↓
+{N}, tú eras pequeña, igual no.·…·…·Pensé que este cuadro tenía algo.↓
+Así que le apreté las tuercas al anticuario.
+--
+Al principio se hacía el tonto, pero fui muchas veces y lo confesó.↓
+Y me contó esta historia.<d9><4f7f06> Que para proteger la casa de este cuadro había que pagar un precio.↓
+Que disecara a alguien así y lo hiciera dios protector…·…·
+--
+Qué horror, ¿verdad?·Le dije que ni hablar, que se hiciera responsable.↓
+Pero no sirvió. El anticuario desapareció ese mismo día.↓
+Oye, ¿ves que parte del cuadro está ennegrecida?
+--
+El color de la sangre se ha puesto negruzco.↓
+Pues, al hacer el ritual, por un tiempo volvió a un rojo vivo.↓
+El ritual… ya lo sabéis. Lo que intenté hacerle a Yuka.↓
+Ponerle la «marca» a alguien y hacerlo dios protector de esta casa.
+--
+Perdona la insistencia, pero lo repito. Lo de querer hacer dios protector a Yuka fue de verdad por mala suerte.↓
+Solo porque vio el ritual. Que se descubriera el secreto, que lo fuera contando…·…·
+--
+Me hice un lío y, sin querer, eso…·…·↓
+Tranquilas.·Ahora no os voy a hacer eso.<da><4ebe> Este hombre ha ocupado el lugar.
+--
+A este hombre lo trajo la abuela después de que se fuera Yuka.↓
+No sé de dónde es. Con esa cara desconocida, no será del pueblo.↓
+Será un viajero de por ahí. Lo siento por él.<d9><4f7f06> No me miréis así.
+--
+No había más remedio. Sin dios protector, seguro que habrían muerto más parientes.↓
+Igual hasta vosotras.·…·…·Yuka, perdóname de verdad. No podemos escapar.
+--
+Dijiste que la abuela te salvó, ¿no? No lo malinterpretes.↓
+«Esos» que le chupaban el alma a la abuela no somos Yoshio y yo.↓
+<da><de03><4e1d><5a>Son el pintor de este cuadro y la mujer del cuadro. Todos somos víctimas.
+--
+Como dijo la abuela, igual este cuadro sí es un dios.↓
+Porque no podemos desobedecerlo de ninguna manera…·…·↓
+<d9><8a0c><4f7f0c>“No puede ser…·…·”·· Yukari está pálida.
+--
+“Es verdad que esta casa me parecía rara…·…·”·· Dijo eso y se calló.↓
+Que esta casa tuviera un secreto así. Igual es mejor irse ya.
+--
+<4b06>“Venga, volvamos al salón.·Y esto, no se lo contéis a nadie”···…·…·¿Qué hago?↓
+¿No será mejor huir cuanto antes?
+--
+“{N}, no tengas miedo.·Tranquila, no os haré nada”·· La tía Kazuko sonríe con tristeza.↓
+<4b02>“{N}, es verdad”·· Yoshio…·…·.<8811> O decido ahora, o nunca.
+--
+¿Puedo fiarme de ellos?·{OPC}Fiarme
+No fiarme
+@13e38e
+<8a0c>·…·…·Me fío. Esto no hay que contárselo a nadie.↓
+Si lo del cuadro es verdad, igual si sigo viva es gracias al ritual.
+--
+“Vale.··…·…·Volvamos al salón”·· Yoshio, aliviado, aflojó la mano.↓
+<da><882c><dd04><4d14><5a>Fuimos hacia el salón.·Yukari también viene detrás.
+--
+La disecada podría haber sido Yukari.↓
+Pensándolo, no me salía hablarle.↓
+<4e0b>“{N}, menos mal que estamos bien las dos”·· Yukari sonrió.
+--
+“¿Qué cara pones? Si nos hemos salvado, ¿qué más da?”·· ¿Lo dirá en serio?↓
+Entonces yo también, al volver, haré como si nada. Venga, ¿qué historia oigo ahora…·…·?
+--
+
+@13e48c
+“¡Te da miedo, eh!”··“·…·…·…·…·”·· Yoshio, colorado, me fulminó.↓
+“No te burles.·Solo porque eres un poco mayor”·· Anda, se ha enfurruñado.
+--
+“·…·…·Siempre igual… sin saber lo que pienso…·…·”·· Refunfuña algo.↓
+“Bah, vale, voy contigo, ¿no?·
+Pero volvemos enseguida”·· Yoshio se levantó con morros. Salimos los dos del salón.
+--
+
+@13e522
+“Bueno, vale.·Esperamos un poco más”··“Vale”·· Yoshio asintió, y se metió el tío Tetsuo.
+--
+<e706a6><880e>“Yo no puedo esperar.·Quiero oír ya la siguiente”··“¿Qué, va a ir a buscarla, tío? Ni se le ocurra.·Mi madre ha ido a poner el futón, ¿eh? ¿Un viejo al cuarto donde duermen las chicas? Mal”·· Uf, qué cosas dice.
+--
+El tío Tetsuo parece dolido.↓
+“Yo no lo decía por eso…·…·”·· Pone cara triste.↓
+Qué incómodo.↓
+“Oye, Yoshio”·· Hay que reñirle.
+--
+“No se habla así”·· Le murmuro.↓
+“Hmpf”·· Yoshio resopla. Qué chulo.
+--
+“Ya no aguanto más, vamos”··“¿Adónde?”··“A que te riña la tía Kazuko.·Vamos a buscarla”↓
+“Paso de eso”··“Te pellizco”··“·…·…·¡Ay! ¡Para!”
+--
+<8a0c><8825><4c0806>“Ay, ¿qué hacéis
+vosotros?”·· Volvió la tía Kazuko.↓
+“Mamá, {N} es mala”··“Ya, seguro que tú le has hecho algo”·· La tía Kazuko sí que lo pilla.
+--
+“Yoshio dice unas cosas…·…·”··“¿Sí? ¡Yoshio, eh!”↓
+“¡Ay! ¿Por qué no me escucháis?”··<e506><d707><7a> Yoshio está colorado.↓
+La tía Kazuko se rio, divertida.
+--
+Se le nota que adora a Yoshio.“Qué travieso es.·Venga, sigamos.·
+¿A quién le toca?”
+--
+<883e><d606><5a>
+@13e72c
+“Esto, quería pedírselo a usted, tía Kazuko”··“Vale, muy bien”·· La tía Kazuko se sentó enseguida y empezó.↓
+·…·…·Allá voy. La verdad es que lo que contó Yuka antes…
+--
+no creo que le pasara a ella. Yo esa historia la he oído en otro sitio.↓
+Se llama la historia de «Yucchan», el fantasma.<4c3cd0>·…·…·Mira, a una casa de buena familia iba a ir una canguro.
+--
+Pero de camino la atropelló un coche y murió.↓
+Quedó destrozada, pero ella no se dio cuenta de que había muerto.↓
+El espíritu de Yucchan fue a la casa.
+--
+La señora de la casa no se dio cuenta de que Yucchan era un espíritu.↓
+Pero el niño y la mascota sí notaron que Yucchan era rara.↓
+Dicen que los niños y los animales tienen mejor olfato para eso, ¿no?
+--
+<8a0c><9f38><8800><be404018><7715><a2>Yucchan odiaba al niño y a la mascota, que no le cogían cariño.↓
+Y les hacía todas las maldades posibles. Mataba bichos, pajaritos, gatos, uno tras otro, y decía por ahí que lo había hecho el niño.
+--
+Un día la madre se enteró por el niño. Y decidió echar a Yucchan de canguro.↓
+Y Yucchan, rabiosa, fue diciendo un montón de mentiras: que en la casa se hacían rituales horribles y no sé qué.
+--
+<8a1e><7a><5709><d330><da><d5><5a><c0><880e><4f0606>·…·…·Esa es la historia. Así es vista desde la casa.↓
+Hay más versiones: que Yucchan se le metió dentro a la dueña, la abuela, y la puso enferma, o que le echó una maldición al niño.
+--
+La que contó Yuka, desde el punto de vista de Yucchan, también se cuenta de muchas formas.↓
+¿Conocíais esta historia?·
+A mí me la contó Yoshio.·Ahora está de moda entre los niños.
+--
+Lo importante es el final de la versión de la casa. Yucchan, el fantasma, aun yéndose de la casa, seguía sin saber que estaba muerta.↓
+Y aparece de repente en cualquier casa, cuenta lo de canguro y se queja.
+--
+Por eso hay quien cuenta la historia de Yucchan como si le hubiera pasado a él, para asustar.↓
+<d708><5a>Yo, como la conocía, mientras hablaba Yuka tenía un mal rollo…·…·
+--
+Es que Yuka vino una vez a casa de canguro.↓
+¿Me guardará rencor por aquello? Como Yoshio era un trasto, igual lo dijo por fastidiar…·…·
+--
+<4b04>“Jo, mamá, qué mala eres”·· Yoshio pone morros.{OPC}Reírme
+Suspirar
+Chinchar a Yoshio
+@13eab8
+·…·…·Ay. Qué remedio con Yoshio. Seguro que le hacía trastadas a Yukari.↓
+Yukari de canguro de Yoshio…·…· solo de imaginarlo me da escalofríos.
+--
+
+@13eae6
+Pero qué morro Yukari, contar su historia y largarse.↓
+“Yoshio, ¿por qué no vas a pedirle perdón a Yukari?”··“¿Qué? ¿Por qué?”
+--
+“Así igual vuelve.·Lo del sueño igual es mentira.·Con todos es más divertido”↓
+“¿Tú crees?”·· Qué cara de fastidio.
+--
+“Venga, vamos”··“Jo”·· Yoshio, refunfuñando, se levantó.
+--
+<4b06>“Yuka está en el cuarto del fondo.·Si duerme, mejor dejarla”·· La tía Kazuko nos dijo dónde. Fuimos Yoshio y yo.
+--
+<da><8a0c><8825><af03><4d1f><5a>“Yukari… ah”·· En el cuarto no había nadie. Solo un futón puesto.↓
+“¿Dónde estará?”··“¿Y si Yukari es de verdad la fantasma «Yucchan»?”··“Yoshio, para”
+--
+“Qué mal si el futón está empapado”··“Oye…·…·”·· ¿Por qué será así Yoshio?↓
+Eso no puede ser.<8827><d8> De repente, detrás, se cerró la puerta corredera.·…·…·¿Eh?
+--
+¿Por qué?·
+Si aquí no hay nadie más…·…·↓
+<8882>“¡¡Uaaaaah!!”··<92><8804> De repente grita Yoshio.↓
+“Eres Kacchan, ¿verdad? Tú eres Kacchan…·…·”·· Sonó una voz en algún sitio. Esta voz es…·…·?
+--
+<be503030><7715><4d38>A Yoshio parecía que lo estrangulaba alguien.↓
+“Ugh… agh”·· Una voz de sufrimiento.↓
+“¡Yoshio…·…·!”·· No. Quiero ayudarle, pero no me puedo mover.
+--
+<8a0c><a10806><8825><c0><a4>“¡¿Qué pasa?! ¿Ha pasado algo?”·· De repente se abrió la puerta corredera.↓
+¡¡Me salvo!!·
+Es la tía Kazuko.
+--
+“T-tía Kazu…·…·”··“¿{N}?··
+¿Qué pasa?”↓
+“Yoshio…·…·”··“¿Yoshio?”·· Yoshio estaba tirado en el suelo, sin fuerzas.
+--
+“¿Qué ha pasado?”···…·…·No encontraba las palabras.↓
+“De repente Yoshio se puso a ahogarse…·…·”··<7a><8803><4c1f02>“Mamá, me han estrangulado”
+--
+“¡¿Qué?!”·· Por un momento, la tía Kazuko me fulmina.↓
+“No ha sido {N}.·Seguro que es Yucchan.··
+Oye, ¿Yukari no será de verdad Yucchan?”
+--
+<4c0808>“No digas tonterías.·Yuka ha vuelto al salón.·Que al final quiere oír las historias.·Os habéis cruzado”···…·…·¿Qué está pasando?↓
+¿Será que con tanta historia de miedo se nos ha acercado algún espíritu raro?
+--
+<d706><5a>“¡Ah, ya sé! Me queréis tomar el pelo, ¿eh?·Qué remedio…·…· bueno, volvamos al salón”↓
+“Mamá, que no es mentira”··“Sí, sí. Venga, {N}, vamos”·· La tía Kazuko me da una palmada en el hombro.
+--
+<da><dd04><4d14><5a>¿Qué hago? ¿Seguimos contando historias así?↓
+Si seguimos contando cosas raras medio en broma, igual nos castigan. Con lo que es esta noche, el aniversario…·…·
+--
+¿Digo que lo dejemos?·{OPC}Dejarlo
+No, seguir
+@13eec9
+·…·…·Sigamos. Antes, con solo llegar la tía Kazuko, me salvé.↓
+Estando todos juntos no pasará nada. Ahora me parece que eso basta.↓
+Si digo de dejarlo y cada uno duerme en un cuarto, dará más miedo.
+--
+Volvimos al salón.↓
+<8a1e><4c060b>“Jeje, he vuelto”·· Yukari se ríe.<8800>·…·…·Yucchan…↓
+¿A Yukari antes no la llamaban Yucchan o algo?·
+Me acordé de repente. Ay, ¿qué estoy pensando?
+--
+Yukari no puede ser un fantasma. Basta de imaginaciones raras.↓
+Venga, ¿qué historia oigo ahora…·…·?
+--
+
+@13ef90
+“Jajajajá…·…·”·· Qué gracia el Yoshio. Qué crío es.↓
+“No te rías”·· Ay, se ha enfurruñado.
+--
+
+@13efba
+“Mala no; es la verdad”··“¿Por qué? Si no se lo has preguntado a Yukari”↓
+“No me hace falta”··“·…·…·…·…·”·· Ay, se ha callado.↓
+¿No le habré herido? Qué va.
+--
+“Venga, di algo”··“Calla ya”··“Ya estás otra vez.·Así molestarías a Yukari.·Si haces de canguro de Yoshio, normal que guardes rencor”
+--
+“{N}, eres mala”·· Yoshio bajó la cabeza.↓
+Está un poco colorado. ¿Me he pasado? Bueno, por una vez.
+--
+
+@13f07e
+<4e06>“Tía Kazuko, ¿y si dejamos ya las historias de miedo?”··“¿Eh? ¿Por qué?”↓
+“Antes, a Yoshio lo estrangularon de verdad.·Si seguimos, seguro que pasa algo más”
+--
+“¿Qué, de verdad?”·· La tía Kazuko le miró el cuello a Yoshio.↓
+“·…·…·Lo tiene rojo.·Vale, dejamos las historias.·Voy a avisar a todos…·…·”
+--
+<8a0c><d9>“Ah, espere, vamos con usted…·…·”·· La tía Kazuko se fue corriendo sola.↓
+<880f>“¡¡Aaaaah!!”··<92> De repente se oyó un grito desde el salón.↓
+“¡¿Mamá?!”··<8804><9f34><be502020><7715><e2> Es el grito de la tía Kazuko.
+--
+Con Yoshio, entramos corriendo en el salón. El cuarto estaba horrible.↓
+La tía Masami, el tío Tetsuo y Yasuaki tirados. Muertos, con el cuerpo deshecho como si tuvieran todos los huesos rotos.
+--
+En medio, Yukari sonríe.↓
+<4e0b>“Es que todos me decíais que era Yucchan y os metíais conmigo”·· Yukari nos tiende la mano.↓
+“Yuka, para”·· La tía Kazuko tiembla.
+--
+“No estoy muerta, ¿verdad? Si puedo hablar.·Mira, si estiro la mano, toco a quien quiera.·Así que no estoy muerta, ¿verdad?”↓
+<4b03>“¡¡Uaaaah!!”·· Grita Yoshio. Se agarra el cuello, sufriendo.
+--
+“Mira, si estiro la mano, llego”·· Yukari no había estirado la mano hasta Yoshio.↓
+Parecía estrangularlo con una fuerza invisible.
+--
+<4b06>“¡¡Basta!!”·· La tía Kazuko fue hacia Yukari y salió despedida contra la pared.↓
+“Ugh…·…·”··<d9> Me van a matar. No podía moverme de allí.
+--
+Me tiemblan las piernas; no doy ni un paso. Yoshio y la tía Kazuko cayeron al suelo.↓
+<4e0b>“Bueno, ahora tú, {N}”·· Con la voz de Yukari, una fuerza invisible me agarró del cuello…·…·
+--
+
+@13f2e8
+“{N}, volvamos ya”·· Me solté de Yoshio y miré por la rendija de la puerta.
+--
+<da>
+@13f30d
+Si voy dando vueltas, los demás se cansarán de esperar. Volvamos al salón.↓
+¿Ya habrá vuelto la tía Kazuko?
+--
+“Yoshio, ¿volvemos?”··“Sí, sí, vamos”··<4c0606> Al volver al salón, la tía Kazuko ya estaba.↓
+“¿Me buscabais? Perdón; sigamos.·¿A quién le toca?”
+--
+
+@13f37d
+<8a0c><883a>“¡¡Socorro!!”·· Grité lo más fuerte que pude.↓
+“¡Ayuda! ¡¡Ayuda!!”··<dd04><4f1402><5a>“¡Tonta, {N},·
+para!”·· Me solté de Yoshio y corrí hacia el salón.
+--
+<d9>Si llego con los demás, igual se arregla.↓
+<4e0d>“¡¡{N}!!”·· Yukari viene detrás.↓
+<4b06>“¡{N},·
+espera!!”·· Grita la tía Kazuko.<d9> ¿Cómo voy a esperar?
+--
+Girando esa esquina, llego. ¡Falta poco para el salón…·…·!·
+¡Ya!↓
+
+Abro la puerta y entro.<4c06a6> Se me enredan los pies y caigo sentada.
+--
+“¡Escuchad! ¡La historia de antes era de la tía Kazuko y los suyos!!”··“¿{N}?··
+¡¿Qué te pasa?!”·· La tía Masami se acercó con los ojos como platos.
+--
+“¡Es terrible!! Ahora me persiguen las dos… hay que huir.·¡¡Rápido!!”↓
+“¡{N}, cálmate!··
+¿Qué historia de antes?”·· Yasuaki me sacude del hombro y le grito que la de la canguro.
+--
+Yasuaki me rodeó fuerte los hombros.↓
+<4b13>“{N}…·…· qué tonta eres”··<8a0a><8824> ¿Qué?·
+¿Yasuaki?↓
+
+“¿Te lo ha contado Yukari? Si no lo supieras, te habría dejado vivir”·· ¡¿Qué?!
+--
+<92><8804><4b10>“Es verdad.·Yukari también, soltar esa historia de repente…·…·.·Bueno, menos {N} y Yukari, todos colaborábamos en el ritual”·· La tía Masami sonrió fría.
+--
+<4b18>“Mira, {N}.·Todos tenemos accidentes por la maldición de lo que hay en el sótano de esta casa.↓
+
+Para calmarla, poníamos dioses protectores”·· El tío Tetsuo tiene la mirada perdida.
+--
+¿El sótano?·¿Qué hay en el sótano?↓
+
+No, igual ya no lo sabré nunca. Si me descuido, igual me matan…·…·
+--
+<4b13>“Como Yukari se escapó, pusimos a otra persona de dios protector.·Con eso tenía que quedar resuelto.·Tú, tal como estás, se lo contarías a alguien seguro, ¿no? Qué problema”·· No es el Yasuaki de siempre.↓
+¿Esto es real?·
+La mano de Yasuaki se acerca. Se me enrosca en el cuello.
+--
+<a13400><be503020><7715><e2>No puedo escapar…·…·↓
+“¡¡{N}!!·
+·…·…·Perdóname”·· La voz de la tía Kazuko.↓
+Ya no puedo respirar.↓
+“·{N}…·…·”·· Al final, me pareció oír la voz triste de Yoshio.
+--
+
+@13f696
+De momento, con la tía Kazuko…·…·. Al menos, de todos, es la que parece querer hablar con más calma.↓
+“{N}, para.·
+¡Que es peligroso!!”
+--
+
+@13f6d4
+Yoshio…·…·. No sé, parece que quiere protegerme como sea.↓
+Fui tambaleándome hacia Yoshio.↓
+“¡Tonta!”·· Yukari vino corriendo.
+--
+<8834><4b03>“¡¡No te acerques!! {N} me prefiere a mí”·· Grita Yoshio.↓
+“Tú tienes la «marca», ¿eh? Si haces alguna tontería, te mato”↓
+“¿Matarme? ¡Atrévete si puedes!”
+--
+“Vale, quieres que te mate, ¿no?”
+--
+
+@13f771
+<d70a>Yukari…·…·. Mejor tener a una aliada que a todos en contra.↓
+Mientras no sepa qué ritual hacen la tía Kazuko y los suyos, no me puedo acercar a ellos.↓
+Y Yukari dijo que no me mataría a propósito…·…·
+--
+Fui hacia Yukari.↓
+<9002><d60b><5a>“{N},
+gracias<91>…·…·!!”··“¡Kya…·…·!”·· Yukari me pasó de repente el brazo por el cuello.
+--
+“P-para…·…·”··“¡¡{N}!!”·· Grita Yoshio.↓
+“¡¿Qué haces?!··
+¡Suelta a {N}!!”··“Jeje, yo, para salvarme, hago lo que sea.·Te gusta {N}, ¿no? Si te acercas más, esto”
+--
+“¡Ugh…·…·!”·· Yukari me aprieta el cuello.↓
+<4b02>“¡Para! ¡Vale, vale!!”·· Yoshio está nervioso.
+--
+“Pues harás lo que te diga, ¿no?”··“¿Qué? ¿Qué quieres?”↓
+“Ven aquí”··<4b0b> Yukari sacó del bolsillo del peto un frasquito.↓
+Dentro había un trozo de carne blanda, de un rojo negruzco.
+--
+“Lo he traído preparado.·Mira, un corazón de rata.·Con esto os pongo la «marca»”↓
+
+@13f903
+“¡Yuka, para! ¡¡Yoshio, no vayas!!”··“Si me pones la «marca» a mí, deja a mi madre”
+--
+“¡¡Yoshio!!”·· Gritó fuerte la tía Kazuko.↓
+“{N}, ¿por qué has venido?·
+Si por tu culpa le pasa algo a Yoshio…·…·”
+--
+<cac3><7902><7a><b6><9404><ca03><4e0b>“¿Entonces qué? ¿Le pones la «marca» a {N} y se la ofreces a tu dios?··
+¿Y la matas?”·· Dice Yukari, triunfante.↓
+·…·…·Me ahogo. ¿Por qué me aprieta tanto el cuello?
+--
+¿Con lo metida que está en la discusión, aprieta sin darse cuenta?·
+<8a1e><5709><d330><da><5a>No puedo respi…·…·↓
+<4d1f><d5>·…·…·…·…·…·…·…·…·…·…·…·…·Al darme cuenta, estaba en el futón.↓
+¿Qué hora será? Parece aún de noche. ¿Fue un sueño?
+--
+Por la puerta corredera entraba luz del pasillo. Alguien habla.↓
+“·…·…·¿{N}·
+duerme?”··“Sí”·· Son la tía Kazuko y Yoshio.
+--
+“Escucha, Yoshio: si {N} te pregunta lo de antes, di que no sabes nada.·Que habrá tenido un sueño raro”··“Ya lo sé”↓
+“Pero qué bien que saliera el ritual.·Yuka se ha convertido en nuestro dios protector”
+--
+“Mamá, qué cruel eres.·Y eso que gritaba llorando «socorro»”·· ¿Qué?↓
+
+¿De qué hablan?·
+¿Lo de antes no era un sueño…·…·?↓
+
+Me asomé despacio por la puerta.
+--
+
+@13fae1
+<8804>La tía Kazuko tenía las manos salpicadas de sangre.↓
+“Con esto, por un tiempo no habrá que sacrificar a nadie.·La casa está a salvo.·Tú irás a un buen colegio y serás una persona de provecho”
+--
+“En la familia hay mucho listo, ¿eh?·Todo gracias a los dioses protectores de cada generación”··<cac3><7901><7902><7a><b6><9403><9404><ca03><be502018><7715><4d34>·…·…·¿Cómo harán los dioses protectores la tía Kazuko y Yoshio?↓
+¿Qué le hacen a la persona con la «marca»?
+--
+Seguro que no hace falta saberlo. Si me meto, me matan como a Yukari.↓
+<9f03><c0><e2>·…·…·Al día siguiente, mi familia volvió a casa a primera hora. Ni la tía Kazuko ni Yoshio sacaron el tema de las historias de la noche.
+--
+Creen que no me he enterado. Ni Yasuaki, ni la tía Masami, ni el tío Tetsuo.↓
+Seguro que volvieron a casa sin saber la verdad.↓
+“{N}, qué mala cara tienes”·· Me habla Yoshio.
+--
+“¿No habrás tenido una pesadilla?”·· Ojalá fuera una pesadilla.↓
+Dejé la casa en silencio…·…·
+--
+
+@13fc51
+Negué con la cabeza.↓
+“{N}, vamos”·· Yukari me da una palmada en el hombro.↓
+“Pero…·…·”··<4b06>“Tranquila, {N}.··…·…·Venga, ven”·· La tía Kazuko echó a andar delante.
+--
+<4b02>“{N}…·…·”·· Yoshio me tira fuerte de la mano. Ya no me llama a secas.↓
+Unos ojos suplicantes. Como asustado de algo…·…·. No parecía tener mala intención.
+--
+No sé adónde vamos, pero ¿sigo a la tía Kazuko?↓
+<8a1e><dd04><4a14><5a>Al rato de andar, Yoshio murmuró, aliviado.
+--
+
+@13fd01
+En cierto modo, puede ser. Su padre era, por lo visto, un gran amante del arte.↓
+Decía que se casaría con el que mejor la pintara.↓
+Pero ella no quería casarse por algo así.
+--
+
+@13fd59
+“·…·…·Perdón, ¿volvemos ya?”·· Quiero irme a casa.↓
+Contárselo a mamá y los demás y escaparnos.↓
+“{N}, ¿y qué contestas?”·· Ay. Yoshio me apretó la mano.
+--
+“No se lo dirás a nadie, ¿verdad?”·· De momento, asiento.↓
+“Entonces seguirás oyendo historias de miedo, ¿no?”·· No tengo ninguna gana.
+--
+“·…·…·Volvamos.·No quiero estar aquí”·· ¿Qué cara pondría?↓
+A Yoshio se le puso la cara seria de repente.↓
+<8800><d703><5a>“{N},·
+tú lo vas a contar, ¿eh?”·· Me da un escalofrío.
+--
+Qué susto. Lo que sea, pero quiero volver.↓
+Pero no me muevo.·…·…·No.↓
+<4b0a>“Yo me callo”·· Dijo Yukari, tajante.
+--
+<4b06>“Ya, qué lista eres.·Pues, Yuka, volvamos juntas.↓
+
+Pero {N} igual no se calla…·…· así que tendrá que quedarse aquí un tiempo”
+--
+“¡Mamá! ¿No irás a matar a {N}?”··“Ay, no, si quiero mucho a {N}.·¿Cómo la voy a matar?↓
+
+Solo la encierro aquí.·¿Así vale, no?·
+Claro, le traeré comida; no le faltará nada.
+--
+Pondré muebles en este cuarto.↓
+
+Yoshio, ¿a que te gustaría que {N}·
+se quedara siempre en casa?”↓
+<4b03>“·…·…·…·…·”·· Yoshio se calla. ¿No estará de acuerdo con la tía Kazuko?
+--
+“Venga, vamos”··“Eh, espe…·…·”··<d9> La puerta se cerró delante de mí.↓
+<5603><d8><5a>Se oye la llave. Por una frase sin pensar, ya no pude salir del sótano…·…·
+--
+

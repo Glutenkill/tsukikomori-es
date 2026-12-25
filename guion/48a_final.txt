@@ -1,0 +1,494 @@
+@148691
+Ah, ¿me toca? Historias de miedo me sé un montón, de amigos y tal.↓
+Pero oye, estoy flipando un poco. La historia de Yukari de ahora… me sé una muy parecida.
+--
+Y quiero contarla, ¿vale?·
+{OPC}Vale
+Ni hablar
+@1486e5
+<d704>Qué borde, {N}. Si quiero contarla, déjame, ¿no?↓
+
+Aunque digas que no, la cuento.<d602> Resulta que en casa también contratamos a una canguro, dicen.↓
+Cuando yo aún andaba a gatas. ¿Verdad, mamá?
+--
+<d703><5a>·…·…·Pero de aquello no me acuerdo mucho.↓
+Dice eso Yoshio y ladea la cabeza. Así no hay historia de miedo ni nada.↓
+<8a78>¿Qué querrá decir este?
+--
+<880e><4b0e>Entonces la tía Masami se inclinó hacia delante.↓
+“Si queréis, le hago una hipnosis.·He aprendido un poco”·· ¡¿Hipnosis?!↓
+
+Yo que creía que era una enfermera seria, ¿y resulta que le va lo oculto?
+--
+<4c0900>“Mejor no.·Parece peligroso”·· La tía Kazuko frunce el ceño.↓
+¿Qué hago? Una hipnosis de aficionada parece peligrosa, sí.{OPC}Probar
+Mejor no
+@14884a
+Así no hay historia…·…·. Qué remedio.↓
+Que hipnoticen a Yoshio. Igual se acuerda de alguna historia interesante.
+--
+
+@148888
+Al decirlo, la tía Masami sonrió, preciosa.↓
+“Muy bien.·Pues empecemos…·…·”··“Jo, ¿en serio?”·· Refunfuñando, Yoshio se tumba.↓
+<d8>Digan lo que digan, parece bastante contento.
+--
+Así se le hipnotiza fácil. Yoshio es simplón.↓
+<4f060e>“Venga, Yoshio… relaja el cuerpo.·Suelta el aire despacio…·…·”·· Sigue la voz tranquila de la tía Masami.
+--
+“Los párpados te pesan cada vez más… te sientes cada vez mejor… venga, relájate… recuerda cuando eras pequeño…·…·”·· A Yoshio se le van cerrando los párpados.
+--
+“{N}, las preguntas, por favor”·· Casi a la vez que la tía Masami levanta la cara, se mueven los labios de Yoshio.↓
+<d460><d360><5709><8a60><a13600><be402020><7715><b13e60><e2><5a><d5>A mí me daba miedo la canguro…·…·. Era aún un «bebé»; ¿es raro pensar eso? Pero me daba miedo.
+--
+Cómo decirlo… era muy caprichosa. Cuando mamá no miraba, empujarme era lo de siempre.↓
+Y luego, cuando lloraba, me cogía diciendo «ya está, ya está».↓
+Como cierta persona: no le gustarían los niños.
+--
+Entonces que no hiciera de canguro…·…·.<9f03><c0><e2> Ella quería algo y tenía que estar en esta casa.{OPC}¿Qué quería?
+¿Te hizo más cosas?
+@148a77
+·…·…·No sé. Pero siempre se me quejaba.↓
+Que no quería estar en un sitio así. Que en cuanto encontrara lo que buscaba, se largaba.
+--
+Parecía odiar a todos los de la casa. Pero luego, de repente, se volvió amable.
+--
+
+@148acf
+<9f37><be402020><7715><e2>Yo me puse contento. Porque, normal, tenía una cara de buena y mona.↓
+Con solo sonreírme, ya la quería. Sin pensar qué significaba…·…·↓
+Eso… en aquella época teníamos pajaritos en casa.
+--
+<8a1e><4ec8><8828>Dos, siempre cantando juntos. Una vez me llevó delante de la jaula…·…·↓
+·…·…·…·…·…·…·…·…·…·…·…·.·…·…·…·…·…·…·…·…·…·…·…·.·…·…·…·…·…·…·…·…·…·…·…·.
+--
+<8a1e><da><c0>La cara de Yoshio, con los ojos cerrados, se ensombreció. Parece que sufre un poco.↓
+¿Qué hago?·
+{OPC}Sacudirle el hombro
+Hablarle
+@148bbf
+¿Qué le digo?·
+{OPC}¿Estás bien?
+Sigue contando
+@148bd7
+“Yoshio, ¿estás bien? ¿Te duele?”·· A mi voz, el cuerpo de Yoshio dio un respingo.↓
+·…·…·…·…·Ah, sí. Estoy bien.<7715><a4><8828>·…·…·Ella sacó un pajarito de la jaula.↓
+Me lo puso en la mano. Y luego cogió el otro.
+--
+<8811>Me lo puso delante y sonrió. Si hasta entonces no había sido amable conmigo.↓
+Contento, le sonreí. Y entonces ella apretó fuerte la mano con el pájaro.↓
+<9f34><be406040><7715><a2><8800>El pajarito ni pió. Con el pájaro inerte en la mano, me sonrió.
+--
+Como si fuera algo divertidísimo. Así que yo, imitándola, apreté también el pájaro.↓
+·…·…·Recuerdo que casi lloro, notando el cuerpecito enfriarse en la mano.↓
+<da><c0>Pero ella me felicitó. Que muy bien.
+--
+Luego hice muchas cosas con ella.<4e57> Una vez trajo un gato.↓
+Uno grandote que se veía mucho por el barrio. Lo tumbó boca arriba, le ató las patas y me dio un cuchillo.
+--
+«Prueba a ver si corta», me decía. Corté la barriga del gato.↓
+<7715><e2>Salió una raya roja y de ahí brotaban bolitas de sangre.↓
+En esos momentos ella estaba contentísima.<a12f00><c0><e2> Me acariciaba la cabeza y me felicitaba.
+--
+Me ponía contentísimo. Me encantaba verla reír.↓
+Y además parecía un juego divertidísimo. Cuando hacíamos esas cosas, siempre me enseñaba primero cómo.
+--
+Y me traía presas que yo, tan pequeño, no podía cazar…·…·{OPC}¿Qué presas?
+¡Qué crueldad!
+@148e49
+<d8>Probamos con presas de todo tipo. Pájaros, gatos, perros…·…·↓
+<4e77>Hablando de perros, Pesu, el de la abuela. No sé por qué, la odiaba muchísimo.↓
+<8834>Solo con acercarse, le enseñaba los dientes y gruñía.
+--
+Ella se enfadó y fue a darle una patada a Pesu. Y Pesu le mordió la pierna.↓
+Ella se tapó la herida y puso una cara horrible. Del miedo, me eché a llorar.↓
+Ella cogió un leño del suelo y le dio a Pesu.
+--
+<5034><7715><a2><890a>Una y<890a> otra vez,<890a> hasta que dejó de moverse.<890a><931e> Luego tiró el leño con sangre y se fue.↓
+Yo, del miedo, no podía moverme. Llorando solo, llegó mamá.
+--
+Mamá, al oír lo que pasó, envolvió a Pesu en una manta y lo metió en casa.↓
+<8a78><a13d06><c0><e4>Lo puso en la mesa de la cocina y me dijo algo con cara de miedo. A ver…·…· creo que esto.↓
+Esa chica es hija del demonio. Si sigue así, te perderá.
+--
+Para protegerte, solo queda esto. Pesu ya no tiene salvación…·…·↓
+
+@148ff7
+Y mamá le clavó a Pesu el cuchillo de cocina. Pesu, que creía muerto, soltó en ese instante un aullido tremendo, me acuerdo. Lo demás… todo rojo.
+--
+Todo alrededor teñido de rojo, precioso.<4e55><9303><de01><5155><53><5a> Mamá me puso en la mano el corazón de Pesu, aún calentito.↓
+Y dijo: si piensa desafiar a la casa principal de los {A}, ya sabrá a lo que se arriesga…·…·↓
+Y trajo a la canguro delante de mí.
+--
+Me dijo que le restregara en la cara el corazón de Pesu. Y entonces lo entendí.↓
+<a13600><7715><e2>Mamá también quería jugar a nuestros juegos. Me puse contento y, como me dijo, le pegué el corazón rojo en la cara.↓
+Me salió la risa sola, de lo contento.
+--
+Ella gritó algo y se desmayó. Y mamá se la echó al hombro y me miró.↓
+Que, no hay mal que por bien no venga, ya tenían ofrenda. Que si se la ofrecían a «Ofurudo-sama», me ayudaría a ser el heredero, decía.
+--
+<8a1e><d8><c0>“¡Ya basta, Yoshio!”·· La voz dura de la tía Kazuko restalló en el cuarto, tenso.↓
+El cuerpo de Yoshio, hipnotizado, dio un salto. Yo también estaré rígida.↓
+Porque que Yoshio tuviera un pasado así. Y sobre todo, la historia de ahora.
+--
+Se parece demasiado a la de Yukari de antes. «Ofurudo-sama» será «el señor del Pozo Viejo» mal dicho. O sea…·…·?!
+--
+<8806><4f060a>Miramos a Yukari.{OPC}¿Eras tú su canguro?
+¿Cuál es la verdad?
+@14923a
+“Yukari… l-la canguro de ahora…·…·”··“Mira que hay casualidades”·· La voz de Yukari me cortó.↓
+“Lo de ahora es igualito a mi historia.·Y, tía Kazuko.·¿Qué fue de esa canguro?”
+--
+<4b06>“·…·…·La dejamos ir, claro.·Como le enseñaba maldades a Yoshio, solo le dimos un escarmiento”·· Contesta la tía Kazuko, un poco pálida, con la cara dura.
+--
+<4c0900>“Ah, ¿sí?·Pero la casa principal venera a un dios local de toda la vida, ¿no?·¿Ese dios no pide sacrificios?”·· Yukari también está pálida.↓
+Con la tensión, parece que el aire echa chispas.
+--
+“No digas tonterías.·No tengas envidia porque tu abuelo no heredara la casa principal”·· Al oír a la tía Kazuko, a Yukari se le puso la cara roja oscura de golpe.↓
+Abre la boca para decir algo. En ese instante…
+--
+<8a78><4c0602>“¿Anda, ya
+se ha acabado?”·· Con voz tranquila, Yoshio se incorporó.↓
+La tía Masami dice, tranquila:
+--
+<4c0900>“Yoshio no recuerda lo que ha contado.·¿No le toca ya al siguiente?”·· Como desinfladas, la tía Kazuko y Yukari se sentaron sin hacer ruido.↓
+De momento, parece que se ha calmado.<8800> Pero ¿qué era esa historia?
+--
+¿De verdad Yukari fue canguro de Yoshio? ¿Y qué dios venera la casa principal de los {A}?↓
+
+Además, ¿por qué nadie pone cara de sorpresa con esta historia?·
+Ni Yasuaki, ni la tía Masami, ni el tío Tetsuo…·…·.·…·…·¡No será…!
+--
+No será que todos lo saben…·…·…·…·!↓
+
+<4c0602>“{N}, ¿qué he
+contado?”·· Me pregunta Yoshio, con cara de no saber nada.↓
+Pero no puedo contarle algo así. Si ni sé qué es verdad y qué mentira.
+--
+Disimulé el miedo e hice como que no oía a Yoshio.“Bueno, ahora le toca…·…·…·…·”
+--
+
+@1494c8
+“Yukari… ¿c-cuál es la verdad, lo de ahora o lo de antes…·…·?”··<d70b>“A saber”·· Yukari se encogió de hombros.↓
+“Quién iba a decir, hipnosis.·Como Yoshio no se acordaría y la tía no lo diría, lo conté tan tranquila; fallo mío”·· No… no me lo creo.
+--
+Algo me olía, pero que las dos historias estuvieran conectadas de verdad…·…·↓
+“Hacer que Yoshio, aún sin despertar como heredero, derramara mucha sangre.·Con suerte, el poder se desbocaba y a Yoshio se lo comía”
+--
+<d8><cac0><bbc02001><bdd020><5502e10003><4e63><5a>“¡Eso nunca! ¡La casa {A} la hereda mi hijo!··
+¡Debí ofrecerte aquella vez a Ofurudo-sama!”·· La tía Kazuko se levanta con los ojos rasgados.
+--
+“Qué pena.·La abuela, en realidad, prefería a mi abuelo antes que a la casa principal.·¡Por eso me salvó!”·· Yukari sacó una navaja y se puso en guardia.
+--
+“Hoy me quedo con el poder de la casa principal.·¡Ofurudo-sama será mío!”↓
+“¡Te mato!”··<8a1e><cac3><7902><7a><b6><9404><ca03><884d> La tía Kazuko se le echó encima. Yasuaki y el tío Tetsuo la sujetan por los lados.
+--
+“¡Calma, tía!”··“¡¿Pero qué os pasa a las dos?!”·· La tía Masami también se plantó delante de Yukari.↓
+“¡Basta!”··“Calla.·¡Odio cómo hablas!”·· Silbó el aire y brilló la navaja.
+--
+
+@1496e5
+La tía Masami cae despacio. Del cuello le brota la sangre, manchando el tatami.↓
+“¡Yukari!”·· En el instante de sorpresa de Yasuaki y los demás, la tía Kazuko no perdió la ocasión.↓
+Un punzón de hielo que escondía atravesó el pecho fornido del tío Tetsuo.
+--
+Y, volviéndose, se lo clavó a Yasuaki en el ojo.↓
+“¡¡Aaaaah!!”·· Los dos se retuercen por el tatami.↓
+<a1340b><cac3><7902><7a><53><bbc02001><bdd020><5502e10003><5163><53><d5><7802><7715><e2><5a>La tía Kazuko sonrió con malicia y lamió la sangre del punzón. Yukari se vuelve a poner en guardia.
+--
+“¡Prepárate, vieja!”··“¡¡Calla!!”·· Las dos echaron a correr a la vez y chocaron con fuerza.↓
+
+<ca03><da><c0><8824><931e><882e><931e>“·…·…·U… uuh”··<890e> La que cayó fue la tía.↓
+“La casa {A}… es mía…·…·”·· Sujetándose la barriga, de la que brota sangre, la tía cae.
+--
+Yukari le pisó la cara.↓
+<cac0><7902><7a><b6><ca03><4e0b><5a>“Toma ya.·Ofurudo-sama ya es mío.·¡Jajajajajá!”·· Una risa como de poseída.↓
+¡No me lo puedo creer!·
+Seguro que es una pesadilla.
+--
+“Jajajá… ¡¿ugh?!”··
+@1498a5
+De repente, Yukari escupió sangre.↓
+“Me… me ahogo… ¿por qué…·…·?”·· Detrás de Yukari, que se desploma, está Yoshio, incorporado.↓
+<a13405><7715><a4><8804>“Ofurudo-sama me prefiere a mí”·· Sonríe con una cara fría.
+--
+No parece Yoshio. Me tiende la mano, temblando yo.↓
+“{N}…·…· vive conmigo en esta casa.·Mientras esté Ofurudo-sama, la casa principal {A} prosperará”·· Le brillan los ojos de forma rara.↓
+El poder que mató a Yukari sin tocarla… ¿también es el poder de Ofurudo-sama?
+--
+
+@14997a
+Con un poder así, mejor ir con Yoshio, sí. Le cojo la mano.↓
+“Sí… vale”·· Sonreí.
+--
+
+@1499af
+<d460><d360><5709><da><5a><d5>·…·…·Oigo la voz de {N}. Ahora que lo pienso, entonces {N} también estaba.↓
+Creo que fue cuando ingresaron al padre de {N} y su madre le cuidaba.↓
+Los tres jugábamos a muchas cosas. Lo más divertido fue…·…·…·…· ah, sí.
+--
+En casa había un hombre, Tomo.<4d3e> Su nombre de verdad no lo sé, pero vivía en el anexo y cuidaba el jardín y eso, creo.↓
+No nos caía bien Tomo. Siempre nos estropeaba los juegos.
+--
+<4a0f>Una vez, atando un cachorro con una cuerda para echarlo al río, nos pilló.↓
+Nos riñó muchísimo. Desde entonces nos seguía a todas partes.↓
+Así no se puede jugar.<8a1e><9f54><a2><8811> Así que lo atrajimos al almacén.
+--
+Yo lloraba de mentira dentro y, cuando entrara Tomo, me escapaba entre sus piernas.↓
+Y lo encerrábamos. Como pensaba, Tomo picó enseguida.↓
+El cerrojo pesaba, pero como éramos tres, lo echamos como pudimos.
+--
+Pero surgió un problema. Desde dentro aporreaban la puerta del almacén.↓
+Así nos pillaría algún mayor. Si le sacaban, Tomo nos volvería a reñir.↓
+Igual nos daba una paliza.
+--
+No sabíamos qué hacer y la canguro dijo: ¿y si le prendemos fuego…·…·?↓
+Trajo queroseno de detrás de la casa y cogió cerillas de la bandeja de tabaco de papá.↓
+
+@149bb7
+El almacén ardió facilísimo.
+--
+El rugido de las llamas era tan fuerte que ya no se oía la voz de Tomo.↓
+Nos pusimos contentos y dábamos saltos alrededor. {N} dijo que parecía una hoguera de campamento.↓
+Yo no sabía qué era, pero pensé que sería algo divertido.
+--
+Ah, sí. En el lado del almacén había una ventanita.↓
+Tenía barrotes, a unos quince centímetros, y Tomo sacaba la mano por ahí.↓
+“Qué pesado”·· dijo, y le dio una patada a la mano… eso, fue {N}, ¿no?
+--
+<d318><d418><5709><8835><da><c801><c3><c0><9d0b53><cf47><5a><d5>“¡¡Mentira!!”·· No pude aguantar y grité.↓
+“¡No me acuerdo de nada! ¡Eso es mentira!”··“¡{N}!”·· Yasuaki me frenó cuando iba a lanzarme sobre Yoshio.↓
+Pero esto es absurdo.
+--
+¿Que yo maté animales con Yoshio?·
+¿Que de pequeña me dejaron en la casa principal?↓
+
+Cómo se atreve…·…·↓
+<4f0606><8804>“El incendio del almacén de entonces pasó de verdad”···…·…·…·…·Entonces habló la tía Kazuko.
+--
+“Que Tomo, el que trabajaba en casa, murió quemado, también es verdad.·Por qué salió fuego de ahí, siempre me extrañó…·…·”↓
+“¡E-esperen! Aunque el incendio fuera verdad, yo…·…·”·· La tía Kazuko me miró de frente.
+--
+No sé por qué, el corazón me dio un vuelco.↓
+<d708>“{N}, ¿lo dices en serio?·Justo cuando el incendio, te teníamos en casa”·· No… no puede ser.↓
+Entonces, de verdad, como dijo Yoshio…·…·. ¿Puede pasar algo así?
+--
+Si no me acuerdo de nada…·…·↓
+“La canguro era una chica del barrio.·Al poco del incendio, desapareció…·…·”···…·…·La tía Kazuko sigue hablando.↓
+<a13800><be402020><7715><e2>Pero no me llega a los oídos. ¿Esto es real?
+--
+Yo… yo…·…·…·…·{OPC}Seguir con las historias
+Dejarlo ya
+@149e85
+·…·…·Eso, hay que oír la siguiente. Lo de ahora lo he oído mal.↓
+Si no, es una pesadilla. Cuando acabemos de oír a todos, seguro que me despierto.↓
+Así que despertemos a Yoshio. Hay que oír la siguiente.
+--
+
+@149ed6
+Ya no puedo seguir aquí hablando. Me levanté tambaleándome.↓
+Todo me da vueltas.<9f32><be402020><7715><d378><e2> ¿De verdad he matado a alguien…·…·?↓
+
+En mi cabeza embotada, me pareció ver, borrosa, la silueta de un edificio ardiendo…·…·…·…·
+--
+
+@149f46
+·…·…·…·…·Ah, sí. Eso, hay que seguir.<7715><8800><4f37c8>·…·…·Ella sacó un pajarito de la jaula.↓
+Y lo apretó fuerte. El pajarito ni pió.↓
+Con el pájaro inerte en la mano, cerró los ojos.
+--
+Y del pájaro salió como una neblina blanca y se le metió en la boca.↓
+Una escena rarísima. Así mató a los dos pajaritos y se comió esa neblina.↓
+<da><c0>Ahora que lo pienso, alrededor de ella solía haber animales y bichos muertos.
+--
+Yo la seguía y le pedía mucho que me enseñara ese poder.↓
+Esa neblina blanca serían las vidas de los animales. Se las comía en el instante en que salían del cuerpo.↓
+Las personas también matan vacas o peces para comer, ¿no?
+--
+Creía que era una forma un poco distinta de lo mismo. Qué crío era…·…·↓
+Un día.<8a78><4d82> Ella y yo fuimos a dar un paseo hasta la estación.↓
+En la rotonda salía un autobús. A mí me encantaban los vehículos; lo miraba embobado.
+--
+¡Y cuando el autobús iba a salir de la rotonda, por el otro lado de la calle se le echó encima un camión!↓
+
+
+@14a0ee
+Del autobús volcado salieron llamas. Quemaba tanto que no se podía acercar nadie.↓
+Hasta que llegaron los bomberos, la gente que había allí solo pudo esperar.
+--
+Entonces lo vi.<a13700><c801><c3><c0><5a><9d0b53><cf47><be402020><7715><a2><8811> Del autobús salían flotando muchas neblinas blancas.↓
+Los de dentro se habían muerto. Acostumbrado a las neblinas, lo supe enseguida.↓
+Las neblinas se le fueron metiendo en la boca, flotando. Una, dos, tres, cuatro…·…·
+--
+No, más. Ni diez ni veinte.↓
+Igual era hora punta. Un sinfín de neblinas le entraban en la boca sin parar.↓
+Su cara, que estaba contenta, a mitad empezó a sudar frío.
+--
+Y aun así la riada de neblinas no acababa. Más y más le entraban por la boca.↓
+Y.<d8><c0><880f><931e> Por un instante pareció quedarse rígida.↓
+Y al instante siguiente se deshizo, como arena, de golpe.
+--
+Y esa arena se la llevó el viento. Una persona desapareció del todo en unos segundos.↓
+Volví a casa llorando. Por mucho que lo expliqué, no entendieron que había desaparecido.↓
+Normal, con una historia así…·…·…·…·
+--
+·…·…·…·…·…·…·…·…·…·…·…·.·…·…·…·…·…·…·…·…·…·…·…·.·…·…·…·…·…·…·…·…·…·…·…·.<4d06> Yoshio se calló ahí.↓
+La tía Masami se agacha y da una palmada.
+--
+“·…·…·¿Mm?”·· Yoshio abrió los ojos.<883e><4e02> Se levantó de un salto, como sorprendido, y mira a todos lados.↓
+“¿Anda, ya
+se ha acabado?”·· La tía Masami dice, tranquila:
+--
+<4c0900>“Yoshio no recuerda lo que ha contado.·¿No le toca ya al siguiente?”↓
+“{N}, ¿qué he
+contado?”·· Me pregunta Yoshio, con cara de no saber nada.↓
+Pero no puedo contarle algo así.
+--
+Además, es una historia difícil de creer. Pero, hipnotizado, ¿se puede inventar algo?↓
+
+Disimulando el lío que tengo, digo con voz alegre a propósito:“Bueno, ahora le toca…·…·…·…·”
+--
+
+@14a3e1
+Le cogí el hombro a Yoshio y lo sacudí con cuidado.<884d><4f0603> ¡De repente Yoshio abrió los ojos de golpe!↓
+
+Me mira.
+--
+“Vale.·A esta hay que matarla, ¿no?”·· Sonrió con inocencia ¡¿y me echó las manos al cuello?!↓
+
+<a13400><be406040><7715><e2>Con una fuerza increíble para esos brazos tan finos, me aprieta.
+--
+¡No puedo respirar!·
+Me… voy…·…·↓
+“¡Yoshio!”··“¡{N}!”·· La tía Kazuko y el tío Tetsuo se metieron y nos separaron.↓
+Respiré deprisa todo el aire que pude.
+--
+<8a78><a10602><c0><e4>Yoshio mira el cuarto, sorprendido.↓
+“¿Anda? ¿Qué… me ha pasado?”···…·…·…·…·¿Qué es esto?↓
+
+¡¿Después de eso, no se acuerda?!
+--
+<a00e><a3><880e>“Pasa por hacer cosas sin cuidado durante la hipnosis.·Venga, la siguiente historia”·· Dice la tía Masami, tranquila.↓
+Así parece que la culpa es mía. Y la continuación de la historia…·…·
+--
+“No es bueno hipnotizar varias veces seguidas.·Por hoy, mejor parar aquí”·· La respuesta tajante de la tía Masami.↓
+<4c0900>·…·…·Qué remedio. Pensaba que igual la canguro de Yoshio era Yukari.
+--
+Pero entonces el niño del que hablaba Yukari sería Yoshio. Que la historia de Yukari pase en esta casa principal…·…·↓
+Solo de pensarlo me dan escalofríos. Igual es mejor no haberlo oído entero. Venga, la siguiente historia
+--
+
+@14a5e7
+<da>Sí, me hizo…·…·. Una vez me pellizcó fortísimo en la cintura.↓
+¿Por qué en la cintura? Porque así no se nota si no te desnudas, dice.↓
+Entonces era ella la que me bañaba. Ni mamá se daría cuenta, creo.
+--
+Hablando del baño, una vez en la bañera me levantó las piernas.↓
+Claro, me di la vuelta y ¡plof! Y cuando lloraba, ponía cara de preocupada.
+--
+Diciendo que era culpa suya por cuidarme mal. Los mayores se lo tragaban todos, creo.↓
+Pero un día, de repente, cambió. Se volvió amable.
+--
+
+@14a6b8
+Mejor no. Da como mal rollo.↓
+·…·…·…·…·Pero ¿y ahora qué? Así no hay historia.
+--
+<4c0613>“Suena interesante.·¿Por qué no lo pruebas, {N}?”·· Se metió Yasuaki.↓
+“Lo hemos tratado en un programa que produzco.·La hipnosis no es tan peligrosa”·· Me da una palmadita en el hombro. ¡Ay, qué suerte!
+--
+¡Este hombro no me lo lavo nunca más!·
+Sonreí.↓
+“Vale, Yasuaki.·Que hipnoticen a Yoshio”
+--
+<4c0900>
+@14a78d
+Me da muy mal rollo. Este poder es un poder malo. No sé qué es Ofurudo-sama.↓
+Pero vivir en una casa así, ni loca.
+--
+“Me niego…·…·”··“Pues muérete”·· La luz de los ojos de Yoshio se hizo más fuerte un instante.↓
+¡Como si me agarraran el corazón!·
+¡Me a-ahogo…·…·!!↓
+
+Mi consciencia se hundió rápido en la oscuridad.
+--
+
+@14a810
+<d705>Gracias. Es una historia que me contó un amigo.↓
+Parecida solo en lo del niño demonio, ¿eh?<8a1e><d602><8806> Más pequeño que el de la historia de Yukari; casi un bebé, dicen.
+--
+¿Por qué crees que llamaban «demonio» a alguien tan pequeño?·
+{OPC}Era muy listo
+Era feo
+@14a88a
+<d703><5a>Eso. La cabeza llena de bultos, orejas puntiagudas, párpados hinchados y, en la boca rajada hasta las orejas, todos los dientes.↓
+Se parecía mucho a los demonios de los dibujos de los libros, dicen. Y lo que hacía, también tremendo.↓
+Cogía con las dos manos jureles o caballas crudos y se los comía de un bocado, con cabeza y todo.
+--
+Da grima, ¿eh? Y cuando alguien de la casa iba a bajar la escalera, le daba un empujón por detrás, de repente.↓
+Hasta hubo quien se cayó y se hizo daño. O andando por el jardín, de repente caía una maceta.↓
+Y al mirar arriba, el bebé estaba asomado a la ventana, dicen.
+--
+“¡¡Fiaaaaah!!”·· Oyeron un maullido tremendo, fueron corriendo y estaba metiéndole el dedo en el ojo al gato, riéndose a carcajadas, dicen.
+--
+
+@14a9a3
+<4c2900>No parece ni un bebé ni una persona. Y aun así, la familia lo criaba con mucho cuidado, dicen.↓
+Y el bebé se fue creciendo y sus maldades eran cada vez peores.↓
+Una noche, los padres del bebé dormían en su cuarto.
+--
+<8a78><4a1f>Pasada la medianoche, un ruido raro los despertó. En el cuarto, en silencio y a oscuras, solo un sonido como de algo rozando, ssss.↓
+De golpe se les despejó la cabeza. ¡El gas!↓
+
+<9f36><be402020><7715><e2>Se levantaron deprisa y les dio vueltas la cabeza.
+--
+Bastante chungo, ¿eh? A gatas, fueron como pudieron a la llave del gas.↓
+Cerraron con dedos sin fuerza la llave abierta del todo y salieron rodando al pasillo.↓
+Y en la oscuridad algo se movió.<d8><c0> Se volvieron sobresaltados y estaba el bebé, dicen.
+--
+Al cruzar la mirada con los padres, sonrió y se volvió gateando.↓
+Así, un día nos mata seguro. Eso presintieron los padres.↓
+Y un día.<dd03><4d4e><5a> El padre arreglaba el jardín.
+--
+Al agacharse en el parterre del lado de la casa, sonó un silbido y le cayó una sombra encima.↓
+Sin pensar, el padre saltó hacia atrás. Rozándole, cayó una jardinera grande.↓
+<d8><8821><933c><8811>La jardinera de cerámica se hizo añicos.
+--
+Era la del ventanal del primer piso, seguro. El padre se levantó y miró arriba.↓
+“¡¡Aaaaah!!”·· Con un grito, delante de él cayó otra cosa.↓
+
+@14abea
+Con un golpe sordo, cayó sobre los ladrillos que separan el parterre.
+--
+Miró y… ¡era el bebé!·
+Al tirar la jardinera, habría perdido el equilibrio.↓
+Sangrando de la cabeza, inerte. Ya ni parece consciente.↓
+<8a1e><d8>El padre llamó a gritos a la madre. Delante de los dos, el bebé demonio murió.
+--
+Y al instante, el cuerpo del bebé empezó a derretirse.↓
+<8800><4e47>“¡Rápido!”·· Los padres, peleándose, cogieron con las manos la carne y los huesos que se derretían.↓
+¡Y se los metieron en la boca!·
+Tragando sin masticar, y otro bocado más.
+--
+Querían comer todo lo posible antes de que se derritiera. Casi todo comido, los padres se miraron.↓
+La piel, como más joven y tersa que antes. Los dos sonrieron satisfechos, dicen.
+--
+<a10602><e4>·…·…·Oye, dicen que con cierta brujería nace un bebé con aspecto y alma de demonio.↓
+No vive mucho, pero hasta entonces se le cría con cuidado. Y cuando muere, comerse su carne y sus huesos es un elixir para rejuvenecer, dicen.
+--
+Los padres del bebé lo criaron así desde el principio, con esa idea.↓
+Pensándolo, da un poco de pena. Y aquí acaba mi historia. ¿A quién le toca?
+--
+
+@14adea
+<d703><5a>Eso. Lo que hacía no era de bebé, dicen.↓
+Cuando alguien de la casa iba a bajar la escalera, gateando se le echaba encima por detrás.↓
+Hasta hubo quien se cayó y se hizo daño. Y lo miraba fijo, tan tranquilo.
+--
+Andando por el jardín, de repente caía una maceta. Y al mirar arriba, el bebé estaba asomado a la ventana, dicen.↓
+“¡¡Fiaaaaah!!”·· Oyeron un maullido tremendo, fueron corriendo y estaba metiéndole el dedo en el ojo al gato, riéndose a carcajadas, dicen.
+--
+Y encima tenía una pinta grotesca. La cabeza llena de bultos, orejas puntiagudas, párpados hinchados y, en la boca rajada hasta las orejas, todos los dientes.↓
+Se parecía mucho a los demonios de los dibujos de los libros, dicen. Y además cogía con las dos manos jureles o caballas crudos y se los comía de un bocado.
+--
+
