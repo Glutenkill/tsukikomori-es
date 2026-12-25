@@ -1,0 +1,903 @@
+@f76a9
+Por fin me toca.↓
+Oíd, os quiero pedir una cosa.·¿Sabéis lo que es una sesión de espiritismo?↓
+
+Un ritual para llamar a un espíritu y que te hable.·Quiero hacer una.↓
+Pero no queremos que un espíritu se le meta a nadie dentro, ¿verdad?
+--
+Así que quiero probar de la forma más segura posible.↓
+Por aquí ahora están de moda los bailes de salón.·Yo también voy a un grupo.↓
+Y uno de allí me enseñó una buena forma de invocar espíritus.
+--
+Ah, si mi historia os aburre, podéis iros, ¿eh?↓
+Mirad, el del grupo de baile se llama Kazama, y…·…·{OPC}Irme
+Seguir escuchando
+@f7779
+<d708>Oye, {N}.·¿Adónde vas?↓
+Siéntate.·Todavía no sabes si te vas a aburrir.↓
+<d606>Mira, Kazama es…·…·{OPC}Irme
+Seguir escuchando
+@f77b2
+<d708>“{N}, que esto no es un sketch.·Escucha calladita”·· La tía Kazuko me tiró del bajo de la ropa.↓
+¿Qué hago?·Me da mala espina.↓
+<d606><5a>Siento que en este salón va a pasar algo tremendo.
+--
+¿Lo llamarán energía espiritual?·La noto que hasta duele.↓
+“{N}, ¿sabes? Ando un poco preocupada”·· …·…·¿Preocupada?··
+¿Qué le pasa a la tía Kazuko?↓
+Sin hacer caso de mi preocupación, la tía Kazuko empezó a contar, muy animada.
+--
+<8a1e><880b><4c00ac>“Kazama, el del grupo de baile, tendrá unos cincuenta y cinco años.·Un encanto.·Tiene conversación.·Y es atentísimo con las mujeres.·En una palabra, un caballero.··¿Qué? …·…·¿Qué te parece alguien así?”·
+@f78ad
+{OPC}Qué encanto
+Me derrito
+¿Esto es de miedo?
+@f78c1
+Hum, espera un poco.·Ya se pondrá de miedo.↓
+Pero antes escucha bien cómo es Kazama.·Baila de maravilla.
+--
+
+@f78f3
+<4c0606>¿Sabes, {N}?·En los grupos de baile de salón suele haber más mujeres.↓
+Y es difícil conseguir bailar con un hombre.↓
+En el nuestro igual.·Los hombres, a tortas.↓
+Y si encima hay alguien como Kazama,
+--
+todas con los ojos brillando para pedirle un baile.{OPC}Irme
+Seguir escuchando
+@f796d
+<8a0c><d708>Que esperes, mujer.·Vale, voy al grano.↓
+Hagamos una sesión de espiritismo.·<880e><d606>No para llamar a un muerto, ¿eh?↓
+Quiero invocar el espíritu de un vivo.
+--
+El espíritu en vida de Kazama, el que os decía.↓
+Es que últimamente noto con él un aire peligroso.↓
+
+@f79d0
+¿Muy abstracto?··
+Mira, es que… me parece… que Kazama me tira los tejos.↓
+No se lo digáis a nadie, ¿eh?·Que soy la señora de la casa principal y tengo una imagen.
+--
+Si me tira los tejos, malo, ¿no?↓
+Y si son imaginaciones mías, le haría un feo.↓
+Así que quiero saber a escondidas qué siente.·Invocando su espíritu en vida.
+--
+<d707>Buena idea, ¿eh?·Si Kazama se acuerda de que lo invocaron, se le dice que lo habrá soñado y listo.↓
+Pues empecemos.{OPC}Empecemos
+Espera un poco
+@f7a9f
+<d606>¿Qué pasa, {N}?·¿Te da miedo?↓
+
+<d707>Jajá…·…·.·No te escapas.↓
+Mira, te pillé.·No te suelto.↓
+Que vamos a invocar el espíritu de Kazama.
+--
+Después de contarte todo esto, nada de «hasta luego».·
+@f7af2
+<d606><5a>Tranquila.↓
+Dicen que el espíritu de un vivo parece humo blanco.
+--
+Si ves que se te va a meter dentro, tápate la nariz e imita a un mono.↓
+Porque el mono, dicen, es un animal que ahuyenta a los espíritus.
+--
+¿Entendido?·
+Imitar a un mono.↓
+<8a0c>Bueno, voy a llamar al espíritu de Kazama.↓
+<9f38><be503020><7715><e2>¡Honyarakapuuu, hanyarakapiii, namu namu namu, haaaaa!·
+……………………………………………………………………………………
+--
+<9f06><c0><e2><5a>¿Anda?·
+No sale el espíritu.↓
+¿Me habrá salido mal?·¿Esto solo funciona si tienes poderes?↓
+
+…·…·La tía Kazuko ladeaba la cabeza una y otra vez.↓
+El espíritu de una persona no se invoca así como así, claro.
+--
+<880c><a13800><be502018><7715><e2>(Hola, señorita)··
+…·…·¿Eh?↓
+
+(¿Eres tú quien me ha llamado?)··
+…·…·¿Pe-pero qué…·…·?·
+Me retumba una voz rara en la cabeza.
+--
+<4ead>(…·…·Hola, soy Nozomu Kazama.·Nací el uno de enero, virgo, grupo sanguíneo AB.↓
+¿Eh, que el uno de enero no es virgo?·
+En mi tierra, el uno de enero es virgo.··…·…·O eso diremos.
+--
+¿Que ahora se llevan los hombres virgo, no?··
+Entiéndelo, nena.··Saludos melancólicos)
+--
+“¡N-noooo!”·· Grité del miedo.↓
+¿Qué es esto?··
+¿Será el espíritu de Kazama?··
+¿Se me ha metido dentro?
+--
+<a10606><c0><e4>“¿Qué pasa, {N}?·¿Has notado algo? ¿Ha bajado el espíritu de Kazama?”·· La tía Kazuko me sacude por los hombros.{OPC}Sí, ha bajado
+No entiendo nada
+Será una pesadilla
+@f7d45
+¿{N}?·
+¿Por qué no contestas?↓
+
+¡Ah!·
+
+@f7d5c
+¿Por qué te echas el pelo hacia atrás?··
+Es igualito que la manía de Kazama.↓
+¿No será que… su espíritu se te ha metido dentro, {N}?
+--
+
+@f7d89
+Perdona, {N}. No pensaba que pasaría esto.↓
+Pero Kazama es buena persona. Tranquila.·No te hará nada malo.
+--
+Sí, tranquila.·Si hasta me das envidia.↓
+Que se te meta Kazama…
+--
+<8a1e><884c><d707>…·…·Así que.·Jiji, déjame hacerle unas preguntas.{OPC}¡No!
+Adelante
+@f7e03
+<5a>“¡N-no!”·· Grité.·Para que me sacaran de esto cuanto antes.↓
+Tener un espíritu dentro no es nada agradable.↓
+Qué mala la tía Kazuko.·Decir que le enseñaron una buena forma de invocar y hacerme esto.
+--
+Ah, por cierto…·…·.·<a13600><be402020><7715><e2>Dijo que si el espíritu se te iba a meter, te taparas la nariz e imitaras a un mono.↓
+…·…·¿Qué hago?·
+{OPC}Imitar a un mono
+Ni hablar
+@f7eb1
+“¡Ah…·…·!!”·· Señalé a lo lejos para que todos miraran a otro lado.↓
+Bien, mientras miran hacia allá…·…·!··
+“¡Uh, uh, uh, uh!”·· Me tapé la nariz, levanté los brazos e imité a un mono.
+--
+Da un poco de vergüenza, pero todo sea por echar al espíritu.·¿Qué tal?·¿Se irá el espíritu de Kazama?↓
+<8a0c><880c><4c38ad>(…·…·Oye, oye, no hagas eso.··Con lo mona que eres.
+--
+Por cierto, ¿quieres que me vaya?·
+Chis, chis, de eso nada.↓
+Soy el ídolo de todos.·Un elegido, vamos.··Llamarme y echarme enseguida no está bien)
+--
+“¡¡N-noooo!!”·· ¡¡Hasta he imitado al mono y no se va!!↓
+
+Qué mala la tía Kazuko.·Engañarme así.↓
+Ah, ¿o será que…·…·?·Igual no he imitado bien al mono.
+--
+Entonces…·…·!··
+Tragué saliva.{OPC}Imitarlo con más ganas
+No puedo
+@f8021
+…·…·No. No puedo hacer más.·Qué vergüenza.↓
+<a10608><c0><e4>“{N}, ¿qué pasa?·
+He oído como chillidos”·· La tía Kazuko me miró a la cara, mientras yo bajaba los hombros.
+--
+“¡Ah, n-nada!”·· Me quité la mano de la nariz corriendo y disimulé.↓
+<d706><5a>“Bueno, pues pregunto.·…·…·Ejem.··E-esto…·…·.·
+K-Kazama.·Oiga, ¿sabe quién soy?·Kazuko, la del grupo de baile.·Esto… ¿cómo me ve?”
+--
+
+@f80d2
+<a138ad><be502018><7715><e4>(…·…·Kazuko, ¿por qué me preguntas eso?··
+¿Será que te intereso?
+--
+Jujú…·…·, ¿puedo llamarte Kazuko a secas a partir de ahora?·
+Kazuko, acércate.··Que note tu aliento…·…·)
+--
+<a10608><c0><e4>“¿{N}?·
+¿Por qué me miras con esos ojos tan melosos?”↓
+…·…·Tía Kazuko, ayúdame. El cuerpo se me mueve solo.↓
+“{N}…·…·”·· Le puse la mano en el hombro a la tía Kazuko.
+--
+¿Qué es esto?·¿Lo hace el espíritu de Kazama?↓
+
+(…·…·Kazuko, ¿que cómo te veo?·
+Jujú, me pareces encantadora.·Pues claro.··Así que… ¿vale…·…·?)
+--
+“¿¡{N}!? ¿Por qué te acercas tanto? Oye, ¿qué dice Kazama?”·· La tía Kazuko está desconcertada.↓
+Qué apuro.·¿Qué le digo?·
+{OPC}La verdad tal cual
+Suavizarlo
+Mentir como un bellaco
+Exagerar sus palabras
+@f8229
+“Esto… Kazama dice que usted le parece encantadora”·· Lo dije suavizándolo y la tía Kazuko se tapó la boca.↓
+<d707><5a>…·…·Y entonces sonrió con timidez y pasó a la siguiente pregunta.↓
+“Kazama, ¿y qué tal bailar conmigo?”
+--
+
+@f8284
+¿Y qué le digo? Que deje de dar rodeos y le pregunte ya qué siente ese tal Kazama.↓
+Si no, no sé qué haré.
+--
+Tengo la cabeza hecha un lío, rara.·Como si me dieran vueltas los pensamientos de Kazama.·Como si ya no fuera yo.
+--
+
+@f82e8
+<a138ad><be502018><7715><e4>(…·…·Kazuko.··Bailar contigo es lo mejor.↓
+Con una mujer tan encantadora como tú, ¿cómo no me lo voy a pasar bien?↓
+
+Eso es un hecho.··Un hecho eterno.↓
+Así que.·Mañana, para desayunar, me apetece hamburguesa)
+--
+<8a0c><8814><a10607><c0><e4>“Oye, {N}, ¿qué dice?”·· …·…·Tía Kazuko.·¿De verdad este hombre es un encanto?↓
+
+¿No habremos invocado por error a algún espíritu de pacotilla?
+--
+Este hombre no hay quien lo entienda.↓
+Bah, a la desesperada.·¿Qué hago?·
+{OPC}Bailar y dar el oráculo
+Chillar y salir corriendo
+Transmitir el mensaje
+@f83d2
+¿Cómo se lo digo?·
+{OPC}Con suavidad
+Con mucha calma
+A mi aire
+@f83ee
+“Qué piel tiene, tía Kazuko.·De porcelana, ¿no?·Tan suave, tan lustrosa.·Kazama dice que, como es usted un encanto, se lo pasa bien con usted.
+--
+Y que le gusta la hamburguesa. ¿Por qué será?·Las hamburguesas tienen un olor a carne muy suyo, ¿verdad?·Y el jugo.·Si al hacerlas las mezclas con la salsa, están buenísimas.·¿Será por eso?”
+--
+¡Ay, no!··
+Se lo he dicho con mucha calma, vale, pero no se entiende nada.↓
+“Ya…·…·,·¿eso dice Kazama? ¿Que se lo pasa bien conmigo? ¿Y que le gusta la hamburguesa? Jiji, qué buen gusto”
+--
+…·…·¿Tía Kazuko?··
+Oye, esto es raro.↓
+Le gusta muchísimo Kazama, por lo visto.·Todo lo que tenga que ver con él la divierte.↓
+“Bueno, {N}, ahora lo más importante.·
+¿Kazama me quiere?”
+--
+La tía Kazuko está toda vergonzosa.·Viéndola así, hasta me parece mona.↓
+¿Esto lo siento yo?·
+¿O es lo que siente Kazama dentro de mí?
+--
+<8a1e><880c>
+@f856b
+<a138ad><be502018><7715><e4>(…·…·Ay, Kazuko.·Qué mona.·Me encantas.↓
+Oye, ¿quedamos un día?·
+El sitio… sí, la playa.·¿Que por qué?
+--
+Pues claro.·El mar es el sueño de todo hombre.·¿Entendido?)↓
+
+<8a0c><a10606><c0><e4>“{N}, ¿qué dice Kazama?”·· La tía Kazuko pone cara de preocupación.↓
+No puedo meter la pata.
+--
+Si Kazama quiere o no a la tía Kazuko.·Esta es la última pregunta.↓
+Dicen que si el espíritu de un vivo está mucho tiempo fuera del cuerpo, peligra su vida.
+--
+
+@f8630
+Por la salud de Kazama, mejor acabar pronto la sesión.↓
+A ver, ¿qué le digo a la tía Kazuko?·
+{OPC}Hacer más preguntas
+Que la adora
+El mar es el sueño del hombre
+Kazama es mío
+@f8680
+<8814>“Kazama dice que la adora”··<d707> “¿De verdad? …·…·¡Ay, qué apuro!”·· La tía Kazuko se iluminó y, sonriendo, me dio una palmada en el hombro.↓
+Dice «qué apuro», pero está encantada.
+--
+“¿Que me adora? Sin cortarse.·Entonces no parece que me tire los tejos en serio.·Pues mejor.·Jiji”↓
+<d606>…·…·Uf.·Por un momento no sabía cómo iba a acabar esto.·Pero ¿qué es este Kazama?
+--
+¿De verdad será el ídolo del grupo de baile?·Y, antes que eso, no está claro que el «Kazama» que se me ha metido sea el de la tía Kazuko.↓
+¿Y si es un espíritu de pacotilla de verdad?
+--
+“Tía Kazuko, devuelva al espíritu de Kazama, por favor”·· Se lo pedí, preocupada.↓
+“Ah, vale.·¡Honyarakapuuu, hanyarakapiii, namu namu namu, haaaa
+aaa!”··<a13600><be503020><7715><e2> Ay…·…·
+--
+Me quedo sin fuerzas.·Este conjuro tan tonto.·Me deja hecha polvo.↓
+<b009><e8><4ead><e9><5a>¡Ah!··
+¡De mi boca sale algo como humo blanco!↓
+¿Es el espíritu de Kazama?··
+En el humo se ve borrosa la cara de un hombre.
+--
+…·…·Se ríe.·El humo, temblando, sale por una rendija del fusuma.↓
+Y a la vez se me despeja la cabeza.·Me he salvado…·…·↓
+Pero menudo mal rato.·Vamos rápido con la siguiente…·…·
+--
+
+@f8879
+<8a1e><880b><4c00ac>“Tendrá unos cincuenta y cinco años.·Un encanto.·Tiene conversación.↓
+Y es atentísimo con las mujeres.·En una palabra, un caballero.↓
+¿Qué? ……¿Qué te parece alguien así?”·
+@f88ce
+Eso es.·Un hombre como ya no quedan.↓
+Sabe tratar a las mujeres.·Seguro que ha ligado muchísimo siempre.↓
+Y además baila de maravilla.
+--
+
+@f890e
+¿A que sí, a que sí?·Te entiendo.↓
+Solo de oírlo se te calienta el corazón, ¿eh?·Ese es su encanto.↓
+Y además baila de maravilla.
+--
+
+@f8949
+Kazama tiene unos pasos ligerísimos.·Su especialidad es la llave del tres.↓
+¿Eh? ¿Que ese paso no existe?··
+…·…·Imposible.·Él dijo que su especialidad era la llave del tres.
+--
+Lo que dice él no falla.·<8a0c>…·…·Creo.↓
+Oye, {N}, te quiero pedir una cosa.·Quiero comprobar algo.·De él.↓
+<880e>Así que quiero hacer aquí una sesión de espiritismo.
+--
+No para llamar a un muerto, ¿eh?·Quiero invocar el espíritu en vida de Kazama.↓
+Es que últimamente noto con él un aire peligroso.↓
+
+@f8a0e
+Pues vamos.·Invoquemos el espíritu de Kazama.↓
+…·…·¿Qué pasa?·
+¿Te preocupa?↓
+
+
+@f8a2b
+Ya, ha bajado.·Ha funcionado.↓
+…·…·¡Ah!·
+
+@f8a41
+<5a>Esto es una pesadilla.·Seguro.↓
+<a138ad><be502018><7715><e4>(No es un sueño.·Y menos una pesadilla.·Jujú, ¿te doy miedo, preciosa?)↓
+
+…·…·¡¿Kazama?!
+--
+A-ayuda.·Que alguien me quite esta voz.↓
+<a10606><c0><e4>“¡{N}, {N}!”· Ah, la tía Kazuko.
+--
+“¿Qué pasa? ¿Por qué pones esa cara?··…·…·¡Ah! ¡Esa cara!!↓
+ Esa cara mirando con los ojos húmedos…·…·.··Esos ojitos…·…·↓
+Se parece a él.·¡Ya sé! El espíritu de Kazama se te ha metido dentro”↓
+La tía Kazuko empezó a hablar muy seria.
+--
+
+@f8b1f
+<d606><5a>“Pues sin cortarme.··E-esto…·…·.·K-Kazama.·Oiga, ¿sabe quién soy? Kazuko, la del grupo de baile.·Esto… ¿cómo me ve?”↓
+<8a0c><880c>
+@f8b64
+No.·Una chica soltera no puede hacer eso.↓
+Pero, pero…·…·.·El espíritu de Kazama da mucho asco.
+--
+¿Qué hago?·¿Qué hago?·{OPC}Al final, imitar al mono
+Para variar, imitar a un pulpo
+@f8bb4
+“Glu, glu”·· Moví los brazos como tentáculos.↓
+<8a0c><9f09><c0><e2>“…·…·¿{N}?”·· Todos me miran raro.·…·…·…·…·↓
+¿Por qué he hecho esto?
+--
+¡¡Ya no me casaré nunca!!·
+<880c><a138ad><be502018><7715><e4>(…·…·{N}.··¿Por qué estás triste?↓
+
+Qué remedio.··Te dejo mi pecho para llorar.·Ven, échate en mis brazos.·Eso, da un paso.
+--
+Ven…·…·)↓
+
+<a10606><c0><e4>“¡Oye, {N}! ¿Adónde vas?”·· ¡N-no!·
+El cuerpo se me mueve solo.↓
+¿Qué hago? Me ha poseído del todo.↓
+La tía Kazuko me sujetó y me volví a sentar, tambaleándome.
+--
+Peligro.·Hay que ir con cuidado…·…·↓
+“Perdón por el susto”·· “¿Estás bien?”↓
+“Sí, …·…·estoy bien”·· “Pues pregunto”·· ¿Eh?
+--
+¡Espera, tía Kazuko…·…·!↓
+
+“Kazama.·Oiga, ¿sabe quién soy? Kazuko, la del grupo de baile.··Esto… ¿cómo me ve?”·
+@f8d1c
+“¡Uhuhuhuhuhu! ¡¡Uh, uh, uh!! ¡¡Uh-uh-uh-uh!!”·· Grité, a la desesperada.↓
+(…·…·¿Uh…·…·, uh-uh?)·
+¡¡Puaj!!·
+¡El espíritu maligno de Kazama se ha venido arriba!
+--
+Bueno, maligno no. O sí.↓
+(…·…·¿Uh? ¿Uh-uh?)··
+Maligno o lo que sea, da igual. Eso no es lo importante.·Lo importante es cómo salgo de esta.↓
+¡Ay…·…·!··
+¿Cómo he llegado a esto?
+--
+(…·…·Uh-uh, ¿uh-uh-uh?)··
+Sigue.·¿Qué es este Kazama?↓
+(…·…·{N}, me has descubierto.↓
+…·…·Sí, soy el espíritu de un mono)··
+¿Eh?·
+¿Kazama era un mono?
+--
+Ay, me arde la garganta. Me suben las palabras solas…·…·↓
+“¡Uhuhuhuhu, uhuh! ¡Uhuhuuh, uh-uh-uhuh, ¡¡UHUHUUUUUUH…·…·…·…·!!”·· ¿Qué estoy diciendo? 
+--
+No.·No puedo pensar.↓
+<a10606><c0><e4>“{N}, oye, {N}”·· La voz de la tía Kazuko se aleja.↓
+“{N}, gritando como un mono…·…·”
+--
+<a13800><be502018><7715><e2>Tía Kazuko, Kazama es peligroso.·En realidad es un mono.↓
+Por eso los conjuros con monos no funcionan.·Pero ¿esto puede ser?↓
+
+Que los mapaches se transforman lo había oído, pero un mono convertido en persona…
+--
+¿O es que a Kazama lo había poseído el espíritu de un mono?↓
+
+<4ead>(…·…·{N}, no te burles de los monos.··Todos los humanos venís del mono.↓
+Soy un mono, sí, pero en mi vida anterior era humano.
+--
+No puedo olvidar esos recuerdos, y por eso vivo a escondidas convertido en humano.↓
+Bueno, llevémonos bien.·A partir de ahora y para siempre… ¡uh-uh!)··
+La voz feliz del mono Kazama me resonó en el corazón.
+--
+
+@f8fba
+La miré de reojo, seductora, y dije:↓
+“Kazuko, ¿por qué me preguntas eso? ¿Será que te intereso?”·· “…·…·{N}, ¿qué dices? A mí me interesa Kazama. No tú”
+--
+<8a1e>Ay, no lo pilla.↓
+La tía Kazuko me fulmina.·Pero no me rindo.·Hay que decirlo tal cual.↓
+<890e>“Jujú…·…·, ¿puedo llamarte Kazuko a secas a partir de ahora?”·· “{N}, deja de hacer el tonto”
+--
+¿Q-qué hago?·Si le transmito bien lo que dice Kazama.↓
+Venga, ahora sí.·Si le suelto la frase estrella, ¿me escuchará?↓
+“Kazuko, acércate.·Que note tu aliento…·…·”
+--
+“…·…·Que me enfado”·· “…·…·…·…·”·· ¿Qué hago?↓
+Si le digo tal cual lo que dice Kazama.{OPC}Decirlo de otra forma
+Probar otra vez
+@f90e0
+“…·…·Kazuko, ¿que cómo te veo? Jujú, me pareces encantadora.·Pues claro.·Así que… ¿vale…·…·?”··……………………………………………………………………… Silencio.↓
+Nadie dice nada.
+--
+La tía Kazuko tiene cara de no creérselo.↓
+¿Qué hago?·¿Qué hago?·¡¿Qué hagooo?!↓
+
+…·…·¡Ugh!··
+M-me duele la cabeza. Kazama vuelve a decir algo.
+--
+<8b0c><880c><a138ad><be502018><7715><e4>(…·…·{N}.·Qué mala eres.··No le des problemas a Kazuko.↓
+No basta con repetir lo que digo.·¿No lo entiendes?··
+Chis, chis)
+--
+“¡¡Grrr!!”·· Grité con todas mis fuerzas.↓
+<a10606><c0><e4>“¿¡Q-qué te pasa,
+{N}!?”·· La tía Kazuko se asusta.↓
+“Es que, es que Kazama…·…·”·· Dice unas cosas que me sacan de quicio.
+--
+<d707><5a>“Bueno, ya está.·Siguiente pregunta.·A ver, Kazama.·¿Qué tal bailar conmigo?”·
+@f9221
+¿Cómo se lo digo?·
+<8b0c>{OPC}Suavizarlo
+Mentir como un bellaco
+Exagerar sus palabras
+@f924e
+<880c><d706>“Bueno, cómo decirlo.··A Kazama le gusta más el ballet moderno que el baile de salón”·· Fue lo primero que se me ocurrió.↓
+“Ajá, ¿y qué más?”·· La tía Kazuko escucha muy seria.
+--
+“A ver, y luego, Kazama una vez intentó prenderse fuego a un pedo y no le salió”·· “Ajá, ¿y?”↓
+“Y luego…·…·, hablemos del tiempo libre de Kazama.·Por lo visto le va la música.·Lo que mejor toca son las castañuelas”
+--
+<d608><5a>“Ya.·…·…·{N}, eso no será mentira, ¿verdad?·Si es mentira, no te lo perdono”↓
+“…·…·…·…·”·· M-miedo.·No puedo decir muchas tonterías.↓
+“…·…·Bueno, cambio de pregunta.·¿Qué le parece a Kazama bailar conmigo? Pregúntale eso”
+--
+“…·…·Vale”·· Kazama, Kazama, dígame.·¿Qué le parece bailar con la tía Kazuko?
+--
+
+@f93a0
+<880c>“¡¡Kazama dice que usted es maravillosa, tía
+Kazuko!!”· Grité lo más fuerte que pude.<d706><5a> “¡¿Qué?!”· Con una respuesta tan repentina, la tía Kazuko se desconcierta.
+--
+“¡Si lo dice tan claro, es que la quiere muchísimo, ¿no?! ¡Sí, seguro que sí!!”· “P-pero… {N}, eso no puede ser.·Será un error”
+--
+“¿¡Un errooor!?”·· Doy un golpe en la mesa.↓
+“¡Ay!”·· La tía Kazuko se asusta.↓
+(O-oye, {N}.·No te metas con Kazuko)·
+Kazama protesta.↓
+“¡Callaos, callaos todos!!”
+--
+Agito los brazos y grito como una loca.↓
+“¡A-ay, ¿qué hago?!·¡Esta niña está poseída!”·· La tía Kazuko se lleva las manos a la cabeza.↓
+“¡Se suspende la sesión! Habremos llamado a algún espíritu raro.·¡Honyarakapuuu, hanyarakapiii, namu namu namu, haaaaa!”
+--
+<8a14><da>…·…·…·…·Cuando la tía Kazuko grita el conjuro, de repente se va la luz.↓
+(Kazuko.·Qué mala.·Querer echarme…·…·)↓
+
+
+@f9522
+<9021><91><9328><91><9320><91>“¡¡Aaaaaah!!”··<92> “¡C-cálmese! ¡No sé de quién es este espíritu, pero cálmese!”
+--
+Con lo que dice la tía Kazuko, el aire se tensa.·Me llega la rabia de Kazama, por tratarlo de espíritu raro.↓
+<8805><be504030><7715><4f34ad>(Ya no lo perdono.·Escuchad bien.·Os voy a hundir a todos en el terror más profundo)↓
+
+¿Q-qué hago?·¿Qué piensa hacer el espíritu de Kazama?
+--
+(Os voy a contar una historia de miedo.·Vais a temblar todos.·Atenta: lo que diga ahora, se lo transmites a todos)
+--
+…·…·¿Qué es esto?··
+¿Quiere apuntarse a las historias de miedo?↓
+
+(Venga, {N}.·Te cuento la historia)··
+En la cabeza me retumbó una risita, jujú.{OPC}Que me la cuente
+Resistirme
+@f9649
+(…·…·Bien, así me gusta.·Pues empiezo.↓
+Soy Nozomu Kazama.·Profesión, bailarín.··Lo que se dice un artista.↓
+Francamente, soy guapísimo.··La mujer a la que miro cae rendida.
+--
+Lo he visto pasar mil veces.↓
+Yo mismo lo pienso.··Qué pecado de hombre.↓
+…·…·Basta de preámbulos.··Era una historia de miedo.↓
+Pues es sobre Kazuko.··Últimamente parece poseída por algo.··Brazos y piernas rígidos, la cara tiesa.↓
+No es la Kazuko de siempre.··No puedo evitar pensarlo.
+--
+…·…·¡Ah, claro!··Últimamente en clase tocaba tango.·Normal que se ponga tiesa.··Ja, ja, ja)··
+<8a1e><880c><da><c0>……………………………………………………………………↓
+¿Qué es este Kazama?
+--
+Tía Kazuko, no le hagas caso a este hombre.↓
+¿O será un espíritu errante cualquiera?··¿Que se hace pasar por Kazama?↓
+“{N}, ¿qué pasa? Te has quedado callada”·· Con lo que dijo la tía Kazuko, volví en mí.
+--
+“Han parado los golpes.·¿Se habrá ido el espíritu de antes?”·· La tía Kazuko ladea la cabeza.↓
+Ay, qué cansancio.·(Kazuko, qué cruel decir que me he ido.·Si estoy aquí)··
+Oigo la voz de Kazama, pero paso.
+--
+“Sí, parece que se ha ido”·· “Perdona, {N}.·Te he metido en un lío.·Ya está.·Se acabó el espiritismo.·Es peligroso”·· “Sí…·…·”↓
+“Enciendo la luz”·· “…·…·Vale”·<4d09> Uf.
+--
+Parece que la cosa se arregla.↓
+(Qué crueles, Kazuko.·Qué cruel,
+{N}.·Si la historia empieza ahora)··
+Kazama refunfuña.↓
+(Kazama, usted es el espíritu de un vivo.·Dicen que estar mucho fuera del cuerpo es malo para la salud.·Lo leí en un libro)
+--
+Lo murmuré por dentro.·Me dio un escalofrío.·De mi oreja salió un humo blanco, flotando.↓
+(Ya me voy…·…·)··
+Se oyó la voz enfurruñada de Kazama.
+--
+¡Bien! Lo he echado.·Ya está.·Venga, a la siguiente historia.
+--
+
+@f992c
+<da><c0>“¡¡No!!”·· Me rebelé contra sus palabras.↓
+“¿Q-qué te pasa, {N}?·¿Qué es lo que no?”·· La tía Kazuko me mira preocupada.↓
+“Es que el espíritu…·…·”
+--
+“¿El espíritu? ¿Qué le pasa al espíritu?”·· “El espíritu… el espíritu, ¿eh?”··<8a1e> Sin darme cuenta, Kazama ya no estaba en mi cabeza.↓
+“Kazama.·…·…·¿Kazama?”·· Parece que se ha ido.↓
+¿Se habrá enfadado porque le he dicho que no?
+--
+“Pero vaya… qué ha sido eso.·Oye, ¿hay luz?”·· La tía Kazuko busca el interruptor.↓
+“Ah, aquí.·Enciendo”↓
+
+@f99f2
+<880c><be403018><7715><4f37ad>“…·…·¡¡Aaaaah!!”·· En la ventana flotaba la cara de un espíritu.↓
+“¡A-ayuda!”·· Quise escapar y agarré la puerta.
+--
+“¡¡Noooo!!”·· ¡Qué horror! En la puerta también hay un espíritu…·…·↓
+¿Será Kazama?·
+<a10606><c0><e4>Me senté en el suelo y la tía Kazuko me puso la mano en el hombro.
+--
+“…·…·{N}, ánimo”·· Qué cara tan dulce.↓
+Hasta en un momento así se mantiene firme; qué grande es la tía Kazuko… ¿eh?
+--
+La tía Kazuko se puso a aporrear la puerta.↓
+“¡Kazama, vete ya!·¡Deja de asustar a todos!”·· “¡A-ay, tía! ¡No aporree tanto! ¿Y si Kazama se enfada…·…·?”
+--
+“¡Tranquila, mira! ¡Aporrea tú también!!”·· “¡T-tía Kazu…·…· pare!”·· Paaaraaa…·…·↓
+(Mira que es cruel Kazuko… vale, ya me voy)··
+La voz de Kazama me cruzó por el oído.
+--
+“¡T-tía Kazuko! ¡Ya está! Kazama dice que se va”· Me agarré a la tía Kazuko. “…·…·Ah, ¿sí?·Pero, por si acaso, ¿le doy un poco más?”
+--
+“N-no… pare, por favor”··<d708><5a> “¿Seguro?·Bueno, vale”·· La tía Kazuko pone cara de un poco de pena.↓
+Ay, a saber cómo acaba esto.
+--
+Me volví a sentar y suspiré. “Bueno, ahora nos cuenta…·…·”
+--
+
+@f9bbe
+<a13800><be502018><7715><e2>¡¡Bailar y dar el oráculo!!··
+<8a1e>“Chubiduba duuuu”·· Canto la melodía bien alto.↓
+“¡¡Huuuuu!!”·· Mano derecha arriba, la izquierda en la cintura.↓
+Con pasitos cortos, empiezo el oráculo.
+--
+“…·…·Kazuko.·Bailar contigo es lo mejor”·· Como si fuera Kazama, transmito sus palabras.↓
+Hum, qué gusto.·Me siento médium.↓
+“…·…·”·· ¿Eh?··
+<880c><a10608><c0><e4>La tía Kazuko se ha quedado callada.
+--
+“{N}, esos pasos no valen.·¿Eso es baile de salón?”·· Qué frialdad…·…·↓
+“No.·Kazama no se te ha metido.·Con su espíritu dentro, no bailarías tan horriblemente”
+--
+Me pone a parir.·La tía Kazuko suspira.↓
+Oye, no me asustes.·Si no es Kazama, ¿qué espíritu se me ha metido?
+--
+<d706><5a>“Qué remedio”·· La tía Kazuko me coge la mano, sonriendo con resignación.·¿Me hará un exorcismo?↓
+
+“{N}, de verdad.·Venga, te enseño a bailar.·Empezamos por el jive”
+--
+…·…·¡¡Que no va de eso!!↓
+
+“Venga, un paso, dos pasos, ta-tán, tan”·· ¡¡N-no, tía Kazuko!!··
+Qué horroooor.↓
+Seguimos bailando un rato.↓
+<a138ad><be502018><7715><e4>(…·…·Kazuko.·Bailas de maravilla.·Yo no te llego ni a la suela.··Qué remedio, por hoy me voy)
+--
+¿A-anda?··
+¿Se va Kazama?↓
+
+(Adiós, Kazuko.·Adiós, {N}, hasta otra)↓
+
+<5709><e8><d9><e9><5a>De mi boca sale humo blanco.·Parece que me he salvado.↓
+¿Era de verdad el espíritu de Kazama?
+--
+<a10606><c0><e4>“Venga, un paso, dos pasos, vueltecita y ¡hop!”·· …·…·La tía Kazuko sigue bailando sin enterarse.↓
+Ojalá se olvide de la sesión.↓
+Como si notara que la miro, la tía Kazuko se vuelve despacio.
+--
+“{N}, esta sesión ha fallado.·No había bajado ningún espíritu, ¿verdad?↓
+ Me había confundido del todo.·Bueno, otro día me ayudas.↓
+Esta vez sí llamaremos al espíritu de Kazama”·· ¿P-pero por qué?
+--
+Notando el peligro, decidí pasar a la siguiente.↓
+“Y-ya está bien de bailar.·Escuchemos a los demás…·…·”
+--
+
+@f9f1f
+<8a0c><880c><d709>“¡¡Bupakyuruhaowaaaa!!”·· Solté un chillido que ni yo entendía e intenté salir del cuarto.↓
+“¡Ay, {N}! ¡No! ¡¿Te ha poseído un espíritu raro?!”
+--
+“¡¡Bupakyuruhaowaaaa!!”·· Otro chillido.↓
+Esto no es un espíritu. ¡Es huir de la realidad!↓
+
+“¡¡Bupakyuruhaowaaaa!!”·· “¡Que alguien pare
+a {N}!!”·· Grita la tía Kazuko.
+--
+<d608>“¡¡{N}, reacciona!!”·· La tía Kazuko me agarró y me dio una bofetada.↓
+Una,·dos,·tres…·…·. ¡Ay, que duele!↓
+
+“¡¡Ay, tía, que duele!!”
+--
+“¡Reacciona!·
+¡¡{N}!!”·· “¡Ay, perdón!”↓
+“¡Reacciona!”·· “Ya estoy bie… ¡puaj!”·· Entre tortas en la cara y la espalda, me quedé sin aire.
+--
+<d707><5a>“Ay… perdona.·¿Me he pasado un poco?”·· T-tía Kazuko…·…·↓
+“Perdón.·Se me ha ido la cabeza”·· “…·…·No pasa nada.·Pues hagamos una pregunta directa”↓
+“¿T-todavía hablamos con Kazama?”
+--
+“Jiji, lo más importante.·¿Kazama me quiere?”·· Hum, a saber qué dice ahora.
+--
+
+@fa0cf
+<8a1e><d706>“A ver, él ha dicho esto.··…·…·Kazuko, bailar con usted es divertido, lo mejor. De verdad… eso”·· “…·…·”·· La tía Kazuko me miró fijamente, muy seria.↓
+Sin abrir la boca, con el ceño fruncido.
+--
+“…·…·”·· Un silencio profundo.·La tía Kazuko se quedó así un rato.↓
+…·…·¿Por qué se calla?··
+Todos esperan lo siguiente.↓
+“Esto… pues eso”
+--
+Intenté que siguiera yo.↓
+“…·…·”·· Pero no contesta.↓
+“Oiga, tía Kazu…·…·”·· Al insistirle, la tía Kazuko habló despacio.↓
+<8811><d608>“Qué raro.·Él no hablaría así.·Es mucho más campechano.·No es él”
+--
+No para de ladear la cabeza.↓
+…·…·¡Ay, no!·¿Tenía que haberlo dicho tal cual?↓
+
+“E-esto… lo repito.·En realidad…·…·”·· “…·…·Da igual.·Seguro que ha venido algún espíritu malo.·Yo lo sé”
+--
+La tía Kazuko se convence sola.↓
+<d706>“Vamos a hacer un exorcismo.·{N}, primero te quedas sola en este cuarto.·Pongo una barrera y rezo desde fuera de la puerta.·Venga, todos fuera”
+--
+“¡¿Eh?! ¡Espere!”··<4c0900> Mi grito no sirvió de nada; todos se levantaron.·Y salieron deprisa por la puerta.↓
+“Oiga, no se vayan… ¡ah!”
+--
+<4a06>Me cerraron la puerta en las narices.↓
+…·…·Vaya.·No esperaba esto.↓
+<8a0c><880c><9f36><be502020><7715><e2>(…·…·Mal, {N}.·Como no has transmitido bien lo que dije, mira lo que pasa)
+--
+La voz de Kazama me retumba en la cabeza.·Y a la vez siento que el cuerpo flota.↓
+“¡Honyarakapuuu, hanyarakapiii, namu namu namu, haaaaa!”· Se oyen los rezos de la tía Kazuko al otro lado.
+--
+¡A-a-aaaah!··
+Al momento, estaba volando.↓
+Miré abajo y mi cuerpo estaba tirado en el cuarto.↓
+E-esto… ¿no será…·…·? ¿Un viaje astral?↓
+
+¡Tía Kazuko, qué apuro!
+--
+¿No era echar al espíritu de Kazama?··
+¡¿Para qué sacas el mío?!↓
+
+(Anda, {N}.·
+¿De paseo?)··
+Suena la voz despreocupada de Kazama.
+--
+(¿Te importa que te preste el cuerpo un rato?)··
+¿Eh? ¿Eh?↓
+
+Mi cuerpo, tirado en el suelo, se incorporó.↓
+Claro.·Kazama se había metido en ese cuerpo.
+--
+“¡Tía Kazuuuko, ya está! ¡El espíritu se ha ido! Muchas gracias”· Mi mano aporrea la puerta y mi boca dice lo que quiere Kazama.↓
+K-Kazama… ¡¿qué piensas hacer con mi cuerpo?!
+--
+Se abre la puerta y vuelven a entrar todos.↓
+<9f09><c0><e2>“Qué susto, {N}”·· La tía Kazuko abraza fuerte a Kazama con mi forma.↓
+¡¿Qué susto ni qué susto?!·
+¡¡El peligro es ahora!!
+--
+Todos aplauden.·Celebran que estoy bien.↓
+Solo quería oír historias de miedo, ¿cómo he acabado así…·…·? En medio de tanta emoción, solo yo lloraba por dentro.
+--
+
+@fa509
+<8a0c><d709>“O sea, mira.·Que es asín.·El Kazama ese es como que muy bailón y muy de hamburguesa, ¿sabe? ¿Pillao?”↓
+“…·…·¿?”·· La tía Kazuko se queda boquiabierta.·Me he pasado de a mi aire.
+--
+<d608><5a>“No lo entiendo.·Pues te lo digo claro.·¿Kazama me quiere? Eso quiero saber.·Ahora contéstame bien”·· …·…·Se ha enfadado.·Y a la vez, Kazama me habla.
+--
+<880c><a138ad><be502018><7715><e4>(…·…·Kazuko.·Enfadada también eres mona.··Pero {N} es tonta.·No me gusta decirle esto a una chica, pero no sabes ni hablar.·
+¿Pillao?)↓
+
+Gr, grrr.·Me imita.
+--
+Qué rabiaaa.·Tía Kazuko, ¿de verdad este es tan popular?↓
+
+(Qué cosas dices, {N}.·Bueno, da igual.·Ahora hay que contestar a Kazuko.
+--
+…·…·Kazuko.··Me encantas.↓
+Sí.·Así que… ¿quedamos un día?··
+El sitio… la playa.·El mar es el sueño de todo hombre.··¿Entendido?)↓
+
+<8a0c><a10606><c0><e4>“{N}, ¿qué dice Kazama?”
+--
+La tía Kazuko me mete prisa.·Esta vez tengo que contestar bien.↓
+Pero Kazama no hay quien lo entienda. ¿Sabré transmitirlo?↓
+…·…·Pero no queda otra.
+--
+Si Kazama quiere o no a la tía Kazuko.·Esta será la última pregunta.↓
+Dicen que si el espíritu de un vivo está mucho tiempo fuera del cuerpo, peligra su vida.
+--
+
+@fa713
+“Tía Kazuko, qué pena acabar ya.·Kazama habla muy bien.·Hagámosle más preguntas”·· Hum.·Igual soy un poco retorcida.
+--
+<8838>“…·…·Vale, pero primero contesta mi pregunta.·Si Kazama me quiere”·· “Esto… eso lo dejamos para el final.·Hágale más preguntas”↓
+“Pues… le pregunto por su primer amor”
+--
+“Eso, eso”··<da> Y así pasó muchísimo tiempo.↓
+La tía Kazuko pregunta y pregunta, y yo contesto una por una.↓
+“Oye, yo me voy a dormir”·· Los demás fueron saliendo del cuarto. Con cara de aburridos…·…·
+--
+<b009><d418><4c0606><d5><5a>Cuando me di cuenta, solo quedábamos la tía Kazuko y yo.↓
+“Siguiente pregunta”·· La tía Kazuko sigue preguntando.↓
+<a138ad><be502018><7715><e4>(Jujú, qué noche tan divertida…·…·)··
+El espíritu de Kazama disfruta.
+--
+…·…·¿Cómo he acabado así?·Arrepentida, seguí transmitiendo lo que decía Kazama.↓
+<8a1e><5709><d330><da><d5><5a>Y sin darme cuenta me dormí.·…·…·Cuando desperté, era de día.
+--
+Entra la luz de la mañana.·<4d06>Hay jaleo en el cuarto de al lado.↓
+Alguien viene corriendo.·<8825><4e06>“¡Ay! ¡Kazama ha muerto esta noche!!”·· Ah, la tía Kazuko…·…·
+--
+“{N}, Kazama…·…·”·· Ay, ¿ha muerto?↓
+
+Claro, preguntarle tanto al espíritu fue un error.·La tía Kazuko tiene los ojos rojos de lágrimas.↓
+<9f34><be502020><7715><8824><e2>…·…·Un momento.
+--
+<92><884c>Pensándolo bien, ¿esto no es un asesinato?·
+¿Ha muerto Kazama porque me metí donde no debía…·…·?↓
+
+Desde entonces sueño cada noche con Kazama.↓
+Me guarda un rencor tremendo.
+--
+<4ead>“Me reencarnaré en tu hijo.·Y cuando nazca, me vengaré”·· Me dice en sueños.↓
+Vengarse cuando nazca… ¿qué piensa hacer?↓
+
+“Me reencarnaré en tu hijo, seguro”·· Cada noche empapo la almohada de lágrimas…·…·
+--
+
+@faa01
+“El mar es el sueño de todo hombre”·· “¿Eh…·…·?”·· La tía Kazuko abre mucho los ojos.↓
+“Que el mar es el sueño de todo hombre”·· “…·…·…·…·”·· Se hizo un silencio helado.
+--
+Ay, no. ¿Qué estoy diciendo?·Tengo que rectificar.↓
+“Esto, que…·…·”·{OPC}El mar es el sueño del hombre
+Perdón: es el sueño de la mujer
+@faa73
+“El mar es el sueño de todo hombre”·· Lo dije tajante.↓
+A ver si alguien se ríe.·Quiero que quede en broma.↓
+“…·…·”··<4a08> La tía Kazuko se levantó sin decir nada.↓
+“¡Eh, ¿adónde va?!”
+--
+“Ya está bien, no os aguanto.·Las historias de miedo, contadlas vosotros”··<d8> Ay…·…·. Se ha ido.↓
+<4c0602>“Jo, se ha ido mamá.·Por decir tonterías, {N}”
+--
+Este Yoshio.·Qué rabia me da.↓
+Pero el ambiente se ha enfriado del todo.·<d9>Todos se van levantando y se van.↓
+Con lo bien que íbamos con las historias.
+--
+Cargárselo en la quinta historia.↓
+…·…·¿Mm?··
+¿Qué es esto? Kazama vuelve a refunfuñar.↓
+<a138ad><be502018><7715><e4>(¿Se han ido todos? …·…·Qué aburrido.·Yo también me voy)
+--
+<5709><e8><d9><e9><5a><8838>¡B-bieeen!··
+Ahora estoy sola… ¿eh?↓
+
+<a10617><c0><e4>El tío Tetsuo…·…·.·Se ha quedado, sonriendo.·¿Será porque he hablado del mar?↓
+El mar es el sueño del hombre… ya.·Como el tío Tetsuo es aventurero.
+--
+¿Le habrá llegado?·
+Si era broma.↓
+La culpa es mía por no hablar en serio.·Ay…·…·↓
+Esta noche me la paso hablando del mar con el tío Tetsuo.·…·…·…·…·…·…·Un momento.
+--
+¡Ni hablar!··
+¡Ahora que se ha ido el espíritu de Kazama, hay que seguir con las historias!↓
+
+<da>“¡Perdonad! ¡Esperad todos!”·· Volví a llamarlos a todos.
+--
+<4a09>“Perdón por la tontería.·Es la primera vez que hago espiritismo y me he asustado…·…·”·· Disimulé como pude y se volvieron a sentar.↓
+“{N}, el mar sí que es el sueño de todo hombre.·Al tío no le parece ninguna tontería”
+--
+Al tío Tetsuo, ni caso.↓
+“El espíritu de Kazama se ha ido”·· Lo expliqué rápido y seguimos.↓
+<4c0606>“{N}, ¿estás bien?”·· Ah, la tía Kazuko.↓
+“Perdone, no he servido de mucho”
+--
+“Ay, perdóname tú, por pedirte una sesión de espiritismo.·Lo de Kazama, ya está.·Se lo preguntaré a él directamente”·· “Ya…·…·”·· Menos mal.
+--
+Por un momento no sabía cómo acabaría esto…·…·.·Bueno, ánimo, vamos con la siguiente historia.
+--
+
+@fad75
+“Perdón.·El mar es el sueño de la mujer”·· “…·…·Ya.·Eso me da igual.·Lo que quiero saber es qué siente él”·· “Ah… vale”↓
+Qué apuro. Tengo que transmitir lo que siente Kazama.
+--
+A ver, ¿qué dijo antes?·
+{OPC}Que adora a la tía
+El mar es el sueño del hombre
+@fade1
+<d709>“¡Kazama es mío! ¡No se lo doy a nadie!”·· ¡¡Grité como poseída!!↓
+
+<880c>La tía Kazuko se quedó con la boca abierta, quieta.↓
+Con este giro no sabe ni cómo moverse.
+--
+“La verdad es que lo conozco.·¡Y no solo lo conozco: lo amo!”·· Me vengo arriba y suelto de todo.·Me hace gracia ver a la tía Kazuko desconcertada.↓
+<d606>“…·…·Ya.·{N}, así que era eso.·Por fin has dicho la verdad.·Has caído de lleno en mi interrogatorio”
+--
+…·…·¿Eh?↓
+
+“Lo de que Kazama me tiraba los tejos es mentira.·Y todo lo que he hecho, también.··Solo quería asustarte y saber qué sentías”·· ¡¿Queeeé?!↓
+
+<d707>“No pasa nada.·Los Kazama son una familia de las de categoría.·Doy mi bendición”
+--
+Aunque me la des…·…·↓
+“Con amor, la edad da igual, ¿no?”·· ¡¡Que no va de eso!!·
+¡A mí el que me gusta es Yasuaki!↓
+
+Además, a ese Kazama no lo conozco.·Y su espíritu es rarísimo.
+--
+“De pequeña, Kazama jugaba mucho contigo, ¿no?·Y decías que de mayor te casarías con él.·Me acuerdo.·Pero quién iba a decir que se cumpliría”·¡Mentira!··
+¡¡No puede ser!!
+--
+“E-esto…·…·”·· “Los Kazama viven aquí cerca, ¿no?·¿Vamos ahora a presentarnos?”↓
+“N-no hace falta.·Por favor, no”·· “Jiji, qué vergonzosa”·· La tía Kazuko se ríe, inocente.
+--
+Diga lo que diga, no me va a escuchar. “¡Venga, vamos, ahora mis-
+mo!”·· …·…·He perdido.↓
+“Mejor mañana.·Hoy es muy tarde”·· Fue lo máximo que pude decir.
+--
+Mañana me escaqueo como sea y me vuelvo a casa.·Pero… menudo imprevisto.↓
+“Oiga, tía Kazuko.·Vamos con la siguiente historia”·· Ya me da igual, sigamos.
+--
+Pero.↓
+La tía Kazuko me cae bien, es muy maja.·¿Por qué se ha hecho esta idea tan horrible?↓
+
+<da>…·…·La culpa es mía.·Por decir que amaba a Kazama.
+--
+(Kazuko, a la que quiero es a ti…·…·)··
+Kazama lo murmuró y se fue de mí en silencio.
+--
+

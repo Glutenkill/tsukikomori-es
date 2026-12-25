@@ -1,0 +1,784 @@
+@103577
+Me toca a mí, ¿verdad? A decir verdad, no me gusta mucho contar estas cosas.↓
+Pero, en una reunión así, me aguantaré y la contaré.·…·…·…·…·Las enfermeras somos profesionales del cuidado de pacientes.
+--
+Por eso, a veces nos piden cuidados a título particular.↓
+Una compañera mía tuvo un caso. Un conocido le pidió que cuidara a una niña.↓
+Enfermiza desde pequeña; nunca había salido de casa, por lo visto.
+--
+Y encima perdió a sus padres de pequeña y vivía sola con su hermano mayor.↓
+El hermano había sido médico y, pensando en ella, se mudó a un pueblo de aire limpio.↓
+No sé los detalles, pero el sueldo era muy bueno, por lo visto.
+--
+Así que ella decidió ir a aquella casa, pero…·…·. {N}, ¿crees que fue por el sueldo?·
+{OPC}Un poco, creo
+¡Qué va, para nada!
+@1036c0
+<d711>Ay… qué pena. Las enfermeras no somos así.↓
+
+@1036dc
+Lo primero de todo, un corazón amable que piense en los demás. Sin eso, no se puede ser enfermera.↓
+El dinero o la recompensa casi ni existen en nuestra cabeza.
+--
+<d60e><5a>Seguro que ella también era así. Aun así, al ver la casa por primera vez, se quedó sin aliento.↓
+Decenas de minutos por caminos sin camino, guiándose por un mapa.<8a1e><a15900><a2><8837> Una casa enorme en lo más profundo del bosque.
+--
+Una mansión de estilo occidental impresionante, como de película extranjera.↓
+Las paredes cubiertas de hiedra daban fe de su linaje. Mientras ella se quedaba allí boquiabierta, la pesada puerta se abrió chirriando.
+--
+<8842><a100f8><933c><a3><8837>“Bienvenida.·La esperábamos”·· …·…·Allí había un joven alto, de unos treinta años, con camisa negra.↓
+La miraba desde arriba con unos ojos tranquilos, de color profundo.
+--
+“E-esto, yo…·…·”·· “Viene a cuidar a mi hermana, ¿verdad?·Le enseño enseguida”··<d9> Sonriendo, el joven la hizo pasar.↓
+En el salón, de techos altos, había cortinas gruesas echadas. Y eso que aún era por la tarde.
+--
+<4eb2>Y en el centro, en un sofá granate, estaba sentada una niña preciosa.↓
+El pelo negro y brillante, ondulado y ligero, le caía sobre los hombros.↓
+Con un chal grande sobre el camisón blanco, parecía una muñeca antigua encantadora.
+--
+Sus ojos de color castaño claro la miraban fijamente.↓
+“Esta es la enfermera que te va a cuidar”·· Con la voz del joven, la niña parpadeó y bajó un poco la cabeza.↓
+Pero de sus labios no salió ni una palabra.
+--
+Una enferma difícil, pensó. Bueno, todo enfermo tiene algo de difícil.↓
+<4bf8>El joven, como para compensar a su hermana tan seca, le sonrió con naturalidad.
+--
+“Yo soy Kyosuke y mi hermana, Sarasa.·Perdimos a nuestros padres pronto y en esta casa solo estamos nosotros dos.·Póngase cómoda”··<4c5a00> ¿Solo dos en una casa tan grande?↓
+
+Por un momento le pareció raro, pero prefirió no preguntar más.
+--
+Todo el mundo tiene sus motivos. Tú también harías lo mismo, ¿verdad, {N}?·
+{OPC}Supongo que sí
+Lo que me pica, lo pregunto
+@103a57
+¿Verdad? Se entiende lo que sintió.↓
+
+@103a6b
+No quería llevarse mal con sus nuevos jefes.
+--
+
+@103a80
+<8a78><4a5b>Le dieron un cuarto en el primer piso. Al lado, el cuarto de Sarasa; enfrente, el de Kyosuke.↓
+Antes incluso de deshacer la maleta, fue al cuarto de Sarasa.↓
+Llamó y nadie contestó, así que giró el pomo con cuidado.
+--
+Y la puerta se abrió sin más. En el suelo había algo.↓
+Se acercó a recogerlo y…·…·<a100ea><a3><883e> era una muñeca sin cabeza. Arrancada a la fuerza…·…·↓
+“¿Qué hace?”·· De repente sonó una voz a su espalda.
+--
+Una voz preciosa, como un cascabel, pero fría.<4bb2> Allí estaba Sarasa, sin expresión.↓
+“Perdona, como la puerta estaba abierta…·…·”·· “Fuera”·· Sarasa la cortó en seco.
+--
+Y le cerró la puerta en las narices.<4c5a00> Al llegar la hora de cenar, se juntaron los tres en el comedor.↓
+Quiso disculparse, pero Sarasa, como si nada, removía la sopa con la cuchara.↓
+Sin más remedio, ella tomó una cucharada de sopa.
+--
+¡Y en la boca algo se movía!·
+Escupió la sopa sin querer.↓
+Sobre el mantel blanco, entre la mancha que se extendía, se retorcían, del tamaño de granos de arroz…·…·…·…·
+@103c6b
+¡¡gusanos!!↓
+
+<ce><5a>“¡Ugh!”·· Se puso pálida.
+--
+“¡¿Está bien?!”··<da><b4> Kyosuke corrió a frotarle la espalda.↓
+“E-es que… en la sopa…·…·”·· Intentó señalar la mesa y se quedó helada.
+--
+<8800><4d00>Los gusanos que había ahí no estaban. Ni uno.↓
+“Oiga… ¿qué ocurre?”·· Kyosuke la miraba preocupado.
+--
+“No… nada.·Perdone, me he alterado…·…·”·· Lo dijo como pudo, con la piel de gallina.↓
+Serían imaginaciones…·…·. Eso quiso creer.
+--
+<4c00f8>“Si es así, mejor.·Si se encuentra mal, dígamelo”·· Kyosuke le puso delante el plato principal.↓
+Con una campana redonda de plata, de las de verdad.<8a78><d9> Y al levantarla…·…·
+--
+<880f>se levantó y gritó.<be402020><7715><8804><4d34> En el plato había una rata muerta, oscura.↓
+“¡U-una ra…·…·!!”·· Con lágrimas en los ojos, se volvió hacia ellos.↓
+¡Y los dos la miraban sin entender nada!
+--
+“¿Qué ocurre?”·· Miraban su plato sin inmutarse.↓
+¿Qué significaba aquello?·
+¿No veían la rata?·
+{OPC}Mienten los dos
+Son imaginaciones suyas
+@103e87
+Ya, eso crees, {N}. Pero ella ya no podía ni pensar.↓
+El olor del cadáver, templado por el calor del plato, le subía a la nariz.
+--
+“¡Ugh!”·· No pudo más y salió corriendo del comedor.↓
+<d8><c0>Subió la escalera corriendo y se metió en su cuarto. Levantó la colcha para meterse en la cama y…·…·↓
+
+@103f13
+¡sobre la sábana había la cabeza de un gato, chorreando sangre!
+--
+Con los ojos entreabiertos, la miraba con rencor.↓
+“¡¡Noooooo!!”··<d8> Gritó y perdió el conocimiento.↓
+…·…·…·…·En la oscuridad, le pareció oír una voz y se volvió.↓
+<884c><4e95>Allí flotaba una cara pálida.
+--
+La cara de una vieja, arrugada, siniestra, con las cuencas vacías.↓
+“Vete… márchate de aquí… ahora mismo…·…·!”·· Repetía en voz baja, amenazándola.↓
+¿Quién eres?·
+…·…·Quiso preguntarlo, pero la cara se fue alejando.
+--
+<8a78><4c5bf8>Cuando despertó, estaba en la cama. Kyosuke y Sarasa la miraban.↓
+Quiso incorporarse, pero no tenía fuerzas.
+--
+“El gato… el gato…·…·”·· “¿Qué le pasa al gato?”·· Kyosuke preguntó preocupado.↓
+Iba a decir que en la cama había la cabeza de un gato, pero dudó.
+--
+¿Sabes por qué?·
+{OPC}Ya no sabía si fue real
+Ya sabía quién era
+@1040b3
+Eso es. Pensó que lo había soñado.↓
+“…·…·Nada… no es… nada”·· Solo dijo eso, en voz baja, y se mordió el labio.↓
+Kyosuke frunció el ceño, compadecido.
+--
+“Parece cansada.·Descanse tranquila”·· Dijo eso y salió del cuarto con Sarasa.↓
+<a100b2><a3><8811>Justo al cerrarse la puerta, Sarasa se volvió. Le lanzó una mirada afilada.↓
+Como si quisiera matarla con los ojos.
+--
+<cb0c><6030><5703><8a1e><d9><cbc0><5a><883e>La puerta se cerró, pero a ella se le puso la piel de gallina.↓
+Ya sabía quién le hacía aquellas cosas. Aquella mirada llena de odio.↓
+Sarasa la odiaba, seguro.
+--
+Pero ¿por qué?·
+{OPC}No quiere curarse
+Quiere vivir sola con su hermano
+@1041e8
+Sí, ella también lo pensó. Que Sarasa la veía como un estorbo.↓
+Al pensarlo, le dio rabia. Había venido a aquella casa porque se lo pidieron.
+--
+Y recibir esas jugarretas, se mire como se mire, no tenía sentido.
+--
+<8a1e>
+@104248
+Y de repente alguien le agarró el pie. Un tacto helado.↓
+¡¿Quién?!·
+<9d0ed0><9d0e00><9d1030><9d1000><4e96><5509b80001><d418><d0><5139><a3><8804><5a><d5>Levantó la cara y delante, acurrucado a los pies de la cama, había algo que solo asomaba los ojos.↓
+Pelo largo enredado, dedos finos agarrándole el tobillo.
+--
+Hasta en el cuarto a media luz, se veía borroso y claro.↓
+“¡¡Aaaah!!”·· Del susto, movió los pies como loca.↓
+Al aflojarse la mano, cayó rodando al suelo.
+--
+<da><9d0e00><9d0e00><9d1000><9d1000>Al apoyar las manos para levantarse, de repente sintió una mirada.↓
+“…·…·…·…·…·…·”·· Se le heló la boca del estómago. ¡No mires!↓
+
+Alguien lo gritaba en su cabeza, pero los ojos se le iban hacia allí. Y lo que vio fue…·…·!
+--
+<4e40>Debajo de la cama, tumbado, escondido, «algo» deforme.↓
+Con unos ojos que se tragaban la luz, negros como agujeros, la miraba.↓
+<a13800><880f><933c><be402020><7715><a2><8804>Se levantó y corrió como loca. Se lanzó contra la puerta, pero no se abría.
+--
+Estaba cerrada con llave. Abrió con dedos temblorosos, salió al pasillo y, del impulso, chocó con la pared de enfrente.↓
+Se dio un golpe fortísimo en la frente y se quedó sin aire. Pero no era momento de amilanarse.
+--
+Apretando las piernas temblorosas, avanzó tambaleándose por el pasillo. Si la alcanzaba, a saber qué pasaría.↓
+Solo el miedo le movía las piernas.<d8><c0> Por fin llegó al rellano de la escalera que baja a la planta baja.
+--
+Un poco más y escapaba de allí. Y al dar un paso…·…·↓
+algo invisible le enganchó el pie.<8a1e> Ante sus ojos, todo dio una vuelta.↓
+<880f>Cayó escaleras abajo, de cabeza.
+--
+Y se estampó contra el suelo duro.<890a><be406040><7715><4d34> Le dolía todo como si la arrancaran.↓
+Podía moverse… pero la cabeza le estallaba. Y sangraba sin parar.↓
+Sin pensar, se tapó la herida con la mano y se levantó.
+--
+“¿Ve? Ya lo ha entendido.·Váyase de aquí”·· Una voz clara resonó en el rellano.↓
+<a100b2><c0><a3><8805>Sin saber cuándo, allí estaba Sarasa.
+--
+“¡Váyase!·¡Es un aviso!”·· “Sarasa… ¿por qué?”·· Pasmada, Sarasa le lanzó una mirada fría.↓
+¿Era todo cosa de Sarasa? Pero ¿por qué hasta este punto…·…·?
+--
+En su confusión no oyó los pasos que se acercaban por detrás.↓
+La cara de Sarasa se puso blanca de golpe.↓
+“¡Rápido! ¡Váyase de aquí… huya!!”
+--
+“¿Eh?”··<4be9> Fue a preguntar y, de la oscuridad de detrás, salieron dos brazos.↓
+Los brazos la inmovilizaron. Intentó resistirse, pero tenían una fuerza enorme. Sarasa gritó:
+--
+“¡¡Para, hermano!!”·· “No paro.·¡Es por ti, Sarasa!”·· Contestó quien la sujetaba.↓
+Eso es.<4bf8> Era Kyosuke.
+--
+“Kyosuke… ¿por qué hace esto?”·· “Es por Sarasa.·Lo siento, pero tiene que morir”·· Dijo y le clavó una jeringuilla que escondía.↓
+Al momento, ella se quedó sin fuerzas.
+--
+<8a64><d464><5709><6864><7908><d9><c0><5b1818187800780001><7701><7a><b50001><d5><5a>…·…·Cuando despertó, estaba atada bajo una luz deslumbrante.↓
+Miró alrededor: instrumentos que conocía bien. Aquello era…·…·!↓
+
+Se quedó helada. ¡¡Era un quirófano de lo más moderno!!
+--
+<8800><4ef8>“Se ha despertado.·Qué remedio”·· Sonó la voz de Kyosuke junto a la almohada.↓
+Miró y Kyosuke, con ropa de quirófano, la miraba desde arriba con cara de satisfacción.
+--
+“Tengo prisa, así que empecemos ya la operación”··<d418><5709><5b1818180030300001><7701><7a><5c00000018><940b><d9><d5><5a> Dijo y le tocó apenas el brazo desnudo con la punta de un bisturí plateado.↓
+La piel se abrió sin resistencia y salió un hilo de sangre.↓
+<be402020><7715><4f34f8>“Un cuerpo sano… magnífico”·· A Kyosuke le brillaban los ojos de forma inquietante.
+--
+Tenía brazos y piernas bien atados; no podía moverse. Estaba perdida.↓
+{N}, ¿tú qué harías?·
+{OPC}Pedir ayuda a gritos
+Preguntarle por qué
+@10491a
+Eso no sirve de nada. Es una casa sola en mitad del bosque.↓
+Por muy alto que grites, nadie te va a oír.↓
+Pero ella hizo lo mismo.
+--
+“¡Socorro! ¡¡Que venga alguien!!”·· Kyosuke se rio.↓
+“Es inútil.·Nadie la va a oír…·…·”··<8854><933c><8800> Entonces aporrearon la puerta.↓
+“¡Para, hermano! ¡¡No hagas más eso!!”·· La voz de Sarasa.
+--
+“¡No, Sarasa! Si no preparo uno nuevo, ya no aguantarás mucho, ¿no?!”↓
+“¡Para, hermano! ¡Ya da
+igual!”·· Como sacudiéndose la voz triste de Sarasa, Kyosuke negó con la cabeza.
+--
+“¡¡Continúo con la operación!!”·· Dijo, e iba a meterle el bisturí otra vez.↓
+<a100b2><c0><a3><8827>Con un estruendo, entró Sarasa. Con un cuchillo de fruta en la mano.↓
+Kyosuke se volvió, sorprendido.
+--
+<4bf8>“Sarasa, no será…·…·!”
+@104a79
+Sarasa se lanzó con todo el cuerpo y le clavó el cuchillo a Kyosuke.↓
+Él miraba a su hermana sin creérselo.
+--
+“No… puede ser… si era… por ti…·…·”·· “Perdóname, hermano.·Ya no quiero vivir a costa de otros”↓
+“Sara… sa…·…·”··<4c00b2> En las mejillas de Sarasa, que miraba a su hermano caído, brillaban lágrimas.
+--
+Luego Sarasa cortó con un bisturí las cuerdas que la ataban.↓
+“Váyase.·Se acuerda del camino, ¿no?!”·· “Pero ¿y tú…·…·?”·· Lo que iba a decir se cortó de golpe.
+--
+<be406040><7715><4c3800>La mejilla de Sarasa, lisa como la porcelana, se deformó de forma siniestra y se descolgó.↓
+Poco a poco, como el óxido en el metal, una mancha negruzca se extendía por la piel blanca.↓
+Y enseguida había cinco, seis.
+--
+“Sarasa… ¿qué es eso?”·· Sarasa se tapó la cara con las dos manos.↓
+El dorso de las manos también estaba flácido, cubierto de arrugas y manchas.↓
+“¡No me mire!”·· Gritó Sarasa y salió corriendo del cuarto.
+--
+Y descorrió de un tirón las cortinas gruesas.<d8><c0><8a1e><5b1818181800180001><7701><7a> La luz del amanecer entró en la sala oscura.↓
+Y…·…·<880f> Sarasa, con un grito largo, se desplomó.↓
+Cuando llegó hasta ella, ya no respiraba.
+--
+<5b1818180018180001><7701><7a><5c00000018><be402020><7715><8804><4d34>Mientras miraba, el cuerpo de Sarasa se marchitó y se convirtió en algo grotesco cubierto de piel flácida.↓
+Y se llenó todo de un olor dulzón, como a podrido.
+--
+Empapando la alfombra de un líquido marrón, lo que había sido Sarasa quedó en un bulto de setenta u ochenta centímetros.↓
+<8a78>Ella, que se quedó allí, no entendía ni qué había pasado.
+--
+
+@104d1d
+<d8><c0>Pero antes de salir de la mansión encontró una cosa. ¿Qué crees que era?·
+{OPC}El diario de Kyosuke
+El diario de Sarasa
+Una caja fuerte con dinero
+@104d5e
+<880e>Huy, has acertado. En el diario de Kyosuke estaba escrito todo lo que había pasado.↓
+Que su hermana Sarasa era enfermiza de nacimiento, y aun así la quería muchísimo.↓
+Y que Sarasa murió poco antes de empezar secundaria.
+--
+La desesperación de Kyosuke encogía el corazón a quien leyera el diario, me dijeron.↓
+Tras días y días llorando sin apenas comer, Kyosuke tuvo una idea.↓
+…·…·¿Conoces el «hangon»?
+--
+Es un hechizo para resucitar a los muertos. Lo habrás oído en algún cuento antiguo.↓
+Kyosuke buscó en libros y por fin encontró el «método del hangon».↓
+Y con él consiguió resucitar a Sarasa.
+--
+Pero había que tener cuidado con algunas cosas.<4d29> Quien resucita con el hangon pasa a ser un habitante de la noche.↓
+No puede recibir la luz del sol nunca. Y en el caso de Sarasa, había pasado demasiado tiempo.
+--
+La habían incinerado; solo quedaban las cenizas.↓
+Por eso, el cuerpo de Sarasa solo aguantaba unos meses.↓
+Después, la piel bonita se descolgaba y olía mal.
+--
+Como un cadáver abandonado, ponía, por lo visto.↓
+Así que Kyosuke le daba un «tratamiento». Es decir, le cambiaba a Sarasa la piel arrugada y manchada por piel nueva.↓
+Para eso llamó a la enfermera.
+--
+“Por Sarasa acepto el estigma de asesino.·Sarasa es mi única familia”··<d8> …·…·…·…·Eso ponía en el diario.↓
+Pero Sarasa no quería eso.
+--
+Por eso quiso echarla como fuera. Sabía que era la única forma de salvarla…·…·↓
+Sabría que quedaba como la mala, ¿no? …·…·Pobre Sarasa.
+--
+
+@10500c
+<8a1e><a1060e><c0><a4><880d>¿Qué fue de la mansión después?·
+Ni idea.↓
+Hasta esta historia se la saqué a ella casi a la fuerza. Pero me dijo una cosa.↓
+Que a aquel bosque tan profundo no se llega sin guía.
+--
+Así que, si ella calla, aquellos dos se quedarán así para siempre…·…·, dijo.↓
+Será su forma de ser buena. Bueno, aquí termino mi historia. El siguiente, por favor.
+--
+
+@1050a9
+<880e>Huy, has acertado. En el diario de Sarasa estaban escritas sus propias angustias.↓
+Que era enfermiza de nacimiento y murió antes de empezar secundaria.↓
+Que, aun así, cuando se dio cuenta, estaba en su cama y podía vivir como antes.
+--
+Que lo único: su hermano Kyosuke le dijo que no le diera nunca el sol.↓
+Y lo horrible que pasó después.↓
+<4d29>Cada pocos meses, la piel bonita de Sarasa se descolgaba y empezaba a oler mal.
+--
+Llegado ese momento, Kyosuke le daba un «tratamiento».↓
+¿Me entiendes? El «tratamiento» era cambiarle la piel arrugada y manchada por piel nueva.
+--
+Para eso, Kyosuke necesitaba cada cierto tiempo una mujer joven.↓
+“No sé por qué escribo este diario, si estoy muerta.·Pero no quiero que mi hermano haga más eso”··<d8> …·…·…·…·Eso ponía en el diario.
+--
+“Si mi hermano vuelve a traer a alguien, la echaré como sea”·· también.↓
+O sea, que a la enfermera la llamaron desde el principio como material para Sarasa.↓
+Y Sarasa quiso salvarla.
+--
+Después venía como una lista de ideas para que la «víctima» se escapara.↓
+La sopa de gusanos, el alambre de piano en la escalera para hacerla caer: todo estaba ahí, por lo visto.
+--
+No querer más víctimas la haría pasarse un poco, supongo.↓
+Pero Sarasa iba a la desesperada. Sería cruel culparla.↓
+…·…·Pobre Sarasa.<8a1e><a1060e><a4><880d> Ah, por cierto.
+--
+Hubo una cosa rara. En la lista de Sarasa no estaba el monstruo que le agarró el pie de noche, ni el de debajo de la cama.↓
+Y la puerta del cuarto estaba cerrada con llave.
+--
+Por mucho que Sarasa lo amañara, no habría podido preparar dos cosas así.↓
+Entonces…·…·?·
+Yo creo que eran espíritus de víctimas de Kyosuke.↓
+La verdad, no lo sé.
+--
+Bueno, aquí termino mi historia. El siguiente, por favor.
+--
+
+@1053aa
+<880e><4f060e>Huy, has acertado. Y ella se hizo rica.↓
+Y colorín colorado…·…·…·…· no, no acabó así.↓
+<d711>Se llevó el dinero e intentó gastarlo callada. Pero la policía la pilló enseguida.
+--
+Tenían apuntados los números de serie de los billetes. Sí, era dinero de un delito, por lo visto.↓
+No sé los detalles. Dicen que era dinero que se llevó un cirujano muy bueno.
+--
+<880d><d60e>Aquel médico tenía una hermana mucho más pequeña, enfermiza pero encantadora.↓
+La interrogaron a fondo sobre de dónde sacó el dinero. Hasta la llevaron a reconstruirlo.↓
+Pero nunca volvió a encontrar aquella mansión.
+--
+Sigue en la cárcel. Bueno, aquí termino mi historia. El siguiente, por favor.
+--
+
+@1054e7
+<da><c0>Huy, {N}. En una emergencia así, con quien quiere hacerte daño, ¿lo dices en serio?·
+{OPC}Totalmente en serio
+Lo decía por decir
+@105523
+Claro. Me había asustado un poco.↓
+Ella tampoco intentó hablar con él, claro. Más bien, no estaba para eso.↓
+Muerta de miedo, iba a gritar cuando…
+--
+<8854><933c><8800>de repente llamaron con fuerza a la puerta.↓
+<8827><931e><4eb2><8800>“¡Hermano! ¡Para ya!”·· Entró gritando Sarasa.↓
+“¡Lo que haces es de locos!”·· Con cara de enfado, se metió entre Kyosuke y la mesa de operaciones.
+--
+“¿Qué dices, Sarasa?·Estoy haciendo en esta casa un paraíso digno de ti”↓
+“¡No te lo he pedido! ¡Esto… esto es horrible!”·· Sarasa tiró con todas sus fuerzas de una cortina que cubría toda la pared.
+--
+La tela se rasgó y quedó a la vista lo que había detrás.↓
+Allí apareció…·…·…·…·!·
+<8a3c><a137d7><be402020><7715><a4><884c>Una mujer preciosa, sentada con la mirada baja.
+--
+De cintura para abajo estaba cubierta de escamas… y donde tenían que estar las piernas había una cola de pez curvada.↓
+Una sirena de leyenda, tal cual.
+--
+Detrás, un chico esbelto saliendo de un cuello de caballo musculoso, con los ojos cerrados, como dormido.↓
+Un centauro, sería. Y no solo eso.↓
+Seres así, raros, había muchísimos, quietos en silencio.
+--
+“Sarasa, no seas bruta.·Es el paraíso que te he hecho, ya que no puedes salir”·· La voz tranquila de Kyosuke daba aún más miedo.↓
+Y mirando bien, en las uniones de aquellos seres había arrugas y como costuras que no eran naturales.
+--
+<da><c0>“¡Para ya, hermano!”·· Gritó Sarasa y se lanzó contra Kyosuke.↓
+Cayeron los dos enredados, y…·…·
+@1057d3
+…·…·…·…·cuando se dio cuenta, Sarasa sangraba del pecho, sin fuerzas.
+--
+Tenía clavado hasta el fondo el bisturí de Kyosuke.↓
+<4eb2>“¡Sarasa!”·· Kyosuke la levantó corriendo.↓
+“Hermano… por favor…·…·”·· Una vocecita apenas logró decir eso.
+--
+Y ahí, Sarasa murió.↓
+<4c00f8>“¿Sarasa? ¡¡Sarasa!!”·· Kyosuke, pálido, sacudía a su hermana.↓
+Al ver que no reaccionaba, algo se le rompió por dentro.
+--
+“Sarasa… bien, el último toque”··<a13400><7715><a2><8804> Sin fijarse en ella, que miraba pasmada, Kyosuke puso a Sarasa boca abajo.↓
+Y sacó unas alas blancas enormes. Por el tamaño, de cisne.
+--
+Kyosuke, feliz, empezó a coserle las alas a la espalda.↓
+“Por fin estará completo.·Sarasa, el ángel del país de los cuentos.·Mi sueño de tantos años…·…·”·· Riéndose bajito, hablaba solo.
+--
+Mientras, ella se desató manos y pies y consiguió escapar.
+--
+
+@105981
+Huy, qué sorpresa. {N}, ¿eres tan buena persona?↓
+Lo normal es que en una situación así a nadie se le ocurra hablar.↓
+Pero, increíble, ella también lo hizo.
+--
+<4ef8>“¡¿Qué pretende?!”·· Preguntó con la voz quebrada.↓
+“Está claro… ¡resucitar a mi hermana mayor!”·· Contestó Kyosuke, y entonces…↓
+<a0b2><8827><931e><a3><8800>la puerta se abrió de golpe y entró Sarasa.
+--
+“¡Hermano! ¡Para ya!”·· “¿Qué dices, Sarasa?·¿No quieres que vuelva nuestra hermana?!”·· Al volverse gritando, Sarasa le dio una bofetada.
+--
+“¡Reacciona! ¡Nuestra hermana ya está muerta!”·· Sarasa lloraba.↓
+<a138f8><be402020><7715><4f0000>“¡Mentira! Nuestra hermana no está muerta.·¡¡Si preparo un cuerpo que sirva de recipiente, volverá con nosotros!!”·· Kyosuke agitaba los brazos como un crío.
+--
+Del manotazo, se cayeron unos frascos de la mesita y se rompieron.↓
+<8821><da><c0>Los productos se mezclaron en el suelo y salió una llamita azul.↓
+“¡No!”·· Sarasa gritó y soltó a la que estaba atada en la mesa de operaciones.
+--
+<8822><be402020><7715><4d32>Mientras, el fuego se extendía. Todo el cuarto ardía.↓
+“¡Huya!”·· Con la voz de Sarasa a su espalda, salió corriendo del quirófano.↓
+Pero allí el fuego se le había adelantado. Con el calor y el humo, no podía ni abrir los ojos.
+--
+¿Por dónde podía escapar? La desesperación le llenó el pecho de negro.↓
+<de06><4e1d><5a>Entonces el humo se movió y tomó la forma de una mujer blanca y borrosa.↓
+La mujer señaló hacia un sitio y allí desapareció el fuego.
+--
+Como si unas manos invisibles lo apartaran, dijo. Allí había una ventana abierta de par en par.↓
+<d378><d478><5709><8a78><a1060e><c0><d33c><d43c><b009><a4><b10d3c><5a><d5>…·…·Cuando volvió en sí, estaba tirada en el bosque. La mansión había quedado negra, quemada, hecha un desastre.
+--
+Luego se supo que la dueña de la mansión llevaba un año desaparecida.↓
+Su hermano y su hermana pequeña decían que cuidarían la casa hasta que volviera.↓
+¿Y si aquella mujer blanca que la salvó del fuego…·…·?
+--
+¿No sería la dueña desaparecida?·
+¿Quiso Kyosuke resucitar a su querida hermana mayor?↓
+
+<d711>Seguramente la hermana murió de repente, en un accidente o algo…·…·. Y él no lo soportó.
+--
+No… es solo una intuición mía. Pero así se entiende por qué pasaban cosas raras en la casa, ¿no le parece?↓
+Quien lleva oscuridad dentro atrae «cosas» de todo tipo.↓
+<d60e>…·…·…·…·Bueno, aquí termina mi historia.
+--
+¿A quién le toca ahora?
+--
+
+@105dc2
+Sí, ella también lo pensó. Que Sarasa no quería curarse.↓
+Así tenía para ella sola el cariño del amable Kyosuke.↓
+Al pensarlo, le dio rabia.
+--
+Había venido a aquella casa porque se lo pidieron. Y que le hicieran esas jugarretas por un capricho así.↓
+La rabia da fuerzas, ¿verdad? Con lo pesado que tenía el cuerpo, se levantó de golpe.
+--
+Tenía que decirle cuatro cosas o no se quedaba tranquila. Abrió la puerta.
+--
+
+@105e7f
+<8a1e>Por cierto, {N}, te acuerdas de cómo eran los cuartos que te expliqué, ¿verdad?↓
+Al abrir la puerta, ¿de quién era el cuarto de enfrente?·
+{OPC}Sarasa
+Kyosuke
+@105ebf
+…·…·Jujuju, eso. Por debajo de esa puerta salía luz.
+--
+<dd04><4f5ff4><5a>
+@105ee7
+<880e>Y se oía como un murmullo. Sarasa estaría en el cuarto de Kyosuke.↓
+Si iba ahora a quejarse a Sarasa, Kyosuke se enteraría.↓
+¿Y si Kyosuke le cogía manía?
+--
+Eso pensó. {N}, ¿tú irías ahora mismo de todas formas?·
+{OPC}Claro que iría
+Mejor luego
+@105f69
+Ya, como ella. Enfadadísima, llamó y abrió la puerta a la vez.↓
+<cbcc><6018><af04><b003><4c43b2><cbc0><5a>Dentro, en efecto, estaba Sarasa. Algo pálida, sentada en la cama.
+--
+<4bf8>“¿Qué ocurre? Tiene que dormir, si no le sentará mal”·· Kyosuke, que estaba en una silla delante de Sarasa, se levantó y se acercó.↓
+Le puso la mano en el hombro, preocupado y amable.
+--
+“¡¿Por culpa de quién cree que no duermo?!”·· Iba a gritar cuando sintió un pinchazo en el cuello.↓
+Se tocó del susto y tenía la mano llena de sangre.↓
+“¡¿Qué pretende?!”·· Gritó, y Kyosuke la sujetó rápido.
+--
+“Justo a tiempo.·¡Venga, Sarasa!”··<8a1e><4bb2> Sarasa temblaba.↓
+Parecía asustada, pero no le quitaba los ojos del cuello.↓
+Aquella mirada ardiente, embelesada, le dio escalofríos.
+--
+“Sarasa, ven”·· Insistió Kyosuke.↓
+Sarasa se levantó y se acercó con paso flotante, como si anduviera sobre nubes.↓
+<a13400><be402020><7715><a2><8804>Algo no iba bien. En su cabeza empezó a sonar una alarma.
+--
+Pero ya era tarde. Atrapada por los brazos fuertes de Kyosuke, ¿qué iba a hacer una mujer frágil?↓
+Y aunque escapara, ellos conocían la casa de memoria. Todo en contra.↓
+Aun así, ella pensaba con calma.
+--
+No rendirse hasta el final es una de las condiciones de una buena enfermera.↓
+Pero esa razón también se esfumó en el último momento.<dd03><9f2b><c0><4d00> Sí… al ver los ojos dorados y brillantes de Sarasa.↓
+<880f><d8>Cuando se cortó su grito, la casa quedó en silencio.
+--
+Un silencio lúgubre… como de cementerio.<d430><b009><884c><4eb2><5a><d5> Al rato, Sarasa levantó la cara.↓
+Y se volvió con rencor hacia Kyosuke, a su lado.
+--
+“Qué cruel… hermano.·Yo ya no quiero hacer esto…·…·”↓
+“No hay más remedio, Sarasa.·Tu madre me pidió que te cuidara”·· Kyosuke le acarició la cabeza con cariño.
+--
+Sarasa miraba triste a la nueva víctima, ya fría… o sea, a la enfermera.↓
+En el cuello le quedaba la herida de la que acababa de beber Sarasa.
+--
+“Hermano, yo… ¿por qué soy de otra especie que vosotros?”·· Murmuraba con voz de llanto, pero dicen que estaba radiante de belleza.↓
+<8a3c><4c060e>…·…·{N}, conoces las historias de vampiros, ¿verdad?
+--
+Una estirpe de la noche que odia el sol y se alimenta de sangre. ¿Será solo un cuento?↓
+
+No solo en la lejana Europa: en libros antiguos de Japón también se habla de una estirpe que ama la sangre.
+--
+Claro, puede que la leyenda llegara con el comercio.↓
+Pero ¿y si no? En este siglo ha habido casos de gente que murió sin una gota de sangre. ¿Por qué será?
+--
+¿No será que Sarasa…·…·…·…·? No, solo me interesan estas cosas y sé un poco más que los demás.↓
+No lo digo con pruebas. …·…·¿La enfermera?·
+Sigue desaparecida.
+--
+No tenía familia, así que nadie la buscó, supongo.↓
+Estará enterrada en algún sitio de aquel bosque.↓
+……………………………………………………………………………………………………………………
+--
+<880d><d710>…·…·…·…·Jujuju. ¿Que cómo sé todo esto?↓
+
+Es que viene a verme… ella.
+--
+Querrá que encuentren pronto su cuerpo. Sabe que hablo con los espíritus y me pide, por compañerismo, que la busque.↓
+Pero ni hablar. Si me pilla Sarasa, menudo lío.
+--
+Bueno, algún día que me apetezca igual voy.↓
+Es que en el fondo soy demasiado buena y siempre salgo perdiendo… jujuju.↓
+Aquí termina mi historia. ¿Quién falta por contar?
+--
+
+@106553
+Ya, como ella. Pensó ir a quejarse cuando Sarasa volviera a su cuarto.↓
+<da>Mientras, volvió a la cama a descansar. Era medianoche y hacía un poco de frío.
+--
+Pero se quedó dormida sin querer. Sería el cansancio.
+--
+<8a1e>
+@1065c4
+Huy, no. El cuarto de Sarasa es el de al lado.↓
+Así que primero miró la puerta de al lado.<dd04><4d5f><5a> Oscuridad, ni un ruido.↓
+¿Se habría dormido?·
+{OPC}Creo que sí
+Creo que no
+@10661b
+Claro. A medianoche los niños duermen.↓
+Pero entonces vio que por debajo de la puerta de enfrente salía luz.
+--
+
+@106652
+Eso. Para hacer maldades, la noche va mejor que el día, ¿no cree?↓
+
+Así que Sarasa estaría pensando la siguiente forma de echarla.↓
+Pensándolo, abrió la puerta sin llamar.
+--
+<a100b2><a3><884c>Y allí… no había nada. Ni suelo, ni paredes, ni techo.↓
+Solo, en medio de un espacio negro, flotaba Sarasa.↓
+Se agarró a la puerta. ¿Qué estaba pasando?
+--
+Como leyéndole la cara, Sarasa sonrió.↓
+“Esto es mi sueño.·La casa, mi hermano Kyosuke, todo son personajes de mi sueño.·Y usted también”·· Lo dijo muy orgullosa. Ella estaba confusa.
+--
+“¿Qué quieres decir? Yo estoy viva”·· “No.·¿No se había dado cuenta? Desde que entró en esta casa, es parte de mí.·Mire lo que puedo hacer”··<a13400><be406040><7715><4d00> Sarasa dio una palmada y de todo su cuerpo brotó sangre.
+--
+Sin heridas, salía sangre a chorros.↓
+“Con mi hermano solo me aburría.·Ahora usted me divertirá un tiempo”·· Oía la voz de Sarasa, pero no la veía. Se le nublaba la vista.
+--
+Se le enfriaron los dedos y fue perdiendo el sentido.
+--
+<d8><c0>“Tranquila, no se morirá.·Aunque le saque toda la sangre o le corte la cabeza, puedo volver a empezar las veces que quiera.·Juguemos tranquilas… para siempre”·· Lo último que oyó, mientras se desplomaba, fue la carcajada de Sarasa…·…·
+--
+<8a1e><d460><d360><b009><4f060e><5a><d5>Así terminó la tía Masami su historia.·…·…·…·…·…·…·¿Eh?↓
+
+¿Qué ha sido eso?·
+<880e>Demasiado elaborado para ser inventado, pero tampoco parece real.↓
+Además, ¿cómo se ha enterado de todo eso?
+--
+<d710>“Jujuju… tienes cara de preguntarte cómo sé yo esto”·· La tía Masami sonríe con aire misterioso.↓
+“{N}… en este mundo hay cosas que es mejor no saber… jujuju”·· Qué mal rollo.
+--
+¿Qué sabrá la tía Masami?·
+“Venga, {N}.·Que nos cuente el siguiente…·…·”
+--
+
+@106993
+<da>Eso, ella sabía quién era. Sarasa… no podía ser otra.↓
+Pero no armó jaleo. Al fin y al cabo, era una enferma.↓
+Si la enfadaba y se cerraba en banda, sería peor para el tratamiento.
+--
+Y al día siguiente.<8828><4f5bb2> Al levantarse, la esperaba Sarasa, sonriendo.↓
+“Qué bien, enfermera.·Aprobada”·· Al oírlo, se quedó sin entender nada.
+--
+“Si va a vivir con mi hermano y conmigo, tenía que caerme bien.·Usted no armó jaleo con mis travesuras, ¿no?·Por eso está aprobada”·· Contestó Sarasa, sonriente.<8a1e><da><8837> ¿Lo de ayer, travesuras…·…·?
+--
+Pero, pensando que era una enferma que no podía salir de casa y lo hacía por aburrimiento, no pudo reñirla.↓
+Desde entonces vivieron bien, con Sarasa ya en confianza.↓
+Y Sarasa parecía mejorar poco a poco.
+--
+Y una mañana, Sarasa entró en su cuarto.↓
+<4f5bb2>La despertó y le dijo:↓
+“Buenos días.·Te he traído té, tómatelo”·· Sarasa sonrió.
+--
+Se incorporó y cogió la taza. Qué cariñosa está, comparado con al principio… pensaba.↓
+Y, al tomar un sorbo de té caliente, cayó en la cuenta:↓
+<8a3c><da>¿No cerré anoche con llave…·…·?
+--
+Le subió algo amargo.↓
+<be406040><7715><8821><4d34><930a><8800>“¡Ugh!”·· Se agarró la garganta y se retorció.↓
+Un dolor que quemaba, náuseas y un dolor de cabeza horrible.↓
+Sarasa, al verlo, se rio contenta.
+--
+<4eb2>“Jiji, así se quedará siempre.·Aunque me cure, no se irá, ¿verdad?”·· …·…·Sarasa le había echado algo al té.↓
+No lo hizo con mala intención.
+--
+Solo quería que su querida enfermera se quedara para siempre.↓
+Al final ella dejó de moverse. Sarasa consiguió una hermana mayor que se quedaría con ella para siempre.↓
+<d378><d478><5709><8a78><a1060e><c0><5a><d5><a4><880d>…·…·Lo que pasó después, no lo sé.
+--
+Sarasa y los suyos serán felices, ¿no crees, {N}?↓
+Que alguien que te quiere hasta matarte no sea feliz… eso no se puede consentir, ¿verdad?↓
+<d710>…·…·…·…·Huy, qué cara. Igual todavía no lo entiendes, {N}.
+--
+Jujuju… aquí termina mi historia. ¿Quién falta por contar?
+--
+
+@106d48
+Sí, puede ser. La única que lo vio y se alteró fue ella.↓
+Venía cansada del viaje; igual eran imaginaciones. Ella también lo pensó y se aguantó.
+--
+{N}, ¿tú también eres de las que se aguantan en estos casos?·
+{OPC}Más bien sí
+Yo no me aguanto nada
+@106db8
+Huy, es lo más sensato. Aquella vez la cosa quedó ahí.
+--
+
+@106ddb
+<8a1e><d8><c0><883e>Pero, al llegar la noche, cambió la cosa. Más bien, sola en su cuarto, hasta ella se fue enfadando.↓
+Por mucho que lo pensara, la rata no podían ser imaginaciones.
+--
+O sea, que Sarasa y Kyosuke se habían puesto de acuerdo.↓
+No, Sarasa habría metido en esto a la fuerza al amable Kyosuke.↓
+No podía dejarlo así. Abrió la puerta del cuarto de golpe.
+--
+
+@106e7b
+Sí, aguantarse no es bueno para la salud. Si vives como ella, al final la cosa explota.↓
+¿Quieres saber cómo?·
+{OPC}Quiero
+Me da igual
+@106ec3
+Huy, con esa desgana, no te lo cuento. La historia de aquella vez acaba aquí.
+--
+
+@106eec
+<8a1e><d8><c0><883e>¿Verdad? Jujuju. Ya de noche, seguía alterada y no podía dormir.↓
+Cuando te enfadas, se te sube la sangre a la cabeza, ¿verdad? Por mucho que lo pensara, la rata no podían ser imaginaciones.
+--
+O sea, que Sarasa y Kyosuke se habían puesto de acuerdo.↓
+No, Sarasa habría metido en esto a la fuerza al amable Kyosuke.↓
+No podía dejarlo así.<dd04><4d5f><5a> Fue al cuarto de Sarasa.
+--
+Al ir a llamar, oyó un gritito ahogado.↓
+Con mal presentimiento, miró por el ojo de la cerradura.↓
+<8a1e><4c00b2>…·…·…·…·Dentro parecía estar solo Sarasa. Abrazaba a un cachorrito y lo acariciaba con la mejilla, parecía.
+--
+Pero cuando Sarasa se volvió hacia la puerta, lo vio.↓
+
+@107013
+¡¡Sarasa le chupaba la sangre del cuello al cachorro!!
+--
+
+@107028
+Casi grita, pero se aguantó como pudo. Y luego, con la cabeza hecha un lío, pensó.↓
+Lo de Sarasa no parecía normal. Con las cosas que le hizo, igual ni era humana… pensó.
+--
+Vampira…·…·…·…·. No tardó mucho en venirle esa palabra.↓
+<8a78><da>Volvió despacio a su cuarto y esperó. Y a medianoche volvió a salir.
+--
+Se coló en el cuarto de Sarasa y se puso junto a la cama donde dormía.↓
+Y levantó el atizador que escondía…·…·!!↓
+
+<882d><be406040><7715><931e><8800><4f34b2>“¡Ah!”·· El cuerpecito intentó saltar del golpe, pero el atizador se lo impidió y se movió de forma rara.
+--
+El atizador le había atravesado y se había clavado en la cama.↓
+Respirando agitada, miraba el cadáver de Sarasa.↓
+Si Sarasa era vampira, al atravesarle el corazón tenía que convertirse en ceniza. Y sin embargo…·…·
+--
+<a100f8><c0><4e00>“¡¿Qué hace?!”·· Sonó la voz de Kyosuke a su espalda.↓
+Vio a Sarasa en la cama y corrió hacia ella, pálido.↓
+“¡Sarasa! ¡¿Q-qué ha hecho?!!”·· En su cabeza empezó a sonar una alarma.
+--
+Algo raro… Esto no tenía que ser así.↓
+“Pero es que Sarasa es una vampira…·…·”·· Hasta la voz le temblaba.
+--
+“¡No diga tonterías! ¡¿Qué ha hecho con Sarasa?!”··<be402020><7715><4c3500> Al ver a Kyosuke a punto de llorar, se dio cuenta de lo que había hecho.↓
+Se mareó. Le saltaron las lágrimas y se abrazó a Sarasa llorando.
+--
+“Perdóname, Sarasa…·…·”·· Mientras, el cuerpecito iba perdiendo el calor.↓
+El arrepentimiento le partía el pecho. Y cuando una lágrima cayó en la mejilla suave…
+--
+<8835><a100b2><c0><4e00>Sarasa abrió los ojos de golpe. Saltó como una muñeca de resorte y le mordió el cuello.↓
+
+@10731b
+…·…·Sarasa, con los ojos cerrados, saboreándola, bebía a tragos la sangre fresca.↓
+La herida del pecho no parecía importarle nada.
+--
+Y Kyosuke, mirándola, asentía satisfecho.↓
+“Desde luego, creía que se nos escapaba el festín; qué nervios.·A partir de ahora, menos travesuras”·· Al decirlo, Sarasa se rio bajito.
+--
+Una sonrisa de ángel, de pureza absoluta, dicen. Si no murió con el corazón atravesado, no sería vampira, ni humana, claro.↓
+<8a1e><a10610><a4><882f>Que exista un monstruo tan adorable… no se lo cree una, ¿verdad? Jujuju… aquí termina mi historia.
+--
+¿Quién falta por contar?
+--
+
+@10741d
+<880f><933c><8804>Del susto, gritó sin querer. Sarasa se volvió con los ojos encendidos y saltó hacia ella.↓
+
+“¡Ah!”·· Se cayó de culo y delante, como saliendo de la puerta derretida, apareció medio cuerpo de Sarasa.
+--
+<4c0075>Lamiéndose con gusto la sangre de los labios, Sarasa dijo:↓
+“No se escapa…·…·”··
+@1074ac
+Y al instante unos colmillos afilados le alcanzaron la yugular.↓
+<8a1e><a10610><d378><d478><b009><a4><b12f78><5a><d5>…·…·…·…·Desde entonces nadie la ha vuelto a ver.
+--
+Aparte de mí, nadie sabe qué fue de ella… jujuju.↓
+Bueno, aquí termina mi historia. ¿Quién cuenta la sexta?
+--
+
+@10752c
+Huy, ¿en serio?·
+Eso no está bien.↓
+Buscarse enemigos a propósito es el colmo de la torpeza. Lo entiendes, ¿verdad?·
+{OPC}Más o menos
+No es asunto suyo
+@107573
+¿Verdad que sí? Entonces entenderá lo que sintió ella.
+--
+
+@107593
+Qué niña. Así, algún día lo pasarás mal.↓
+Y entonces ya será tarde para arrepentirse.
+--
+
+@1075be
+<d710>Huy, qué alegría. Que {N} entienda lo que es una enfermera de verdad.
+--
+
+@1075e1
+<a1060e><c0><a4><882f>Solo entendió, más o menos, que Sarasa, que parecía mala, en realidad quiso salvarla.↓
+Bueno, aquí termino mi historia. El siguiente, por favor.
+--
+

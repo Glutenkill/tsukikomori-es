@@ -1,0 +1,808 @@
+@1077ad
+Jo, por fin me toca. Casi me duermo de esperar.↓
+Ah, oye, {N}, ¿tú eres de las que dejan lo mejor para el final?↓
+
+¿O sea que esperáis mucho de mí?·
+{OPC}Eso, justo
+Ya está con sus tonterías…·…·
+@107804
+<d704>No me llames tonto. El que lo dice lo es.↓
+Y Yoshio se enfurruñó. Ay, qué crío es.↓
+…·…·¿Mm?·
+Yoshio está refunfuñando algo.
+--
+“Qué rabia me da {N}.·A los que son así se los come la máquina fantasma”·· …·…·¿La máquina fantasma?↓
+
+¿Eso qué es? ¿Vende fantasmas?·
+Parece que puse cara de interés.<d605><5a> Yoshio sonrió.
+--
+Ah, ¿lo ves? Sí que quieres oír mi historia.↓
+Mira que eres orgullosa. Bueno, qué remedio, te la cuento.↓
+Qué maduro soy, ¿eh? …·…·La máquina fantasma está en el camino del cole.
+--
+
+@1078ee
+<8a1e><a100c6><a3><883e>Una máquina expendedora rara, sin ningún logo. Echas dinero y salen zumos que no has visto nunca, por lo visto.↓
+Por eso la llamamos la máquina fantasma. Si al comprar te sale una lata con una calavera, te cae una maldición y te mueres, dicen.
+--
+Ni de broma, ¿no? Pues hubo un tonto que quiso probarlo.↓
+Uno de quinto que se llama Narita; es amigo de un amigo, yo no lo conozco.↓
+Quiso investigar el misterio de la máquina fantasma.
+--
+Si no sabes cuándo ni qué botón te saca la lata de la calavera.↓
+Así que juntó un montón de monedas y fue a la máquina fantasma.↓
+Y echó el dinero. La máquina fantasma tiene tres botones en fila.
+--
+¿Qué botón crees que pulsó Narita?·
+{OPC}El de la derecha
+El del medio
+El de la izquierda
+@107a32
+Eso. Narita pulsó ese botón.↓
+<886b>Cayó una lata en la bandeja. Narita se agachó y la sacó.↓
+<a17a90><a4><8910>Una lata plateada, sin letras ni dibujos.
+--
+
+@107a85
+Estaba tibia; cogiéndola, se notaba el calorcito. Narita se lo pensó.↓
+Si abrirla o no… Y pellizcó un poco la anilla de arriba.
+--
+<8b3c>{N}, ¿sabes cómo se llama eso?·
+{OPC}La lengüeta
+La anilla
+@107af0
+Ah, lo sabes. Pues Narita estaba ahí, dudando con la anilla.↓
+Y, no sé, le pondría fuerza al dedo, ¿no?·
+Abrió la lata.↓
+Es que es tonto. Hizo «pssst» y salió un vapor blanco.
+--
+<a13700><be402020><7715><a2><8803>Narita olió sin querer. Pero un vapor caliente te mojaría la nariz, ¿no?↓
+Y nada de eso: al revés, aspiró a tope un aire como de polvo.
+--
+Se quedó sin aire un momento y le dio la tos. Estuvo un rato tosiendo hasta que se le pasó.↓
+<d8><c0>Narita se cabreó y tiró la lata. Rodó haciendo un ruido pesado.
+--
+Se engancharía con algo. Se soltó la anilla y salió una cosa espesa.↓
+<5502b80000><4ec0><5a>Un líquido marrón oscuro con una tela blanca, como la de la leche caliente.↓
+Y olía como a chamuscado, que picaba.
+--
+Y en el líquido había unas bolitas de un centímetro.↓
+“¿Qué es esto?”·· Y Narita pisó una con la punta del zapato.↓
+Hizo «pssst» y la piel fina reventó.
+--
+<be406040><7715><4d37>Y saltó como un polvo blanco.↓
+Las bolitas eran como bolsas llenas de polvo. Viéndolo, a Narita le dio no sé qué de asco.
+--
+Así que pasó de la máquina fantasma y se fue a casa.↓
+<8a78><a11f00><c0><4d00>Al llegar se encerró en su cuarto. Ni salió a cenar.↓
+Al día siguiente tampoco salió.
+--
+No fue ni a desayunar ni a comer, y sus padres se preocuparon, claro.↓
+<8854>Y aporreaban la puerta: pum, pum, pum.↓
+“¿Estás malo? ¿Estás bien?”·· …·…·y tal.↓
+Pero Narita solo tenía sueño.
+--
+Sueño y más sueño; desde que entró en el cuarto se pasó todo el rato hecho un ovillo en la cama durmiendo.↓
+Y sus padres aporreando la puerta para despertarle. Eso cabrea bastante, ¿no?·
+{OPC}Cabrea
+¡Si se preocupan por él!
+@107df9
+¿A que sí? Pues Narita se cabreó.↓
+Se levantó y abrió la puerta de golpe.↓
+<9f2b><8827><4d00>“¡Callaos, que solo tengo sueño!!”·· …·…·Gritó, y su madre, al verle, se tapó la boca con las manos.
+--
+“¿Qué… qué es eso?!”·· Con cara de quedarse sin aire. Le miraba la cara.↓
+Se tocó corriendo y la tenía llena de bultos.↓
+<9f38><be402020><7715><a2><8800>Fue a decir «¿qué es esto?» y no le salió la voz. Como si se le atascara algo en la garganta.
+--
+Y a la vez le empezaron a picar los brazos y la cara. Se clavó las uñas para rascarse.↓
+Y…·…·. La piel se le desprendió.↓
+<a100bf><c0><4e00>¡Debajo tenía un montón de bolitas blancas de dos o tres milímetros!
+--
+Como una versión mini de las bolitas que salieron de la lata.↓
+Narita flipó, pero el picor podía más. Se rascó los brazos, el cuerpo, todo.↓
+Con las uñas, la piel se le desprendía sin nada.
+--
+Sin darse cuenta, Narita estaba todo cubierto de bolitas blancas.↓
+Se le enganchó una uña y reventó una.<cf4e><7715><4d37> Hizo «pssst» y saltó el polvo.↓
+“¡¿S-setas?!”·· Gritó su madre, chillando.
+--
+¡¡Lo que le crecía bajo la piel a Narita eran setas blancas!!·
+Y mientras, el picor iba a más.↓
+Narita se rascaba a lo bestia y las setitas reventaban levantando polvo blanco.↓
+Cuando se dio cuenta, ya era tarde.
+--
+<882d><a13800><c0><cf47><be406040><7715><a2><890e>Oyó un ruido, se volvió y su madre estaba tirada en el pasillo. Con los ojos cerrados, respirando hondo: dormida.↓
+¡Por haber respirado el polvo de las setas!·
+Claro, a Narita le entró el sueño después de respirar el polvo de la lata.
+--
+Así no se sabía qué les iba a pasar a él y a su madre. Narita aguantó el picor y se puso a pensar como loco.↓
+{N}, ¿tú qué harías primero?·
+{OPC}Limpiar el polvo blanco
+Ir a la máquina fantasma
+@1080fd
+¿Qué dices, con tanta calma? Eso de limpiar, luego.↓
+Narita quería ir a la máquina fantasma, claro. Porque sabía de dónde venía todo. Así que salió corriendo de casa.
+--
+<9f84><c0><a2><8806>Pero en la primera esquina oyó a gente hablando.↓
+Venían varios de frente. Si lo veían así, lleno de setas y bultos, lo tomarían por un monstruo. Narita miró alrededor.
+--
+Su casa estaba a unos cincuenta metros. Volver corriendo a casa, salir hacia las voces o esconderse en los arbustos de al lado… …·…·solo tenía tres opciones.
+--
+¿Con cuál crees que es más difícil que lo vean?·
+{OPC}Volver corriendo a casa
+Salir hacia las voces
+Esconderse en los arbustos
+@108219
+Ah, ¿sí? Narita pensó lo mismo, por lo visto.↓
+Se metió de un salto en los arbustos.
+--
+
+@10823e
+<da>Al poco pasaron las voces. No le vieron.↓
+<4d84>Narita miró alrededor, comprobó que no había nadie y corrió del tirón.↓
+Al llegar a la máquina fantasma, con la punta de los dedos toda pelada, sacó el monedero.
+--
+
+@1082a1
+<8a78><a100c6><c0><4e00>Echó el dinero y pulsó un botón. No sabía por qué, pero pensaba que saldría una medicina para quitarse las setas.↓
+{N}, ¿qué botón crees que pulsó esta vez?·
+{OPC}El de la derecha
+El del medio
+El de la izquierda
+@108302
+Eso. Narita pulsó ese botón.↓
+<886b><4c7a00>Cayó una lata en la bandeja. Era oscura y, ya anocheciendo, no se veía bien.↓
+Narita se agachó y metió la mano en la bandeja. ¡Y en ese momento!
+--
+<5196><8824><a3><931e>¡De la salida de la lata salió un brazo flaco!!·
+<8804>Agarró a Narita por la muñeca, medio enroscándose.↓
+Y tiraba con una fuerza tremenda. Con el roce de la tapa de plástico, la piel se rasgaba.↓
+Las setas reventaban y todo se llenó de polvo blanco.
+--
+<a13700><be402020><7715><4d00>Si respiraba, tragaba el polvo. Narita aguantó la respiración.↓
+Pero así no hay fuerzas, ¿no? En un momento lo metió hasta el hombro.↓
+Y a la vez sonó un crac horrible.
+--
+<cd00><8882>“¡¡Aaaaagh!!”<ce><933c><8804><9f34><c0><be406040><7715><4d00> Gritó Narita. Era el hueso del brazo, que se le retorció y se partió.↓
+Aun así, no aflojaba. Es más, de la bandeja salieron un montón de brazos flacos para agarrar a Narita.
+--
+Agarrando y rasgando la piel, aplastando setas, lo metían en la máquina fantasma.↓
+Siguieron unos crujidos, como de algo duro rompiéndose. Y al rato, cuando salió la luna, Narita ya no estaba.
+--
+<4e20>Solo quedaba una de sus zapatillas tirada.↓
+Y dentro había una piedra rara, del tamaño de la palma de la mano. Como si lo de dentro se hubiera derretido y endurecido.
+--
+<8a1e><a10603><c0><a4><8813>…·…·Adónde fue Narita, ni la policía lo supo.↓
+Y no solo él. La madre de Narita también desapareció.↓
+Cuando volvió el padre, la casa estaba llena de setas blancas y no había nadie.
+--
+Las setas eran de una especie nueva que no conocían ni los científicos. Igual las creó la máquina fantasma.↓
+<d702>Desde que me contaron eso, no me acerco a esa máquina.↓
+Porque… igual un día sale por la bandeja un brazo lleno de setas blancas.
+--
+
+@1085fc
+El caso es que se acabó mi historia. ¿Quién queda?
+--
+
+@108611
+<4c0020>Por cierto, ¿sabes qué es esto?·
+Esta piedra… …·…·es la que había en la zapatilla de Narita.↓
+A lo mejor es «algo» que antes era Narita. …·…·¡Es broma!
+--
+<4c0602>No sé si es verdad. Me la dio el amigo que me contó la historia.↓
+Con un objeto así, la historia parece más real, ¿no? {N}, te lo has creído… jeje.↓
+El caso es que se acabó mi historia. ¿Quién queda?
+--
+<2e1020>
+@1086b6
+Eso. Narita pulsó ese botón.↓
+<886b><4c7a00>Cayó una lata en la bandeja. Narita se agachó y la sacó.↓
+<8811><4e91>Otra vez sin letras ni dibujos; una lata dorada.
+--
+Estaba fría; solo de cogerla se le dormía la mano. Hormigueo, dolor.↓
+No pudo más y la soltó sin querer.<8a1e><d8> …·…·…·…·Pero la lata seguía pegada a la mano.↓
+Pegada, por mucho que la sacudiera no se soltaba.
+--
+El dolor iba a más. ¿Sabes… como cuando coges hielo y se te pega?↓
+Un dolor tan afilado que parece que se te clava en la piel.
+--
+Le retumbaba hasta el cerebro y no podía pensar en nada más.↓
+<cd00><8882>“¡¡Aaaaah!!”<ce><933c><a13400><be406040><7715><a2><8804> Al final gritó y golpeó el brazo contra la máquina fantasma.↓
+Con una fuerza tremenda; crac, se le rompió el hueso. Y la lata seguía clavada en la mano.
+--
+El hormigueo era tan fuerte que ni sentía el dolor del hueso roto.↓
+Narita golpeó el brazo una y otra vez contra la máquina fantasma.↓
+Y cada vez sonaba un ruido seco de huesos rompiéndose o saliéndose.
+--
+De la muñeca de Narita salían huesos rotos.↓
+Y aun así no paraba. El brazo hecho polvo, chorreando sangre.↓
+“¡¡Aaaaagh!!”·· Gritó Narita como un animal.
+--
+Al golpear el brazo por enésima vez…
+@1088f1
+el brazo salió volando, arrancado.↓
+Narita, como si no le doliera, sonrió y se fue tambaleándose.↓
+Goteando sangre, desapareció sin rumbo.
+--
+¿Y el brazo que cayó?·
+Al darse con algo, se soltó la anilla y salió lo de dentro.↓
+<4c0072>Bañado en aquel líquido marrón, el brazo se movió. Los dedos destrozados se agitaban.
+--
+Y salió corriendo como una araña o algún bicho, a toda prisa.↓
+<cf4e><d430><d330><b009><507a><a2><d9><cf47><5a><d5>Y se metió por la bandeja de la máquina fantasma.↓
+<d378><8a78><a10602><cf47><d5><a4><8813>Desde entonces nadie ha vuelto a ver a Narita.
+--
+Desde que me contaron eso, no me acerco a esa máquina.↓
+Porque… igual un día sale por la bandeja una mano moviéndose como un bicho vivo.↓
+El caso es que se acabó mi historia. ¿Quién queda?
+--
+
+@108a57
+Eso. Narita pulsó ese botón.↓
+<886b><931e><a17a00><a2><883e>Cayó una lata en la bandeja.
+--
+
+@108a86
+Narita se agachó y la sacó.<8811><de02><4e91><5a> Otra vez sin letras ni dibujos; una lata azul.↓
+La abrió sin dudar. Olía como agridulce.↓
+¡A la desesperada, Narita se tragó lo de dentro!
+--
+Un líquido frío, con un regusto como a hierba, le bajó por la garganta.↓
+A la vez, notó que la piel se le movía.<4c00bf><c901><770b><5a> Miró y las setas que se veían bajo la piel temblaban. ¡Sí que funcionaba!
+--
+<c901><770b><5a>Narita, aliviado, miraba; y las setas se movían cada vez más rápido y más fuerte.↓
+<c901><770b><5a>¡Algo va mal!·
+Cuando lo pensó, ya era tarde.↓
+Y…<c901><770b><5a><d9><8882><9305><8a60> …·…·Cuando anocheció, Narita había desaparecido.
+--
+Solo quedaban su camiseta y sus vaqueros por ahí tirados, como quitados.↓
+El padre de Narita volvió, salió a buscarle y los encontró.↓
+<4e00>Al recogerlos, justo debajo había un montón de setas blancas de unos dos centímetros.
+--
+Narita no apareció nunca.<a10602><a4><8813> Ah, por cierto… su madre no tuvo nada, por lo visto.↓
+Pero como dijo que a Narita le salieron setas en el cuerpo, la tomaron por loca.↓
+Ahora está en algún hospital, dicen.
+--
+Pero ¿qué sería el zumo de la máquina fantasma?↓
+En vez de quitar las setas, desaparecer él… Desde que me contaron eso, no me acerco a esa máquina. Porque… es lo normal.
+--
+¿A quién no le importa su vida?·
+El caso es que se acabó mi historia. ¿Quién queda?
+--
+
+@108d05
+Ah, ¿sí? Narita pensó lo mismo, por lo visto.↓
+¿Y crees que salió hacia las voces?·
+Pues no: Narita fue más listo que tú, {N}.↓
+Antes de salir, se dio cuenta.
+--
+<4c00bf>A ver, Narita tenía la piel hecha jirones y por debajo se le veían las setas blancas a bultos.↓
+Con esa pinta delante de la gente, lo toman por un monstruo. Así que se metió corriendo en los arbustos.
+--
+
+@108db0
+Ah, ¿sí? Bueno, sí, se sabe que es lo más seguro.↓
+{N}, qué fría eres para esto. Y Narita también lo hizo.↓
+Antes de que llegaran los que hablaban, volvió a casa a toda leche.<8835><9f37> Cerró la puerta y respiró.
+--
+Y ahí se dio cuenta de que el aire de casa estaba turbio.↓
+<be402020><7715><a2><8834>Ya casi era de noche, oscureciendo, pero no era eso.↓
+Húmedo, con un montón de polvo invisible flotando…·…·
+--
+Como si solo de respirar te ensuciaras por dentro. ¿Lo pillas?·
+{OPC}Más o menos
+No mucho
+@108e9b
+Y además, al entrar en casa, le pareció que le picaba todavía más todo el cuerpo.↓
+Si se rascaba más, chungo de verdad. Lo sabía, pero no podía aguantarse.
+--
+Así que, rascándose por todas partes, salió corriendo de casa.↓
+Y esta vez fue derecho a la máquina fantasma.
+--
+
+@108f08
+Jo, {N}, qué lenta eres. A ver, como si el aire que respiras raspara…·…·↓
+El caso es que daba asco. Y Narita cayó en la cuenta.↓
+¿Y su madre?
+--
+Así que fue delante de su cuarto, donde tenía que estar tirada su madre.↓
+<8a78><d8><c0>Pero no estaba. En el pasillo solo había una capa fina de polvo blanco.↓
+Narita, rascándose a lo bestia, miró alrededor.
+--
+Al suelo caía un polvillo blanco. A esas alturas, Narita ya lo sabía.↓
+<8811><4ebf>Ese polvo eran las esporas de las setas que le salían del cuerpo. Por respirar las esporas de la lata, le habían salido setas.
+--
+…·…·Entonces le cayó algo en la cabeza. Algo ligero que apenas le movía el pelo… ¿polvo?↓
+
+¡¿No será…?!·
+Miró arriba y vio…·…·<8a1e><a13400><be406040><7715><a2><884d> a su madre pegada al techo con manos y pies, irreconocible.
+--
+Con la piel de la mejilla rota, asomando setas blancas. Con los ojos en blanco amarillentos, mirando a Narita.↓
+“Uuuh…·…·”·· En la boca que gruñía también se veían setas blancas.↓
+Cuando Narita fue a huir, su madre bajó de un salto y lo tiró al suelo.
+--
+“¡¡Aaaaah!!”·· Del golpe contra el suelo, se le rompió la piel deshecha.↓
+<4a37>Saltó una nube de esporas finas y ya no sabía ni dónde era arriba ni abajo.↓
+Al intentar respirar, el polvo se le pegaba en la garganta.
+--
+Al toser, le entraba por la nariz. No puedo respirar… ¡me ahogo!↓
+
+Narita, sujeto contra el suelo, perdió el conocimiento.↓
+<8a64><d364><6864><7908><d8><c0><d5>Por la noche volvió el padre de Narita.
+--
+Y vio un montón de setas blancas delante del cuarto de su hijo.↓
+<4e00>Claro, no sabía qué eran. Y desde entonces, ni Narita ni su madre aparecieron.↓
+Igual se convirtieron en setas.
+--
+El caso es que, desde que oímos eso, ya nadie se acerca a la máquina fantasma.↓
+Nadie quiere convertirse en seta.<a10602><a4><8813> …·…·…·…·Esta es la historia de la máquina fantasma.↓
+{N}, si no te lo crees, me da igual.
+--
+Un amigo me dijo que el otro día fue a casa de unos parientes y vio por allí una máquina igualita a la fantasma.↓
+Dijo que le dio miedo y no lo comprobó… Igual la máquina fantasma está haciendo amigas.↓
+Igual un día aparece en tu ciudad, {N}.
+--
+Entonces pruébala, ¿eh? Bueno, si te pasa algo, yo no me hago responsable. Venga, el siguiente.
+--
+
+@1092a5
+Sí, normal. Narita quería ir a la máquina fantasma, claro.↓
+Porque sabía de dónde venía todo.<a100c6><c0><4e00> Llegó a la máquina fantasma y echó el dinero.
+--
+Pulsó el botón con rabia, como dándole un puñetazo.↓
+<886b><931e><a17a00><a2><883e>Cayó una lata en la bandeja.
+--
+
+@109322
+¿Tú crees?·
+Ponte en su lugar. Si tienes sueño y te gritan al lado, cualquiera se cabrea.↓
+Así que Narita se tapó con el edredón sin decir nada.<8835><d8> Dentro se estaba calentito y se quedó medio dormido. Bueno, no.
+--
+Iba a ser una cabezada, pero…·…·…·…·. Llegó la noche y luego la mañana.↓
+Como no se levantaba por mucho que le llamaran, sus padres echaron la puerta abajo.↓
+<be402020><7715><884c><4d37>…·…·Dentro, todo era blanco. La mesa, las cortinas, la cama, todo cubierto como de una capa blanca.
+--
+Mirando bien, eran setas. Levantaron el edredón corriendo.↓
+<a100bf><c0><4e00>¡Y sobre la sábana había un montón de setas más grandes que las demás!↓
+
+Justo con la forma de una persona hecha un ovillo.
+--
+Narita no apareció nunca más. A las setas, como eran de una especie nueva, vinieron a estudiarlas de una universidad.↓
+Pero lo raro es que se las llevaron al laboratorio y al día siguiente se habían deshecho.
+--
+<d9>¿O sea que Narita también se deshizo…·…·?·
+<8af0>……………………………………………………………………………………………………↓
+<d460><d360><b009><b11360><4f0602><d5><5a>…·…·¿Qué será la máquina fantasma?
+--
+¿Por qué setas? Tampoco es que dentro de la máquina crezcan setas.↓
+Da… mal rollo, ¿no? Desde que se contó esto, nadie se acerca a la máquina fantasma.↓
+Yo, por lo menos, ni de broma.
+--
+{N}, si no te lo crees, ¿por qué no vas?·
+<d705>…·…·Este Yoshio, con su sonrisita.↓
+¿Se cree que me voy a asustar?·
+¿O que me lo voy a creer e iré?↓
+
+No me tomes por tonta; no pienso ir.
+--
+Me volví hacia el siguiente.<8a78><d603> …·…·En ese momento, a Yoshio le cambió la cara.↓
+“¿No vas, {N}?·
+¿No te lo crees?”·· Con el ceño fruncido, preocupado, de rodillas. ¿Qué pasa? Claro que no.
+--
+“Ve, {N}.·
+¿Te da miedo? Qué cutre.·¡Ve!”·· Yoshio está a punto de llorar.↓
+¿Qué le pasa…·…·?↓
+
+<d702>“¡Oye, {N}! Por favor…·…·”·· Su voz se cortó de golpe.
+--
+Yoshio, sorprendido, abre y cierra la boca. Entre los labios se le cae algo blanco.↓
+Rodó por el tatami. Era…·…·…·…·<a100c0><a3><8800> una setita blanca y redonda.↓
+“Ugh… uh…·…·”·· Como si se rompiera un dique, le salen setitas de la boca.
+--
+<4bbf>No son cien ni doscientas. Yoshio llora intentando decir algo, pero las setas no le dejan.↓
+¡¿No serán las setas de su historia?!↓
+
+“Uegh…·…·”·· Al toser, Yoshio cae y suena un plop, plop, raramente mono.
+--
+A la vez se levanta un polvo blanco.<a13700><be402020><7715><4d00> ¡¿Son esporas?!↓
+
+Nos miramos pálidos. Si lo de Yoshio es verdad… ¿nos pasará lo mismo?↓
+
+Con tanto humo blanco no se ven ni las paredes.
+--
+Igual son imaginaciones, pero ese chisporroteo en el fondo del oído, ¿no serán setas…·…·?↓
+El ruidito me llena la cabeza. Y fui perdiendo el sentido…·…·…·…·
+--
+
+@1097a7
+¡Qué cutre!·
+¡Lengüeta, dice, lengüeta!↓
+¡Eso no se llama así!·
+{N}, eres un poco tonta, ¿no?↓
+Se llama anilla.
+--
+Algo has aprendido, ¿eh, {N}? Pues Narita, después de mucho pensarlo, tiró de la anilla.↓
+<a13700><be402020><7715><a2><8803>Hizo «pssst» y salió un vapor blanco. Narita olió sin querer.
+--
+Olía calentito y rico, como a crema. Y de repente le entró hambre, dice.↓
+Por cierto, {N}. ¿Tú cuando bebes de lata pones la boca en la lata?·
+{OPC}Bebo de la lata
+No, lo echo en un vaso
+@1098a9
+Huy, qué fina. Pues Narita tenía que haber hecho eso.↓
+Le puso la boca y le dio un buen trago.<8a1e><9f34><c0> Y con un ruido de sorbo le entró algo raro en la boca.
+--
+Se movía y olía como a pescado.↓
+“¡Puaj!”·· Gritó y lo escupió.↓
+Lo que tiró al suelo, salpicando, era… lombrices vivas.↓
+<8824><931e><be406040><7715><a2><890e>Y de las finitas, como hilos.
+--
+Viéndolas retorcerse, a Narita le dio un asco tremendo.↓
+Y echó la pota allí mismo. Normal.↓
+<8b1e><a10602><c0><a4><8813>Desde entonces no ha vuelto a acercarse a la máquina fantasma.
+--
+Con una historia así, nadie quiere comprar ahí, ¿no?↓
+Un poquito de curiosidad sí da, eso sí. Pero ¿por qué habría lombrices vivas en una lata?
+--
+La tapa estaba cerrada; sin aire, las lombrices también se mueren, ¿no?↓
+Y nunca he visto a nadie rellenar la máquina. No sé…·…·↓
+El caso es que esta es la historia de la máquina fantasma. Venga, el siguiente.
+--
+
+@109a5f
+Ya, es lo normal. Así que Narita le puso la boca y le dio un buen trago.↓
+Le entró en la boca un líquido como una sopa calentita.↓
+Era crema, sí. Y riquísima.
+--
+Narita, contento, se la bebió de golpe. Tiró la lata y se fue a casa.↓
+<9f3a><c0><4d00>Al día siguiente en el cole lo fardó delante de todos. ¿Máquina fantasma? A mí no me ha pasado nada… y tal.
+--
+Narita estaba como siempre, y todos se lo creyeron.↓
+Pero no estaba nada bien.<8a1e><d8> A los tres días, Narita se desplomó de repente.↓
+Le dolían la tripa, la cabeza, todo, que no se tenía en pie.
+--
+<8800><4d4a>Lo llevaron al hospital y los médicos flipaban.↓
+En la radiografía, los órganos se movían de forma rara, decían.↓
+Lo operaron y tenía los órganos llenos de bichitos negros.
+--
+Como cucarachas pequeñas.<9f36><be406040><7715><4d00> Al abrir con el bisturí, salieron a montones.↓
+Una enfermera hasta se desmayó. Y por eso, Narita se murió.↓
+Todos decían que era la maldición de la máquina fantasma.
+--
+<8a1e><a10602><c0><a4><8813>Pero yo creo que no. En la crema habría huevos de bicho.↓
+Las cucarachas aguantan de todo, dicen; igual no se murieron en la crema caliente.↓
+Aun así… qué asco de historia.
+--
+Por cierto, con el lío, los mayores investigaron la máquina fantasma.↓
+Pero no supieron de qué marca era ni de quién.↓
+Es una máquina fantasma, sí. Sigue en el mismo sitio, ¿eh?…·…·
+--
+Se acabó mi historia. Venga, el siguiente.
+--
+
+@109ce1
+Eso. Narita pulsó ese botón.↓
+<886b><931e><4c7a00>Sonó un golpe fuerte y cayó algo en la bandeja. Narita se agachó y metió la mano.↓
+Y de repente le dio un dolor tremendo.
+--
+<cd00><8882>“¡¡Aaaaah!!”<933c><ce> …·…·Gritó y se cayó de espaldas.↓
+<a1004d><a3><8804><9303><de01><514d><53><5a>¡Lo que le mordía los dedos era una cabeza cortada de quince centímetros!↓
+
+Igualita a la de un hombre, con unos ojillos brillantes. Mordiendo con todas sus fuerzas, con cara de odio total.
+--
+Narita se echó a llorar y agitó la mano.<d9> Más que dolor, miedo.↓
+Agitó tan fuerte el brazo que se dio contra la máquina fantasma.↓
+Y entonces…<886b><931e><91><930a><91><930a><91><930f><91><be406040><7715><4f343e> ¡la máquina fantasma se puso en marcha y empezó a escupir cabezas una tras otra!
+--
+Las cabezas que salían rodando se le tiraban a Narita. Dientes pequeños, pero con una fuerza tremenda.↓
+Del dolor, Narita gritó.↓
+“¡Parad!”·· A la boca abierta también se le tiró una cabeza. Y le mordió la lengua.
+--
+Antes de poder quitársela… con un chasquido fuerte, le arrancó la lengua de un mordisco.↓
+<8a3c><a10602><c0><a4><8813>…·…·Por la noche, su familia salió a buscarle y encontró su cadáver.↓
+La lengua estaba al lado.
+--
+Pero no había ni una cabeza. Se habrían vuelto a la máquina fantasma.↓
+Por eso no nos acercamos nunca. Hasta yendo al cole giramos la cara a propósito.
+--
+Hay quien dice que ha visto el fantasma de un chico de primaria con sangre en la boca.↓
+Y otros, que vieron ojos brillando en la bandeja.↓
+Da miedo, ¿eh?… …·…·¿A que sí?·
+Se acabó mi historia. Venga, el siguiente.
+--
+
+@109f8e
+Eso. Narita pulsó ese botón.↓
+<886b><931e>Cayó una lata en la bandeja. Narita se agachó y la sacó.<4c7a00> …·…·Oye, {N}.
+--
+¿Qué dibujo querrías que tuviera la lata?·
+{OPC}El de un zumo famoso
+La calavera
+Ninguno
+@10a015
+Qué normal. La lata de Narita…·…·…·…·<8910><4e90> no tenía nada.↓
+Plateada, sin logo.
+--
+
+@10a04a
+Qué gusto más raro, {N}. Que si sale la calavera te cae la maldición y te mueres.↓
+Tenía el dibujo de un zumo normal. …·…·Ah, ¿te ha decepcionado?·
+{OPC}Un poco…·…·
+Ya me lo imaginaba
+@10a0a0
+Lo sabía. Narita también se decepcionó.
+--
+
+@10a0b3
+<d8>Y como le daba pena el dinero, fue a bebérsela.↓
+Tiró de la anilla y, al abrirla, sonó un glup raro.↓
+<be402020><7715><8804><4d34>¡Por la boca medio abierta empezó a salir a borbotones un líquido rojísimo!
+--
+Caliente, con olor a metal… un líquido igualito a la sangre.↓
+“¡¡Aaaah!!”·· Narita gritó y tiró la lata.
+--
+
+@10a151
+Rodó, y donde paró había alguien. Narita, que se creía solo, miró del susto.↓
+<d8><c0>Una mujer joven con una rebeca. Estaba cerquísima, pero tenía la cara oscura y no se le veía.
+--
+Algo va mal, pensó, y en el pecho de la blusa de la mujer se extendió una mancha roja.↓
+¡¡Sangre!!·
+Lo supo por intuición.↓
+La mancha se hacía grande y manchaba la rebeca y la falda larga.
+--
+<be406040><7715><4f004c>Gota a gota caía al suelo, y al caer desaparecía al momento.↓
+Con tanto como goteaba tenía que haber un charco, ¿eh?↓
+
+Un fantasma, seguro. Delante de Narita, que temblaba entero, el fantasma de la mujer seguía sangrando sin decir nada.
+--
+Y, sangrando todavía, se movió despacio. Y desapareció.↓
+Como si se metiera dentro de la máquina fantasma, parecía.↓
+<b7806000><7660><6260><cbcc><ca00><5604><5707><8a60><a10603><c0><d5><5a><a4><8813>Narita se quedó sin fuerzas, de culo, y lo encontró un compañero de clase.
+--
+Como no paraba de dar la lata, los mayores quitaron la máquina fantasma.↓
+Y justo debajo, el suelo estaba hundido. Investigaron y salió un esqueleto.↓
+De una mujer con una rebeca destrozada y una falda larga.
+--
+Al tiempo pillaron al asesino. Discutió con la mujer y la apuñaló sin querer, por lo visto.↓
+Las cosas raras de la máquina fantasma, ¿las haría esa mujer? ¿Tú qué crees, {N}?
+--
+…·…·El caso es que se acabó mi historia. ¿Quién queda?
+--
+
+@10a3c6
+Jo, qué sosa, {N}. Narita se decepcionó.
+--
+
+@10a3e5
+Y se cayó de culo. Tambaleándose, como apoyándose en la máquina fantasma.↓
+Y la mano que tenía en el suelo de repente no se movía.<4c0096><c0> Miró abajo y, de debajo de la máquina, salía una mano que le agarraba el brazo.
+--
+Con barro pegado en los dedos y las uñas arrancadas. Como si hubiera intentado escarbar con las manos.
+--
+<a13600><be406040><7715><8882><933c><a2><8804>Narita gritó e intentó escapar. Pero tenía muchísima fuerza; no había forma de soltarse.↓
+Es más, con una fuerza tremenda, lo metió debajo de la máquina fantasma.
+--
+<d378><d478><5709><8a78><a10603><c0><5a><d5><a4><8813>
+@10a4e0
+…·…·…·…·Desde entonces Narita está desaparecido. Mi amigo lo vio en un sueño.↓
+Pero dice que los mayores no se lo creerán. Por eso solo nos lo cuenta a nosotros.↓
+Después de oír esto, hubo varios que tuvieron el mismo sueño.
+--
+Yo no… pero mi amigo decía que igual lo sueñan los que tienen poderes.↓
+Así que ten cuidado, {N}. Si tienes poderes, igual lo sueñas esta noche.
+--
+Jejeje… si lo sueñas, me lo cuentas. Se acabó mi historia. ¿Quién queda?
+--
+
+@10a5a3
+<4c0605>Jeje, {N}, qué gallina. Así no querrás oír más, ¿no?·
+{OPC}Pues no
+Que sí, mujer
+@10a5d3
+<8813>Lo sabía. ¡Gallina! Así ya no puedes seguir con historias de miedo, ¿no?·
+{OPC}Igual no…·…·
+No, seguimos
+@10a609
+<d702>Jo. {N}, qué cortarrollos.↓
+Yoshio suspiró. Miro alrededor y los demás también parecen hartos.↓
+Pero hoy ya he oído muchísimas historias de miedo.
+--
+Si oigo más, no voy a pegar ojo. Así que… qué remedio.
+--
+
+@10a663
+<d702>Ah, ¿sí? ¿En serio…·…·…·…·?·
+No me lo creo mucho, pero bueno.↓
+¿Oímos la siguiente, entonces?
+--
+
+@10a695
+<d703><5a>¿En serio?·
+Pues sigo.<a10092><a3><880e> La lata de Narita… …·…·tenía la calavera.↓
+La de la maldición del rumor. Al verla, Narita se cagó de miedo.
+--
+Pensaría que ya le había caído la maldición. Y temblando como estaba, de repente le hablaron por detrás.↓
+“¿Qué haces, Narita?”·· Y dio un bote.
+--
+<4bf7>Se volvió y era una compañera de clase. …·…·…·…·Ah, por cierto.↓
+Esa chica, mira qué gracia. Se llama igual que alguien de aquí.
+--
+Adivina cómo se llama.<d9>{OPC}Yasuaki
+Kazuko
+Tetsuo
+Yukari
+Masami
+Yoshio
+¿No seré… yo?
+@10a79a
+{N}, ¿qué dices?·
+Que es una chica, te he dicho.↓
+¿Qué chica se llama así? Qué tonta. Piénsalo bien.{OPC}Kazuko
+Yukari
+Masami
+¿No seré… yo?
+@10a7df
+Ah, ¿eso crees? Pues… …·…·sí. La chica se llamaba {N}.
+--
+
+@10a7fc
+<8835><4ef7>Y al ver la cara de esa {N}, Narita se relajó.↓
+“Ah, eres tú…·…·”
+@10a823
+Y la garganta se le abrió de un tajo.↓
+Al otro lado de la sangre que saltaba, estaba {N}, sonriendo.
+--
+Con un dolor que quemaba, Narita no entendía qué había pasado.↓
+Solo que la sangre caliente salía a borbotones y se quedaba sin fuerzas.<4a2f> Con un cúter rojo en la mano, {N} seguía riéndose.
+--
+“Muérete… muérete…·…·”·· Decía, mirando a Narita encantada.↓
+Y cuando ya no se movía, se fue.↓
+<d378><d478><5709><8a78><a10603><c0><5a><d5><a4><8813>Al día siguiente encontraron el cadáver de Narita, pero…·…·
+--
+La compañera {N} no se acordaba de nada. ¿Será la maldición de la calavera?↓
+Ni siquiera se sabe si era de verdad su compañera. Igual era otra cosa con la forma de {N}.↓
+Pero eso, el muerto no lo sabe, ¿no?
+--
+<d705>Y desde entonces, cuando se cuenta esta historia, si hay alguien que se llama {N}, se le aparece.↓
+Tú también, {N}, ten cuidado…·…·<8a78><d602><5a> A Yoshio, que sonreía con malicia, se le quedó la cara de piedra.
+--
+“No… ¿en serio…·…·?”·· Con cara de tonto, boquiabierto.↓
+Mirando detrás de mí… ¿qué habrá ahí…·…·?<a10833><cf4e><a4><883b> Me volví y había un chico que no conocía, con sangre en el cuello. De la edad de Yoshio, más o menos.
+--
+Con la cara blanca como el papel, me mira con rencor. Los labios morados se mueven, temblando.↓
+“{N}… ¿por qué…·…·?”··<9f34><be406040><7715><a2><8804> El chico, sin mover los pies, se acerca deslizándose.
+--
+“¿Por qué me mataste, {N}…·…·?”·· ¿Es Narita?↓
+
+¿Lo mató una chica llamada {N}… y su fantasma viene a por mí?!↓
+
+“¡N-no! ¡Yo no soy la {N} que te mató!”·· Como si no me entendiera, el fantasma de Narita se acerca.
+--
+¡Una mano fría me aprieta el cuello!·
+Intento apartarla, pero los brazos y el cuerpo se me escapan como aire.↓
+Y aun así el cuello me lo aprietan con la fuerza de una mano de verdad. Me ahogo… no puedo respirar. Ya…·…·
+--
+
+@10ab35
+<a10002><cf47><4e00>“¡¡Suelta a {N}!!”·· Se oyó la voz de Yoshio, de repente pude respirar y me caí.↓
+Miro arriba: la espalda de Yoshio. Plantado delante de mí, mirando mal al fantasma.
+--
+<a033><cf4e><4f0000>“¡A ti te mató la máquina fantasma! ¡¡No metas a {N} en esto!!”·· …·…·Nunca le había oído una voz tan seria.↓
+Hasta me parece que tiene la espalda fuerte. En ese momento, el fantasma tembló y desapareció.<d478><d378><5709><8a78><a10800><cf47><c0><5a><d5><4d00> …·…·…·…·¿Me he salvado?
+--
+Yo, todavía en shock, y Yoshio se vuelve.↓
+<a10602><a4><880e>“{N}, ¿estás bien?!”·· Me lo pregunta mirándome a los ojos.↓
+Con esa cara tan seria…·…·
+--
+“¿{N}?”·· “Ah, n-no… ¡n-nada!”·· Me arde la cara.↓
+Me vuelvo a sentar deprisa y miro a todos, que me miran preocupados.
+--
+<4c0900>“Ya estoy bien…·…·”·· “Pues mejor, pero ya no se puede seguir, ¿no?”·· Me dijo Yasuaki.{OPC}No, estoy bien
+Terminemos aquí
+@10acb1
+“…·…·No, estoy bien”·· Contesté.↓
+“No os preocupéis por mí; sigamos”·· “{N}, ¿de verdad
+estás bien?”·· Yoshio frunce el ceño, preocupado. Ay, no pongas esa cara.
+--
+Si a mí me gusta Yasuaki…·…·. Para disimular la cara roja, hablé con voz alegre.↓
+“¡Venga, a por la siguiente
+historia!”
+--
+
+@10ad3b
+“Sí, terminemos aquí”·· Contesté.↓
+Después de esto, ya no se puede seguir. No paro de temblar.↓
+…·…·…·…·Ojalá amanezca pronto.
+--
+
+@10ad7d
+¡Error! {N}, a ti la tía Masami te cae mal, ¿no?↓
+
+Mira que decir eso. Pero en realidad era {N}.↓
+La chica se llamaba {N}.
+--
+
+@10adb8
+Eso, se llamaba Yukari. Yukari, ¿te has asustado?·
+Pero es verdad, qué le vamos a hacer.↓
+<8a1e><4ef7>Y al ver la cara de esa Yukari, Narita se relajó.
+--
+“Ah, eres tú”·· “¿Cómo que «ah, eres tú»?·¿Y tú qué haces aquí, Narita…·…·?”
+@10ae1e
+Y la camiseta de Yukari se rajó de golpe.↓
+Luego, la mejilla de Narita, del susto, también se cortó y saltó sangre.
+--
+“¡¡Aaah!!”·· Sin entender nada, se agacharon, y les iban saliendo cortes por todo el cuerpo.↓
+Y cada vez saltaba sangre roja. Brazos, cara, espalda: en un momento, llenos de cortes.
+--
+<9f34><be406040><7715><4d00>Del miedo, Narita se levantó y salió corriendo. Dejando tirada a su compañera Yukari.↓
+Pero no había dado cinco metros cuando le salió un chorro de sangre del cuello.↓
+Una hoja invisible le atravesó el cuello.
+--
+<d478><d378><5709><8a78><a10603><c0><5a><d5><a4><8813>…·…·…·…·Al día siguiente encontraron los cadáveres de Narita y Yukari. Llenos de cortes, sin una gota de sangre.↓
+Un profesor importante dijo que sería un kamaitachi, una ráfaga cortante… ¿Pero solo delante de la máquina fantasma, una y otra vez?
+--
+Yo creo que fue la maldición de la calavera.<d702> Y la lata de la calavera no apareció por ningún sitio.↓
+Se acabó mi historia. Yukari, no te mosquees. A ver, ¿quién es el sexto?
+--
+
+@10afe9
+¿Kazuko…·…·? ¿De verdad lo crees?·
+{OPC}Sí
+No estoy segura
+@10b009
+¿A que no? En realidad, la chica se llamaba {N}.
+--
+
+@10b023
+Anda, qué buen olfato. La chica se llamaba Kazuko de verdad.↓
+<4ef7>Kazuko miró la lata que tenía Narita.↓
+“¡Anda, un zumo de calavera! Dámelo”·· …·…·dijo.
+--
+Narita se sorprendió y le preguntó por qué. Y Kazuko sonrió.↓
+“En casa salen ratas.·Lo mezclo con la comida y me las cargo.·El zumo de calavera es veneno, ¿no?”··<4b92> La calavera tenía que ser señal de maldición.
+--
+¿Habrá varias versiones? Los rumores son así.↓
+Y si se lleva el zumo maldito, chollo.↓
+Narita le dio el zumo de calavera a Kazuko.
+--
+…·…·Al día siguiente murió el padre de Kazuko.<8a1e><4c0602> Se llevaba fatal con Kazuko, no la quería nada, por lo visto.↓
+Kazuko odiaba a su padre, dicen.<8813> Y desde entonces Kazuko no volvió al cole.
+--
+Se cambió de colegio. Y al tiempo salió en el periódico que Kazuko había muerto.↓
+Al final no se sabe qué pasó. Pero la maldición del zumo de calavera existe, ¿no crees?
+--
+Porque Narita también murió. Lo del padre de Kazuko igual fue cosa de Kazuko.↓
+Pero que luego murieran Kazuko y Narita… Igual es una maldición que mata a todos los que se meten.
+--
+Yo no lo sé. Se acabó mi historia.↓
+A ver, ¿quién es el sexto?
+--
+
+@10b229
+…·…·Qué forma de decirlo. Bueno, vale.↓
+Lo que cuento es la historia de la máquina fantasma. Está en el camino del cole.
+--
+
+@10b25e
+Al día siguiente vieron un trozo de ropa asomando por debajo de la máquina fantasma y se armó un lío.↓
+Quitaron la máquina y justo debajo salía del suelo.↓
+Investigaron y aparecieron dos cadáveres. Uno, Narita, claro.
+--
+Y abrazando a Narita, otro, un esqueleto.↓
+Una mujer con una rebeca destrozada y una falda larga.↓
+Por qué estaban enterrados ahí, ni idea.
+--
+Las cosas raras de la máquina fantasma, ¿las haría esa mujer?↓
+Estaría sola y se llevó a Narita. ¿Tú qué crees, {N}?↓
+
+<d702>…·…·El caso es que se acabó mi historia. ¿Quién queda?
+--
+
+@10b354
+<4c3700>Se me queda la mente en blanco. Morirme por esto…·…·
+--
+

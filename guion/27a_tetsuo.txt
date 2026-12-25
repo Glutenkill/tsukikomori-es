@@ -1,0 +1,578 @@
+@fb183
+<d717>¡Juajajá! Ahora me toca a mí. Huy, ya me cansaba de esperar.↓
+Oyendo a todos, me vuelven a hervir un montón de recuerdos.↓
+Aquí donde me ves, he pasado muchísimo miedo.<d616> Por ejemplo… a ver.
+--
+¿Te cuento cómo empecé a querer ser aventurero?{OPC}Escucharle
+Darle largas
+@fb20b
+<d718>¡¡{N}!!·
+¡¡Escucha en serio!!·
+Que el tío lo cuenta con todas sus ganas.↓
+No te vas a aburrir nada. Así que mírame a los ojos y escucha.↓
+Por favor. Que es de las buenas.
+--
+
+@fb254
+<d616>Verás, yo de joven estudié en el extranjero. En un internado masculino de Inglaterra.↓
+Fui porque me lo recomendaron mis padres. Un colegio de mucha tradición.↓
+El uniforme: camisa blanca y americana verde musgo.
+--
+Y una corbata de lazo roja. Por eso todavía sé hacer muy bien los lazos.{OPC}¡No puede ser! ¡Qué miedo!
+¡Hala, qué bien!
+@fb2ee
+<5a>Si todavía no he contado nada de miedo…·…·. Las chicas no hay quien os entienda.↓
+Pero bueno, no es mentira. Era un colegio de normas muy estrictas.
+--
+
+@fb324
+<8a1e><a11900><a2><8853>Tenían muy marcada la hora de levantarse y de acostarse. En la residencia, cada cuarto era para cuatro o cinco.↓
+En cada cuarto había un jefe. Te sentías vigilado. Un infierno, vamos.
+--
+Hasta para salir hacía falta permiso. A mí, que me encanta andar por ahí, no me pegaba nada.↓
+Bueno, me escapaba a escondidas cada dos por tres. Y había otro que también se escapaba.↓
+Se llamaba… Sean, creo.
+--
+Un chico rubio guapísimo. Era mi mejor amigo, ¿eh?<8a28><4c0616> Anda, {N}.↓
+¿De qué te ríes?·
+¿Te parece raro que tuviera un amigo así?·
+{OPC}Muy raro
+Más que raro, da miedo
+Nada raro
+@fb428
+Dices eso, pero se te ríen los ojos. Bueno, sigo.
+--
+
+@fb441
+<b153a0><4c1900>Sean era el empollón de mi clase. Sacaba buenas notas y todos lo apreciaban.↓
+Sus padres eran riquísimos. Por lo visto, donaron un montón.↓
+Tenía un cuarto para él solo, como privilegio.
+--
+Y como era buen alumno, confiaban en él, también.↓
+Yo, en cambio, era de los malos. De estudiar, nada, y solo pensaba en escaparme de clase.↓
+Nunca pensé que me haría amigo de Sean.
+--
+Y un día…<d8><4d61> me escapé de clase a una cafetería y allí estaba Sean tomando té.↓
+No me atreví a hablarle. Pensé que Sean no podía haberse escapado, que me iba a regañar…
+--
+O que igual estaba haciendo novillos, de todo. Y lo miré tanto que se cruzaron nuestras miradas.↓
+Le sonreí como pude y Sean también me sonrió. ¡Qué sorpresa!↓
+Le pregunté y sí, estaba haciendo novillos.
+--
+Tomamos el té juntos. Sean leía un libro de búsqueda de tesoros.↓
+<9f37><be403020><7715><e2>¿Sabes? En el mundo hay un montón de historias de tesoros escondidos.
+--
+Por ejemplo… que tiraron el tesoro de Napoleón a un lago, o que el tesoro del rey Salomón está escondido en algún templo.↓
+Casi siempre están en lagos o bajo tierra.↓
+Y para que no los pillen los ladrones, tienen trampas.
+--
+O los esconden al fondo de laberintos enrevesados.↓
+<8a3c><a10618><c0><e4>Uf, solo de imaginarlo me da un subidón. ¿Y a ti, {N}?·
+{OPC}A mí también
+Tío, cálmate
+@fb697
+<d717>¡Bien!·
+¡¡Así me gusta!!·
+¡Huy, {N}, cómo me entiendes!↓
+Si algún día tienes un niño, tendrá que ser aventurero. Yo te ayudo.
+--
+¡Juajajajá, juajajajá…·…·!{OPC}Que me ayude
+Me voy a dormir
+@fb6ed
+<d618><5a>Espera, {N}. Perdona, perdona, que me he ido por las ramas.
+--
+
+@fb70b
+<b153a0><4c6100>En resumen, quien me enseñó el sueño de la aventura fue Sean.↓
+De pequeño le encantaban los libros llenos de sueños y aventuras.↓
+Creía de verdad que de mayor sería aventurero.
+--
+“¿Aventurero? ¿Eso es un oficio?”·· Le pregunté emocionado.↓
+Él sonrió y me contestó así:
+--
+“No lo sé.·Pero si hay otros aventureros da igual.·Lo que importa es cuántos sitios llenos de misterio hay en el mundo”·· …·…·Por Sean, yo también leí muchos libros.↓
+Y soñamos con desenterrar algún día un tesoro juntos.
+--
+<4a19>Y un día Sean se enteró de un rumor: que había un tesoro escondido en el colegio.↓
+Lo oyó en la capilla del colegio, por lo visto.↓
+Dijo que en la misa del domingo. Que estando rezando con los ojos cerrados, oyó una voz.
+--
+Podía ser un bulo. Pero decidimos investigar.↓
+<8a30><4a7c><8874>Primero, la misa del domingo siguiente. Por si volvía el del rumor.↓
+Yo me saltaba la misa casi siempre.
+--
+Hice como que me había vuelto formal y fui. El domingo, escuchando al cura, vigilé la capilla.↓
+No había nadie sospechoso. Y llegó el momento de rezar con los ojos cerrados.↓
+<d8>Y se oyó una voz no se sabe de dónde.
+--
+“El tesoro está en esta capilla…·…·”·· Entreabrí los ojos.↓
+<e2>Sean, a mi izquierda, también los tenía abiertos. La voz venía de mi derecha, parecía.
+--
+“El tesoro está en esta capilla…·…·”·· Con la voz, me llegó un aliento frío.↓
+<59a00401><4ec9><5a>A mi derecha, sin darme cuenta, había un chico de mi edad.↓
+No llevaba uniforme, así que pensé que era de fuera.
+--
+¿Podía entrar alguien de fuera sin permiso a la capilla del colegio?↓
+Se lo pregunté a Sean.↓
+<d9>“Sean, ¿a esta capilla puede entrar quien no sea alumno?”↓
+“No, no se puede”
+--
+“Entonces ese de al lado tiene un problema, ¿no? ¿Se lo decimos?”·· Sean se quedó un rato con los ojos como platos.↓
+“Oye, Sean”·· No decía nada.
+--
+“Sean, contesta”·· “Ah, perdona.·Pero ¿dónde dices que hay uno de fuera?”·· Me quedé helado y volví a mirar a mi lado.↓
+<59a00401><4ec9><5a>El chico estaba, seguro. Pero Sean no lo veía.
+--
+<d9>“Sean, ¿salimos un momento?”·· “No, en mitad del rezo no se sale”·· Sean me frenó.↓
+“Por favor, Sean, luego te lo explico”·· “Tetsuo, no seas caprichoso”·· A mi lado igual había un fantasma o algo.
+--
+Pero no supe explicárselo. Y mientras, Sean volvió a cerrar los ojos y a rezar.↓
+<8a3c><4c0616>No tenía ni pizca de sensibilidad para lo sobrenatural. Con lo guapo que era.↓
+El sensible era yo.
+--
+<d717>Juajajajá…·…·{OPC}Llevarle la contraria
+Aguantarme
+@fbb28
+“Tío Tetsuo, ¿sensible tú…·…·?”··<d616><5a> “Bueno, eso era de adolescente.·A lo que iba, el tesoro del colegio…·…·”·· El tío Tetsuo esquivó mi pulla y siguió.
+--
+
+@fbb70
+<b13790><4c7c00>…·…·La noche del día de la misa volvimos a la capilla. No estaba cerrada con llave.↓
+Es curioso: en las capillas y sitios así, hasta de noche suele no haber llave y se puede entrar.↓
+En Japón también hay sitios así.
+--
+Será para que alguien pueda rezar siempre. Y nosotros nos aprovechamos para buscar el tesoro.↓
+Menudo sacrilegio. La capilla estaba en silencio.
+--
+Buscando pistas del tesoro registramos los bancos de los alumnos, las mesas, la del cura del centro… todo.↓
+“Oye, Sean, aquí hay agua estancada.·¿La tiro?”↓
+“¡Eh, eso es donde se guarda el agua bendita, déjala como está!”
+--
+“¿Es como el té que se le pone a Buda?”·· “Tetsuo, ¿de qué hablas?”·· Así, que si esto, que si lo otro, lo miramos todo.↓
+Y mientras, alguien nos habló por detrás.
+--
+Nos volvimos corriendo.↓
+<8a14><4a2b>“¿Qué hacen ustedes?”·· Era una monja.↓
+La hermana Emma, se llamaba. Una monja que solía leer tranquila a la sombra de los árboles.↓
+Todos decían que tenía un aire muy noble.
+--
+“Bueno, esto, es que…·…·”·· No me salían las palabras; solo farfullaba.↓
+“Estábamos confesándonos ante Dios”·· Soltó Sean de repente.
+--
+“¿Confesándose?”·· “Sí”··<4a7c> Era capaz de mentir con toda la cara seria.↓
+Yo eso no sabía hacerlo.
+--
+“Algo les preocupa.·Bien.·Si quieren, les escucho”·· Sean contestó sonriendo a la amabilidad de la hermana Emma:↓
+“Gracias.·Pero hoy todavía no tengo valor.·Otro día, por favor”
+--
+“…·…·Ya”·· La hermana Emma pareció conformarse.↓
+“Por hoy, vuelvan.·Vamos, vayamos juntos”·· Y entonces, cuando iba a seguir a la hermana, alguien me dio una palmada en el hombro.↓
+“¿Sean?”·· No contestó nadie por detrás.
+--
+“Tetsuo, ¿qué haces? Que nos vamos”·· Sean y la hermana estaban delante.↓
+<884c><59a00401><4c00c9><5a>Y detrás de mí estaba aquel chico, brillando azulado.↓
+El chico de la misa de por la mañana.
+--
+Movía la boca, como diciéndome que no me fuera.↓
+“Tetsuo, vamos”·· Sean vino y me tiró de la mano.↓
+Del otro brazo me agarraba el espíritu del chico. No podía moverme. Paralizado.
+--
+“¿Qué ocurre?”·· Se acercó la hermana Emma.<8a28><d9> Y el espíritu del chico, como asustado, desapareció.↓
+Se me pasó la parálisis. Y volvimos enseguida a la residencia.
+--
+“Tetsuo, ¿te vienes a mi cuarto hoy? Así planeamos lo que sigue”·· Como te dije, Sean tenía cuarto para él solo.↓
+Podíamos hablar de todo sin que nadie nos oyera. No había motivo para decir que no.
+--
+Esa noche dormí en el cuarto de Sean.{OPC}Te lo pasarías bien, tío
+Sean se arrepentiría, seguro
+@fbf8f
+¿Mm?·
+{N}, ¿has dicho algo?↓
+
+Perdona, no te he oído bien. Bueno, sigo.↓
+A ver, donde dormí en el cuarto de Sean.
+--
+
+@fbfc3
+<b174a0><4d62>El cuarto de Sean era impresionante. Mesa de madera de lujo, cama de agua doble, sofá de cuero, hasta nevera.↓
+En el mío solo había una mesa y una litera.
+--
+“Sean, con un cuarto así, ¿no te dicen nada?”·· “No, aquí no ha entrado nadie más que tú”↓
+“¿Eh? ¿Por qué?”·· “No tenía amigos cercanos”·· Era verdad: Sean se trataba con todos guardando las distancias.
+--
+Le pregunté por qué.↓
+“Porque me parecen todos tontos”·· Dijo eso Sean y se sentó en el sofá.↓
+“¿Tontos? … Sean, ¿qué dices?”·· “¿Que tengo mala lengua? Pero es lo que pienso”·· Me quedé de piedra.
+--
+Sean no parecía de los que dicen esas cosas.↓
+“Aquí son todos niños ricos, ¿no?·Como no les preocupa el futuro, solo piensan en mañana o pasado.·Por eso son aburridos”·· Del colegio habían salido varios científicos y escritores famosos.
+--
+Por eso Sean entró, también porque se lo recomendaron sus padres. Pero se llevó un chasco.↓
+Me dio no sé qué de pena.
+--
+Mientras yo, antes de hacerme amigo de Sean, pensaba cada día cómo atarme el lazo del uniforme, él pensaba esas cosas.↓
+“…·…·A mí también me llaman tonto a menudo”·· Me salió solo.
+--
+“Tú… no, Tetsuo.·Eres un poco raro, sí, pero no eres como ellos”↓
+“¿Cómo que no? ¿En qué?”·· “No sé.·No sé explicarlo… los ojos son distintos”·· “¿Los ojos?”
+--
+“Tus ojos siempre buscan algo.·Son ojos de aventurero”··<9f37><be403018><7715><e2> Que me dijera eso me hizo sentir raro.↓
+No sé por qué, me dio un escalofrío. Un pálpito, o como si me empujaran a dar un paso. Así me sentí.
+--
+Sin esas palabras de Sean, igual no sería quien soy. Con él siempre descubría algo nuevo.↓
+<9f19><c0><e2>Desde que empezamos a hablar tanto, cada día era divertidísimo.↓
+Quería muchísimo a Sean. Pero tenía unas ideas muy suyas.
+--
+Así que le dije una cosa.↓
+“Sean, no te pongas tú mismo una pared”·· Sean sonrió un poco.↓
+¿Le llegaría lo que le dije? No lo supe.
+--
+El caso es que nos pusimos a planear lo siguiente.{OPC}¿Qué plan?
+Cuéntame más de Sean
+@fc30a
+El plan era, ni más ni menos, volver a registrar la capilla.
+--
+
+@fc327
+<4a62>Primero le conté que el espíritu del chico me agarró del brazo en la capilla.↓
+Y que en la misa del domingo vi al mismo espíritu.↓
+“Seguro que es el guardián del tesoro”
+--
+“Espera, Tetsuo.·Cuando salió el espíritu en la misa, dijo
+«el tesoro está aquí», ¿no?”·· “Sí”↓
+“El rumor que oí yo en la misa igual también era su voz.·Entonces, ¿por qué el guardián iba a decir dónde está el tesoro?”
+--
+“…·…·¿Por qué será?”·· Ahora que lo decía, era verdad.↓
+Me hice un lío.↓
+“¡Ya está! ¡¡Es una trampa!!”·· “¿No es pronto para sacar conclusiones? Tetsuo, volvamos a registrar la capilla.·¿Mañana por la noche?”
+--
+“Vale.·Pero ¿qué será ese espíritu?·Si lo veo otra vez, igual no me suelta”↓
+“Tetsuo, para ya”·· Sean se puso a preparar la cama.↓
+Yo también tenía mucho sueño. Así que esa noche nos fuimos a dormir.
+--
+<8a3c><d8>Pero el tío me daba patadas en los pies toda la noche. Qué mal dormía.↓
+Bueno, eso da igual. La noche siguiente volvimos a la capilla.↓
+Pero estaba cerrada con llave.
+--
+“Si ayer estaba abierta…·…·”·· Viendo a Sean tan chafado, no sabía qué hacer.↓
+Y entonces…↓
+<502b><a2><8841><9332>“¿Otra vez ustedes?”·· Apareció la hermana Emma. Me puse nervioso.↓
+Y solté una cosa que no tenía ni pies ni cabeza.
+--
+“Bueno, sí, pues, ya, más o menos”·· En inglés, sería así:↓
+“Ah… hmm, well, hmm… so, okay”·· Ya ves, todavía lo hablo.↓
+<4c0616>El tío habla inglés de corrido, ¿eh?
+--
+{N}, si quieres, un día te enseño.{OPC}Mirarle con desconfianza
+Alegrarme
+@fc5c1
+¿Por qué me miras así?·
+Qué mala, {N}…·…·…·…·↓
+Si no lo hablara, no podría haber hablado tanto con Sean.↓
+Allí usábamos inglés todo el rato. …·…·Bueno, vuelvo a lo de antes.
+--
+
+@fc607
+<4c2b00>“Ah… hmm, well, hmm… so, okay”·· Sean se partió de risa.↓
+Pero la hermana no sonrió ni un poco.↓
+“Para confesarse, puede ser de día.·¿Por qué tienen que salir cada noche?”·· Desconfiaba de nosotros del todo.
+--
+“Tiene razón, perdone.·Ya nos vamos”·· Sean le restó importancia.↓
+“Tetsuo, vamos”··<9f38><be402030><7715><a2><8806> Pero yo no podía dar ni un paso.↓
+Otra vez paralizado.
+--
+“¿Qué le pasa?”·· La hermana Emma me dio una palmada en el hombro.↓
+Quise decir que nada, pero no me salía la voz.↓
+“¡Ay!”·· Y la hermana Emma retiró la mano.↓
+“¿Electricidad estática…·…·?”·· No era electricidad estática.
+--
+Era cosa del espíritu del chico.<59a00401><4ec9><5a> Brillando azulado, se me colgaba del hombro.↓
+La hermana Emma se tambaleó y chocó con la pared de la capilla. Entonces sonó como un cristal roto.
+--
+<8821><da>“¡Ay!”·· “¿Qué le pasa?”·· Sean fue corriendo.↓
+“N-nada”·· Dijo la hermana, metiendo la mano en el bolsillo.↓
+“¡Ay!”·· Sacó la mano y se chupó el dedo. El bolsillo parecía mojado.
+--
+“Hermana, ese bolsillo…·…·”·· Sean fue a tocarle el bolsillo.↓
+“No pasa nada.·Se ha roto un frasco.·Lo he aplastado”·· “¿Un frasco?”
+--
+“Más bien, ¿qué le pasa a Tetsuo?·
+Está pálido”··<e4> El espíritu del chico me pesaba en el hombro.↓
+Pensé que me iba a matar.(Tetsuo…·…·)↓
+
+En la cabeza oí la voz del espíritu.(Encuentra el tesoro, rápido…·…·)
+--
+<8a28><da><c0>Y de repente el hombro se me aligeró.↓
+“Tetsuo, ¿estás bien?”·· Sean se acercó. Ahora sí podía moverme.↓
+Fui hacia Sean.↓
+“Vamos, vuelvan a la residencia”·· La hermana Emma nos empujó por la espalda.
+--
+Esa noche conseguimos volver sin problemas.<4d62> Otra vez hablamos del tesoro en el cuarto de Sean.↓
+“El espíritu del chico quiere que encontremos el tesoro”·· “¿Eh? ¿Por qué, Tetsuo?”↓
+“No sé, pero me lo ha dicho antes”
+--
+“Ya”·· Sean se quedó pensando un rato.↓
+Y dijo esto:↓
+“Mañana falto a clase”·· “¿Eh? ¿Por qué?”·· Sacó el horario.
+--
+“Quiero comprobar una cosa.·Luego te explico.·¿Te escapas tú también de la tercera hora?”··<4c0616> …·…·{N}, ¿sabes qué pensaba Sean?·
+{OPC}Algo de la capilla
+Algo del espíritu
+Algo de la monja
+Algo del tío Tetsuo
+@fc9c3
+¿Tú crees?·
+Bueno, escucha cómo sigue.
+--
+
+@fc9d7
+<8874><4c1900>…·…·Al día siguiente Sean faltó a clase. Como era un empollón, ¿sabes?↓
+Con decir que estaba malo, nadie sospechaba. Y así pasaron las dos primeras horas.↓
+La tercera era gimnasia. Hice como que me dolía la tripa y me escapé.
+--
+<4a7c>Fui derecho a la capilla. Había quedado allí con Sean.↓
+A tercera hora no había clase en la capilla. Sean lo había mirado bien en el horario.↓
+“Tetsuo, te esperaba”·· Nada más verme, sacó un frasquito.
+--
+“¿Eso?”·· “He registrado las cosas de la hermana Emma.·Ayer la hermana llevaba algo en el bolsillo, ¿no?·
+Era un frasco como este”·· Sean se acercó a la pila del agua bendita.
+--
+“Si echo el agua del frasco aquí, llegará a la medida justa”·· “¿Medida justa?”·· Sean echó el agua en la pila.↓
+“…·…·¡¡Ah!!”·· En el fondo de la pila había un mecanismo.↓
+Con el peso del agua, la tapa del fondo giró y el agua entró en la pila.
+--
+Y el suelo bajo la pila empezó a moverse. Sean chasqueó los dedos, contentísimo.↓
+“¡Lo sabía…·…·! ¡¡Lo que pensaba!!·
+Ayer se le rompió el frasco en el bolsillo, ¿no? Parecía que escondía algo.·Me olía raro”
+--
+“¡Uau, ¿y qué hay dentro?!”··<8a1e><d8><882c> Bajamos por una escalerilla que salía del suelo.↓
+Unos tres metros de hondo.↓
+<8835>“¡¡Sean!! ¡¡Increíble!!”·· Dentro había fajos de billetes escondidos.
+--
+Apilados de cualquier manera en cajas de madera.↓
+“Para ser un tesoro, es demasiado crudo”·· Sean sonreía con amargura.↓
+Y entonces arriba sonó un ruido feo.<881b> El suelo que se había movido con el agua empezó a cerrarse.
+--
+<92><8805>“¡Maldita sea!! ¿Tenía tiempo límite?”·· Intenté volver corriendo.↓
+Sean detrás. Subí la escalerilla y agarré la salida.↓
+Intenté sujetar el suelo que se cerraba. …·…·Y entonces.
+--
+<4e3d>Desde arriba nos miraba la hermana Emma. El suelo se movía porque lo empujaba ella.↓
+“¿Han sido ustedes los que han registrado mis cosas?”·· La hermana me pisó con fuerza la mano que tenía en el borde.
+--
+“¿Cómo? La hermana tenía otra clase… ¿Cómo se ha dado cuenta tan pronto…·…·?”·· Dijo Sean, pasmado.↓
+Pero decirlo no cambiaba nada. La hermana me cogió los dedos para soltarme de la salida.
+--
+Quería encerrarnos ahí abajo.<d9><59a80401><4e3d><5a> …·…·¡Y entonces, detrás de la hermana, asomó otra cara!↓
+
+El espíritu del chico.<8820> De repente sopló un viento tremendo.<930a><d9> Los billetes salieron volando.
+--
+“¡Ay!”·· La hermana Emma se tambaleó del susto.↓
+Aproveché y salí rápido.<4d7c> Sean salió enseguida.
+--
+<8827>La hermana Emma perdió el equilibrio y casi se cae al agujero.{OPC}Ayudarla
+Dudar
+@fce12
+“¡¡Cuidado!!”·· Le tendí la mano enseguida.↓
+La hermana me miró sin creérselo.↓
+“¿Por qué…·…·?”·· Eso dijo. Agarrándole fuerte la mano, le contesté:
+--
+“No me parece usted mala persona”·· “…·…·G… gracias…·…·”·· La sujeté hasta un sitio seguro y la hermana Emma, bajando la mirada, empezó a contar.↓
+<9f38><be503020><7715><a2>…·…·Que aquel dinero era de matrículas compradas.·<8808>
+--
+El mecanismo del agua bendita era al principio un cuarto para confesiones secretas.↓
+Dejó de usarse y lo aprovechaban los que compraban plazas en el colegio.
+--
+Comprar plaza era meter, cuando quedaba una vacante, al alumno que pagaba.↓
+Un año no hubo vacante. Y entonces, a uno que entró por los pelos le provocaron un accidente para que renunciara. Pero calcularon mal.
+--
+Querían herirlo un poco y lo mataron sin querer. …·…·Ese sería el espíritu del chico.↓
+Detrás de todo estaban algunos de los que dirigían el colegio.
+--
+La hermana encontró por casualidad los billetes en la capilla y, amenazada, hacía de guardiana a la fuerza.↓
+<8a32><d8><c0>Se lo contamos al director. El dinero del sótano se donó a beneficencia.↓
+Cuando sacaron todo el dinero, apareció el espíritu del chico.
+--
+<b10dc8><59a00401><4ec9><5a>Nos sonrió a Sean y a mí. Sean, como siempre, no lo veía.↓
+Así que se lo dije yo. Ladeando la cabeza, agitaba la mano hacia donde estaba el espíritu.↓
+<4c1900>Ah, y la hermana Emma.
+--
+Como la amenazaban, al principio no quería contar la verdad.↓
+Pero pensó que así no podía seguir. Lo contó todo y se fue del colegio. Y yo también…·…·
+--
+“Tetsuo, ¿de verdad te vas?”·· “Sí, un colegio tan estricto no es para mí”·· Lo decidí tras aquello.↓
+Quería salir con más libertad, ver de todo y vivir de todo.
+--
+Volver a Japón, ir a otro colegio y hacer deporte y viajes.↓
+Sean dijo que seguiría hasta graduarse.↓
+“Me dará pena que te vayas, pero… intentaré hablar con más gente”·· “Ya”
+--
+“Si a la hermana le pasó eso, será porque no tenía a nadie con quien hablar.·Siempre estaba sola leyendo, ¿no?·Por eso…·…·”·· Dijo Sean, y sonrió un poco.
+--
+“Tetsuo, ya nos veremos”·· “Sí”·· “La próxima vez, desenterramos un tesoro de verdad”↓
+“Eso…·…·”··<4c0616> No solo esto. Los tesoros del mundo siempre llevan pegada alguna sombra negra.
+--
+Si solo piensas que la aventura es divertida, hay muchas cosas que no se aguantan.↓
+El que las supera es un aventurero. Eso lo aprendí de adolescente.↓
+Sean también lo sabía, creo.
+--
+Y aun sabiéndolo, quería volver a buscar tesoros. Era un fenómeno, ¿eh?↓
+…·…·Desde entonces no he vuelto a ver a Sean. Pero algún día lo veré, seguro.↓
+Hasta ese día, seguiré de aventura…·…·↓
+Aquí acaba mi historia. ¿A quién le toca?
+--
+
+@fd295
+¿Sí?·
+¿Bien?·
+<d717><5a>Juajá, era un colegio de normas muy estrictas.
+--
+
+@fd2b5
+Si lo dices tan claro, me duele, ¿eh? {N}, sé una chica considerada y buena.↓
+Es lo que te pide tu tío. Bueno, sigo.
+--
+
+@fd2f1
+…·…·…·…·¿Miedo?·
+Me da que me tomas el pelo.↓
+Me escama un poco, pero sigo.
+--
+
+@fd31b
+<d716>¿Mm?·
+Huy, que se me escapa el resoplido…·…·<d617> Juajá, perdona.↓
+Lo cuento más tranquilo.<d716><5a> A ver.
+--
+
+@fd34c
+<d616><5a><8816>El tío Tetsuo se puso colorado de repente.↓
+“…·…·L-lo decía de broma.·No sabía que te interesaba, {N}”·· Dice cosas sin sentido.↓
+<4b0a>“{N}, ¿qué dices de repente?”·· Yukari pone mala cara.
+--
+¿A-anda?·
+¿He dicho algo malo?↓
+Pero ya es tarde.<4b17> El tío Tetsuo, sonriendo, sigue contando con muchas ganas.
+--
+“Y entonces yo… juajá, o sea… entonces… ¡juajajá!”·· Él cree que cuenta una aventura tremenda, pero se emociona tanto que no se entiende nada.↓
+Le escuché asintiendo sin más…·…·. Y al día siguiente.
+--
+<e514><d716><7a><5a>“{N}, ¿todavía te quedan
+vacaciones de primavera?”·· Me habló el tío Tetsuo.↓
+“Ah, sí”·· ¿Qué querrá?
+--
+“Ayer hablamos de hacer aventurero a tu hijo.·Y dijiste que te ayudara.·¿Puedo tomarlo como una declaración?”·· ¡¿Q-quééé?!↓
+
+Tanto ponerse colorado y sonreír, ¿y el tío Tetsuo estaba pensando eso?
+--
+<4b12>“Anda, {N},
+¿qué pasa?”·· Pasaba Yasuaki.↓
+“Ah, Yasuaki.·Que {N} me está pidiendo matrimonio”·· Suelta una barbaridad.↓
+<d712><5a>“Ah, pues que seáis felices”·· Yasuaki sonrió y se fue.
+--
+…·…·¡Q-qué cruel!·
+<4b16>¡No, no!·
+¡Si no lo decía con esa intención…·…·!↓
+
+Mientras me hago un lío, las manos ardientes del tío Tetsuo me agarran la mía. Ya no hay escapatoria.
+--
+Delante de la sonrisa del tío Tetsuo, solo podía imaginarme al hijo que aún no tengo…·…·
+--
+
+@fd568
+Aguanta. Lo importante en la vida es aguantar. Apreté los puños y me aguanté la pulla.↓
+Sin saber lo que me costaba, el tío Tetsuo siguió contando, encantado.
+--
+
+@fd5ab
+Divertido, sí. Descubrí una faceta nueva de él.
+--
+
+@fd5c2
+{N}, ¿te gustan así?·
+Mmm, pues una cortita.↓
+Sobre lo que le gustaba comer a Sean.<4a61> Le encantaba la tarta de manzana.↓
+Por lo visto hay una canción infantil inglesa en la que sale.
+--
+Dice que oyéndola le entraban unas ganas tremendas de tarta de manzana.↓
+De pequeño la cantaba mucho. Le encantaba cantarla y comerla.↓
+¿Vale así? Pues hablo del plan para buscar el tesoro.
+--
+Decidimos volver a registrar la capilla.
+--
+
+@fd680
+<d717><5a>¡Juajajajá!·
+¡Bien, {N}, qué buena chica!↓
+A partir de ahora, te doy yo clases particulares. Huy, qué ganas. …·…·Bueno, vuelvo a lo de antes.
+--
+
+@fd6c1
+Bueno, casi.
+--
+
+@fd6c8
+{N}, qué lista eres.
+--
+
+@fd6d2
+Mmm, eso no.
+--
+
+@fd6dd
+<9f38><be503030><7715><e2>“¡¡Aaaaaah!!”·· La hermana se agarró de la ropa de Sean.↓
+“¡¡Ah!!”·· Sean se tambaleó. Mi mano no llegó a tiempo.↓
+<885c><930a><8a3c><cd00>“¡¡Aaaaaah!!”<931e><882d><9324><8876><ce> Sean y la hermana cayeron al agujero.
+--
+“Ugh… ugh…·…·”·· Se les veía gemir abajo.↓
+“¡¡Sean!!”·· Bajé enseguida.↓
+La hermana tembló un poco y se quedó quieta.
+--
+“¿E-está muerta…·…·?”·· No pude moverme un rato.↓
+“Tetsuo… llévala a la enfermería o algo…·…·”·· Sean jadeaba.
+--
+Aunque él también lo pasaba mal, se levantó tambaleándose e intentó cargar con la hermana.↓
+“¡No, Sean! ¡La llevo yo!!”·· Cargué rápido con la hermana.↓
+<8a78><d8><c0>Y fuimos a la enfermería.
+--
+La enfermera no estaba. Dejé a Sean y a la hermana en las camas y fui a buscarla.↓
+…·…·Al volver, Sean y ella habían desaparecido. Los busqué, pero no tenía ni idea de dónde estaban.↓
+<5019><a2><8803>Pregunté a todo el mundo por si alguien había visto algo.
+--
+Pero nada.<4a62> Esa noche, Sean no volvió a su cuarto.↓
+Me dio mala espina. Esperé toda la noche delante de su cuarto.↓
+<d8>…·…·Al día siguiente se lo conté al tutor. Y me dijo que Sean se había cambiado de colegio.
+--
+Insistí en que no se habría ido sin decir nada. Pero no me hicieron caso.↓
+Así que pregunté en secretaría. Pero me dijeron lo mismo.↓
+También pregunté por la hermana Emma.
+--
+Y… me dijeron que la habían trasladado. Y me llevaron a otro cuarto.↓
+<be503030><7715><5034><a2><8876>Allí me atacó alguien. De repente me echaron una tela por la cabeza y me dieron una paliza.↓
+“No nos gusta que se husmeen los secretos del colegio”·· Eso me dijeron.
+--
+Me defendí como loco. Agité una silla que había al lado y escapé por los pelos.↓
+Aquel colegio tenía un secreto tremendo. Volví enseguida a Japón.↓
+<8a98><d390><bc1010><a10016><bc1040><5006><c0><5a><d5><a4><880d>Los del colegio no vinieron hasta Japón. ¿Qué será de Sean?
+--
+Seguro que él también escapó. Y algún día querrá desvelar el misterio del colegio.↓
+…·…·Me juré ser aventurero. Y cuando haya superado muchas aventuras, volveré a aquel colegio a desvelar el misterio.
+--
+<d719>Sean también, ¿no crees? Algún día nos volveremos a ver.↓
+Eso creo…·…·. …·…·Terminó la historia del tío Tetsuo.↓
+Que en un colegio pijo del extranjero pasara eso. ¿Será verdad?
+--
+Y entonces, detrás del tío, apareció la sombra de alguien.<d8><b009><d0><59a00c01><4ec9><5a> Americana verde musgo, lazo rojo.↓
+Un chico rubio. ¿No será… Sean…·…·?·
+¿Eh? Un momento.↓
+¿Lo mataron…·…·?·
+Sean va pegadito al tío Tetsuo.
+--
+…·…·Ya. Así va de aventura con el tío Tetsuo a todas partes.↓
+<d616><5a>“Venga, ¿a quién le toca?”·· Dice el tío Tetsuo, animado. Miré a todos.↓
+Nadie parecía ver el espíritu de Sean. …·…·Me lo callo.
+--
+Seguro que es lo mejor. Sean volverá a aparecer ante el tío Tetsuo cuando desvele el misterio del colegio.↓
+Me da esa sensación. Bueno, ¿a quién escucho ahora…·…·?
+--
+

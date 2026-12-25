@@ -1,0 +1,1096 @@
+@fdcc4
+¿Por fin me toca?··
+Ya me cansaba de esperar.↓
+Pero bueno.·Esta historia es de las buenas, así que igual mejor tan al final.↓
+Si al oírla lloráis de emoción, os morís de miedo o os quedáis sin palabras, depende de cada uno.
+--
+Yo respeto la voluntad de cada cual.·Así que no os dejéis llevar por lo que digan los demás.↓
+Pues empiezo.·Fue hará un año…·…·↓
+Fui a una excavación arqueológica.·De trabajo a tiempo parcial, claro.
+--
+Lo que excavábamos no era muy grande, ni muy antiguo.↓
+Túmulos de la Antigüedad no se ven así como así.↓
+Oye, {N}, ahora Tokio es la capital y está a tope, pero antes no.
+--
+<8a1e><9f1c><880e><e2>Hasta la Edad Media la capital estaba en Nara o Kioto, y más al este, sin ser tierra salvaje, no había casi nada.↓
+Hubo el shogunato de Kamakura, sí, pero hasta el shogunato de Edo, la región de Kanto era un pueblo enorme.
+--
+Quien desbrozó ese pueblo y fundó la capital fue Ieyasu Tokugawa.↓
+Es famoso que, para fundarla, usó el feng shui.↓
+El relieve de montes y ríos ya era ideal, y además calcularon con feng shui hasta dónde poner el castillo y hacia dónde quedaba la puerta de los demonios.
+--
+Primero, el castillo de Edo sobre un punto de energía muy potente, y en Ueno, hacia la puerta de los demonios, un templo protector.↓
+Y no solo templos: hicieron del estanque Shinobazu un lago Biwa en pequeño y le pusieron un santuario de Benten.↓
+Hasta trajeron a la diosa Benzaiten de un santuario del lago Biwa, dicen.
+--
+Todo copiando la disposición de Kioto.·<4a06>Ay, que parece una clase de historia.↓
+Bueno, algo tiene que ver…·…·.·Lo que fui a excavar eran las ruinas de un templo de la época Edo.
+--
+¿Qué crees que sale en las ruinas de un templo?··
+¿Qué hay en un templo?·
+{OPC}Tumbas
+La campana
+Estatuas de Buda
+@fdfb8
+…·…·Tumbas, claro.↓
+
+@fdfc1
+<4c4700>La verdad, restos de edificios casi no había.↓
+Todo el terreno estaba lleno de tumbas, nada más.
+--
+Y de las tumbas casi no quedaban lápidas ni tablillas; las que quedaban estaban rotas, o tiradas como base de columnas, en sitios que no tenían nada que ver con la fosa.
+--
+En las fosas, solo ataúdes en fila con esqueletos.↓
+Los ataúdes de antes no eran alargados como ahora: eran redondos, como un barril.↓
+Como se enterraba sin incinerar, dentro iba el cadáver tal cual.
+--
+Ya en hueso, claro.↓
+Por lo viejos que eran y por la tierra que se les había pegado, estaban negros, marrones, amarillos, y hasta alguno verdoso.↓
+Ni un hueso blanco.
+--
+Y cientos de barriles con esqueletos.·Menuda vista, te lo digo.↓
+<8a0c><4c060a>…·…·¿Anda, qué te pasa?··
+¿Tienes mala cara?·
+{OPC}Me he mareado
+Estoy bien
+@fe12a
+Serán imaginaciones mías.·Pues sigo.↓
+<883e><4c00a0>Entre los de la excavación había una tal Noriko Okamoto que tenía una afición un poco rara.↓
+La afición era…·…·
+--
+le encantaban los esqueletos.·<d9><d0><5179><7801><53><5a>No es exagerado decir que los amaba.↓
+En la excavación se saca cada tumba con cuidado; normalmente en cada una hay un esqueleto en postura «flexionada», abrazándose las rodillas.
+--
+Con la tierra se deforman un poco, pero casi siempre salen enteros.↓
+Luego los huesos se limpian con esponja y cepillo, y ella lo hacía con un cuidado… con un cuidado…
+--
+<4ea0>Y a veces, mirando fijamente un hueso,·
+“Este tiene buena cara”·· decía.↓
+No la cara en vida, ¿eh?·Ella miraba el cráneo.↓
+“Qué forma tan bonita de cuencas”·· o
+--
+“El equilibrio es perfecto, pero le falta un poco de redondez”·· añadía.↓
+Como nosotros miramos el tipo o la cara de alguien, ella miraba los esqueletos.·Un sentido de la belleza muy suyo, ¿eh?↓
+Y un día…·…·
+--
+<8a78><da><d0><517a><7809><53><7a><5a>de una tumba salió un esqueleto precioso, conservadísimo.↓
+También abrazándose las rodillas, con la cara un poco gacha; daba mucha impresión.↓
+Será por Okamoto.·Hasta yo digo estas cosas…·…·
+--
+Si yo estaba así, imagínate lo prendada que se quedó Okamoto de aquel esqueleto.↓
+<880e><4ea0>Claro, lo estudió ella, y después, siempre que podía, se quedaba a su lado mirándolo.↓
+A veces le hablaba, parece.·Lo trataba como a un novio.
+--
+“Este hueso es un poco sexy, ¿no?”·· Le dije por probar.↓
+Y ella, contentísima,·
+“¿Verdad? Esa línea mirándolo en diagonal desde atrás”·· siguió la conversación.
+--
+“Sí, sí, la línea del cuello al hombro es muy sensual”·· “¿Verdad? Me enamoré a primera vista”·· Lo dijo sin dudar.↓
+Tan tranquila que parecía una broma.
+--
+Pero era una declaración en serio.·<4c4700>La excavación estaba casi terminando…·…·↓
+Ella pensaba de verdad en tener que separarse del esqueleto.↓
+Hasta le pidió al jefe de la excavación:·
+“Deme ese hueso”
+--
+Claro, le dijeron que no.↓
+Todo lo excavado iba a guardarse en un museo.·Era del Estado, en principio…·…·↓
+<8a0c><4c060a>Al final, Okamoto no consiguió el esqueleto y llegó el día de despedirse.
+--
+Pero ¿crees que una se rinde porque le digan que no un par de veces?··
+Para ella era amor de verdad.{OPC}No le queda otra, creo
+No se rendirá, creo
+@fe588
+Claro que no se rinde.·Okamoto era de las que se obsesionan…·…·↓
+Y el amor, cuantos más obstáculos, más arde, ¿no?··
+{N}, eso igual todavía es difícil para ti.{OPC}¡Que no!
+Todavía no lo sé
+@fe5da
+<d70b>Ya.·Todavía es difícil.↓
+A ver, cuando vayas al instituto y tengas amores más adultos, lo entenderás.↓
+Si el de Okamoto era un amor adulto, eso ya no sé.
+--
+<d60a><5a>El caso es que la pasión de una chica enamorada no la para nadie.·Y de repente hizo algo atrevido.↓
+¿Qué hizo?··
+Desapareció.↓
+<8806><4c4700>El último día de trabajo, no vino.
+--
+Como todos sabíamos lo de su amor,·
+“Le dará pena la despedida”·· decíamos.↓
+Entonces no imaginábamos que había desaparecido.↓
+Desde ese día, Okamoto no volvió a aparecer.
+--
+<d8>En casa tampoco estaba; su familia denunció la desaparición.·Era hija única y nunca había preocupado a sus padres.↓
+La buscaron como locos, pero no apareció.↓
+Yo cambié de trabajo y no sé bien qué fue de ella.
+--
+¿Que alguna vez oí que la vieron con un hombre raro?··
+Y eso tampoco es seguro…·…·↓
+Durante un tiempo todos hablaban de ella, pero se acabaron cansando.·Lo de que todo se olvida, ya sabes.
+--
+Luego, vida normal.·Yo, de trabajo en trabajo, como siempre.↓
+Ya me había olvidado de excavaciones.↓
+Y un día…·…·
+--
+en un día libre fui a un museo.·Al museo donde guardaban el esqueleto que excavamos.↓
+<8a78><4e7a>Casi todo lo de aquella excavación fue al almacén, pero el esqueleto del que se enamoró Okamoto, por lo bonito que era, estaba expuesto en una vitrina.
+--
+Seguía con aquel aire sensual.·Vi a varios pararse a mirarlo embobados…·…·↓
+Pero ese día yo iba a ver otra cosa.
+--
+Por lo visto habían encontrado una momia de mujer y la enseñaban al público por primera vez.·<4c060a>{N}, ¿qué te imaginas cuando oyes «momia»?·
+{OPC}Las pirámides de Egipto
+Las catacumbas de Italia
+El monstruo de las pelis
+@fe8e5
+<d70b>Lo más típico.·Momia y Egipto van de la mano, ¿no?··
+Bueno, por número, es la tierra de las momias.↓
+Pero claro, en otros países también se han encontrado.
+--
+En las catacumbas de Italia, dicen, hay filas de momias, y hace poco se habló de una momia de una belleza china, ¿te acuerdas?
+--
+
+@fe971
+<8832><d60a><5a>Pero en Japón, si piensas en momias, lo que sale son los monjes momificados en vida.↓
+En Egipto o Italia momificaban a los muertos para enterrarlos, pero lo de aquí era una práctica budista en la que el monje se hacía enterrar vivo.
+--
+Los monjes se retiraban a la montaña y dejaban, uno a uno, cinco alimentos: arroz, trigo, mijo, otro cereal y agua.↓
+Y no comían nada más.↓
+Y si al cabo de tres años seguían vivos, se convertían en budas vivientes.
+--
+¿Cuántos lo conseguirían…·…·?↓
+La mayoría quedaron momificados y se veneran como imagen principal del templo.↓
+No sé mucho de religión, pero dicen que morir así no se consideraba suicidio.
+--
+Solo los he visto en foto, pero un día pienso ir a ver uno de verdad.↓
+Seguro que tienen un aura noble, majestuosa.·Qué ganas.↓
+…·…·Ah, lo de la momia de mujer.
+--
+<4c00ba>Más que momia, era casi un esqueleto.↓
+Solo llevaba unos trapos, y se le marcaban las costillas una a una.↓
+No se podía fechar bien, pero según el cartel sería de principios o mediados de la época Edo.
+--
+<a13800><be502010><7715><a2>Pero lo raro es que no ponía nada del yacimiento donde la encontraron.↓
+Un profesor de arqueología que estuvo en la excavación de antes me contó en secreto que la momia apareció sin más en el almacén del museo.
+--
+La estudiaron en un laboratorio de la universidad.↓
+Sacaron que era mujer, de raza mongoloide, el grupo sanguíneo… pero la época no hubo forma.↓
+Cada análisis daba algo distinto.
+--
+Ni con los métodos de datación más modernos: los resultados eran tan dispares que no servían para nada.↓
+Al final, por el polvo y la ropa que tenía, dedujeron que sería de la época Edo.↓
+<880e><7a><a100ba><c0><e3>O sea, sin gran valor histórico.·Un poco decepcionante.
+--
+Una momia sin valor y sin origen conocido solo da mal rollo… ¿por qué la expusieron?
+--
+
+@fecc6
+Yo creo que porque tenía algo del aire de aquel esqueleto tan sensual.↓
+Era… cómo decirlo… bonita.↓
+Piel y huesos en un equilibrio perfecto, con una sensualidad muy suya.
+--
+Un arqueólogo es experto en eso.·Sin llegar a lo de Okamoto, se habría quedado prendado de la momia.↓
+Yo lo entiendo un poco.·Para los demás sería algo grotesquísimo.
+--
+Aun así, llamaba la atención: delante de la vitrina había muchísima gente.↓
+<8a18><d9>
+@fed9a
+Yo estaba en primera fila, mirando bien la momia.·Me daba la sensación de conocerla…·…·↓
+Ese esqueleto tan delicado no parecía de alguien que veía por primera vez.
+--
+¿Por qué sería?··
+Tenía un mal presentimiento.↓
+“…·…·…·…·?”··<8800><4e9a> De repente, justo detrás de mí, había un hombre que no conocía.↓
+Pegado a mi espalda, bien pegado.↓
+Lo que veía de reojo: abrigo largo negro y gafas de sol negras.
+--
+Pinta de sospechoso total.↓
+El hombre me habló con una voz rara, apagada.·“Usted conocía a Noriko Okamoto, ¿verdad?”·· Me dio un vuelco.↓
+Me acordé enseguida del rumor.
+--
+¡El tipo raro con el que estaba Okamoto cuando desapareció tenía que ser este!↓
+
+Quise volverme a mirarle bien la cara.·Pero nada.↓
+<be404040><7715><4d34>Como paralizada, no me podía mover ni un pelo.
+--
+Lo único que podía hacer era hablar.↓
+“¿Dónde está ella?”·· “…·…·La tiene delante”↓
+“¿Eh…·…·?”·· ¿Delante…·…·?··Solo está la momia.↓
+¿Qué quiere decir?
+--
+El hombre siguió, sin hacerme caso.↓
+“Me suplicó estar junto a su amado”·· “¡¿Que esta momia es Okamoto?!”↓
+“Jijiji…·…·”·· Solo una risita, ninguna respuesta.
+--
+<8a78><da><c0>Pero con esa risa llegó un olor horrible.·Olor a podrido, seguro.
+--
+¿De verdad Okamoto quiso convertirse en momia?··
+{N}, ¿tú te crees lo que dice un tipo tan raro?·{OPC}Me lo creo
+No me lo creo
+@ff011
+Menos mal.·Que te lo creas sin más.↓
+Antes te dije que la momia me sonaba.↓
+La momia era Okamoto…·…·. Así todo cuadra.
+--
+<d0><51ba><7801><53><5a>Volviendo a mirar la momia, parecía que miraba fijamente al esqueleto.·Como Okamoto antes.↓
+Con los ojos cerrados y todo, lo parecía.↓
+…·…·Ya.
+--
+<d418><b009><e8><51a0><a3>Okamoto se hizo momia.·Menudo paso.↓
+…·…·Pensando eso, embobada, el hombre había desaparecido.↓
+<7a><8811><a13400><d5><7a><e9><be502018><7715><a2><5a>Quién era, ni idea.
+--
+Y hablando de misterios: ¿quién momificó a Okamoto?↓
+
+Para momificar hay que saber.·¿Y la ropa de la época Edo y el polvo, de dónde?↓
+
+Ese hombre tenía que ver, seguro, pero pensándolo, todo es misterio.
+--
+Que ni los métodos más modernos funcionen ya no es cosa humana, ¿no?↓
+
+Se nota… como un poder que supera a las personas.↓
+
+Un dios o un demonio, algo así, tomó la forma de ese hombre y le cumplió el deseo a Okamoto, creo.
+--
+<8a0c><8810><7a><a1060a><c0><e4>Aún hoy, en ese museo, la momia de Okamoto y aquel esqueleto están expuestos en la misma sala, tan juntitos.↓
+¿Se dirá así, juntitos?↓
+
+Lo de que la momia fuera de la época Edo era para estar al lado del esqueleto.
+--
+El valor histórico daba igual.·Una mujer que vive por amor puede morir por amor, pensé.↓
+Yo no podría, la verdad…·…·.·¿Y tú, {N}?·
+{OPC}Yo sí podría
+Yo tampoco
+@ff277
+<d70b><5a>Todavía eres una cría.↓
+Bueno, me caes mejor que las que se hacen las mayores.↓
+Pero acuérdate de que también hay amores así.·Igual tú también tienes uno.↓
+Mi historia es esta.·Vamos con la siguiente.
+--
+
+@ff2dc
+¿La campana?↓
+
+Por cierto, hace unos años te llevé a tocar la campana de Nochevieja, {N}.·¿Te quedaría eso?↓
+Pero, por desgracia, en aquel templo no encontramos los restos del campanario.
+--
+Lo habían reconstruido mucho y había cimientos por todas partes.↓
+Así que no se sabía cuál era el pabellón principal ni cuál el campanario.↓
+Lo que había en aquellas ruinas era…·…·.·…·…·Tumbas.
+--
+
+@ff37b
+¿Estatuas de Buda?·Pues sí, salieron estatuas de Jizo.·Todas partidas por el cuello.↓
+Cortadas limpias, zas.·¿Sabes por qué?·
+{OPC}Lo sé
+No lo sé
+@ff3c9
+<d70b>Anda, pues contesta.··
+¿Por qué las estatuas de Jizo del templo no tenían cabeza?·
+{OPC}Pagaron por alguien
+Se rompieron de viejas
+Dieron orden de decapitarlas
+@ff422
+Mira qué lista.·Un poco a grandes rasgos.·Pero no está mal.↓
+Se llama «separación del sintoísmo y el budismo».↓
+
+@ff455
+<d60a>Fue una política de la Restauración Meiji: para hacer del sintoísmo la religión oficial, separaron el budismo, que hasta entonces se veneraba junto con él.
+--
+En Japón, el sintoísmo y el budismo estaban mezclados.↓
+Desde entonces se ven los santuarios y los templos como cosas distintas.
+--
+Con esa política hubo movimientos contra el budismo, y por todo el país destruyeron templos, estatuas, sutras… y también Jizos, claro.↓
+Como son de piedra y no se pueden quemar, los partían.
+--
+Parece que traiga mala suerte, ¿no?↓
+Por eso los Jizos excavados no tenían cabeza.·<d70b>¿Qué tal?··
+Cuando vayas al cole, presume.
+--
+En clase de historia de Japón, por ejemplo.↓
+
+<d60a><5a>…·…·Pero no quería hablar de eso.↓
+Son budas, sí.·Pero lo que había en aquellas ruinas eran tumbas.
+--
+
+@ff5bf
+<d70b>No lo sabes.·Bueno, en secundaria hasta ahí llega.↓
+A los Jizos les cortaron la cabeza por la
+«separación del sintoísmo y el budismo».↓
+
+@ff5fb
+<d60a>¿El Jizo que paga por otro?··
+Bueno, estaba cerca de donde ejecutaban a la gente; que un Jizo perdiera la cabeza en lugar de un inocente… igual pasó alguna vez.↓
+<d70a>Pero un milagro así no pasa tantas veces.
+--
+De estos Jizos hay una respuesta clara.·Se llama «separación del sintoísmo y el budismo».·No lo sabrás.↓
+
+@ff689
+<d60a>¿Que se rompieron de viejas?··
+{N}…·…·.·<d70b>En realidad no lo sabes, ¿eh?↓
+
+Ya puestos, me habría gustado una respuesta con más imaginación.·Bueno, tu cabeza no da para más.
+--
+A los Jizos les cortaron la cabeza por la
+«separación del sintoísmo y el budismo».↓
+
+@ff6f1
+<d70a>Anda, qué bien sabes eso.↓
+Las catacumbas son cementerios subterráneos, ¿no?·Dicen que tienen las paredes llenas de momias.↓
+Creo que eso era de los cementerios de Roma…·…·
+--
+Si conoces las catacumbas, las pirámides de Egipto te sonarán, claro.↓
+Y hace poco salió lo de una momia de una belleza china.
+--
+
+@ff781
+<d70c>Vaya, ¿todavía ves esas cosas?··
+A mí también me gustan las pelis de miedo, no puedo decir mucho.↓
+¿No te estarás imaginando al hombre momia todo vendado?
+--
+<d60a><d70a>Las momias, en Egipto, se hacían para conseguir la vida eterna.↓
+No solo de personas: también de perros y cocodrilos.↓
+Y luego están las catacumbas de Italia, y la momia de una belleza china de la que se habló hace poco.
+--
+
+@ff852
+<4c060a>Parecía tener historia.·Así que me puse a averiguar.·Y el motivo era de los de manual.↓
+<8a14>Aparecía el fantasma de una mujer que les obligaba a exponer la momia.
+--
+<8811>Los museos están siempre en penumbra.·Y en la penumbra aparecía una mujer blanca, borrosa,·
+“Exponed esa momia…·…·”·· pidiendo entre sollozos.
+--
+Salía de día y de noche, empezaron a correr rumores entre los visitantes y el museo no pudo hacer como si nada.
+--
+Así que a regañadientes.·Total, tampoco vendría mucha gente a verla…·…·↓
+<8a14><9f36><be502018><7715><a2>Los que trabajan con estas cosas sí que creen en fantasmas y maldiciones.
+--
+Y con las momias hay muchas historias horribles.↓
+Dicen que a Tutankamón lo envolvieron en oro grueso para que su espíritu no se escapara.
+--
+Los que excavaron su tumba murieron de forma extraña uno tras otro, como decía lo grabado en la entrada:·
+«La muerte golpeará a quien turbe el sueño del faraón»··
+--
+Según una teoría, hasta en {T}aquella{T} catástrofe que todos conocen tuvo que ver una momia.↓
+<7a><883e><d8>Ya que estamos, te lo cuento.
+--
+Era la momia de una princesa del antiguo Egipto.↓
+En su ataúd también había una maldición grabada contra los profanadores.↓
+Y, como decía, todos los que tuvieron que ver con el ataúd acabaron muy mal…·…·
+--
+Como momia maldita, su fama supera con mucho a la de Tutankamón.↓
+El ataúd, que estuvo un tiempo en un museo de Inglaterra, un día lo mandaron en secreto a Estados Unidos.↓
+Iba a donarse a un museo de Nueva York.
+--
+El 14 de abril de 1912, el ataúd subió a·
+{T}cierto·{T}lujoso·{T}transatlántico· que salía de Southampton hacia Nueva York.↓
+<5035><a2>Era el viaje inaugural del mayor transatlántico del mundo de entonces…·…·
+--
+Una salida a lo grande, imagino.↓
+Pero ni el transatlántico ni el ataúd de la princesa llegaron nunca a Nueva York.↓
+El 15 de abril de 1912, antes del amanecer.
+--
+El transatlántico que decían insumergible chocó con un iceberg enorme en el Atlántico Norte y se hundió sin más.
+--
+El nombre del barco…·…·.·<7a><9f06><c0><e2>Ya lo sabes.↓
+Igual es casualidad.·Pero es una historia real.↓
+No puedo evitar pensarlo.·Si no hubieran subido el ataúd de la princesa…·…·↓
+<4c00ba>Por eso entiendo que el museo, por miedo al fantasma, expusiera la momia.
+--
+Sin valor histórico y todo, una momia es rara, y delante de la vitrina había un gentío.↓
+El rumor del fantasma también le haría algo de propaganda.
+--
+<d9><8a14>
+@ffcb2
+<4c060a>{N}, eres más desconfiada de lo que creía. Qué pena. Te creía más inocente.
+--
+Te lo pregunto otra vez: lo de este hombre, ¿no te lo crees de ninguna manera?·{OPC}Me lo creo
+No me lo creo
+@ffd05
+<d70b>Qué aguante.·Eres más cabezota de lo que parece.↓
+Pero yo tampoco me voy a rendir.↓
+Una última vez.·¿De verdad no te crees lo de este hombre?<d60b>{OPC}Me lo creo
+No me lo creo
+@ffd56
+<d60c>Mira que no creértelo, con todo lo que te digo…·…·…·…·…·…·…·…·…·…·…·…·…·…·<8810><d70b> Esa es mi {N}.·No hay que creérselo todo.
+--
+Los inocentes son los más fáciles de engañar, ¿no?··
+Esta historia era una prueba.↓
+A ver si {N} tiene opinión propia.·Si no se deja llevar por lo que dicen los demás.
+--
+<d60a>Es verdad que tengo una amiga, Okamoto, a la que le encantan los huesos.·Está viva y hace nada se casó y está feliz.·O sea, que lo de la momia me lo he inventado todo.·Un cuento de críos.
+--
+Hasta la gente tranquila, en espacios cerrados o sitios religiosos, es más fácil de sugestionar.↓
+Sin llegar a lavarte el cerebro, se puede hacer que creas supersticiones o que veas alucinaciones.
+--
+El cerebro y la memoria son más chapuceros de lo que parece.↓
+Ahí lo que cuenta es la fuerza de voluntad.·Lo importante es no dejarse llevar.↓
+<d70b><5a>Pero contigo no hacía falta preocuparse.
+--
+{N}, me ha sorprendido lo firme que eres.·Así no te pasa nada.↓
+Hasta ahora me aguantaba porque eras una cría, pero a partir de ahora voy a por todas.
+--
+Sin piedad, avisada quedas.·Bueno, vamos con la siguiente.
+--
+
+@fff32
+<8810><d70c>Jo, ahora dices lo contrario que antes.·Mal, {N}.↓
+¿No te he dicho que no te dejes llevar por los demás?··
+<d60a><5a>¿Para qué estás tan pendiente de la cara de los demás?
+--
+Quieres quedar bien con todos, ¿no?··
+Como el murciélago de la fábula.↓
+¿No sabes lo que le pasó al murciélago?
+--
+De alguien que cambia de opinión así no me fío, ni quiero hablarle.·Pasa rápido al siguiente.
+--
+
+@fffe9
+Qué valiente.·¿Tan bonito es morir por amor?↓
+Yo quiero vivir y morir solo por mí.·Porque lo más importante para mí soy yo.↓
+Aunque me enamore, esa persona va segunda.
+--
+Por alguien que va segundo o después, no me muero ni loca.↓
+<d70b><5a>Pero tú sí podrías morir por otro.·No somos iguales.↓
+Oye, {N}…·…·.·Cuando te enamores, cuéntaselo la primera a tu Yukari.·Te aconsejo cuando quieras.
+--
+Que somos familia, no te cortes.↓
+Qué ganas.·Igual vuelvo a ver un amor a vida o muerte…·…·↓
+Bueno, aquí acaba mi historia.·¿Pasamos a la siguiente?
+--
+
+@1000e2
+Por muy en serio que fuera, no quedaba otra que rendirse.·No podía salir bien.↓
+Okamoto se despidió del esqueleto el último día y dejó el trabajo.↓
+<880e>Y antes de medio año me llegó una postal suya.
+--
+Una invitación de boda.·Al final era una persona normal, pensé, un poco decepcionada.↓
+Una boda…·…·.·{N}, para ti eso todavía queda lejos, ¿no?↓
+
+Con dieciséis ya te puedes casar, pero con esa cara, tú estás enamorada del amor.
+--
+A ver…·…·.·{N}, ¿cómo es tu boda ideal?↓
+
+¿Vestido?··
+¿Toca blanca?··
+¿Kimono de doce capas?··
+Ahora mucha gente lo hace a la japonesa y a la occidental, las dos.
+--
+¿La quieres a lo grande, con todo?··
+¿O sencilla?·
+{OPC}A lo grande y lujosa
+Sencilla y modesta
+Mejor en el extranjero
+@100235
+<8a0c><d70b><5a>A lo grande.↓
+¿Entrar en una góndola, cambiarte de vestido mil veces, cortar una tarta de tres metros?··
+A saber lo que cuesta…·…·↓
+A mí me parece tirar el dinero.
+--
+Cásate con alguien riquísimo.·Como Okamoto.↓
+<8838><4c8900>Su boda fue a lo grande, lujosísima, por todo lo alto.↓
+Dudé si ir o no, pero al final fui.
+--
+Me picaba la curiosidad por ver a su novio.·Los de la excavación pensaban todos igual, creo.↓
+O sea…·…·.·Si Okamoto, a la que le encantan los esqueletos, se casaba con alguien, sería clavado a un esqueleto, pensábamos todos.
+--
+Empezó el banquete y entraron los novios.·Como tu ideal, {N}, en góndola.↓
+<d8>¿Cómo sería el novio?··
+Al principio, con el humo y el contraluz, no se veía bien.
+--
+Pero luego se iluminó la sala y por fin vimos a los novios.↓
+En ese momento,·
+“¡¿Queeeé?!”·· En nuestra mesa se oyó un gritito de sorpresa.↓
+El marido de Okamoto era un hombre normal.
+--
+Más que normal, guapísimo, diría.↓
+No era mi tipo, pero tenía buena planta, y era un niño bien de familia rica, por lo visto.↓
+Con una boda así, estaba claro, ¿no?
+--
+<4d89>“Qué guapo, ¿no?”·· “¿Dónde lo habrá encontrado?”·· Cuchicheábamos todos.↓
+Las mujeres, cuando miramos, no perdonamos.·Y eso que ninguna tenía prisa por casarse…·…·
+--
+Entre miradas de envidia, Okamoto aquel día estaba felicísima.↓
+Normal.·Por fin tenía lo que tanto quería.↓
+<8a1e><d330><d8><d5>Y por qué se casó con él…·…·
+--
+No fue por la cara, ni el carácter, ni la familia.↓
+Seguía siendo una enamorada de los huesos.·<883e><4e7a>Okamoto se había enamorado de su esqueleto.↓
+Cuando se separó de aquel esqueleto, llegó a pensar en lo peor, por lo visto.
+--
+Fue al médico en aquellos días.·Y allí vio por casualidad una radiografía de él.↓
+Otro flechazo.↓
+<4c00a0>Desde ese día, Okamoto fue a por él sin cortarse.
+--
+Luego todo fue rodado y la boda se decidió sin problemas.·¿Otra cosa del destino?↓
+
+Pero en el compromiso, al novio le hicieron firmar un documento.↓
+Ella me lo enseñó; el papel decía:
+--
+«Si fallezco aunque sea un día antes que mi esposa, juro que mis huesos no serán incinerados y se conservarán como esqueleto anatómico»··
+y venía firmado.↓
+Sería idea de ella, pero ¿quién más haría algo así?
+--
+Cuánto la querría.↓
+Y que pasara aquello…·…·.·<8a1e><a13800><be502018><7715><e2>Fue justo después de la boda, hará más de medio año: hubo un caso de recién casados japoneses desaparecidos en el extranjero…·…·
+--
+Pasa unas cuantas veces al año, ¿no?·El marido de Okamoto fue una de las víctimas.↓
+¿En qué país fue…·…·?·Salió una tarde a comprar y no volvió.
+--
+La zona no era muy segura y aún no se sabe nada de él.↓
+<8837><4ea0>Okamoto, que se quedó sola,·
+“Pobre novia, recién casada y qué desgracia”·· decía todo el mundo, compadeciéndola.↓
+Yo también, pensando que lo pasaría mal, fui a su casa nueva.
+--
+Pero, curiosamente, estaba de maravilla.·Una joven esposa feliz.↓
+Nada que ver con la pobre novia que decían.↓
+Y no había nadie más.·En casa estaba ella sola.↓
+Tampoco parecía que entrara otro.
+--
+¿Qué le pasaría?↓
+Iba a animarla y salí de su casa con una sensación rara…·…·↓
+Fui más veces y siempre estaba igual de feliz.
+--
+Lo único raro…·…·.·<a1007a><c0><e3>un esqueleto anatómico que, dice, compró en el viaje de novios.↓
+
+Anatómico, sí, pero de hueso humano de verdad.↓
+No pudo traérselo y lo mandó enviar después; que vendan esas cosas, menudo sitio.
+--
+Por cierto, una vez oí el rumor de que·
+«los esqueletos de los laboratorios de los coles se importan del extranjero»…·…·↓
+¿El de Okamoto vendría por un camino así?
+--
+Si no se siente sola es por ese esqueleto.↓
+Por el tamaño y la forma, sería de un hombre alto.↓
+Hasta le ha puesto nombre.·El mismo que el de su marido, creo.
+--
+<4c060b>…·…·Anda, {N}, ¿qué estás pensando?·
+{OPC}Algo horrible
+Nada
+@100983
+<8906>¿Estás pensando algo tan horrible?↓
+
+¿Sabes?··
+Sin pruebas, no se dicen cosas horribles.↓
+Y si piensas que pensar no es malo, practica la cara de póquer.
+--
+Que puedas mentir con la cara, como yo.↓
+Bueno, aquí lo dejo.·Si sigo, te vas a imaginar cosas cada vez peores…·…·
+--
+Que Okamoto mató a su marido e hizo un esqueleto…·…·.·Antes de que se te pase eso por la cabeza.·Vamos con la siguiente.
+--
+
+@100a40
+Anda, ¿serán imaginaciones mías?··
+Pues mejor.·…·…·¿Crees que te voy a decir eso?↓
+
+A ti se te nota todo en la cara.·Sé más o menos lo que piensas.·Yo pienso parecido.
+--
+Pero eso no se dice nunca.·Sin pruebas.·<8906>¿Entendido?↓
+
+Un periodista de una revista que pensó como tú y yo ha desaparecido.↓
+No creo que siga vivo.↓
+Sin pruebas, pero me lo dice el olfato.
+--
+Hala, se acabó.·Si sigo, te vas a imaginar cosas cada vez peores…·…·
+--
+Que Okamoto mató a su marido e hizo un esqueleto…·…·.·Y que además mató al periodista que se dio cuenta…·…·.·Antes de que se te pase eso por la cabeza.·Vamos con la siguiente.
+--
+
+@100b53
+¿Sencilla?↓
+
+¿Solo con la familia, un banquete pequeño, tarta y vestido hechos a mano?··
+Por muy sencilla, eso como mínimo, ¿no?··
+Si no, pobres tus padres.
+--
+Seguro que tienen ganas de ver a su única hija de novia.↓
+Me apuesto lo que quieras: tu padre llora en mitad de la boda.↓
+Con lo que te quieren, una boda de una foto y listo sería ser muy mala hija.
+--
+En eso, la boda de Okamoto fue de lo más normal.↓
+<8838><4c8900>Muy de ella, que no es de lujos; la que más contenta dejó a sus padres.↓
+Dudé si ir o no, pero al final fui.
+--
+Me picaba la curiosidad por ver a su novio.·Los de la excavación pensaban todos igual, creo.↓
+O sea…·…·.·Si Okamoto, a la que le encantan los esqueletos, se casaba con alguien, sería clavado a un esqueleto, pensábamos todos.
+--
+Empezó el banquete y entraron los novios.·Normal, abriendo la puerta.↓
+<d8>¿Cómo sería el novio?··
+Al principio, con el velo de la novia, no se veía bien.
+--
+Pero luego se iluminó la sala y por fin vimos al novio.↓
+En ese momento,·
+“¡¿Queeeé?!”·· En nuestra mesa se oyó un gritito de sorpresa.↓
+El marido de Okamoto tenía cara de esqueleto, clavada.
+--
+Justo de su tipo.·Todos aguantándonos la risa.↓
+“Qué bien pegan”·· decíamos, riéndonos.↓
+Pero los buenos deseos eran de verdad.
+--
+<4ea0>Entre las risas de los amigos, Okamoto aquel día estaba felicísima.↓
+Murió a la semana de casarse, pero creo que fueron días plenos.·Porque era lo que ella quería.
+--
+<8a3c><8800><cf45><d0><517a><53><5a>Encontraron su cadáver en casa y,<d360><d460><7801><9300><e8><7909> delante de los policías y los vecinos, se quedó en hueso en un momento.↓
+<7a>Y lo raro es que ese día también desapareció el marido.
+--
+«¡Terror en un hogar de recién casados: el marido mata a la esposa y huye!»··
+o↓
+
+«¡Extraña muerte de la recién casada y fuga del marido!»··
+Los periódicos y las revistas dijeron de todo.↓
+Pero al final no encontraron al marido y no se supo de qué murió ella.
+--
+Corrieron rumores, pero lo más aceptado fue que era alguna enfermedad rara.↓
+<d5><d8><e9><5a>Al tiempo me acordé de que tenía en la cámara el carrete de su boda sin revelar.↓
+Como era lo último que vi de ella, lo mandé revelar enseguida.
+--
+Pero no había ni una foto en la que se le viera la cara.↓
+En todas estaba de espaldas, tapada por alguien o detrás del velo.↓
+Del novio, ninguna.
+--
+Y contando las fotos y los negativos, faltaba una.↓
+Mirando el negativo a contraluz, parecía una de los dos novios de frente.
+--
+¡En esta seguro que salen!··Pensé, y la mandé revelar enseguida.↓
+Creí que sería más rápido que una tienda y se la llevé a una amiga que estudia fotografía en la universidad…·…·.·Y lo que salió fue esta foto.
+--
+Viéndola, cualquiera entiende de qué murió.↓
+¿Qué?··
+<af00><a12900><8a02><8824><e2><5a>El novio y la novia son esqueletos, ¿lo ves?↓
+
+<92><8800>No es trucaje ni maquillaje.·En una tienda no te darían una foto así, claro.
+--
+Y mira.·El novio tiene en la mano derecha algo como una guadaña.↓
+Y la hoja, en el cuello de la novia…·…·.·<8a1e><8810><4c060a>¿Ya intuyes de qué murió?↓
+
+Luego, ordenando sus cosas, encontraron una nota de despedida.
+--
+Ponía solo:·
+«Me voy con mi amado.·Perdonad las preocupaciones»··
+eso.
+--
+¿A quién amaba?↓
+
+¿Al esqueleto del museo?··
+¿A la muerte de la foto?··
+¿O a otro que yo no conozco…·…·?↓
+
+Sea como sea, Okamoto fue a la muerte porque quiso.
+--
+<d70b><5a>Bueno, también es una forma de vivir.·Vivir por amor y morir por amor, ¿no?↓
+Yo no lo entiendo.·Bueno, aquí acaba mi historia.·Que pase el siguiente.
+--
+
+@1011c1
+¿En el extranjero?·Qué capricho.↓
+Te imaginas una iglesia de Hawái o así, qué romántica.↓
+¿Las de secundaria de ahora sois todas así?··
+¿Será por los famosos?
+--
+Bueno, no es mi boda, no me meto.↓
+Pero si te casas fuera, mándame el billete de avión y el hotel, ¿vale?··
+<d70b><5a>Porque me invitarás, claro.
+--
+A la boda de mi querida {N} no puedo faltar.↓
+Tranquila, aunque coincida con mi propia boda, voy a la tuya.·Que a la de Okamoto no fui.↓
+Justo entonces había empezado un trabajo nuevo y andaba liadísima.
+--
+Así que, aunque me supo mal, dije que no.↓
+<da>Y a los pocos días me llegó otra postal.·Con una foto de Okamoto vestida de novia junto a un hombre que sería su marido.↓
+El marido tenía cara de esqueleto, que daba risa.
+--
+Justo de su tipo.·Los dos de la foto pegaban muchísimo y se les veía felices.↓
+Pero la historia no acabó ahí.·Oí el rumor de que del almacén del museo había desaparecido un esqueleto entero.
+--
+<8906><4e7a>El que estudió Okamoto.·Y desapareció justo cuando se decidió la boda de Okamoto.↓
+¿Qué querrá decir?
+--
+<8b0c><4c060a>Si es que el amor de Okamoto se cumplió, sería precioso.·Es tan de cuento que me río yo misma.↓
+Pero si ella es feliz, ¿qué más da?↓
+
+Dios o demonio, no sé, pero alguien que está del lado de las chicas, haberlo, haylo.
+--
+¿No había en la mitología algo parecido?··
+No será un milagro de los que pasan todos los días, pero tú ten esperanza, {N}.↓
+Aunque te enamores de una piedra, una flor o una muñeca, igual tienes una boda feliz.
+--
+Bueno, vamos con la siguiente.·Cuántos casos raros hay, ¿eh?·Mi historia igual no ha dado miedo, pero era bastante misteriosa, ¿no?·
+¿Cómo será la siguiente?
+--
+<8900>
+@1014dc
+<d70b><5a>¿Que no?··
+Vaaaya.↓
+Si ni el amor de Okamoto me parece adulto.·Lo tuyo me lo imagino.↓
+Bueno, da igual.·Que la pasión de una enamorada no la para nadie, eso lo aprendí bien.
+--
+Y de repente hizo algo atrevido.↓
+¿Qué hizo?··
+<8803><da>Robó los huesos.↓
+El último día de trabajo, no vino.
+--
+Como todos sabíamos lo de su amor,·
+“Le dará pena la despedida”·· decíamos.↓
+Entonces no imaginábamos que había desaparecido.↓
+Desde ese día, Okamoto no volvió a aparecer.
+--
+En casa tampoco estaba; su familia denunció la desaparición.↓
+Y…·…·, a la vez que ella, faltaron varios huesos del almacén.·<4e7a>Entre ellos, el esqueleto del que se enamoró Okamoto.
+--
+Así que·
+“No quería separarse y se escapó con los huesos a escondidas…·…·”·· fue la conclusión de todos.↓
+Y eso que era hija única y nunca preocupaba a sus padres.
+--
+La buscaron como locos, pero ni ella ni los huesos aparecieron.↓
+“La vieron viviendo con uno clavado a un esqueleto”·· o·
+“Se fue a la India a rezar por el esqueleto”·· se rumoreó, pero los rumores se apagaron enseguida.
+--
+Durante un tiempo todos hablaban de ella, pero se acabaron cansando.
+--
+<8a1e><4c060b>En realidad yo sé qué fue de ella.·Hasta ahora no se lo he contado a nadie.↓
+Os lo podría contar aquí…·…·.·¿Quieres saberlo?·
+{OPC}Sí
+No
+@10172d
+Después de oír tanto, quieres saberlo, claro.·Vale, te lo cuento.↓
+<883e><4c1c00>Okamoto estaba en un hospital en plena montaña.·Reposando.↓
+La encontré de pura casualidad.
+--
+Entonces trabajaba de «familia de alquiler»: visitaba a ingresados en nombre de familias que no podían ir.↓
+Y en el mismo hospital estaba ingresada Okamoto.↓
+<4a20>Pero no era la Okamoto que conocía.
+--
+Flaquísima, con los ojos brillando rarísimo.·Le daba un miedo exagerado el sol, se acurrucaba en un rincón y a veces gruñía para asustarnos.↓
+Nos tomaba por enemigos, vamos.
+--
+Según el hospital, Okamoto se trastornó en un hotel del pueblo de abajo y la ingresaron.↓
+<d8>Fui también al hotel.·Un edificio cutre, en un callejón oscuro de un pueblo perdido.
+--
+No parecía ni abierto.·¿Cómo se quedó aquí sola…·…·?↓
+Sola aquí, yo también me volvería loca, pensé.↓
+Y entendí más o menos por qué Okamoto acabó así.
+--
+Son solo suposiciones…·…·.·<8a0c><cf44><d0><517a><53><5a><51a0><53><7802><7801><9301><e9><7a>Okamoto, huyendo con el esqueleto, llegó a este pueblo…·…·.·Pequeño, pero muy cerrado: perfecto para esconderse.
+--
+Pero con los días crecía la angustia.·No podía huir siempre.↓
+<890e>¿Y si la encontraban aquí…·…·?··
+¡¡No le bastaría con una bronca!!
+--
+Y la separarían de los esqueletos.↓
+Sus pensamientos iban cada vez a peor, y su mente, al límite, un día se rompió.↓
+<8b0c><8804><9f34><be404018><7715><e2>¡Okamoto se comió los huesos que había robado!
+--
+De esto hay testigos.↓
+Una chica viajando sola fuera de temporada tiene pinta de traer algo, ¿no?·Y encima cada vez se encerraba más en el cuarto y parecía muy hundida.
+--
+Así que el dueño del hotel siempre estaba pendiente.·Él fue quien la ingresó.↓
+Para Okamoto, sería por miedo a que la separaran del esqueleto, ¿no?
+--
+Lo que no quieres que te quiten, lo mejor es metértelo dentro, ¿no?↓
+
+En el cuarto donde estuvo había trocitos de hueso por el suelo, sin barrer.↓
+Que llegara a pensar así, también sería por el ambiente, ¿no crees?
+--
+<8a1e><a1060a><c0><e4>Si hubiera estado en una playa tropical, ahora viviría feliz con el esqueleto adornando el cuarto, ¿no te parece?↓
+
+<880e>En el hospital, Okamoto no comía y se apagó del todo.↓
+Puede que fuera la maldición del esqueleto.
+--
+Pero la maldición no acabó ahí.·Su cadáver tenía una cara de sufrimiento atroz.↓
+No quise que sus padres la vieran así, la hice incinerar discretamente y les mandé las cenizas a su casa en una urna.
+--
+Si se la hubiera llevado yo, no habría pasado aquello…·…·↓
+Me quedaba trabajo y no podía irme del hospital.·<da>Así que la mandé por paquete, sin decir que era una urna.·Y al tiempo…·…·
+--
+<8a0c>Cuando terminé el trabajo y volví a casa, tenía un mensaje de la madre de Okamoto en el contestador.
+--
+Decía…·…·,·
+<8800><be504020><7715><4d36>“Hola, soy la madre de Noriko Okamoto…·…·.↓
+Muchas gracias por el regalo tan curioso.··Lo usamos de condimento en cada comida.·Mi marido dice que tiene un sabor raro…·…·…·…·”·· Eso decía.
+--
+¡Mierda! ¡¡Se me olvidó meter la carta!!↓
+
+Desde entonces no he vuelto a llamar a su casa.·Porque no les voy a decir:·
+“Lo que se han comido es su hija”
+--
+Pero…·…·.·<8a1e><d330><a1060a><c0><e4><d5>¿A qué sabría eso tan raro?↓
+
+Polvo de su hija quemada; nada que ver con cualquier potenciador del sabor.↓
+Si lo usan en cada comida, estaría bastante rico, ¿no?
+--
+<880e><d70b>Ay, {N}.·No te relajes pensando que no va contigo.↓
+Igual a nosotros también nos dan cosas raras sin saberlo.↓
+El pollo frito que se comió Yoshio, el tuyo también, ¿era pollo de verdad?
+--
+La rana sabe igualita al pollo.·Y aunque fuera pollo, dicen que investigan animales que no hemos visto nunca con experimentos genéticos…·…·↓
+<d60a>Por cierto, a principios del otoño pasado me pasó una cosa.
+--
+Fui al súper del barrio y había paparda en fila.·La primera de la temporada, ya sabes.↓
+Pero al día siguiente, en las noticias de la tarde, salía lo de la pesca de la paparda.·“Hoy se ha descargado la paparda, antes que en ningún otro sitio del país.·Es la primera descarga y el precio está por encima de lo habitual…·…·”
+--
+Eso.·Entonces, ¿qué era la paparda que vi el día antes en el súper?↓
+
+¿De piscifactoría?··
+¿O furtiva?··
+<d70b><5a>Ya ves, hasta en el súper de siempre hay cosas de miedo como si nada.
+--
+Ya no se puede comer cualquier cosa.·¿O te pasas ya al autoconsumo?··
+Para eso, un pueblo como este es ideal, ¿no?
+--
+Yo paso.·Bueno, aquí acaba mi historia.·Puedes pasar a la siguiente.
+--
+
+@101f9f
+“No, ya está”·· Contesté bajito.·Con una voz que casi ni se oía.↓
+Me pica cómo sigue, pero Yukari me da miedo…·…·.·Pero no paró.
+--
+“No te hagas la dura, que tienes «curiosidad» escrita en la cara.·Te lo cuento.·Okamoto está aquí”·· Y Yukari se señala a sí misma.↓
+¿Quiere decir dentro de su cuerpo…·…·?
+--
+<8837><d70b>“Oye, {N}”·· Ay.·Parece que sigue.↓
+“En el antiguo Egipto, los ladrones saqueaban las pirámides.·Oro, joyas, y hasta las momias.
+--
+¿Por qué?··Porque entonces el polvo de momia se vendía carísimo como remedio para todo.·Y en Japón, en la guerra, también corría el rumor de que los huesos de muerto molidos curaban cualquier cosa”
+--
+Qué asco.·Comerse a un muerto, me duele la tripa solo de pensarlo.↓
+“No te lo crees, ¿eh?·Pero hay gente de todo tipo.·Hay quien paga miles por un polvo que no sabe ni qué es.··Y suelen ser ricos, no sé por qué.·Me hice un buen negocio”
+--
+“Yukari, eso…·…·”·· “Mercado negro, claro.·Faltaría más”·· Faltaría más… lo dice tan tranquila, pero esto es gravísimo…·…·
+--
+“¿Te preocupas por mí? Tranquila.·Ya lo vendí todo, no queda material.↓
+¿Dejar pruebas, yo? Ni de broma.·Y todo gracias a Okamoto”··<8a0c><d60a> Y Yukari puso la mirada perdida.
+--
+“Ella, del disgusto de separarse del esqueleto, se coló en el almacén y se quitó la vida.↓
+Yo lo vi todo desde el fondo del almacén”·· “¿Y no la paró?”
+--
+“No.·Habría sido un feo para Okamoto.·Ya dije que respeto la voluntad de cada cual.·Si quería morir, que muriera.↓
+Okamoto perdió el sentido como si se durmiera.··Y yo me aseguré de que no volviera a despertar.
+--
+<d70b>Qué atenta soy, ¿eh?··Ay, me da asco hasta a mí decirlo”·· Yukari lo dice tan fresca, pero esto es un delito, ¿no?
+--
+<8804><d60a>“Yo estaba en el almacén para llevarme unas cajas de huesos, y ya que estaba, me llevé también su cadáver.··Sus huesos no pensaba venderlos, pero…·…·”·· “¿También vendió los huesos de Okamoto?”
+--
+“Sí.·Me pidieron como fuera huesos de una chica joven.↓
+El polvo de sus huesos se vendió carísimo.·Lo de «chica joven» vende mucho, pensé.↓
+Aun así, me intrigaba qué efecto tendría.·Un día lo probé un poquito”
+--
+Ay, no me lo creo.·¡Si era su amiga!↓
+
+Y no la paró, vendió sus huesos, los probó…·…·↓
+<d70b><5a>“Ay, {N}.·No pongas esa cara.·Me imagino lo que piensas.··Se te nota en la cara enseguida.··Vale, vale, ya termino.
+--
+Pero déjame decir solo esto.↓
+ Al final, el polvo de hueso no sabía a nada, ni hacía nada.··Los que lo buscan se emborrachan con su imaginación.↓
+Comerse a alguien.··No queda ni la forma, así que no parece real, pero sabes que rompes un tabú.
+--
+Creyendo que es el sabor prohibido, la gente disfruta de un poquito de culpa”↓
+Y Yukari saca del bolsillo del pantalón un frasquito de cristal y nos lo enseña.
+--
+“Este es el último.·Ya no quedan huesos de Okamoto.·Si me deshago de esto, no queda ninguna prueba.·Nadie me podrá culpar”
+--
+Y, mirándonos bien a todos,·
+“Te lo doy, {N}.·Pruébalo o dáselo a quien quieras.↓
+Pero entonces tienes que contar esta historia.·Es la norma de siempre.↓
+Bueno, vamos con la siguiente”·· Y me obliga a coger el frasquito.
+--
+<8a1e><4c0900>“¿Eh?”·· Del susto no me salía la voz.↓
+Todos los demás me miran fijamente.·El aire pesa…·…·
+--
+<8810><4c0605>“Pfff…·…·”·· El que rompió el silencio fue Yoshio, a mi lado.↓
+“¡Te lo has tragado!”·· Yoshio se retuerce de risa.↓
+<4b07>“¡Yoshio! ¡¿No te podías callar un poco más?!”
+--
+Pero la tía Kazuko tampoco puede aguantarse la risa…·…·↓
+¿Qué pasa…·…·?↓
+
+<4b13>“Todo lo que ha contado es mentira.·Bueno, mentira… es un rumor que se cuenta por todo el país, con variaciones”
+--
+Ay, Yasuaki también sonríe.↓
+<4b17>“Eso, y el polvo será sal o azúcar”·· El tío Tetsuo ni intenta aguantarse la risa.↓
+<4c0900>¿La única que no lo sabía era yo?··
+Qué malos…·…·
+--
+Hasta Yasuaki se ha reído de mí.·Ay, me voy a echar a llorar…·…·↓
+Entonces,·
+<8a1e><4c060e>“{N}, ¿me dejas ver el frasco?”·· La tía Masami, la única seria, habló.
+--
+La tía Masami abre despacio la tapa y mira el polvo muy seria.↓
+Creía que solo era polvo, pero hay trocitos también.↓
+Y la tía Masami coge un trocito y dice tajante:
+--
+<8804>“Esto es hueso humano de verdad”·· …·…·Eso.↓
+<da>Todos, que estaban de broma, miraron a la vez a la tía Masami.↓
+Los ojos de la tía Masami siguen muy serios, mirando fijamente aquel trocito.
+--
+<4c060b>Y Yukari, que estaba callada, sonrió de una forma que daba escalofríos.↓
+Y…·…·,·
+“¿Qué pasa? Vamos con la siguiente…·…·”
+--
+
+@1027e0
+<d70b><5a>¿Que da asco?··
+¿Crees que por eso voy a parar?··
+Qué pena.↓
+Esta historia no se puede acabar sin contarla entera.·¿Por qué? Porque lo he decidido yo.
+--
+Aunque te dé asco, la vas a oír entera.·¿Vale?↓
+
+<880e><4c00a0>Entre los de la excavación había una tal Noriko Okamoto que tenía una afición un poco rara.·La afición era…·…·
+--
+meterse en las fosas.↓
+Qué afición tan rara.·No solo fosas: le encantaban los sitios estrechísimos.↓
+En el váter o dentro de un armario, en un sitio pequeño, se quedaba tranquila.
+--
+Como un gato.↓
+Así que se metía mucho en los barriles después de sacar los huesos y se lo pasaba bomba.↓
+Con la misma postura de las rodillas abrazadas que los huesos enterrados, como si se diera un baño.
+--
+Los demás la miraban con mala cara.↓
+“Si sigues así, te va a caer un castigo”·· le decían.↓
+Pero Okamoto no dejó de meterse en las fosas.↓
+<dd04><4c4700><5a>Aquel día también estaba agachada en un barril, como cada día.
+--
+Era la hora de acabar; bajo el cielo del atardecer, los demás recogían.↓
+En la excavación solo quedábamos Okamoto y yo, más o menos.↓
+Yo quería acabar el trabajo del día y estaba dibujando un plano.
+--
+Así que no lo vi bien…·…·.·De repente oí a Okamoto hablar muy contenta.↓
+Por la voz, hablaba con un hombre mayor.
+--
+En las excavaciones suele venir gente del barrio a curiosear, así que·
+“Ah, otro”·· pensé, y no le di importancia.
+--
+Si le hablas, te lía y no te suelta.↓
+Seguí trabajando sin mirar hacia allí.
+--
+<8a1e><d8>Aun así, puse la oreja.·Parecía que el abuelo le contaba a Okamoto una historia antigua.↓
+Érase una vez…·…·.·Una banda de salteadores que atacaba a los viajeros tenía su guarida en un templo viejo.
+--
+Les quitaban el equipaje y el dinero, y hasta la ropa.↓
+<8804><be404030><7715><4d34>Y no solo eso: tenían la costumbre de comerse la carne de los viajeros…·…·↓
+Una noche atacaron a un mercader.
+--
+Como siempre, lo mataron, le robaron y, como siempre, se comieron su carne.↓
+“¿Eh, qué es esto?”·· De repente uno de ellos alzó la voz.↓
+El mercader tenía la mano izquierda cerrada con fuerza.
+--
+Se la abrieron a la fuerza y cayó tintineando un cascabel con un cordón precioso.·Sería un regalo para alguien, ¿no?↓
+
+“Bah, no vale nada”·· Al final tiraron el cascabel detrás del templo con los huesos del mercader.
+--
+Al tiempo, entre los viajeros corrió el rumor de que cada noche se oía un tintineo desde el templo.↓
+Y a la vez, los salteadores dejaron de aparecer.
+--
+Un día los del pueblo fueron a ver el templo y en el patio en ruinas había cadáveres, que serían de los salteadores.
+--
+Y alrededor sonaba, tilín, tilín, un cascabel…·…·↓
+<8a1e>Eso es lo que oí.↓
+<d8><c0>“Después de oír esta historia, si oyes un tilín…·…·”·· El abuelo siguió, pero no se oyó bien lo de después.
+--
+En su lugar, un cascabel sonó una vez,<8863> tilín…·…·↓
+<92>Y entonces,·
+<880f>“¡¡Aaaaaah!!”··<92> ¡Un grito agudo de Okamoto…·…·!↓
+
+Miré enseguida hacia allí.↓
+
+@102d43
+No se le veía la cara ni el cuerpo, pero del agujero salía el brazo de Okamoto.
+--
+El brazo daba manotazos en el aire, como pidiendo ayuda.·Me levanté y fui corriendo.↓
+<d9><b4><5029><a2><8805>“¡Ugh!”·· Se me cortó la respiración.↓
+¡La cara de Okamoto se estaba deshaciendo!
+--
+“Ah… ugh, gah…·…·”·· Lo que le salía de la boca ya no parecía ni voz.↓
+Con el grito vinieron los demás, pero todos se quedaron de piedra.
+--
+Su cuerpo se fue deshaciendo, echando humo blanco, hasta quedar solo en hueso.↓
+Un blanco lechoso precioso.
+--
+Lo que se llama un cadáver en hueso, sería eso.↓
+<8a1e><7a><4c060a>Al final no se supo de qué murió Okamoto.·<880e>Que si una especie de tétanos, que si una bacteria que se creía extinguida; mil opiniones, ninguna definitiva.
+--
+Si la causa estaba en otra parte.↓
+Lo que dijo el abuelo,·
+“Después de oír esta historia, si oyes un tilín…·…·”·· seguro que seguía así, ¿no?↓
+
+“…·…·tú también mueres”·· eso.
+--
+Igual las palabras no eran esas, pero se entiende la idea, ¿no?↓
+
+Yo solo oí la voz, no le vi; no sé si de verdad había alguien.
+--
+Ni si Okamoto vio con quién hablaba…·…·↓
+No iba a liar más a todos con algo tan poco seguro.↓
+Pero entre los de la excavación todos lo dicen: “A Okamoto le cayó el castigo”.
+--
+<8a0c>Lo malo es que parece que me ha salpicado.·Últimamente me pica la piel muchísimo.
+--
+¿No será la señal de que empiezo a deshacerme?··
+Oye, {N}. Tú también lo crees, ¿no?·
+{OPC}Sí
+No
+@102fed
+¿Dices que son imaginaciones mías?··
+¿Será eso?↓
+
+<d70b><5a>Si me lo dice otro parece un consuelo de pega, pero si lo dices tú, me quedo tranquila.↓
+Claro, a mí no me puede caer ningún castigo.
+--
+Entonces este brazo se me curará.·Mira.↓
+<8804><9f34><be502020><7715><e2>Lo tengo todo en carne viva, ¿ves?·Y el otro, mira, se ve hasta el hueso.↓
+Pero serán imaginaciones, ¿verdad?
+--
+Ay, qué alivio.·¿Pasamos a la siguiente?↓
+
+¿Qué es esa cara?··
+Tranquila, no te preocupes por mí.·Si hace falta, te pido el brazo a ti.↓
+Además, son imaginaciones, así que no pasará, ¿no?
+--
+Bueno, vamos con la siguiente.·<d8><c0><5006><a2><d60a>Por cierto, {N}.·¿Ya no te mareas?·
+{OPC}Ya no
+Aún estoy mareada
+@10311b
+<5a>¡Huy, qué mal!··
+Pero tranquila.·Ya se acaba la historia.↓
+Puedes pasar a la siguiente.·Que aguantabas el mareo.·Bueno, termino. Que te mejores.
+--
+
+@103162
+<d70b><5a>Ah, vale.·Me alegro.·Pues ya podemos pasar a la siguiente tranquilas.↓
+Que te pongas bien justo cuando acaba mi historia; qué constitución tan borde.↓
+Mi historia te marea, pero las de los demás sí las aguantas.
+--
+No pasa nada.·No estoy nada enfadada.↓
+Si te mareabas, qué le vamos a hacer.·Nada enfadada.·Bueno, termino.
+--
+
+@1031e2
+“¿Tú también lo crees? Es que aquel día yo también lo oí.·Aquel tilín”··<8804><d70b><5a> Y Yukari sonríe de una forma que da escalofríos.↓
+“La verdad es que ya me estoy deshaciendo bastante.·Empezando por donde no se ve.·Pronto empezará la cara, supongo”
+--
+“¿Yukari…·…·?”·· En ese momento…·…·!↓
+
+<8a1e><8864><9f34><be403020><7715><e2>Tilín…·…·,·tilín…·…·…·…·.·¿Es un cascabel…·…·?↓
+
+No, es…·…·.·“Se ha levantado viento.·Un móvil de campanillas fuera de temporada, qué poético, ¿no?”
+--
+Tilín…·…·,·tilín…·…·…·…·.·¡Ay! ¡Me pica la cara, los brazos, las piernas!··
+¿No será, Yukari…·…·?!
+--
+“Oír la historia y luego un tilín.·Ahora vosotros estáis como yo.↓
+Lo siento, pero ¿os morís conmigo?··No te confundas.·No es que no quiera morir sola.·Es que me da rabia.·Antes de morir, quería matar a alguien al menos una vez”
+--
+<d9>¡Qué persona…·…·!··
+¡Qué cruel, Yukari!!··
+¡¡Demasiado cruel!!↓
+
+Me arde el cuerpo.·Todo se nubla de humo blanco…·…·.·No veo ni a Yasuaki, que está al lado.
+--
+Tilín…·…·.·¿Voy a morir aquí…·…·?··
+Si iba a empezar el instituto.↓
+Tilín…·…·,·tilín…·…·…·…·.·Y todavía no me he puesto… el uniforme… ni una vez…·…·
+--
+Tilín…·…·,·tilín…·…·…·…·.·…·…·La abuela me llama…·…·…·…·
+--
+
