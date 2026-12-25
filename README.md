@@ -41,7 +41,7 @@ Algunos finales malos vuelven de golpe a la pantalla de título, igual que en el
 
 ## Cambios
 
-Ver [CAMBIOS.md](CAMBIOS.md).
+Ver [CAMBIOS.md](CAMBIOS.md). Vídeo de presentación en `video/`.
 
 ## Estructura
 
