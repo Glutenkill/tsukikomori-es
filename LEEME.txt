@@ -3,7 +3,7 @@ Traducción: Glutenkill
 Juego original: Pandora Box / Banpresto
 
 CÓMO APLICARLA
-  Parche BPS (Floating IPS, beat, o el parcheador de tu emulador).
+  Parche parche/Tsukikomori-ES-v1.0.bps (Floating IPS, beat, o el parcheador de tu emulador).
   ROM base: Tsukikomori (Japan).sfc, 4 MB, sin cabecera, CRC32 41ADF18F
   Resultado: 8 MB (ExHiROM), CRC32 4258E02C
 
